@@ -1,6 +1,6 @@
 // Light and dark. The colours themselves live in the token block of style.css; scripts and the 3D picture read them from there.
 // The choice is set on <html data-theme> by the small script in page.html before anything is drawn.
-const KEY = 'b6ze-theme', root = document.documentElement, dark = matchMedia('(prefers-color-scheme: dark)'), hear = new Set(); let cache = {};
+const KEY = 'b6ze-theme', page = typeof document !== 'undefined', root = page ? document.documentElement : { dataset: {} }, dark = page ? matchMedia('(prefers-color-scheme: dark)') : { matches: false, addEventListener() {} }, hear = new Set(); let cache = {};
 const store = { get() { try { return localStorage.getItem(KEY); } catch { return null; } }, set(v) { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch { /* some browsers refuse storage to a file on disk */ } } };
 let choice = root.dataset.asked || store.get() || 'system'; if (!['light', 'dark'].includes(choice)) choice = 'system';
 export const theme = () => root.dataset.theme === 'dark' ? 'dark' : 'light', themeChoice = () => choice;

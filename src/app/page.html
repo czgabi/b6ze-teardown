@@ -10,18 +10,23 @@
 </head>
 <body class="loading">
 <div id="app">
-  <nav id="nav" aria-label="Pages"><header id="brand"><h1>B6ZE</h1><p>Mazda MX-5 1.6 engine, 1990</p></header></nav>
-  <aside id="panel" aria-label="Parts, steps and torques"></aside>
-  <section id="page" hidden></section>
-  <main id="stage">
-    <canvas id="view" tabindex="0" aria-label="The engine in 3D. Drag to turn, scroll to come closer, arrow keys to turn."></canvas>
+  <a class="skip" href="#stage" data-skip="view">Skip to the engine</a><a class="skip" href="#card" data-skip="card">Skip to the details</a>
+  <header id="nav"><div id="brand"><h1>B6ZE</h1><p>MX-5 1.6, 1990</p></div></header>
+  <main id="main">
+  <aside id="panel" aria-label="Parts and steps"></aside>
+  <section id="page" aria-label="Page" hidden></section>
+  <section id="stage" aria-label="3D engine">
+    <canvas id="view" tabindex="0" role="application" aria-roledescription="3D view" aria-label="The engine in 3D" aria-describedby="viewhelp"></canvas><p id="viewhelp" class="sr">Arrow keys turn the view, Shift with arrows moves it, plus and minus zoom, Home resets it. Every part can also be reached from the list and the search.</p>
     <div id="labels" aria-hidden="true"></div>
     <div id="toolbar"></div>
     <div id="pick" hidden></div>
+    <div id="hello" hidden></div>
     <div id="tip" hidden></div>
     <div id="load" role="status">Unpacking the engine</div>
-  </main>
+  </section>
   <article id="card" hidden aria-label="Details" tabindex="-1"></article>
+  </main>
+  <div id="say" class="sr" role="status"></div>
   <footer id="dock"></footer>
 </div>
 <!--DATA-->

@@ -1,0 +1,15 @@
+// The address follows what is on the screen, so Back works and a link can be shared. #/step/<id>[/on]  #/part/<id>  #/run  #/explore  #/<page>[/<what is open>]
+export function makeRoutes(app, { onUnknown }) {
+  const { facts } = app; let last = null, applying = false;
+  const now = () => { const S = app.S; if (S.page) { const r = app.pages.route(); return '#/' + S.page + (r ? '/' + r : ''); } if (S.part) return '#/part/' + S.part; if (S.mode !== 'guide') return '#/' + S.mode; return '#/step/' + facts.steps[Math.min(facts.steps.length - 1, app.stepIndex())].id + (S.dir === 'on' ? '/on' : ''); };
+  const kind = h => { const p = h.split('/'); return p[1] === 'step' ? 'step' : h; }, name = facts.P.meta.engine?.match(/B6ZE/)?.[0] || 'B6ZE';
+  const title = () => { const S = app.S, t = S.page ? app.pages.titleOf() || app.pages.nameOf(S.page) : S.part ? facts.byId.get(S.part).name : S.mode === 'guide' ? (S.dir === 'on' ? 'Put together: ' : 'Take apart: ') + facts.steps[Math.min(facts.steps.length - 1, app.stepIndex())].title : S.mode === 'run' ? 'Running' : 'Explore'; document.title = `${t}, Mazda MX-5 ${name} engine`; };
+  // a step replaces the entry before it: forty-five steps are not forty-five pages to go back through
+  function write() { if (applying || last === null) return; const h = now(); title(); if (h === last) return; const push = kind(h) !== kind(last); last = h; try { history[push ? 'pushState' : 'replaceState'](null, '', h); } catch { applying = true; push ? location.hash = h : location.replace(h); setTimeout(() => applying = false, 0); } }
+  function apply(h) { const p = decodeURI(h).replace(/^#\/?/, '').split('/').filter(Boolean); if (!p.length) return false; const [k, a, b] = p; let ok = true; applying = true;
+    try { if (k === 'step') { const i = facts.steps.findIndex(s => s.id === a); if (ok = i >= 0) { app.openView(null); app.goStep(i, b === 'on' ? 'on' : 'off'); } } else if (k === 'part') { if (ok = facts.byId.has(a)) { app.openView(null); app.select(a); } } else if (k === 'run' || k === 'explore') { app.openView(null); app.select(null); app.setMode(k); } else if (ok = app.pages.has(k)) app.openView(k, app.pages.argsFor(k, p.slice(1).join('/'))); } finally { applying = false; }
+    if (!ok) onUnknown(p.join('/')); last = ok ? h : last; title(); return ok; }
+  addEventListener('popstate', () => { if (!applying && location.hash !== last) apply(location.hash || '#/step/' + facts.steps[0].id); });
+  addEventListener('hashchange', () => { if (!applying && location.hash !== last) apply(location.hash); });
+  return { write, apply, start() { last = location.hash || now(); try { history.replaceState(null, '', now()); last = now(); } catch { } title(); } };
+}

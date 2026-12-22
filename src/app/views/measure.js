@@ -16,6 +16,8 @@ export function readSpec(s) { const r = parseRange(s.tolerance_or_range, s.value
 export function readCheck(c) { const a = parseRange(c.standard), b = parseRange(c.limit); return { ...a, raw: { ...a.raw, ...b.raw }, min: b.min, max: b.max, rest: [...a.rest, ...b.rest], dec: Math.max(a.dec, b.dec) }; }
 // the size table and the guide print many of the same figures: one row, and any disagreement is kept
 export function merge(a, b) { if (!a || !b) return { clash: [], ...(a || b) }; const r = { ...a, raw: { ...b.raw, ...a.raw }, clash: [], dec: Math.max(a.dec, b.dec) }; for (const k of ['lo', 'hi', 'min', 'max', 'nominal']) if (r[k] === undefined) r[k] = b[k]; else if (b[k] !== undefined && Math.abs(r[k] - b[k]) > 1e-9) r.clash.push(`${k}: ${r[k]} and ${b[k]}`); if (r.lo !== undefined) delete r.nominal; return r; }
+// a reading may carry its own unit: "0.2 mm", "3.07 in". That unit then wins over the one the sheet is set to
+export const ownUnit = t => { const m = /^(.*?)\s*(mm|in|inch|")$/i.exec(String(t ?? '').trim()); return m ? [m[1], m[2].toLowerCase() === 'mm' ? 'mm' : 'in'] : [t, null]; };
 export function parseNum(t) { let s = String(t ?? '').trim().replace(/\u2212/g, '-'); if (/^[^.,]*,[^.,]*$/.test(s)) s = s.replace(',', '.'); return /^[-+]?(\d+\.?\d*|\.\d+)$/.test(s) ? Number(s) : null; }
 // an inch reading becomes mm at the 0.001 mm the factory prints
 export const toMm = (n, unit) => unit === 'in' ? +(n * 25.4).toFixed(3) : n;
@@ -24,7 +26,7 @@ const E = 1e-7, has = x => x !== undefined && x !== null;
 // k: ok, worn (past the standard, inside the limit), beyond, out (outside the standard, no limit on that side), none (no limit known), odd (looks like a slip)
 export function judge(m, r, o = {}) {
   const refs = [r.hi, r.max, r.nominal, r.min].filter(has).map(Math.abs), top = Math.max(...refs), low = r.lo ?? r.min ?? r.nominal; if (!refs.length) return null;
-  if (Math.abs(m) > 10 * top || (o.length && low > 5 && m < low * .5)) return { k: 'odd' };
+  if (Math.abs(m) > 10 * top || (o.length && m < 0) || (o.length && low > 5 && m < low * .5)) return { k: 'odd' };
   if (has(r.max) && m > r.max + E) return { k: 'beyond', side: 'over', by: m - r.max }; if (has(r.min) && m < r.min - E) return { k: 'beyond', side: 'under', by: r.min - m };
   const room = Math.min(has(r.max) ? r.max - m : Infinity, has(r.min) ? m - r.min : Infinity), left = room === Infinity ? undefined : Math.max(0, room);
   if (has(r.lo)) { if (m >= r.lo - E && m <= r.hi + E) return { k: 'ok', left }; const over = m > r.hi, by = over ? m - r.hi : r.lo - m; return { k: has(over ? r.max : r.min) ? 'worn' : 'out', side: over ? 'over' : 'under', by, left: has(over ? r.max : r.min) ? left : undefined }; }
@@ -97,18 +99,21 @@ export function buildSheet(facts) {
 // do the two printed ranges subtract to the printed clearance? Then the formula is shown to be the factory's own.
 export function agrees(a, b, c) { return [a?.lo, a?.hi, b?.lo, b?.hi, c?.lo, c?.hi].every(has) && Math.abs(a.lo - b.hi - c.lo) < 6e-4 && Math.abs(a.hi - b.lo - c.hi) < 6e-4; }
 // readings of a row: typed ones first, then computed ones. cells: row id -> [{ t, u }]
-export function readings(row, cells, by) { const typed = row.lab.map((_, i) => { const c = cells[row.id]?.[i]; if (!c?.t) return null; const n = parseNum(c.t); return n === null ? { bad: true } : { m: row.unit === 'mm' ? toMm(n, c.u) : n }; });
+export function readings(row, cells, by) { const typed = row.lab.map((_, i) => { const c = cells[row.id]?.[i]; if (!c?.t) return null; const [t, u] = row.unit === 'mm' ? ownUnit(c.t) : [c.t], n = parseNum(t); return n === null ? { bad: true } : { m: row.unit === 'mm' ? toMm(n, u || c.u) : n }; });
   if (row.spread) { const L = readings(by.get(row.spread), cells, by).filter(x => x && !x.bad).map(x => x.m); return typed.map(x => x || (L.length > 1 ? { m: fix(Math.max(...L) - Math.min(...L)), calc: true } : null)); }
   if (!row.calc) return typed; const [a, b] = row.calc.slice(0, 2).map(id => readings(by.get(id), cells, by)); return typed.map((x, i) => x || (a[i] && b[i] && !a[i].bad && !b[i].bad ? { m: fix(a[i].m - b[i].m), calc: true } : null)); }
 
 const WORD = { beyond: 'Beyond the limit', worn: 'Worn, but inside the limit', out: 'Outside the standard', none: 'No limit found', ok: 'Within standard', odd: 'Check the reading', bad: 'Not a number' }, SIGN = { beyond: 'close', worn: 'warn', out: 'warn', ok: 'ok', odd: 'warn', bad: 'warn' }, RANK = ['beyond', 'bad', 'odd', 'out', 'worn', 'none', 'ok'];
 export const show = (v, unit, inch, dec = 3) => inch && unit === 'mm' ? (v / 25.4).toFixed(Math.min(5, dec + 2)) : v.toFixed(dec);
+const plain = o => o && typeof o === 'object' && !Array.isArray(o) ? o : {};
+// what comes back from storage may be damaged or from an older page: keep only what has the right shape
+export const cleanCells = o => Object.fromEntries(Object.entries(plain(o)).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, v.map(c => c && typeof c.t === 'string' ? { t: c.t, ...(c.u === 'in' || c.u === 'mm' ? { u: c.u } : {}) } : null)]));
 const KEY = 'b6ze-measure-1', store = { get() { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch { return null; } }, put(o) { try { localStorage.setItem(KEY, JSON.stringify(o)); return true; } catch { return false; } } };
 
-export const view = { id: 'measure', name: 'Measure', tip: 'Inspection sheet: type a reading and see whether the part is still good', engine: 'beside',
+export const view = { id: 'measure', name: 'Measurements', tip: 'Inspection sheet: type a reading and see whether the part is still good', engine: 'beside',
   make({ host, app, facts }) {
     const sheet = buildSheet(facts), rows = sheet.flatMap(g => g.rows), by = new Map(rows.map(r => [r.id, r])), users = new Map(); for (const r of rows) for (const id of [...(r.calc || []).slice(0, 2), r.spread].filter(Boolean)) users.set(id, [...(users.get(id) || []), r.id]);
-    const old = store.get() || {}, S = { unit: old.unit === 'in' ? 'in' : 'mm', cells: old.cells && typeof old.cells === 'object' ? old.cells : {}, size: old.size || {}, head: old.head || {}, group: null }, page = p => { const u = facts.pageUrl(p); return u ? el('a', { href: u, target: '_blank', rel: 'noopener' }, p) : p; }; let kept = true; const save = () => { kept = store.put({ unit: S.unit, cells: S.cells, size: S.size, head: S.head }); keepNote.hidden = kept; };
+    const old = store.get() || {}, S = { unit: old.unit === 'in' ? 'in' : 'mm', cells: cleanCells(old.cells), size: plain(old.size), head: plain(old.head), group: null }, page = p => { const u = facts.pageUrl(p); return u ? el('a', { href: u, target: '_blank', rel: 'noopener' }, p) : p; }; let kept = true; const save = () => { kept = store.put({ unit: S.unit, cells: S.cells, size: S.size, head: S.head }); keepNote.hidden = kept; };
     const inch = () => S.unit === 'in', uName = r => r.unit === 'mm' ? S.unit : r.unit, fmt = (r, k) => { const f = ref(r); return f.raw?.[k] !== undefined && !(inch() && r.unit === 'mm') ? f.raw[k] : show(f[k], r.unit, inch(), f.dec ?? 3); }, gapU = r => uName(r)[0] === '°' && !/C$/.test(uName(r)) ? '' : ' ', ref = r => r.sizes.length ? r.sizes[S.size[r.id] || 0]?.ref || r.ref : r.ref;
     const stdText = r => { const f = ref(r); return !f ? null : has(f.lo) ? `${fmt(r, 'lo')} to ${fmt(r, 'hi')}` : has(f.nominal) ? fmt(r, 'nominal') : null; }, limText = r => { const f = ref(r); return !f ? null : [has(f.min) && `min ${fmt(r, 'min')}`, has(f.max) && `max ${fmt(r, 'max')}`].filter(Boolean).join(', ') || null; };
 

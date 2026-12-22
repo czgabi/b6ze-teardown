@@ -16,7 +16,9 @@ const G = by([...(geo.parts || []), ...(geo.extra_parts || [])]);
 const pick = (T, id) => T[id] || (ov.alias?.[id] || []).map(a => T[a]).find(Boolean) || {};
 const RANK = ['VERIFIED', 'SINGLE SOURCE', 'INFERRED', 'INVENTED'];
 const norm = c => { const u = String(c || '').toUpperCase().replace(/_/g, ' ').trim(); return RANK.includes(u) ? u : 'NOT FOUND'; };
-const title = id => { const s = id.replace(/_/g, ' '); return s[0].toUpperCase() + s.slice(1); };
+const NM = R('names.json'), ALSO = R('synonyms.json'), title = id => { if (NM.parts[id]) return NM.parts[id]; const s = id.replace(/_/g, ' '); return s[0].toUpperCase() + s.slice(1); };
+// other words people use for a part. also = shown on its card; search_words = only for finding it, because they are not strictly right
+const also = id => { const hide = NM.search_only[id] || [], all = (ALSO[id] || []).filter(w => w.toLowerCase() !== title(id).toLowerCase()); return { also: all.filter(w => !hide.includes(w)), search_words: hide }; };
 const src = (role, list) => (list || []).filter(s => s && s.url).map(s => ({
   for: role, url: s.url, page: s.page || s.locator || null, leaf: s.leaf ?? null, image: s.image || null, says: s.says || '', checked: s.checked || null, ...(s.accessed_via ? { accessed_via: s.accessed_via } : {}),
   ...(s.applicability ? { applicability: s.applicability } : {}) }));
@@ -52,7 +54,7 @@ for (const [id, group] of order) {
   const p = P[id] || (pn_source ? { pn_confidence, sources: [pn_source] } : {});
   if (ov.exclude[id]) { excluded.push({ id, reason: ov.exclude[id] }); continue; }
   const rec = {
-    id, name: title(id), group,
+    id, name: title(id), ...also(id), group,
     oem_name: p.oem_name || null,
     oem_number: p.oem_number || 'not found',
     earlier_or_additional_numbers: p.additional_numbers || p.earlier_numbers || [],
@@ -73,7 +75,7 @@ for (const [id, group] of order) {
   parts.push(rec);
 }
 // parts found missing during the geometry review: complete records, researched after the main list
-for (const f of ['extra_parts.json', 'extra_parts_front.json']) if (has(f)) for (const p of R(f).parts) { if (parts.some(q => q.id === p.id)) throw new Error('extra part already listed: ' + p.id); parts.push(p); }
+for (const f of ['extra_parts.json', 'extra_parts_front.json']) if (has(f)) for (const p of R(f).parts) { if (parts.some(q => q.id === p.id)) throw new Error('extra part already listed: ' + p.id); if (NM.parts[p.id]) p.name = NM.parts[p.id]; parts.push({ ...p, ...also(p.id) }); }
 const tally = k => Object.fromEntries([...RANK, 'NOT FOUND'].map(r => [r, parts.filter(p => p.confidence[k] === r).length]));
 const dimTally = () => { const c = {}; for (const p of parts) for (const d of Object.values(p.geometry.dimensions)) { const k = norm(d?.confidence); c[k] = (c[k] || 0) + 1; } return c; };
 const out = {
@@ -84,7 +86,7 @@ const out = {
     confidence_scale: { VERIFIED: 'A factory document, or two independent sources', 'SINGLE SOURCE': 'One source', INFERRED: 'Estimated from photos, drawings or neighbouring parts, with reasoning', INVENTED: 'Plausible filler' },
     counts: { parts: parts.length, part_number: tally('part_number'), geometry: tally('geometry'), dimensions: dimTally(), invented_geometry_basis: parts.filter(p => p.confidence.geometry === 'INVENTED').reduce((c, p) => (c[p.geometry.size_basis] = (c[p.geometry.size_basis] || 0) + 1, c), {}) },
   },
-  axes: geo.axes, specs: spec.specs, torques: [...spec.torques, ...(ov.torques_add || [])].map(t => ({ ...t, ...(ov.torques_fix?.[t.fastener] || {}), checked_twice: chkTorque.has(t.fastener) })), tightening_sequences: spec.tightening_sequences, standard_bolt_table: spec.standard_bolt_table,
+  axes: geo.axes, specs: spec.specs, torques: [...spec.torques, ...(ov.torques_add || [])].map(t => ({ ...t, ...(NM.torques[t.fastener] ? { label: NM.torques[t.fastener] } : {}), ...(ov.torques_fix?.[t.fastener] || {}), checked_twice: chkTorque.has(t.fastener) })), tightening_sequences: spec.tightening_sequences, standard_bolt_table: spec.standard_bolt_table,
   disassembly_sequence: spec.disassembly_sequence, oil_flow: spec.oil_flow, coolant_flow: spec.coolant_flow, air_exhaust_flow: spec.air_exhaust_flow,
   interference: spec.interference, fasteners: spec.fasteners, fastener_catalogue: has('fasteners.json') ? R('fasteners.json') : null, cad: geo.cad, reference_photos: geo.photos, guide: mergeGuide([...spec.torques, ...(ov.torques_add || [])].map(t => t.fastener), 'https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411'), model: ov.model, excluded, out_of_scope: ov.out_of_scope, parts,
 };

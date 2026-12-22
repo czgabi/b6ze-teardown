@@ -76,8 +76,8 @@ export const kit = facts => {
 };
 
 export const view = {
-  id: 'faults', name: 'Faults', tip: 'Start from what you see, hear or smell',
-  engine: 'beside',
+  id: 'faults', name: 'Find a fault', tip: 'Start from what you see, hear or smell',
+  engine: 'beside', args: r => ({ symptom: r }),
   make({ host, app, facts }) {
     const { faults, symptoms } = readFaults(facts.P), { cite, proof, sides, measures } = kit(facts), nameOf = id => facts.byId.get(id)?.name || id, step = id => facts.steps.findIndex(s => s.id === id);
     let now = null, hits = symptoms; const rows = new Map(), marks = [];
@@ -90,7 +90,7 @@ export const view = {
       el('div', { class: 'acts' }, el('span', { class: 'fine' }, x.parts.length > 1 ? 'Parts' : 'Part'), x.parts.map(part), btn('Plan this job', () => app.openView('jobs', { part: x.parts[0] }), { class: 'link' })),
       el('dl', {}, el('dt', {}, 'Signs'), el('dd', {}, f.symptoms), el('dt', {}, 'Cause'), el('dd', {}, f.cause), el('dt', {}, 'Remedy'), el('dd', {}, f.remedy), f.note && [el('dt', {}, 'Note'), el('dd', { class: 'soft' }, f.note)]),
       el('details', {}, el('summary', {}, `Sources (${f.sources.length})`), el('ul', { class: 'srcs' }, f.sources.map(s => el('li', {}, cite(s, true)))))); };
-    const clue = g => el('li', {}, el('p', {}, g.text), sides(g), proof(g, step(g.step) >= 0 && btn(`Open step ${step(g.step) + 1}, ${facts.steps[step(g.step)].title.toLowerCase()}`, () => app.goStep(step(g.step)), { class: 'link' })));
+    const clue = g => el('li', {}, el('p', {}, g.text), sides(g), proof(g, step(g.step) >= 0 && btn(`Show the step: ${facts.steps[step(g.step)].title}`, () => { app.openView(null); app.goStep(step(g.step), 'off'); }, { class: 'link' })));
     function render() { marks.length = 0; host.classList.toggle('open', !!now); for (const [s, { b }] of rows) b.setAttribute('aria-current', String(s === now));
       if (!now) fill(out, el('h2', {}, 'What is wrong?'), el('p', {}, 'Choose what you see, hear or smell. You get the known causes, the part to look at, what to check and the remedy.'), el('p', { class: 'fine' }, `The list holds the ${faults.length} faults that the sources describe for this engine. A cause that is not listed is not ruled out.`));
       else fill(out, btn([icon('prev'), ' All symptoms'], () => { const s = now; pick(null); rows.get(s).b.focus(); }, { class: 'mini up' }), el('h2', {}, now.name),
@@ -102,7 +102,7 @@ export const view = {
       mark(app.S); }
     const into = e => { const sc = getComputedStyle(out).overflowY === 'visible' ? host : out; sc.scrollTop += e.getBoundingClientRect().top - sc.getBoundingClientRect().top; };
     const mark = S => { for (const [b, id] of marks) { const on = S.part === id; b.setAttribute('aria-pressed', String(on)); b.closest('.cause')?.classList.toggle('on', on || [...b.parentNode.querySelectorAll('.mini')].some(x => x.getAttribute('aria-pressed') === 'true')); } };
-    function pick(s, go) { now = s; render(); if (go) { host.scrollTop = out.scrollTop = 0; out.focus({ preventScroll: true }); } }
+    function pick(s, go) { now = s; render(); app.moved?.(); if (go) { host.scrollTop = out.scrollTop = 0; out.focus({ preventScroll: true }); } }
     host.append(el('div', { class: 'cols' }, el('div', { class: 'side' }, el('div', { class: 'find' }, input, count), list), out)); filter(); render();
-    return { show(args) { const s = args && symptoms.find(s => s.id === args.symptom || (args.part && s.causes.some(c => c.x.parts.includes(args.part)))); if (s) pick(s, true); }, sync: mark };
+    return { route: () => now?.id || '', title: () => now?.name || '', show(args) { const s = args && symptoms.find(s => s.id === args.symptom || (args.part && s.causes.some(c => c.x.parts.includes(args.part)))); if (s) pick(s, true); }, sync: mark };
   } };

@@ -1,4 +1,4 @@
-// Cam timing: valve lift, piston height, the factory's opening points, room between valve and piston, piston speed, sparks.
+// Valve timing: valve lift, piston height, the factory's opening points, room between valve and piston, piston speed, sparks.
 // The curves come from src/kin.mjs. Every factory number is read from parts.json.
 import * as THREE from 'three'; import { el, fill, btn, icon } from '../dom.js'; import { chip } from '../panel.js'; import { isFactory, sourceKind } from '../facts.js'; import { STROKES } from '../running.js';
 import { mod, FIRE_AT, FIRING_ORDER, RAD, timingDrive } from '../../kin.mjs'; import { makePose } from '../../pose.mjs';
@@ -42,7 +42,7 @@ const f1 = v => v.toFixed(1), path = p => 'M' + p.map(q => q[0].toFixed(1) + ' '
 const span = (a, b, n = 360) => Array.from({ length: n + 1 }, (_, i) => a + (b - a) * i / n), beforeAfter = (a, zero) => { const d = round(a - zero); return d === 0 ? 'at the top' : `${abs(d)}° ${d < 0 ? 'before' : 'after'} the top`; };
 const svg = (w, h, inner, label) => `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${inner}</svg>`, cursor = (y1, y2) => `<g class="cur"><line x1="0" x2="0" y1="${y1}" y2="${y2}"/><path d="M-5 ${y1}h10l-5 7z"/></g>`;
 
-export const view = { id: 'timing', name: 'Cam timing', tip: 'Valve lift, piston height, sparks and the factory timing, in step with the engine', engine: 'beside',
+export const view = { id: 'timing', name: 'Valve timing', tip: 'Valve lift, piston height, sparks and the factory timing, in step with the engine', engine: 'beside',
   make({ host, app, facts, D, K }) {
     const P = facts.P, spec = facts.spec, TH = toothDegrees(D), ev = eventAngles(K), adv = +spec('ignition_timing').value, pairs = pairsOf(spec('ignition_pairing').value), SP = sparks(adv, pairs), red = facts.redline, redSpec = spec('rev_limit'), powerAt = +String(spec('power').unit).match(/@\s*(\d+)/)?.[1] || red, idle = +spec('idle_speed').value;
     const st = { c: 0, all: false, inT: 0, exT: 0, rpm: powerAt }, live = {}, last = {}; let th = 0, W = 0, tabs = null, back = null;
@@ -61,7 +61,8 @@ export const view = { id: 'timing', name: 'Cam timing', tip: 'Valve lift, piston
     const der = spec('derived_cam_events'), curve = spec('cam_lift_curve'), lift = spec('valve_lift'), E = [['Intake opens', 'intake_valve_opens', 'before the top'], ['Intake closes', 'intake_valve_closes', 'after the bottom'], ['Exhaust opens', 'exhaust_valve_opens', 'before the bottom'], ['Exhaust closes', 'exhaust_valve_closes', 'after the top']];
     const I = P.interference, relief = facts.byId.get('pistons').geometry.dimensions.valve_relief_travel, shape = id => facts.byId.get(id).confidence.geometry, noLift = /no reference lift/i.test(spec('intake_valve_opens').conditions || '');
     const rpm = el('input', { type: 'range', min: '500', max: String(red), step: '50', 'aria-label': 'Engine speed for this chart', oninput: e => { st.rpm = +e.target.value; drawMotion(); } }), rpmOut = el('output'), quick = [['Idle', idle], ['Peak power', powerAt], ['Redline', red]].map(([n, v]) => { const b = btn(`${n}, ${v}`, () => { st.rpm = v; rpm.value = v; drawMotion(); }, { class: 'mini' }); b.v = v; return b; }); rpm.value = st.rpm;
-    fill(host, el('div', { class: 'in' }, el('header', {}, el('h2', {}, 'Cam timing'), el('p', { class: 'lead2' }, 'One full cycle is two turns of the crank, 720 degrees. Drag across a chart, or use the arrow keys on it, to turn the engine.')), bar,
+    const brokeSay = el('div', { class: 'call caution', hidden: true }, el('b', {}, icon('warn'), 'The timing belt is broken'), el('p', {}, 'The cams have stopped where they were while the crank ran on. The lifts above are the real ones now. The curves below still show an engine in time.'));
+    fill(host, el('div', { class: 'in' }, el('header', {}, el('h2', {}, 'Valve timing'), el('p', { class: 'lead2' }, 'One full cycle is two turns of the crank, 720 degrees. Drag across a chart, or use the arrow keys on it, to turn the engine.')), bar, brokeSay,
       S('main', 'Valve lift and piston height', main, mainCap),
       el('div', { class: 'two' },
         S('polar', 'The factory timing', el('div', { class: 'pair' }, polar, el('div', {}, el('table', {}, el('tbody', {}, E.map(([n, id, where]) => row(n, `${spec(id).value}° ${where}`, spec(id))), row('Open for', `Intake ${K.durIn}°, exhaust ${K.durEx}°`, der, `Both open together for ${K.events.io + K.events.ec}°. Sums of the four points.`))), el('div', { class: 'proof' }, links(spec('intake_valve_opens'))))),
@@ -131,7 +132,7 @@ export const view = { id: 'timing', name: 'Cam timing', tip: 'Valve lift, piston
 
     // ---------- in step with the engine ----------
     const put = (n, k, v) => { if (last[k] !== v) { last[k] = v; n.textContent = v; } }, go = (g, x, y = 0) => g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
-    function tick(force) { if (!live.motion || !live.coils) return; const c = st.c, e = mod(th, 720); if (!force && last.e === e) return; last.e = e; const a = toLocal(th, c), li = K.valveLift(th, c, true), le = K.valveLift(th, c, false), y = fromTop(K, th, c);
+    function tick(force) { if (!live.motion || !live.coils) return; const c = st.c, e = mod(th, 720); const broke = !!app.snap; if (!force && last.e === e && !broke && last.broke === broke) return; last.e = e; if (last.broke !== broke) { last.broke = broke; brokeSay.hidden = !broke; } const a = toLocal(th, c), cam = app.snap ? app.snap.camTheta : th, li = K.valveLift(cam, c, true), le = K.valveLift(cam, c, false), y = fromTop(K, th, c);
       put(now.crank, 'a', round(e) % 720 + '°'); put(now.stroke, 'b', NAMES[K.stroke4(th, c)]); put(now.in, 'c', li.toFixed(1) + ' mm'); put(now.ex, 'd', le.toFixed(1) + ' mm'); put(now.pis, 'f', f1(y) + ' mm');
       const m = live.main; if (st.all) go(m.g, m.X.x(e)); else { const x = m.X.x(a); go(m.g, x); go(m.dots[0], x, m.y0 - li * m.k); go(m.dots[1], x, m.y0 - le * m.k); go(m.dots[2], x, m.p0 + y * m.pk); }
       live.polar.g.setAttribute('transform', `rotate(${mod(a, 360).toFixed(1)} ${live.polar.cx} ${live.polar.cy})`); if (live.room) { const q = a - 360, on = abs(q) <= 90, g = live.room.g; if (g.on !== on) { g.on = on; g.style.display = on ? '' : 'none'; } if (on) go(g, live.room.X.x(q)); }
@@ -144,8 +145,8 @@ export const view = { id: 'timing', name: 'Cam timing', tip: 'Valve lift, piston
     drag(main, px => { const d = min(719.9, live.main.X.deg(px)); return st.all ? d : toEngine(d, st.c); }); drag(polar, (px, py) => nearTurn(Math.atan2(px - live.polar.cx, live.polar.cy - py) / RAD)); drag(roomBox, px => live.room ? toEngine(360 + live.room.X.deg(px), st.c) : th); drag(motion, px => toEngine((toLocal(app.S.running ? th : app.S.th, st.c) >= 360 ? 360 : 0) + min(359.9, live.motion.X.deg(px)), st.c)); drag(coils, px => min(719.9, live.coils.X.deg(px)));
     let asked = false; const measure = () => { if (asked) return; asked = true; const pose = makePose(D, K, timingDrive(D)), jobs = [['ex', false], ['in', true]], out = {}, next = () => { const j = jobs.shift(); if (j) { out[j[0]] = roomTable(app.stage, pose, K, D, j[1]); setTimeout(next, 30); } else if (out.in && out.ex) { tabs = out; makeTeeth(); drawRoom(); tick(true); } else fill(roomSay, 'Pistons or valves are not in the model, so this cannot be measured.'); }; setTimeout(next, 400); };
     new ResizeObserver(() => { const w = main.clientWidth; if (w > 1 && w !== W) { W = w; redraw(); } }).observe(main);
-    return { show() { queueMicrotask(() => { if (app.S.page !== 'timing') return; back = app.S.mode; if (back !== 'run') app.setMode('run'); }); measure(); },
-      hide() { queueMicrotask(() => { if (back && back !== 'run' && app.S.mode === 'run' && app.S.page !== 'timing') app.setMode(back); back = null; }); }, // the engine goes back to what it was doing
+    return { show() { queueMicrotask(() => { if (app.S.page !== 'timing') return; const { mode, explode, flow, cut } = app.S; back = { mode, explode, flow, cut }; if (mode !== 'run') app.setMode('run'); }); measure(); },
+      hide() { queueMicrotask(() => { if (back && back.mode !== 'run' && app.S.mode === 'run' && app.S.page !== 'timing') { const { mode, ...rest } = back; app.setMode(mode); app.set(rest); } back = null; }); }, // the engine goes back to what it was doing
       sync(s) { const p = s.mode === 'run' && s.running; if (last.play !== p) { last.play = p; fill(play, icon(p ? 'pause' : 'play')); play.setAttribute('aria-label', p ? 'Stop the engine' : 'Run the engine'); } if (!s.running) { th = s.th; tick(); speak(); } },
       frame(A, t) { th = t; tick(); } };
   } };
