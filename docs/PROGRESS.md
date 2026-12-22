@@ -58,7 +58,7 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 
 ## Phase 3 state
 - 166 parts, 45 steps, both directions, six extra pages (bolts, measure, cam timing, circuits, jobs, faults). Detail levels and one buffer pool for speed.
-- Every part reviewed once by a separate reader (research/geometry_review.json, 56 findings). Positions then moved to the factory figures; see SOURCES.md, "Where parts sit".
+- Every part reviewed once by a separate reader (research/checks/geometry_review.json, 56 findings). Positions then moved to the factory figures; see SOURCES.md, "Where parts sit".
 - `prism()` in lib.mjs makes a chamfer shallower where an edge is too short; before that it could close a slot with a flat face.
 - After any geometry change: `npm run geometry <group>`, check-overlap, check-teardown, then `node tools/step-needs.mjs` (5 min, job planner), then
   `npm run page && node tools/enclosed.mjs && npm run page`, then `npm test`.

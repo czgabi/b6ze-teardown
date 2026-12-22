@@ -1,7 +1,6 @@
-# The slow checks: every part against every other over two turns of the crank, taking apart, and the browser tests.
+# By hand only (Actions, Full check, Run workflow). The slow checks: every part against every other over two turns of the crank, taking apart, and the browser tests.
 name: Full check
 on:
-  schedule: [{ cron: "17 3 1 * *" }]
   workflow_dispatch:
 permissions: { contents: read }
 env: { B6_FULL: "1" }

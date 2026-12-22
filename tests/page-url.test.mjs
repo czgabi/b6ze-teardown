@@ -2,7 +2,8 @@
 import { test, before, after } from 'node:test'; import assert from 'node:assert/strict'; import { open } from '../tools/browser.mjs';
 const page = new URL('../index.html', import.meta.url).href, X = 'window.__exhibit', wait = ms => new Promise(r => setTimeout(r, ms)); let b;
 before(async () => { b = await open(page, { width: 1280, height: 720, gpu: true }); await b.until(`${X}?.ready`); }); after(() => b?.close());
-const load = async q => { b.errors.length = 0; await b.ev('window.__old = 1'); await b.cdp('Page.navigate', { url: page + q }); await b.until(`!window.__old && ${X}?.ready`, 40000); return b.ev(`({ ...${X}.getState(), errs: ${X}.errors.length })`); };
+let nth = 0; // a number of its own in every address, so that each one is a real reload
+const load = async q => { { const [s, h] = q.split("#"); q = `${s ? s + "&" : "?"}n=${++nth}${h === undefined ? "" : "#" + h}`; } b.errors.length = 0; await b.ev('window.__old = 1'); await b.cdp('Page.navigate', { url: page + q }); await b.until(`!window.__old && ${X}?.ready`, 40000); return b.ev(`({ ...${X}.getState(), errs: ${X}.errors.length })`); };
 const press = async (key, mods = 0) => { const c = { ' ': 'Space', '/': 'Slash' }[key] || key, vk = { ' ': 32, Escape: 27, ArrowLeft: 37, ArrowRight: 39, ArrowUp: 38, ArrowDown: 40, Enter: 13, '/': 191 }[key]; for (const type of ['keyDown', 'keyUp']) await b.cdp('Input.dispatchKeyEvent', { type, key, code: c, windowsVirtualKeyCode: vk, modifiers: mods, ...(type === 'keyDown' && key.length === 1 ? { text: key } : {}) }); await wait(120); };
 const st = () => b.ev(`${X}.getState()`), text = s => b.ev(`document.querySelector(${JSON.stringify(s)})?.innerText || ''`);
 

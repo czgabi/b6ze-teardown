@@ -22,7 +22,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 - Keep to your triangle budget. Fasteners about 600-1300 triangles, castings `edge` 2-3.5 with the default simplify.
 - Never copy factory drawings or downloaded models. Look at references, then build your own shape.
 - Do not edit files outside your own module file(s). Do not commit. Need a change elsewhere? Say so in your final report.
-- Reference images (scratch, look but do not copy into the project): `C:/Users/you/AppData/Local/Temp/claude/s/005226575832/scratchpad/ref/` : cover_top, cover2 (front), cover3 (rear), cover4 (underside), letters, eng1 (front), eng2 (intake side), eng3 (exhaust side), blk1 (underside), blk2 (intake side), blk3 (exhaust side), head1 (front), head2 (top), exh, crank, nose (.jpg), and factory pages n63 (auxiliaries), n60 (exhaust side), n64 (timing), n66 (head), n69 (block externals) (.jpg).
+- Reference images (scratch, look but do not copy into the project): `<scratch>/ref/` : cover_top, cover2 (front), cover3 (rear), cover4 (underside), letters, eng1 (front), eng2 (intake side), eng3 (exhaust side), blk1 (underside), blk2 (intake side), blk3 (exhaust side), head1 (front), head2 (top), exh, crank, nose (.jpg), and factory pages n63 (auxiliaries), n60 (exhaust side), n64 (timing), n66 (head), n69 (block externals) (.jpg).
 
 ## Shared planes and stations
 | What | Value |

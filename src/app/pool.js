@@ -4,7 +4,8 @@
 import * as THREE from 'three'; import { inst as table } from './material.js';
 const TEX = 5, ACROSS = 128; // table: three rows of the matrix, one of flags, one of tint
 
-export function makePool(list, frees = true) {
+// many: the renderer, if its chip takes many pieces in one call
+export function makePool(list, { frees = true, many = null } = {}) {
   const n = list.length, depth = Math.max(1, ...list.map(x => x.src.levels.length)), at = Array.from({ length: depth }, () => new Uint32Array(n)), count = Array.from({ length: depth }, () => new Uint32Array(n)); let nv = 0, ni = 0;
   for (let l = 0; l < depth; l++) list.forEach((x, i) => { const L = x.src.levels[Math.min(l, x.src.levels.length - 1)]; at[l][i] = ni; count[l][i] = L.index.length; ni += L.index.length; });
   for (const x of list) nv += x.src.m.n;
@@ -18,12 +19,20 @@ export function makePool(list, frees = true) {
   const rows = Math.ceil(n / ACROSS), data = new Float32Array(TEX * ACROSS * rows * 4), tex = new THREE.DataTexture(data, TEX * ACROSS, rows, THREE.RGBAFormat, THREE.FloatType); tex.needsUpdate = true; table.value = tex;
   const C = new Float32Array(n * 3), R = new Float32Array(n), c = new Float32Array(n * 3); list.forEach((x, i) => { x.n = i; R[i] = Math.hypot(...x.lo.map((l, k) => x.hi[k] - l)) / 2; x.lo.forEach((l, k) => { c[i * 3 + k] = (l + x.hi[k]) / 2; }); });
   const size = R.slice(), bends = new Map(); for (const x of list) (bends.get(x.src) || bends.set(x.src, { v: x.src.position.version, on: [] }).get(x.src)).on.push(x.n);
-  A.setUsage(THREE.DynamicDrawUsage);
+  // no `dynamic` mark on the points although some bend: browsers on Windows then copy them anew for every new choice of pieces (7 ms instead of 2.5 a frame)
 
   // one drawing of some of the instances, sharing the buffers
-  function mesh(material, o = {}) { const g = new THREE.BufferGeometry(); g.setIndex(I); for (const [k, a] of Object.entries(attrs)) g.setAttribute(k, a); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e5); g.groups = []; const m = new THREE.Mesh(g, [material]); m.frustumCulled = false; m.visible = false; if (o.layer) m.layers.set(o.layer); if (o.order) m.renderOrder = o.order; m.userData = { tris: 0, spare: [] }; m.onAfterRender = (...a) => m.userData.after?.(...a); return m; }
+  function mesh(material, o = {}) { const g = new THREE.BufferGeometry(); g.setIndex(I); for (const [k, a] of Object.entries(attrs)) g.setAttribute(k, a); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e5); g.groups = []; const m = new THREE.Mesh(g, [material]); m.frustumCulled = false; m.visible = false; if (o.layer) m.layers.set(o.layer); if (o.order) m.renderOrder = o.order; m.userData = { tris: 0, spare: [] }; const more = many ? rest(many) : () => {}; m.onAfterRender = function (...a) { more.call(m); m.userData.after?.(...a); }; m.onAfterShadow = more; return m; }
   // level[i] = which level of instance i to draw, -1 = not at all, -2 = out of the picture (may be drawn if that saves a call)
-  function fill(m, level, far) { const G = m.geometry.groups, spare = m.userData.spare; while (G.length) spare.push(G.pop()); let g = null, hold = 0, tris = 0;
+  // Where the chip takes many pieces in one call (material.js, setUp), order costs nothing: with far[] (distance of each instance) the nearest go first and hide the rest before it is shaded. Coarse steps of distance will do, sorted by counting.
+  const STEPS = 64, first = new Uint32Array(STEPS + 1), step = new Uint8Array(n), order = new Uint32Array(n);
+  function sort(far) { let lo = Infinity, hi = -Infinity; for (let i = 0; i < n; i++) { const d = far[i]; if (d < lo) lo = d; if (d > hi) hi = d; } const k = (STEPS - .01) / Math.max(1, hi - lo); first.fill(0); for (let i = 0; i < n; i++) { const s = (far[i] - lo) * k | 0; step[i] = s; first[s + 1]++; } for (let s = 0; s < STEPS; s++) first[s + 1] += first[s]; for (let i = 0; i < n; i++) order[first[step[i]]++] = i; }
+  // three.js draws the first run with everything set up, and the others follow at once in the same state
+  const rest = r => { const gl = r.getContext(), ext = gl.getExtension('WEBGL_multi_draw'); return function () { const u = this.userData; if (u.runs > 1) { ext.multiDrawElementsWEBGL(gl.TRIANGLES, u.counts, 1, gl.UNSIGNED_INT, u.starts, 1, u.runs - 1); r.info.render.calls++; } }; };
+  function fillMany(m, level, far) { const u = m.userData, G = m.geometry.groups; if (!u.counts) { u.counts = new Int32Array(n); u.starts = new Int32Array(n); u.one = { start: 0, count: 0, materialIndex: 0 }; } let k = 0, tris = 0, end = -1; if (far) sort(far);
+    for (let j = 0; j < n; j++) { const i = far ? order[j] : j, l = level[i]; if (l < 0) continue; const s = at[l][i], c = count[l][i]; tris += c / 3; if (s === end) u.counts[k - 1] += c; else { u.starts[k] = s * 4; u.counts[k++] = c; } end = s + c; }
+    G.length = 0; u.runs = k; u.tris = tris; m.visible = k > 0; if (k) { u.one.start = u.starts[0] / 4; u.one.count = u.counts[0]; G.push(u.one); } }
+  function fill(m, level, far) { if (many) return fillMany(m, level, far); const G = m.geometry.groups, spare = m.userData.spare; while (G.length) spare.push(G.pop()); let g = null, hold = 0, tris = 0;
     for (let i = 0; i < n; i++) { let l = level[i]; if (l === -1) { g = null; hold = 0; continue; } if (l === -2) { if (g && (hold += count[g.l][i]) > 24000) g = null; continue; }
       const s = at[l][i], c = count[l][i]; if (g && g.l === l && s >= g.start + g.count && hold <= 24000) g.count = s + c - g.start; else { g = spare.pop() || { start: 0, count: 0, materialIndex: 0, l: 0 }; g.start = s; g.count = c; g.l = l; G.push(g); } hold = 0; }
     for (const g of G) tris += g.count / 3; m.userData.tris = tris; m.visible = G.length > 0; }

@@ -116,7 +116,7 @@ export const ghost = new THREE.ShaderMaterial({ transparent: true, depthWrite: f
 export const mask = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: shared, depthTest: false, depthWrite: false, vertexShader: `${LOAD} varying vec3 vW; varying vec4 vF; void main() { loadInst(); vec4 w = instanceMatrix * vec4(position, 1.); vW = w.xyz; vF = iFlag; gl_Position = projectionMatrix * viewMatrix * w; }`,
   fragmentShader: `varying vec3 vW; varying vec4 vF; uniform vec4 uCut; uniform float uCutOn; void main() { if (uCutOn > .5 && vF.y > .5 && dot(vW, uCut.xyz) > uCut.w) discard; gl_FragColor = vec4(vF.x); }` });
 
-// The stage in light and in dark mode (research/ui_design.md, 3.4). Metals keep their colours; only what surrounds them changes.
+// The stage in light and in dark mode (docs/reviews/ui_design.md, 3.4). Metals keep their colours; only what surrounds them changes.
 export const STAGE = {
   light: { wallA: [.62, .665, .625], wallB: [.275, .315, .295], floor: '#d0d1c9', room: .62, env: .95, key: 2.5, fill: ['#dfe9f5', .35, .35, [.6, .5, 1]], ghost: '#31465c', ghostA: [.10, .46], tint: .2, casing: '#ffffff' },
   dark: { wallA: [.088, .102, .096], wallB: [.026, .033, .030], floor: '#3f4643', room: .42, env: .82, key: 2.3, fill: ['#cfe0f2', .7, .25, [1, .7, -1]], ghost: '#9fb6c6', ghostA: [.035, .50], tint: .3, casing: '#0d110f' } };
