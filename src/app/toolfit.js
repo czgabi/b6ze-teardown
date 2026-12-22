@@ -10,7 +10,7 @@ const basis = (a, e1, e2) => { e1.set(abs(a.y) > .8 ? 1 : 0, abs(a.y) > .8 ? 0 :
 export { basis };
 
 export function makeFit({ inst, units, bvh, floor = -380 }) {
-  const cache = new Map(); let near = [];
+  const caches = new WeakMap(); let cache = new Map(), near = []; caches.set(units, cache);
   // everything round the bolt that is still there at time A (parts already on their way to the bench are ignored)
   function gather(f, A, o, a, R) { near.length = 0; const c = o.clone().addScaledVector(a, 110); for (const u of units) { const w = u.windows.at(-1); u.gone = w && A > w.b; u.now = u.gone ? 0 : poseUnit(u, A); }
     for (const x of inst) { const u = x.unit; if (x === f.x || (u && u.gone) || (u === f.u && f.loose)) continue; const M = new THREE.Matrix4().fromArray(x.M); if (u?.now) { if (poseMember(u, x)) M.multiply(new THREE.Matrix4().fromArray(x.loc)); M.premultiply(new THREE.Matrix4().fromArray(u.mat)); } box.min.fromArray(x.lo); box.max.fromArray(x.hi); const lo = box.min.clone(), hi = box.max.clone(); box.applyMatrix4(M); if (box.distanceToPoint(c) > R) continue; near.push({ x, W: box.clone(), inv: M.clone().invert(), b: new THREE.Box3(lo, hi) }); } }
@@ -36,5 +36,5 @@ export function makeFit({ inst, units, bvh, floor = -380 }) {
   // may the socket slide straight from one bolt to the next once lifted by h?
   function way(f, g, A, S) { const key = 'w' + g.no + '|' + Math.floor(A), c = mem(f); if (c[key] !== undefined) return c[key]; const at = (f, out) => { const q = seatOf(f); M4.fromArray(f.x.M); if (f.x.unit && poseUnit(f.x.unit, A)) M4.premultiply(new THREE.Matrix4().fromArray(f.x.unit.mat)); out.set(...f.c); out.setComponent(q.k, q.y * q.s); out.applyMatrix4(M4); a.set(0, 0, 0).setComponent(q.k, q.s).transformDirection(M4); }; const P = new THREE.Vector3(), Q = new THREE.Vector3(), b = new THREE.Vector3(); at(f, P); b.copy(a); at(g, Q); if (b.dot(a) < .999) return c[key] = 0; const L = P.distanceTo(Q); if (L > 420) return c[key] = 0;
     gather(f, A, P.clone().lerp(Q, .5), a, 330); d.copy(Q).sub(P).normalize(); n.crossVectors(a, d); for (const h of [14, 40]) { let ok = true; for (const y of [1, S.len * .6]) for (const l of [-S.ro, S.ro]) { p.copy(P).addScaledVector(a, h + y).addScaledVector(n, l); if (!free(p, d, L)) ok = false; } if (ok) return c[key] = h; } return c[key] = 0; }
-  return { fit, way, get near() { return near; }, clear: () => cache.clear() };
+  return { fit, way, use(list) { units = list; if (!caches.has(list)) caches.set(list, new Map()); cache = caches.get(list); }, /* another timeline: other parts are in the way */ get near() { return near; }, clear: () => cache.clear() };
 }

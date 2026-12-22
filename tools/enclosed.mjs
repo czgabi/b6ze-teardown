@@ -1,5 +1,6 @@
 // Finds the parts that cannot be seen from outside the assembled engine and writes src/app/enclosed.json;
 // and the direction from which each step's parts are best seen, for "Follow the work": src/app/stepviews.json.
+// The cameras of the jobs, where more parts stay on the engine: tools/job-views.mjs.
 // Run after the geometry changes: npm run page && node tools/enclosed.mjs && npm run page
 import { writeFileSync } from 'node:fs'; import { open } from './browser.mjs';
 // counting visible pixels picks a flat plate's edge, and looks at the rod caps from their dark side: these are set by eye
