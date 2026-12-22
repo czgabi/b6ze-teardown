@@ -7050,7 +7050,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -7110,7 +7112,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Expect trouble with rusted fixings. Nuts seize on their studs and bring the stud out with them, and the bolts at the catalyst flange can snap.",
@@ -7147,7 +7151,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "In the car, two extra fixings are easy to miss: one that also carries a bracket for the heater pipe, and a lower bracket bolt at the gearbox end.",
@@ -7176,7 +7182,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New manifold gaskets. The drawing shows two, one on the other.",
@@ -7198,7 +7206,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look closely for cracks around the bolt holes once the manifold is off. One 1990 car had a manifold cracked almost all the way round, but it was a turbo manifold, not the factory one.",
@@ -7219,7 +7229,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tighten the manifold nuts evenly from the centre outwards, alternating sides, on a new gasket.",
@@ -7240,7 +7252,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "One owner tightens the manifold nuts in two passes, 21 then 42 N m. The second figure sits inside the factory range of 38-46 N m.",
@@ -7261,7 +7275,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A manifold nut can seize and bring its stud out of the head with it. Refit the stud with two nuts locked together, and only nip it up; the manifold nut tightens it later.",
@@ -7282,7 +7298,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Unplug the oxygen sensor and free its wire first. The manifold can then come out with the sensor still in it, and the sensor is easier to undo on the bench.",
@@ -7303,7 +7321,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "To remove a stud, lock two nuts against each other on it and turn the inner nut. Clean and chase the threads in the head before fitting a new stud.",
@@ -7332,7 +7352,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -7482,7 +7504,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New O-ring on the bypass pipe and new inlet pipe gasket.",
@@ -7504,7 +7528,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The long pipe seals in the inlet elbow with one O-ring. Hold the pipe still and pull the elbow off it, then change the O-ring while it is apart.",
@@ -7525,7 +7551,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Rubber thermostat bypass hose leaking? Check the steel stub it sits on at the pump inlet. It rusts from the inside and can collapse when you tighten a new clamp.",
@@ -7562,7 +7590,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The bypass pipe shares an exhaust manifold stud, so that nut holds both.",
@@ -7584,7 +7614,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The A/C compressor bracket uses two torques: 19-25 N·m for the small bolt, 37-52 N·m for the others.",
@@ -7606,7 +7638,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "When refilling, raise the nose of the car by about 30 cm and run the heater so trapped air can escape.",
@@ -7635,7 +7669,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -7722,7 +7758,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the holes will not line up, bolt the bracket to the block first and add the rubber afterwards. This was found with aftermarket mounts.",
@@ -7743,7 +7781,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "When the engine goes back in, fit the mount nuts loosely first, then tighten to 57-78 N·m.",
@@ -7765,7 +7805,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "In the car, the exhaust manifold may have to come off to reach this mount. This was found with an aftermarket header; the owner expects the same with the stock manifold.",
@@ -7786,7 +7828,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -7848,7 +7892,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the negative battery cable.",
@@ -7870,7 +7916,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Label the leads before you pull them. Even swapping them one at a time, an owner ended up with a heavy misfire from crossed leads. Press both ends fully home.",
@@ -7899,7 +7947,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The coil bracket has a third bolt low down at the back, hidden from above. On many cars someone has already left it out.",
@@ -7936,7 +7986,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The coil fires cylinders 1 and 4 together and 2 and 3 together. If two cylinders are dead, swap the coil connector and leads between the pairs: if the dead pair moves, the coil is not the cause.",
@@ -7965,7 +8017,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A rev counter that jumps while the engine misfires points to the coil side: loose plug, bad earth or leads. The rev counter takes its signal from the coil pack.",
@@ -7986,7 +8040,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look inside the coil towers for crusty corrosion when the leads are off.",
@@ -8015,7 +8071,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Mark each lead with its cylinder number before pulling it. The leads do not sit on the coils in 1-2-3-4 order.",
@@ -8044,7 +8102,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Sparks jumping at the back of the coil do not always mean a dead coil. In this case worn plugs and leads were the cause; look for cracks in the housing as well.",
@@ -8073,7 +8133,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The third bolt only needs to be slackened to push the coils back off the cam cover. It does not have to come right out.",
@@ -8094,7 +8156,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -8261,7 +8325,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Take great care at the diagnosis connector: a wrong connection causes a malfunction.",
@@ -8283,7 +8349,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit a new O-ring.",
@@ -8305,7 +8373,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Buy the genuine O-ring. Owners report aftermarket rings that leaked or did not seat.",
@@ -8334,7 +8404,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Use the genuine Mazda O-ring here. This is a common leak point.",
@@ -8355,7 +8427,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Still leaking after a new O-ring? Check the two bolts of the rear camshaft cap just above the sensor. On several 1.6 engines they were loose. Nip them up gently; the threads strip.",
@@ -8384,7 +8458,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil from this sensor runs onto the heater hoses below and softens them. Squeeze them near the clips and replace any that feel soft or swollen.",
@@ -8421,7 +8497,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Scribe a line across the sensor and its housing before slackening the bolt. Lining the marks up again puts the timing close, but still check it with a strobe.",
@@ -8450,7 +8528,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The two drive lugs differ, so the sensor only engages the cam one way. If it will not seat, it is probably half a turn out; do not force it.",
@@ -8487,7 +8567,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Check base timing with the engine warm and the TEN and GND terminals bridged in the diagnostic box. Both videos set 10 degrees.",
@@ -8532,7 +8614,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Mark the sensor position before you loosen it, so the first start is close to correct timing.",
@@ -8554,7 +8638,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before the sensor comes out, mark its housing against the engine and note or photograph the angle of its two drive dogs. They turn easily once it is out.",
@@ -8591,7 +8677,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If it will not slide home, do not force it. The two dogs are offset or different, so turn the drive half a turn and try again; a small mirror shows the slots in the camshaft.",
@@ -8663,7 +8751,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "There is very little room between the sensor and the bulkhead in the car. Move the coil pack out of the way first.",
@@ -8692,7 +8782,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the sensor is stuck, slacken the two 12 mm bolts on the cap above it as well.",
@@ -8713,7 +8805,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -8912,7 +9006,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Taking this bracket off gives much better access to the oil pressure sender behind it.",
@@ -8933,7 +9029,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -9002,7 +9100,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Hold a rag over the fuel hose as you pull it off, then plug the hoses.",
@@ -9024,7 +9124,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The new manifold gasket can be fitted back to front or upside down because the studs are evenly spaced. An owner did this and coolant ran out. Hold it against the head and check every port and the water hole.",
@@ -9045,7 +9147,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Drain the coolant before the manifold moves. A coolant passage sits just below the rear ports, and coolant can run into the engine as the joint opens.",
@@ -9074,7 +9178,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The small spacers under the fuel rail drop out as soon as the rail lifts. Catch them; they go back in.",
@@ -9095,7 +9201,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New manifold gasket.",
@@ -9117,7 +9225,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
@@ -9139,7 +9249,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tighten the manifold from the middle outwards.",
@@ -9160,7 +9272,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tighten the manifold from the centre bolt outwards, alternating, with a new gasket on clean flat faces.",
@@ -9181,7 +9295,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The lower fixings are the slow part. Work from below with a 12 mm socket and a long run of extensions; some only accept a spanner.",
@@ -9210,7 +9326,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -9325,7 +9443,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The idle valve screws under the throttle body are very tight and very soft, so the heads chew up easily. Its rubber gasket swells and may not go back in: buy one first.",
@@ -9346,7 +9466,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New gaskets for the throttle body, air valve and idle valve.",
@@ -9368,7 +9490,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Have a new throttle body gasket ready. The old one is often stuck fast or falls apart. Lift the remains with a razor blade held flat so the face is not scratched.",
@@ -9397,7 +9521,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The 1.6 has two idle devices: the electric valve under the throttle body and a separate air valve fed with coolant. Fault code 34 means the electric valve, so do not order the wrong one.",
@@ -9418,7 +9544,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look at the rubber gasket under the valve on top of the plenum before it goes back, and tighten its four 8 mm bolts crosswise. The video calls it the idle air control valve; from its place it appears to be the air valve on this page.",
@@ -9447,7 +9575,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "After refitting the cable, leave 1-3 mm of free play.",
@@ -9468,7 +9598,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Plug the two coolant hoses as you pull them off the throttle body, and label every hose and connector.",
@@ -9497,7 +9629,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -9653,7 +9787,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Mark the supply and return hoses. An owner swapped them on the rail and the engine would not run properly; three seals also leaked after being damaged in removal.",
@@ -9674,7 +9810,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Two loose black spacers sit between the rail and the manifold. Lift the rail one side at a time and take them out before they fall.",
@@ -9703,7 +9841,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Release fuel pressure and keep a rag ready. Fuel still runs out of the rail when an injector or hose comes off.",
@@ -9732,7 +9872,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New injector O-rings and new insulators.",
@@ -9754,7 +9896,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit new injector seals. After decades they harden, and the result is a fuel smell and a vacuum leak.",
@@ -9775,7 +9919,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
@@ -9797,7 +9943,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Have old injectors flow-tested while they are out. On a 1991 engine with 91,000 miles, two of four dripped.",
@@ -9818,7 +9966,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before the final tightening, turn each injector by hand. All four should rotate freely; one that is not seated will hold the whole rail up.",
@@ -9847,7 +9997,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "With the rail bolted down, each injector should still turn by hand. One that will not turn is cocked in its O-ring.",
@@ -9868,7 +10020,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -9984,7 +10138,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The lower pivot bolt often seizes, and it can snap. Soak it in penetrating oil well before the job, and put a trace of anti-seize on it when refitting.",
@@ -10013,7 +10169,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Slacken the long lower pivot bolt as well as the adjuster. If only the top is loose, the alternator barely moves.",
@@ -10034,7 +10192,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A growl from the belt area is not always the timing belt parts. Take the alternator belt off and run the engine briefly: if the noise stops, suspect the alternator or water pump bearing.",
@@ -10055,7 +10215,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Rule of thumb from the video: the belt is right when you can twist it a quarter turn at mid-span, and no more. Check it again after some running, because new belts stretch.",
@@ -10084,7 +10246,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Check belt tension with the engine cold, or at least 30 minutes after it was run.",
@@ -10105,7 +10269,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Crack the water pump pulley bolts loose while the belt is still tight. Once the belt is off, the pulley just spins.",
@@ -10134,7 +10300,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The video uses 21 N m on the adjuster lock bolt and 47 N m on the lower bolt. Both sit inside the factory ranges.",
@@ -10163,7 +10331,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Set a new belt to the middle of the new-belt range.",
@@ -10185,7 +10355,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A belt counts as used after about 5 minutes of running. Then use the looser setting: 43-50 kg on a tension gauge instead of 50-60 kg.",
@@ -10206,7 +10378,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -10398,7 +10572,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "When the engine goes back in, fit the mount nuts loosely first, then tighten to 57-78 N·m.",
@@ -10420,7 +10596,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "In the car, support the engine on a jack and take off the passenger-side wheel. The mount is then easy to reach through the arch.",
@@ -10441,7 +10619,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -10502,7 +10682,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not turn the large can of the pressure sender: it can spin on its base. Put a 17 mm crowfoot spanner on the hexagon underneath.",
@@ -10523,7 +10705,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New drain plug gasket.",
@@ -10545,7 +10729,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "After filling with oil, run the engine, look for leaks and check the oil level again.",
@@ -10567,7 +10753,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The oil gauge can read zero for some seconds after a filter change. If it stays at zero and the top end ticks, stop the engine and check the pressure with a real gauge.",
@@ -10588,7 +10776,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The sender has a tapered British pipe thread (BSPT). Check any gauge adaptor matches before screwing it into the block.",
@@ -10609,7 +10799,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "There are two ways in: from above past the intake, or through the wheel arch. Several owners prefer to take the right front wheel off and reach in there.",
@@ -10638,7 +10830,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The large early pressure sender is easiest to reach from above while the filter is off.",
@@ -10659,7 +10853,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -10835,7 +11031,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Disconnect the battery first. The main cable on the starter is live all the time.",
@@ -10856,7 +11054,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Take the lowest mounting bolt out last, so the starter stays supported until then.",
@@ -10877,7 +11077,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The starter sits under the intake manifold. An owner's route is from below, with the right front wheel and the undertray off. Disconnect the battery earth first.",
@@ -10898,7 +11100,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "In the car the starter comes out from below and through the wheel arch. Use a 14 mm socket with a universal joint and long extensions, and leave one bolt until last to hold the weight.",
@@ -10935,7 +11139,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -11025,7 +11231,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New washer under the temperature sensor.",
@@ -11047,7 +11255,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The hoses behind the head are hard to reach with the engine in the car. With the coil pack off, or the engine out, replace them as a matter of course.",
@@ -11068,7 +11278,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "On the 1.6 there are two sensors at the back of the head. Unplug both, and do not forget the coolant hose there before lifting the head.",
@@ -11097,7 +11309,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -11191,7 +11405,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New O-ring on the dipstick pipe.",
@@ -11213,7 +11429,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Check the O-ring on the dipstick tube. It splits with age and leaks oil.",
@@ -11234,7 +11452,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look at the plug insulator, electrodes, carbon deposits and gasket.",
@@ -11256,7 +11476,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil down the plug wells comes from the cam cover gasket, not from the cylinder. Mop it out before you unscrew the plug, or it runs into the bore.",
@@ -11285,7 +11507,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look down each plug well before undoing the plug. Oil there points to a leaking cam cover gasket.",
@@ -11314,7 +11538,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -11464,7 +11690,9 @@
       "positions": null,
       "sources": [],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the belt is already off, brace a 10 mm spanner on one bolt while you loosen the next.",
@@ -11485,7 +11713,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -11574,7 +11804,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The four small bolts can snap, and drilling one out is a miserable job. If one feels as if it will not move, stop and use penetrating oil.",
@@ -11603,7 +11835,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tight small bolts do not prove the pulley is sound. With the alternator belt off, try to rock the pulley by hand; any wobble means the sprocket is loose on the crank.",
@@ -11624,7 +11858,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Losing power and a drooping idle in the months after a belt job are warning signs. On one 1.6 this was a wobbling pulley, and the engine was written off.",
@@ -11645,7 +11881,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Four slots in the pulley mean the short-nose crank. Eight slots mean the later, larger nose.",
@@ -11674,7 +11912,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A pulley that wobbles with the engine running is a warning. If only the outer ring moves, the rubber has failed; if the centre moves, suspect the crank nose. Paint marks can fake a wobble.",
@@ -11703,7 +11943,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Print sources disagree on whether the hub bolt must also come out for a belt change.",
@@ -11755,7 +11997,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Your engine's 4-slot pulley means the short-nose crank. The pulley splits off with its four small bolts, so the belt can be changed without touching the big centre bolt.",
@@ -11792,7 +12036,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The pulley is held only by the four small bolts, so it comes off with the centre bolt still tight.",
@@ -11813,7 +12059,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The outer pulley comes off with its small bolts only. The centre bolt can stay for a belt change.",
@@ -11834,7 +12082,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -11963,7 +12213,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "These bolts need very little torque: 4.9-8.8 N·m. Owners shear them often, once with the wrench set to about 22 N·m.",
@@ -12000,7 +12252,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A bolt can be rusted in, and its head then shears on the way out. Put penetrating oil on all of them well in advance. Lift the coil pack aside first.",
@@ -12029,7 +12283,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Use the genuine gasket. Cheap ones leaked for several owners; one tried two new cheap gaskets, then the old Mazda one sealed at once.",
@@ -12058,7 +12314,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit a genuine cover gasket. The restorer in the video finds that other makes leak.",
@@ -12079,7 +12337,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Put a small dab of sealant in the corners where the end cam caps meet the head: at the front caps and at the sensor cap at the back. Clean the old sealant off first.",
@@ -12124,7 +12384,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Loosen and tighten the cover bolts a little at a time, crossing from side to side. One video warns that taking bolts right out one by one can crack the cover.",
@@ -12153,7 +12415,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "These are small bolts. The videos use 44-78 inch-pounds (5-8.8 N m), the same as the factory range. Check that your wrench is not set to foot-pounds.",
@@ -12182,7 +12446,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Go round the bolts several times. As the gasket squashes, the bolts you did first go loose again. Check them once more after the first heat cycle, when the engine is cold.",
@@ -12211,7 +12477,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Six very small dabs of sealant are enough. Let them stiffen for about 20 minutes before the cover goes on, and leave everything overnight before starting.",
@@ -12240,7 +12508,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Lift the cover and turn it upside down straight away to keep the oil in it.",
@@ -12261,7 +12531,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -12443,7 +12715,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The ignition timing scale is on the lower cover.",
@@ -12465,7 +12739,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -12581,7 +12857,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The letters look swapped: for belt timing the intake pulley uses its E mark and the exhaust pulley its I mark.",
@@ -12603,7 +12881,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Never twist the belt, turn it inside out or bend it tighter than 25 mm, and keep oil and grease off it.",
@@ -12625,7 +12905,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Protect the tensioner with a rag while you hold it back.",
@@ -12647,7 +12929,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the battery, and drain the coolant.",
@@ -12669,7 +12953,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "19 teeth only proves the two cams agree with each other. Both can still be wrong against the crank, so check the crank mark as well.",
@@ -12690,7 +12976,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Without the belt, the valve springs flip the cams off their marks. Hold them with two adjustable wrenches on the hexagons, clamped together, or with a cam locking tool.",
@@ -12727,7 +13015,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A cam can jump round by itself as the belt comes off. Lock both cams, or note where the marks were.",
@@ -12756,7 +13046,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Any drag while turning the engine over by hand after fitting the belt means stop and recheck the marks.",
@@ -12777,7 +13069,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Replace the belt if there is any oil or grease on it, or if it is worn, peeling, cracked or hardened.",
@@ -12799,7 +13093,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the belt is still too slack after a second try, replace the tensioner spring. Do not lever the tensioner tighter.",
@@ -12820,7 +13116,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "After refitting on the car, fill the coolant, check for leaks and check the ignition timing.",
@@ -12842,7 +13140,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Quick check: with the marks at the top, count 19 belt teeth between the E mark on the intake pulley and the I mark on the exhaust pulley.",
@@ -12879,7 +13179,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "One tooth out still runs, but badly. A 1991 car pulled poorly below about 2,500 rpm and popped in the exhaust until the exhaust cam was moved one tooth.",
@@ -12900,7 +13202,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "With the crank mark lined up, the intake pulley lines up at the E on the back plate and the exhaust pulley at the I. That looks swapped, but both videos agree on it.",
@@ -12937,7 +13241,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Count the belt teeth between the two cam pulley marks. There should be 19.",
@@ -12974,7 +13280,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Turn the engine by hand after fitting the belt and check every mark again before the covers go on.",
@@ -13003,7 +13311,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "When buying seals for this job, check they are for the short-nose engine. Its front crank seal is smaller than the later one.",
@@ -13024,7 +13334,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before fitting: crank pulley notch at 12 o'clock against the oil pump mark. Then keep the belt tight on the side away from the tensioner as it goes over the cam pulleys.",
@@ -13045,7 +13357,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Copy your paint marks from the old belt to the new one tooth for tooth. After you turn the engine, the belt marks no longer line up: from then on only the pulley marks count.",
@@ -13074,7 +13388,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A snapped belt does not normally bend valves on a standard engine. A 1991 car showed 160 psi on every cylinder after a new belt. A heavily skimmed head may change that.",
@@ -13103,7 +13419,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -13284,7 +13602,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Turn each pulley by hand and check that it runs smoothly without noise.",
@@ -13306,7 +13626,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Ignore the forum rule to replace the spring if it is not longer than 59.2 mm: a new one is 58.8 mm by the factory figure. A tired spring gets longer, not shorter.",
@@ -13354,7 +13676,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tighten the tensioner and idler bolts with a torque wrench. If they come loose, the belt goes with them.",
@@ -13375,7 +13699,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Push the tensioner back and nip its bolt before fitting the belt. Then slacken it so the spring sets the tension, turn the engine through, and tighten it for good.",
@@ -13404,7 +13730,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The spring only takes up slack on its own side. Pull the belt tight between the cams and down the other side by moving the cams slightly before you let the spring work.",
@@ -13433,7 +13761,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the belt still has slack after the spring has done its work, a specialist helps the tensioner a little with a pry bar, then locks it. Check the belt deflection afterwards.",
@@ -13454,7 +13784,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -13579,7 +13911,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Leave the centre bolt alone unless the front seal leaks or the sprocket is loose. If it has been out, owners and the club's technical writer fit a new bolt and a new key.",
@@ -13616,7 +13950,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The torque depends on the crank. A 4-slot pulley takes 108-118 N·m; the 157-165 N·m figure is for the later 8-slot long nose. Count the slots, not the build date.",
@@ -13653,7 +13989,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A worn slot has no agreed cure. Loctite is the cheap fix, but several people call it temporary. A garage has repaired one by welding and machining.",
@@ -13738,7 +14076,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A stuck sprocket cracks easily. It broke on two early engines during removal. On one of them three-jaw pullers had failed, and a plate bolted to the sprocket face pulled it off.",
@@ -13767,7 +14107,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Hold the crank with a proper tool, not gear and footbrake. The clutch and driveline give, so the torque reading is unreliable. Many bolt-on tools do not fit the 4-slot pulley.",
@@ -13823,7 +14165,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The key goes in only one way: its bevelled corner points down into the crank and to the rear. Fitted wrongly it sticks out, and tightening the bolt damages the keyway.",
@@ -13860,7 +14204,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Loctite 660 on a worn keyway is a gamble. One owner found the pulley had moved after about 1,000 miles. He did it again with metal shims in the gap, and in May 2022 he reported the car was still running.",
@@ -13897,7 +14243,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Use the bolt torque for the crank you have. A 1991 trade manual prints 157-167 N m for this bolt, but the same publisher's belt article gives 109-118 N m for 1986-91 engines and the higher figure only from 1992.",
@@ -13926,7 +14274,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the pulley sticks, use a puller. When refitting, tap it on lightly with a brass hammer: a bruised end makes the pulley run out of line.",
@@ -13947,7 +14297,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Several owners reported crank or pulley failure after a 60,000-mile belt service. Treat this bolt and key as the critical part of that job.",
@@ -13968,7 +14320,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The specialist advises a new centre bolt whenever the belt is done, especially on a short-nose crank.",
@@ -13989,7 +14343,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before refitting, put the new key in the crank slot and try to slide a feeler gauge beside it. One slot that looked fine had 0.229 mm of play, and the machine shop had missed it.",
@@ -14018,7 +14374,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Feel the keyway edges. They should be sharp and square, and the key should fit with no rocking. A little movement may be repairable; a badly spread slot needs a crank or an engine.",
@@ -14039,7 +14397,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit the key with its tapered side towards the oil pump.",
@@ -14060,7 +14420,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The short-nose bolt takes 80-87 lb ft, which is 108-118 N m. The later engine takes 116-123 lb ft. Many tutorials quote only the higher figure; do not use it here.",
@@ -14081,7 +14443,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the pulley is tight on the crankshaft, use a steering wheel puller.",
@@ -14103,7 +14467,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A holding tool on the crank, resting against the alternator, stops it turning while you work on the centre bolt. One owner made his from a bar and two spare bolts in the small pulley holes.",
@@ -14132,7 +14498,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Draw a paint line across the bolt and the pulley. If it ever stops lining up, something has moved.",
@@ -14153,7 +14521,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -14303,7 +14673,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Hold each camshaft by its cast hexagon while you undo the pulley bolt. The hexagon size varies, so try your wrench or locking tool first. A locking tool only holds; do not lever with it.",
@@ -14332,7 +14704,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Both pulleys are the same part. What differs is how each one sits on its cam: the letter I at the top for the intake, E at the top for the exhaust.",
@@ -14361,7 +14735,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The videos use 37-44 lb ft (50-60 N m), which agrees with the factory 49-61 N m.",
@@ -14390,7 +14766,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Each pulley carries both letters. For fitting, I is up on the intake and E on the exhaust; later, for belt timing, the other letter is used.",
@@ -14412,7 +14790,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Put a spanner on the cast hexagon of each cam to hold it. Keep the jaws clear of the lobes.",
@@ -14449,7 +14829,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Mark each pulley to its cam before taking it off. On the 1.6 the intake cam is the one with the slot for the angle sensor.",
@@ -14470,7 +14852,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -14580,7 +14964,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Measure the camshaft oil clearance with the hydraulic lifters out of the head.",
@@ -14602,7 +14988,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Old cam seals can be hooked out with the caps on, but do not touch the shaft: a scratch will leak. A small self-tapping screw in the seal gives you something to pull on.",
@@ -14631,7 +15019,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not put sealant on the bearing faces of the caps. It adds clearance to a machined bearing. Only the corners beside the front caps and the sensor housing get it.",
@@ -14692,7 +15082,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Cap bolts are small and thread into aluminium. Do not guess the torque.",
@@ -14713,7 +15105,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil the lifters, journals and lobes generously before the cams go in. The first start is a dry start.",
@@ -14742,7 +15136,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not borrow the cap bolt order from a 1.8 manual. Its numbers differ from the 1.6 factory order.",
@@ -14763,7 +15159,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit new camshaft oil seals. Gaskets and oil seals are not to be reused.",
@@ -14785,7 +15183,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "With the front caps loose, new cam seals simply drop in. Oil them first.",
@@ -14814,7 +15214,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil clearance over the limit means replacing the cylinder head. End play over the limit means replacing the camshaft, the head, or both.",
@@ -14836,7 +15238,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Caps are marked I or E, numbered, and carry an arrow that points to the front. Keep each one in its own place.",
@@ -14865,7 +15269,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Inspect the journals in the head and the caps. The caps take most of the load and show scratches from neglected oil.",
@@ -14886,7 +15292,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Put a thin film of silicone sealant on the head where the front caps, the ones that hold the seals, sit.",
@@ -14915,7 +15323,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Caps are numbered and carry arrows. Refit them in number order with the arrows as they were.",
@@ -14936,7 +15346,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The caps are marked I or E with a number 2 to 5 and an arrow; the front caps carry only the letter.",
@@ -14958,7 +15370,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -15261,7 +15675,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "An engine flush before the oil change is disputed. A specialist swears by it; others report new noise or blocked oilways afterwards.",
@@ -15317,7 +15733,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Prime each lifter in clean oil until the bubbles stop, but make sure you can still press it down. One that is pumped solid can hold a valve open.",
@@ -15346,7 +15764,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Press the plunger by hand. If it moves, replace the lifter.",
@@ -15368,7 +15788,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look at the rubbing surfaces for wear or damage.",
@@ -15390,7 +15812,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Ticking after a long lay-up often fades after a run once the oil is hot. If it stays, check the oil pressure before blaming the lifters.",
@@ -15419,7 +15843,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Lay the lifters out in order on marked card. Each goes back in the bore it came from.",
@@ -15448,7 +15874,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Reject a lifter with heavy scuffing on its side. Light vertical lines are normal wear.",
@@ -15469,7 +15897,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Squeeze each lifter between finger and thumb. If the plunger moves, replace it.",
@@ -15498,7 +15928,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil each lifter and check that it slides freely in its own bore. A small magnet helps to move it.",
@@ -15519,7 +15951,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Clean or replace? The factory manual says do not repair lifters. A B6 garage takes them apart, cleans out black sludge, refills them under oil and replaces any with too much plunger travel.",
@@ -15575,7 +16009,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Lifters can fall out when the head or engine is turned over. Lay them out in a numbered egg box.",
@@ -15596,7 +16032,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Lifters can be stripped and cleaned. Make sure light shows through both small oil holes, and handle the tiny ball and spring over a tray.",
@@ -15625,7 +16063,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -15739,7 +16179,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Thermostat cover bolts are notorious for shearing. Heat and penetrating oil did not save one owner. If one snaps, the housing only comes off with the belt and cam pulleys out of the way.",
@@ -15776,7 +16218,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New O-ring for the thermostat housing.",
@@ -15798,7 +16242,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New thermostat gasket, with the printed green face toward the thermostat.",
@@ -15820,7 +16266,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The housing's thin steel pipes rust through, and there are two pipe sizes. Inspect them now, because reaching the housing later means doing the belt job again.",
@@ -15849,7 +16297,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Compare a parts-store thermostat with the old one. The housing takes a 52 mm unit; a shorter one fits, a taller one does not.",
@@ -15870,7 +16320,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The thermostat sits in a machined groove with its small bleed valve at the top. Hold it there while you fit the cover: if it drops out, tightening can crack the housing.",
@@ -15899,7 +16351,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The spring side of the thermostat faces into the engine.",
@@ -15920,7 +16374,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The specialist uses 14-19 lb ft on the cover, which matches the factory 19-25 N m.",
@@ -15941,7 +16397,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A genuine thermostat gasket goes on clean and dry, with its coloured ring toward the thermostat.",
@@ -15962,7 +16420,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The cam pulleys have to come off before this plate can, and the coolant neck behind it only comes off after the plate.",
@@ -15991,7 +16451,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -16151,7 +16613,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before the head is ground flat, first check valve seat sinking, manifold face damage, and camshaft oil clearance and end play.",
@@ -16173,7 +16637,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "On the car, release the fuel pressure first and keep sparks and flames away.",
@@ -16195,7 +16661,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before lifting, trace every hose, earth strap and connector at the back of the head. In one video several were still attached when the head was already loose.",
@@ -16216,7 +16684,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Get a second person. The head with cams and manifold is heavy and awkward.",
@@ -16237,7 +16707,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The head gasket is marked for replacement every time.",
@@ -16259,7 +16731,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Genuine or pattern gasket is disputed. Everyone agrees on one thing: avoid no-name parts, and have the head checked for flatness first.",
@@ -16307,7 +16781,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil on the block just below the head may be the head gasket, not the cam cover. The B6 is known for seeping at the front and rear corners on the exhaust side.",
@@ -16344,7 +16820,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The gasket fits one way up. The dowels and water holes line up only when it is right, and the end with two extra water holes goes to the front.",
@@ -16373,7 +16851,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Clean the bolt threads and run a tap through the block holes before refitting. Blow the holes out: dirt or liquid in them falsifies the torque.",
@@ -16402,7 +16882,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tighten from the centre outwards. Mitchell prints the same order for the 1.6 as the factory manual, and Haynes prints it for the 1.8.",
@@ -16431,7 +16913,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "One tutorial tightens stock head bolts in three stages: 20, 40, then 56-60 lb ft (76-81 N m). The final figure matches the factory; the factory only asks for two or three steps.",
@@ -16452,7 +16936,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "First pass 47-54 N m, second pass 76-81 N m, in sequence.",
@@ -16473,7 +16959,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A washer sits under each head bolt; the oil goes on the seat faces as well as the threads.",
@@ -16495,7 +16983,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Clean the head bolt threads in the block with a tap before assembly, so the bolts tighten to a true torque.",
@@ -16516,7 +17006,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before cleaning the block face, turn the crank so all four pistons sit halfway down and stuff the bores with rags.",
@@ -16537,7 +17029,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -16804,7 +17298,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If you do this with the head on the block, support the valve with rope in the cylinder or with compressed air. Otherwise it drops into the bore and the head has to come off.",
@@ -16833,7 +17329,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit the stem seals before the valves and springs. One owner forgot them and had to strip the exhaust side again.",
@@ -16854,7 +17352,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "While the head is apart, fit new valve stem seals. A complete top-end gasket set includes them.",
@@ -16883,7 +17383,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Mark identical parts so each goes back to its own cylinder.",
@@ -16905,7 +17407,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A smear of sticky grease on the valve stem holds the keepers in the groove while you release the spring.",
@@ -16926,7 +17430,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -17093,7 +17599,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Seat contact should run all the way round the valve face; check with Prussian blue.",
@@ -17115,7 +17623,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Inspect the exhaust valve faces for pitting. One owner found it on every exhaust valve in two 1.6 heads.",
@@ -17136,7 +17646,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Store the valves in order so each goes back to its own seat.",
@@ -17165,7 +17677,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "After lapping, close the valves, pour liquid into the chamber and look for leaks at the port. Lap again until it holds.",
@@ -17186,7 +17700,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -17380,7 +17896,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Check the driving direction before you start: the text says from the side opposite the combustion chamber, but the drawing shows the tool on the chamber side.",
@@ -17402,7 +17920,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Heat the head in water to about 90 C before driving guides, and keep it hot between them so it does not warp.",
@@ -17423,7 +17943,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Use genuine Mazda stem seals. The specialist advises against cheaper ones, even if they came with the gasket kit.",
@@ -17452,7 +17974,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Blue smoke on the overrun or after idling points to stem seals. Smoke under power points to piston rings.",
@@ -17473,7 +17997,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Press new stem seals on by hand only until they touch the head, with the seal set 18.3-18.5 mm deep on the tool. Oil the lip lightly.",
@@ -17494,7 +18020,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Intake and exhaust guides differ in shape, but the exhaust guide is the replacement part for both sides.",
@@ -17516,7 +18044,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Twist the old seal gently as you pull it, without touching the valve stem. Oil the new one and press it down until it clicks.",
@@ -17545,7 +18075,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -17702,7 +18234,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the old sealant cannot all be removed from a bolt, replace that bolt.",
@@ -17724,7 +18258,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Replace the small pilot bearing in the flywheel while the clutch is out. One owner's seized without warning and the gearbox had to come off again.",
@@ -17753,7 +18289,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "While the flywheel is off, change the rear crank seal and the pilot bearing. The labour to get back here is far greater than the parts.",
@@ -17782,7 +18320,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Remove all old sealant from the bolt threads and use fresh locking sealant. Tighten in a star pattern.",
@@ -17803,7 +18343,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look at the gearbox input seal at the same time. Oil thrown by it also soaks the clutch and looks like a rear crank seal leak.",
@@ -17824,7 +18366,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The video uses 74 lb ft (100 N m) on the flywheel and 14-19 lb ft on the clutch cover. Both agree with the factory ranges.",
@@ -17853,7 +18397,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "In the car, a helper with a 21 mm socket on the crank bolt stops the engine turning while you torque the flywheel.",
@@ -17874,7 +18420,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -18007,7 +18555,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not scratch the faces when removing old sealant.",
@@ -18029,7 +18579,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The pan must be bolted up within 30 minutes of putting sealant on the baffle.",
@@ -18051,7 +18603,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Can the pan come off with the engine in the car? It has been done, with the engine hung from above and the front subframe lowered. The books disagree.",
@@ -18107,7 +18661,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not yank the baffle off with the pan. It sticks to the sealant and can bend the pickup pipe. Cut the sealant first.",
@@ -18128,7 +18684,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New end gaskets at the oil pump and rear cover.",
@@ -18150,7 +18708,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The baffle is glued too. If it bends while being pried off, replace it.",
@@ -18171,7 +18731,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil at the front or rear of the pan is easily mistaken for a crank seal. The rubber end strips of the pan leak first on most cars, says an NA garage.",
@@ -18200,7 +18762,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "On the 1.8 the two longer bolts go at the rear. Check where yours came from as you remove them.",
@@ -18221,7 +18785,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tighten from the middle outwards, crossing sides, and count the bolts as you go.",
@@ -18242,7 +18808,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The two rubber end strips are different sizes. Lay them in place dry first.",
@@ -18263,7 +18831,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "On the car the pan will not come out until the front crossmember is lowered, leaving about 100 mm between pan and steering rack.",
@@ -18284,7 +18854,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -18432,7 +19004,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "From the moment the baffle gets its sealant you have 30 minutes to secure the oil pan.",
@@ -18454,7 +19028,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The baffle is stuck down with sealant and may cling to the pan or the block. Ease it off without bending it.",
@@ -18483,7 +19059,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New strainer gasket.",
@@ -18505,7 +19083,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not leave out the small gasket between pickup and pump. An air leak there costs oil pressure.",
@@ -18526,7 +19106,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look into the strainer for strings of old sealant. That is what a rebuilder found in a 1.6.",
@@ -18547,7 +19129,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look into the strainer mesh before cleaning it. Metal flakes there tell you the engine has been wearing inside.",
@@ -18568,7 +19152,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Bolt the baffle and pickup up dry before using any sealant. Tightening the pickup can pull the baffle away from the block and smear the fresh sealant.",
@@ -18589,7 +19175,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -18667,7 +19255,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Clean the inlet housing bolts and their threads. With corrosion in the threads they go tight before the housing is clamped, and the joint leaks.",
@@ -18696,7 +19286,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The gaskets are marked for replacement. The drawing shows a separate strip gasket besides the pump gasket.",
@@ -18718,7 +19310,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Replace the pump whenever the belt is off. A pump that leaks later means doing the whole job again.",
@@ -18755,7 +19349,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look for cracks, a damaged mounting face, a bad bearing and signs of leakage.",
@@ -18777,7 +19373,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A dried green trail below the pump means it has been seeping. Slow coolant loss with no puddle fits the same fault.",
@@ -18798,7 +19396,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before fitting an aftermarket pump, hold it in place dry. The impeller must turn free, and the pulley must line up with the others.",
@@ -18819,7 +19419,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Six bolts in all: four round the pump and two on the side where the inlet elbow joins.",
@@ -18840,7 +19442,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Before bolting it on, hold the new pump against the old one. The holes for the tensioner, idler and spring pin must match.",
@@ -18861,7 +19465,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Gasket or sealant only? The factory uses new gaskets. Some sellers say sealant alone, and one owner had no leak after 9,000 miles that way.",
@@ -18917,7 +19523,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Hang the gasket on the pump with the two top bolts through it, then offer up both together.",
@@ -18938,7 +19546,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],
@@ -19035,7 +19645,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The seal must end up flush with the edge of the pump body.",
@@ -19057,7 +19669,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Buy the short-nose pump. Its bore for the crank and its front seal are smaller than on the later pump, because the later pumps are made for the thicker crank nose.",
@@ -19078,7 +19692,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The 1.6 pump seals with a paper gasket. Later 1.8 pumps use sealant and an O-ring. Do not mix the two methods.",
@@ -19099,7 +19715,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The front seal's lip folds under very easily, and you can hardly see it. Check it all the way round after fitting.",
@@ -19120,7 +19738,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Pull the front seal without scratching the crank or the pump bore. A scratch there will leak.",
@@ -19141,7 +19761,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If you change to a later crank, the oil pump has to change with it.",
@@ -19170,7 +19792,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tap the new front seal in only until it is flush with the pump face. Do not drive it to the bottom.",
@@ -19191,7 +19815,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New gasket and new front oil seal.",
@@ -19213,7 +19839,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Push the new front seal fully home. A seal that was not quite in caused a repeat leak. The old seal makes a good spacer to press with.",
@@ -19242,7 +19870,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fill the pump with oil before fitting, and build pressure on the starter with the plugs out before the first start.",
@@ -19254,7 +19884,9 @@
       "positions": null,
       "sources": [],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -19448,7 +20080,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The oil seal is marked for replacement.",
@@ -19470,7 +20104,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look for a distorted cover or body, and for wear on the plunger.",
@@ -19492,7 +20128,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Clean the relief valve before you condemn the pump. On a 1997 car it was gummed up and gave zero pressure; a weekend in cleaner freed it.",
@@ -19513,7 +20151,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Check that the relief valve plunger slides freely. On this 1.8 it had jammed, and the rotors and housing were scored.",
@@ -19542,7 +20182,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Pack the pump with petroleum jelly before closing it, so it picks up oil quickly at first start.",
@@ -19563,7 +20205,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -19679,7 +20323,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Do not drive a screw into this seal to pull it. An owner scratched the crank that way. Use a proper seal puller.",
@@ -19700,7 +20346,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Never fit the seal dry. Oil the lip and the crank.",
@@ -19721,7 +20369,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Support the carrier while you drive the seal out. It bends or breaks easily.",
@@ -19742,7 +20392,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Same rule at the back: flush with the carrier, not bottomed, with a light coat of oil on the lip.",
@@ -19763,7 +20415,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New oil seal.",
@@ -19785,7 +20439,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Make sure it is this seal. Oil from the cam angle sensor or the head gasket runs down to the same place. Look for oil inside the bellhousing, at the weep hole below.",
@@ -19822,7 +20478,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Oil the seal lip, start it by hand and tap it in evenly until it is flush all round.",
@@ -19851,7 +20509,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The video quotes 7.8-11 N m for the carrier bolts, the same as the factory manual.",
@@ -19872,7 +20532,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -19998,7 +20660,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If side clearance is over the limit, replace the rod together with its cap.",
@@ -20020,7 +20684,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If oil clearance is over the limit, grind the crankshaft and fit undersize bearings.",
@@ -20042,7 +20708,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Match the mark on the side of the cap with the mark on its rod before tapping the cap on.",
@@ -20063,7 +20731,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Measure the side play of each rod with a feeler gauge after tightening, and turn the crank to feel for drag.",
@@ -20092,7 +20762,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Look for wear on the bearing shells at every rod. On this neglected 192,000 mile engine they were worn but not badly.",
@@ -20113,7 +20785,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Measure rod side play and bearing clearance before removing the caps, so you know what you had.",
@@ -20134,7 +20808,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Mark identical parts so each goes back to the cylinder it came from.",
@@ -20156,7 +20832,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Punch-mark each rod and its cap before undoing them. The main caps already carry numbers, so do not punch those.",
@@ -20177,7 +20855,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Weak hot oil pressure or a knock? The big-end shells can be changed from below once the pan is off, one rod at a time.",
@@ -20198,7 +20878,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -20359,7 +21041,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Cover the rod bolts with rubber sleeves so they cannot mark the crankpins.",
@@ -20381,7 +21065,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The F mark on the piston faces the front of the engine.",
@@ -20403,7 +21089,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If one bore must be opened up, bore all four to the same oversize, chosen from the oversize piston.",
@@ -20425,7 +21113,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Cover the rod bolts with rubber hose or tape before the piston goes through the bore. Bare threads scratch the wall and the crank.",
@@ -20462,7 +21152,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Tap the piston in gently with the compressor flat on the block. If a ring pops out, stop at once; forcing it will break the ring.",
@@ -20483,7 +21175,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The mark on the piston crown faces the front of the engine.",
@@ -20512,7 +21206,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the top of a bore has a wear ridge, remove it with a ridge reamer.",
@@ -20534,7 +21230,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Slip short pieces of rubber hose over the rod bolts so they cannot scratch the crankpins or bores.",
@@ -20555,7 +21253,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -20794,7 +21494,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the pin will not go in easily, replace the connecting rod.",
@@ -20816,7 +21518,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the big end does not drop under its own weight, replace the piston, the pin, or both.",
@@ -20838,7 +21542,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "New Mazda top rings may not carry the R mark from the old manual; they can have a dot, a bevel or nothing. If you cannot tell which side is up, ask the supplier. Do not guess.",
@@ -20859,7 +21565,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "A new piston needs new rings.",
@@ -20881,7 +21589,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Push each ring down to the bottom of ring travel with the piston before measuring its gap.",
@@ -20903,7 +21613,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "See whether the oil rings move freely. On this oil-burning engine the compression rings were loose but the oil rings had stuck.",
@@ -20924,7 +21636,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Push each ring square into its own bore with a piston and measure the end gap before fitting it.",
@@ -20953,7 +21667,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Set the two compression ring gaps 30 degrees either side of the pin axis, on the same side, and the oil rail gaps opposite. The piston mark faces the front.",
@@ -20974,7 +21690,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If balance matters, weigh the parts. One builder found 8 g between his four original rods and only about 1 g between new pistons.",
@@ -20995,7 +21713,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -21209,7 +21929,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the journals are ground, leave the rolled fillet (1.5 mm radius) at the ends alone.",
@@ -21231,7 +21953,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "After any crank machining, take out the oil gallery plugs and clean behind them. A garage found a lot of debris there on a B6.",
@@ -21252,7 +21976,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Replace bearings that are peeling, burned or damaged.",
@@ -21274,7 +22000,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Undersize bearings are listed at 0.25, 0.50 and 0.75 mm for ground journals.",
@@ -21296,7 +22024,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "If the sprocket was loose, have the crank nose checked for run-out as well as the slot. On one NA6 the run-out had to be corrected too.",
@@ -21317,7 +22047,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Main caps are numbered and have an arrow that points to the front. Lay them out in order.",
@@ -21346,7 +22078,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The thrust washers go at the fourth main. It is easy to lay the crank in and find you forgot them.",
@@ -21375,7 +22109,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The side of the thrust washer with the grooves faces outwards, toward the crank.",
@@ -21396,7 +22132,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Bearing shells with an oil hole go in the block, lined up with the oil passage. Fit them dry on the back and oil only the running face.",
@@ -21441,7 +22179,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Turn the crank by hand once the caps are tight. It should spin freely with no tight spot.",
@@ -21462,7 +22202,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Check end play with the crank and caps fitted but the rods still off.",
@@ -21483,7 +22225,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Grooved shells go in the block, plain shells in the caps.",
@@ -21504,7 +22248,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The video tightens the main caps in stages of 20, 35 and 43 lb ft. The last one is 58 N m, inside the factory 54-59 N m.",
@@ -21525,7 +22271,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "First pass 30-37 N m, final 54-58 N m.",
@@ -21546,7 +22294,9 @@
        }
       ],
       "from": "print",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "The grooved half of each main bearing goes in the block, not in the cap.",
@@ -21568,7 +22318,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [
@@ -21933,7 +22685,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Count the four jets before the crank goes in. A garage opened a B6 whose earlier rebuilder had left them out.",
@@ -21954,7 +22708,9 @@
        }
       ],
       "from": "owners",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Blow through every jet and check it is clear before it goes back.",
@@ -21975,7 +22731,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Fit the oil jets before the crank goes in. One builder does it first because he doubts there is room for tools afterwards.",
@@ -22004,7 +22762,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      },
      {
       "text": "Two builders quote the same range, 9-13 lb ft or 105-156 inch-pounds, which matches the factory 12-18 N m.",
@@ -22033,7 +22793,9 @@
        }
       ],
       "from": "video",
-      "checked_twice": false
+      "checked_twice": false,
+      "check": "not checked",
+      "check_note": null
      }
     ],
     "tools": [],

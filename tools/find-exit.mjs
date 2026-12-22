@@ -1,0 +1,8 @@
+// Which directions let a part out? Usage: node tools/find-exit.mjs step:part [step:part ...]   Tries 26 directions with everything else as in the teardown.
+import { fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { STEPS } from '../src/teardown.mjs';
+const a = process.argv.slice(2);
+if (a[0] === '--worker') { const { run } = await import('./check-teardown.mjs'); const [st, id] = a[1].split(':'), s = STEPS.findIndex(x => x.id === st), mv = STEPS[s].parts.filter(m => m.id === id), r = []; if (!mv.length) { process.send({ k: a[1], r: ['not moved in this step'] }, () => process.exit()); } else {
+  const keep = STEPS[s].parts; for (let i = 0; i < 27; i++) { const v = [i % 3 - 1, ((i / 3) | 0) % 3 - 1, ((i / 9) | 0) - 1]; if (!v.some(Boolean)) continue; const l = Math.hypot(...v); STEPS[s].parts = keep.map(m => m === mv[mv.length - 1] ? { ...m, dir: v.map(x => x / l) } : m);
+    const { seen } = await run([s], id); const bad = Object.entries(seen).filter(([k]) => k.startsWith(id + ' ')); r.push([v.join(), Math.max(0, ...bad.map(b => b[1].d)), bad.map(b => b[0].split(' hits ')[1])]); }
+  r.sort((p, q) => p[1] - q[1]); process.send({ k: a[1], r: r.slice(0, 6).map(x => `${x[0]} depth ${x[1].toFixed(2)} ${x[2].slice(0, 3).join(' ')}`) }, () => process.exit()); } }
+else { const q = a.slice(); await Promise.all(Array.from({ length: 5 }, async () => { while (q.length) { const k = q.shift(); await new Promise(ok => { const c = fork(fileURLToPath(import.meta.url), ['--worker', k]); c.on('message', m => console.log(m.k + '\n   ' + m.r.join('\n   '))); c.on('exit', ok); }); } })); }

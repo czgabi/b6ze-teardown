@@ -108,9 +108,9 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
   const kp = fin(cut(latheY([[-8.4, 3.55], [-3.4, 4.75], [-3.4, 4.2]], 32), latheY([[-9, 3.02], [-6.45, 3.02], [-6.05, 2.28], [-4.55, 2.28], [-4.15, 3.02], [-3, 3.02]], 32), box(-10, -10, -10, 10, 0, .15)), 'phosphate'), kp2 = kp.transform(L.rotY(PI));
   add('valve_keepers', both((v, inl) => [kp, kp2].map(g => ({ geo: g, at: at(v, inl, tip(inl)), mot: { t: 'valve', c: v.c, in: inl } }))));
   const yS = tip(true) - V.springTop; // spring top relative to the stem tip (negative = below)
-  const ret = fin(cut(latheY([[-9.2, 6.6], [yS - .2, 7.6], [yS, 7.8], [yS, Rs + .2], [yS + .5, Rs + .5], [yS + 1.7, Rs + .5], [yS + 2.2, Rs], [yS + 2.2, 6.4]], 48), latheY([[-10, 3.2], [-8.4, 3.57], [-3.4, 4.77], [1, 5.8]], 32)), 'phosphate');
+  const ret = fin(cut(latheY([[-9.2, 6.6], [yS - .2, 7.6], [yS, 7.8], [yS, Rs - .1], [yS + .4, Rs + .15], [yS + 1.8, Rs + .15], [yS + 2.2, Rs - .3], [yS + 2.2, 6.4]], 48), latheY([[-10, 3.2], [-8.4, 3.57], [-3.4, 4.77], [1, 5.8]], 32)), 'phosphate');
   add('spring_retainers_upper', both((v, inl) => ({ geo: ret, at: at(v, inl, tip(inl)), mot: { t: 'valve', c: v.c, in: inl } })));
-  const seatW = fin(latheY([[0, Rs + .4], [1.2, Rs + .4]], 48).subtract(cylY(-1, 3, 6.4, 0, 0, 24)), 'phosphate'); add('spring_seats_lower', both((v, inl) => ({ geo: seatW, at: at(v, inl, V.seat) })));
+  const seatW = fin(latheY([[0, Rs + .15], [1.2, Rs + .15]], 48).subtract(cylY(-1, 3, 6.4, 0, 0, 24)), 'phosphate'); add('spring_seats_lower', both((v, inl) => ({ geo: seatW, at: at(v, inl, V.seat) })));
   // lifter: bucket with an oil groove and an inner plunger touching the stem tip
   { const R = D.lifterD / 2, H = D.lifterH, dT = V.tipIn - V.lifterTop, dTx = V.tipEx - V.lifterTop; const mk = depth => fin(cut(latheY([[-H, R - .5], [-H + .5, R], [-11, R], [-10.6, R - .5], [-8.6, R - .5], [-8.2, R], [-.6, R], [0, R - .6]], 64), ringY([[-H - 1, 0], [-H - 1, R - 1.6], [-5, R - 1.6], [-3.4, R - 3.2], [-3.4, 9], [-depth, 8.4], [-depth, 0]], 48), cylZ(-20, -R + 2, 1.1, 0, -9.6, 10)), 'ground'); const a = mk(dT), b = mk(dTx);
     add('hydraulic_lifters', both((v, inl) => ({ geo: inl ? a : b, at: at(v, inl, V.lifterTop), mot: { t: 'valve', c: v.c, in: inl } }))); }

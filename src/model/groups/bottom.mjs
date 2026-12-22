@@ -110,10 +110,10 @@ export default function ({ D, L, add, MAIN_X, HEAD_BOLTS }) {
   add('main_bearing_caps', M.map((m, i) => ({ geo: U(cap, fin(exY(u2(arrow, DIG[i].map(k => rect(st[k][1] - 3.7, -(st[k][2]) - 5, st[k][3] - 3.7, -st[k][0] - 5))), -46, -44.5), 'castIron')), at: tr(m, 0, 0) })));
   const mb = L.bolt({ d: 10, L: 61, af: 17, head: 7, flange: 21, finish: 'phosphate' });
   add('main_bearing_cap_bolts', M.flatMap(m => [38, -38].map(z => ({ geo: mb, at: frameY([m, -39.8, z], [0, -1, 0]) }))));
-  const ri = D.main / 2 + .02, sh = ringX([[-8.5, ri + .3], [-8.2, ri], [8.2, ri], [8.5, ri + .3], [8.8, 26.4], [8.8, 26.97], [-8.8, 26.97], [-8.8, 26.4]], 64);
+  const ri = D.main / 2 + .02, hw = D.d('main_bearings_upper', 'width') / 2, sh = ringX([[-hw + .1, ri + .3], [-hw + .4, ri], [hw - .4, ri], [hw - .1, ri + .3], [hw, 26.4], [hw, 26.97], [-hw, 26.97], [-hw, 26.4]], 64);
   const up = box(-20, 0.02, -40, 20, 40, 40), dn = box(-20, -40, -40, 20, -.02, 40), tang = s => box(-7.5, s > 0 ? .02 : -6, 24.99, -1.5, s > 0 ? 6 : -.02, 26.9);
   const lined = m => fin(m, 'grey');
-  add('main_bearings_upper', (g => M.map(m => ({ geo: g, at: tr(m, 0, 0) })))(cut(lined(sh.intersect(up)), fin(U(ringX([[-2, 20], [-1.6, ri + 1], [1.6, ri + 1], [2, 20]], 64), place(cylY(20, 30, 3.2, 0, 0, 16), [0, 0, 0], [0, GAL[0], GAL[1]]), place(cylY(20, 30, 2.2, 0, 0, 12), [0, 0, 0], [0, 1, .9])), 'bronze'))));
+  add('main_bearings_upper', (g => M.map(m => ({ geo: g, at: tr(m, 0, 0) })))(cut(lined(sh.intersect(up)), fin(U(ringX([[-1.8, 20], [-1.8, ri + 1], [1.8, ri + 1], [1.8, 20]], 64), place(cylY(20, 30, 3.2, 0, 0, 16), [0, 0, 0], [0, GAL[0], GAL[1]]), place(cylY(20, 30, 1.4, 0, 0, 12), [0, 0, 0], [0, 1, .9])), 'bronze'))));
   add('main_bearings_lower', (g => M.map(m => ({ geo: g, at: tr(m, 0, 0) })))(lined(sh.intersect(dn))));
   const tw = cut(fin(ringX([[8.95, 27.6], [8.95, 31], [11.45, 31], [11.45, 27.6]], 64).intersect(up), 'steel'), fin(U(...[45, 90, 135].map(a => box(10.9, 24, -1.5, 13, 33, 1.5).rotate([a - 90, 0, 0]))), 'bronze'));
   add('thrust_bearings', U(tw, tw.rotate([0, 180, 0])).translate([M[3], 0, 0]));
