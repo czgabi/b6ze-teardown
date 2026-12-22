@@ -110,7 +110,7 @@ export function coil(H, od, wire, turns, { closerEnd = true, n = 8 } = {}) { con
 
 // ---- sculpted castings from distance fields ----
 // f(x, y, z) is negative inside. Normals later come from f itself, so castings stay smooth.
-export function cast(f, b, edge, finish, tol = .03) { const [x0, y0, z0, x1, y1, z1] = b; const m = Manifold.levelSet(p => -f(p[0], p[1], p[2]), { min: [x0, y0, z0], max: [x1, y1, z1] }, edge, 0, -1); if (m.status() !== 'NoError' || m.isEmpty()) throw new Error('cast failed ' + m.status()); const o = fin(m.simplify(tol), finish); sdfOf.set(o.originalID(), f); return o; }
+export function cast(f, b, edge, finish, tol = .03) { tol = max(tol, .055); const [x0, y0, z0, x1, y1, z1] = b; const m = Manifold.levelSet(p => -f(p[0], p[1], p[2]), { min: [x0, y0, z0], max: [x1, y1, z1] }, edge, 0, -1); if (m.status() !== 'NoError' || m.isEmpty()) throw new Error('cast failed ' + m.status()); const o = fin(m.simplify(tol), finish); sdfOf.set(o.originalID(), f); return o; }
 export const S = {
   box: (x0, y0, z0, x1, y1, z1, r = 3) => { const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, cz = (z0 + z1) / 2, hx = (x1 - x0) / 2 - r, hy = (y1 - y0) / 2 - r, hz = (z1 - z0) / 2 - r; return (x, y, z) => { const a = abs(x - cx) - hx, b = abs(y - cy) - hy, c = abs(z - cz) - hz; const A = max(a, 0), B = max(b, 0), C = max(c, 0); return sqrt(A * A + B * B + C * C) + min(max(a, b, c), 0) - r; }; },
   cap: (a, b, r0, r1 = r0) => { const d = b.map((v, i) => v - a[i]), dd = d[0] * d[0] + d[1] * d[1] + d[2] * d[2]; return (x, y, z) => { const px = x - a[0], py = y - a[1], pz = z - a[2]; const t = max(0, min(1, (px * d[0] + py * d[1] + pz * d[2]) / dd)); const ex = px - d[0] * t, ey = py - d[1] * t, ez = pz - d[2] * t; return sqrt(ex * ex + ey * ey + ez * ez) - (r0 + (r1 - r0) * t); }; },
@@ -135,7 +135,7 @@ export function bolt({ d, L, af, head = d * .65, flange = 0, washer = 0, finish 
   if (flange) parts.push(latheY([[0, flange / 2 - .3], [.3, flange / 2], [fh * .7, flange / 2], [fh * 1.6, af / 2]], 32));
   if (washer) parts.push(latheY([[0, washer / 2], [1.4, washer / 2]], 32));
   const c = pitchOf(d) * .9, prof = [[-L, d / 2 - c]]; const top = -min(L * .35, d * 1.2); if (thread) prof.push(...threadProfile(-L + c, top, d)); prof.push([top, d / 2 - .02], [0.01, d / 2 - .02]);
-  parts.push(latheY(prof, 16)); return fin(U(parts), finish); }
+  parts.push(latheY(prof, 12)); return fin(U(parts), finish); }
 export function nut({ d, af, h = d * .85, flange = 0, finish = 'phosphate' }) { const m = toY(prism(hexCs(af), h, 0).intersect(lathe([[0, af * .56], [af * .035, af * .6], [h - af * .06, af * .62], [h, af * .49]], 36))); return fin(cut(flange ? U(m, latheY([[0, flange / 2], [1.4, flange / 2], [2.2, af / 2]], 32)) : m, cylY(-1, h + 1, d / 2 + .03, 0, 0, 20)), finish); }
 export const washerY = (od, id, t, finish = 'steel') => fin(latheRing([[0, id / 2], [0, od / 2 - .25], [.25, od / 2], [t - .25, od / 2], [t, od / 2 - .25], [t, id / 2]], 40).transform(ZY), finish);
 export const stud = (d, L, finish = 'steel') => { const c = pitchOf(d) * .9, prof = [...threadProfile(0, L - c, d), [L - c, d / 2 - .02], [L, d / 2 - c]]; return fin(latheY(prof, 16), finish); };

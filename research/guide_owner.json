@@ -1,0 +1,3715 @@
+{
+ "about": "Owner, garage and specialist know-how for the 1990 1.6 B6ZE that the factory manual does not give. All pages opened 2026-12-22.",
+ "rules": "VERIFIED means two independent opened sources with their own experience. Posters repeating the same club advice count as one, so such claims are SINGLE SOURCE.",
+ "steps": {
+  "exhaust": {
+   "gotchas": [
+    {
+     "text": "A manifold nut can seize and bring its stud out of the head with it. Refit the stud with two nuts locked together, and only nip it up; the manifold nut tightens it later.",
+     "when": "both",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/exhaust-manifold-stud-advise-needed/70571",
+       "title": "Exhaust Manifold Stud - advise needed! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #3, #5",
+       "says": "Stud wound out during manifold removal; refit with two locked nuts, do not overtighten",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Look closely for cracks around the bolt holes once the manifold is off. One 1990 car had a manifold cracked almost all the way round, but it was a turbo manifold, not the factory one.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://www.diyauto.com/manufacturers/11/generations/468/diys/replacing-the-greddy-turbo-and-exhaust-manifold-gasket-on-a-1990-miata",
+       "title": "Replacing the Greddy turbo and exhaust manifold gasket on a 1990 Miata",
+       "type": "other",
+       "where": "page text",
+       "says": "Greddy turbo manifold on a 1990 car cracked nearly all round and into a bolt hole; metal lock nuts, not nylon",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "14 mm socket",
+     "for": "Manifold fasteners on a 1990 car with an aftermarket turbo manifold; check yours",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://www.diyauto.com/manufacturers/11/generations/468/diys/replacing-the-greddy-turbo-and-exhaust-manifold-gasket-on-a-1990-miata",
+       "title": "Replacing the Greddy turbo and exhaust manifold gasket on a 1990 Miata",
+       "type": "other",
+       "where": "page text",
+       "says": "14 mm manifold fasteners",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "water_side": {
+   "gotchas": [
+    {
+     "text": "Slit old hoses lengthwise and peel them off instead of pulling. The heater pipes at the bulkhead are thin copper and are easily damaged.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-coolant-hoses/98730",
+       "title": "MK1 coolant hoses (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#8 (1997 1.6)",
+       "says": "Slice heater hoses lengthwise; the pipes behind the bulkhead snap",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+       "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #12 (1.8)",
+       "says": "Bulkhead ends are fragile copper; slitting the hose ends made removal easy",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "hose section (1.6)",
+       "says": "Radiator hose was hard to pull off; would cut it next time",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Rubber thermostat bypass hose leaking? Check the steel stub it sits on at the pump inlet. It rusts from the inside and can collapse when you tighten a new clamp.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/water-pump-inlet-pipe/31301",
+       "title": "Water pump inlet pipe (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "New bypass hose clamp would not hold; the pipe on the pump inlet had collapsed",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/leaking-coolant/44862",
+       "title": "Leaking coolant (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6, #14",
+       "says": "Steel stub on the inlet casting corrodes from the inside; same part on 1.6 and 1.8",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/bypass-hose-connection/96708",
+       "title": "Bypass hose connection (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6 (1992)",
+       "says": "The steel bypass connector is the weakest part of the inlet pipe and rusts out",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "When refilling, raise the nose of the car by about 30 cm and run the heater so trapped air can escape.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mx5-mk1-thermostat-how-easy-is-it-to-change/86766",
+       "title": "MX5 Mk1 Thermostat - How Easy Is It To Change? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#9",
+       "says": "Jack the front up about 1 foot while bleeding",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "refill section",
+       "says": "Heater on while the coolant circulates",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "mount_left": {
+   "gotchas": [
+    {
+     "text": "The bracket between block and rubber mount can break at its bolt holes. The 1.6 and 1.8 brackets are different, so order for the 1.6.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/engine-mount-question/100104",
+       "title": "Engine mount question (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #6, #8",
+       "says": "Metal bracket snapped at the holes; bracket differs between 1.6 and 1.8 engines",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "ignition": {
+   "gotchas": [
+    {
+     "text": "Label the leads before you pull them. Even swapping them one at a time, an owner ended up with a heavy misfire from crossed leads. Press both ends fully home.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/ht-lead-plug-order/32330",
+       "title": "HT Lead / plug order (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 to #6 (1993 1.8)",
+       "says": "Massive misfire after lead change; correct order fixed it",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-the-cam-cover-gasket-na-mk1-nb-mk2/16771",
+       "title": "How to....Change the cam Cover Gasket NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 step 3",
+       "says": "Label the plug leads before removal",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The coil fires cylinders 1 and 4 together and 2 and 3 together. If two cylinders are dead, swap the coil connector and leads between the pairs: if the dead pair moves, the coil is not the cause.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.8",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/running-on-2-cylinders-failing-coil-packs/101554",
+       "title": "Running on 2 cylinders / failing coil packs (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#11, #12 (1995 1.8)",
+       "says": "Pairs 1-4 and 2-3; swap test used to find the fault",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/misfiring-after-cleaning-intake-manifold/153993",
+       "title": "Misfiring after cleaning intake manifold (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 (1995 1.8)",
+       "says": "Cylinders 1 and 4 share a coil",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A rev counter that jumps while the engine misfires points to the coil side: loose plug, bad earth or leads. The rev counter takes its signal from the coil pack.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/intermitant-misfire-1-6-mk1/45709",
+       "title": "Intermitant misfire 1.6 mk1 (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 to #4",
+       "says": "1.6 with jumping rev counter and misfire; signal comes from the coil pack",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Look inside the coil towers for crusty corrosion when the leads are off.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-misfire/52695",
+       "title": "Mk1 misfire (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6",
+       "says": "Check the coil pots for furring (thread about a 1992 1.6)",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-misfire/52695",
+       "title": "Mk1 misfire (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#9",
+       "says": "Another owner found crust in the towers of a 1.8 coil; a new coil cured the misfire",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "12 mm socket",
+     "for": "Coil pack bolts",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "coil section",
+       "says": "Coil unit bolts are 12 mm",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "cas": {
+   "gotchas": [
+    {
+     "text": "Before the sensor comes out, mark its housing against the engine and note or photograph the angle of its two drive dogs. They turn easily once it is out.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-cas-o-ring-na-mk1/16758",
+       "title": "How to....change CAS O Ring--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 (club guide)",
+       "says": "Mark the sensor position and the position of the dogs",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+       "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#12 (1.8)",
+       "says": "Dogs turned during removal; a photo saved the refit",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+       "title": "Rallyways, CAS O-ring oil leak guide",
+       "type": "other",
+       "where": "guide text",
+       "says": "Pencil line across housing and engine",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "If it will not slide home, do not force it. The two dogs are offset or different, so turn the drive half a turn and try again; a small mirror shows the slots in the camshaft.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "CONTESTED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+       "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #12",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/crank-angel-sensor-re-install/88097",
+       "title": "Crank Angel Sensor re-install (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 (1992 1.6)",
+       "says": "Use a mirror to see the cam slots",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "It only fits one way, so it cannot go in half a turn out.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/how-to-change-cas-o-ring-na-mk1/16758",
+         "title": "How to....change CAS O Ring--NA (MK1) (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#2",
+         "says": "Goes in only one way",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/how-to-change-the-cam-angle-sensor-on-a-mk1-1-6/69282",
+         "title": "how to change the cam angle sensor on a mk1 1.6 (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#3 (1.6)",
+         "says": "Lines up only one way",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+         "title": "Rallyways, CAS O-ring oil leak guide",
+         "type": "other",
+         "where": "guide text",
+         "says": "Offset tangs, one way only",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "The drive is symmetric, so it can be right or 180 degrees out.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+         "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#3",
+         "says": "Alignment is either right or 180 degrees out",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Still leaking after a new O-ring? Check the two bolts of the rear camshaft cap just above the sensor. On several 1.6 engines they were loose. Nip them up gently; the threads strip.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+       "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Loose cap bolt caused the leak; nipping it up fixed it",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+       "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6, #10",
+       "says": "A second owner found both bolts loose",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Buy the genuine O-ring. Owners report aftermarket rings that leaked or did not seat.",
+     "when": "on",
+     "kind": "replace",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+       "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7, #10",
+       "says": "An aftermarket ring leaked",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+       "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#8",
+       "says": "Three different rings tried on a 1991 car without success",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Oil from this sensor runs onto the heater hoses below and softens them. Squeeze them near the clips and replace any that feel soft or swollen.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "1.8",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+       "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#12 (1.8)",
+       "says": "Hose under the leak was soft and swollen",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-seal-replacement/95963",
+       "title": "cam seal replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Oil makes the hoses under the sensor go soft and fail",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/engine-oil-leak-pictures-attached-advice-required/116210",
+       "title": "Engine oil leak (pictures attached) Advice required! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 (1.8)",
+       "says": "Softened heater hose burst",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "12 mm socket",
+     "for": "Sensor hold-down bolt",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-the-cam-angle-sensor-on-a-mk1-1-6/69282",
+       "title": "how to change the cam angle sensor on a mk1 1.6 (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 (1.6)",
+       "says": "Single 12 mm bolt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+       "title": "Rallyways, CAS O-ring oil leak guide",
+       "type": "other",
+       "where": "guide text (1.8)",
+       "says": "12 mm bolt",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "name": "Small mirror",
+     "for": "Seeing the slots in the camshaft",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/crank-angel-sensor-re-install/88097",
+       "title": "Crank Angel Sensor re-install (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 (1.6)",
+       "says": "Mirror to find the cam slots",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+       "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Compact mirror helps",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "starter": {
+   "gotchas": [
+    {
+     "text": "The starter sits under the intake manifold. An owner's route is from below, with the right front wheel and the undertray off. Disconnect the battery earth first.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/car-wont-start-starter-motor/49229",
+       "title": "Car wont start. Starter motor? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 (1993 car)",
+       "says": "Wheel and undertray off, three bolts plus rear bracket, two cables; battery earth first",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "12 mm socket (poster not certain)",
+     "for": "Starter bolts",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/car-wont-start-starter-motor/49229",
+       "title": "Car wont start. Starter motor? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Three bolts, 12 mm 'I think'",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "manifold_stay": {
+   "gotchas": [
+    {
+     "text": "With this bracket off, the oil filter and the lower alternator bolt are much easier to reach. Do those jobs while it is out.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-oil-filter-change-what-a-pig/94194",
+       "title": "NA oil filter change - what a pig!! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Bracket off for better filter access",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/oil-filter-removal/83366",
+       "title": "oil filter removal (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#25 (1992 car)",
+       "says": "Three-bolt brace removed to make room for the filter",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/noise-from-timing-belt-area-diagnosis-edit-solved/151349",
+       "title": "Noise from timing belt area diagnosis EDIT SOLVED (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#10 (1.8)",
+       "says": "Bracket removed to reach the lower alternator bolt",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "intake": {
+   "gotchas": [
+    {
+     "text": "The new manifold gasket can be fitted back to front or upside down because the studs are evenly spaced. An owner did this and coolant ran out. Hold it against the head and check every port and the water hole.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+       "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Gasket fitted back to front; coolant leaked on reassembly",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "throttle_strip": {
+   "gotchas": [
+    {
+     "text": "Have a new throttle body gasket ready. The old one is often stuck fast or falls apart. Lift the remains with a razor blade held flat so the face is not scratched.",
+     "when": "off",
+     "kind": "replace",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/necessary-to-replace-throttle-bodys-gasket-when-removing-it/55936",
+       "title": "Necessary to replace throttle body's gasket when removing it? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4 to #6",
+       "says": "Gaskets broke up or stuck; razor blade used",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://blog.miataracer.com/2014/03/cleaning-cleaning-cleaning-engine-parts.html",
+       "title": "Cleaning, cleaning, cleaning engine parts for the rebuild",
+       "type": "other",
+       "where": "throttle body part (1.6)",
+       "says": "Gasket was rock hard and fell apart; razor blade",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The idle valve screws under the throttle body are very tight and very soft, so the heads chew up easily. Its rubber gasket swells and may not go back in: buy one first.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/necessary-to-replace-throttle-bodys-gasket-when-removing-it/55936",
+       "title": "Necessary to replace throttle body's gasket when removing it? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "Screws tight and soft, rubber gasket deformed",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The 1.6 has two idle devices: the electric valve under the throttle body and a separate air valve fed with coolant. Fault code 34 means the electric valve, so do not order the wrong one.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/isc-valve-on-1-6-na/96579",
+       "title": "ISC Valve on 1.6 NA (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #5, #9 (1992 1.6)",
+       "says": "Code 34 is the idle speed control valve; the coolant-fed air valve is a different part",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "fuel_strip": {
+   "gotchas": [
+    {
+     "text": "Have old injectors flow-tested while they are out. On a 1991 engine with 91,000 miles, two of four dripped.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/03/testing-and-cleaning-miatas-fuel.html",
+       "title": "Testing and Cleaning the Miata's Fuel Injectors",
+       "type": "other",
+       "where": "post text",
+       "says": "Two of four injectors dripped on test",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Mark the supply and return hoses. An owner swapped them on the rail and the engine would not run properly; three seals also leaked after being damaged in removal.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.8",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/misfiring-after-cleaning-intake-manifold/153993",
+       "title": "Misfiring after cleaning intake manifold (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#1 (1995 1.8)",
+       "says": "Fuel hoses fitted the wrong way round; three injectors leaked at the seals",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "alternator": {
+   "gotchas": [
+    {
+     "text": "The lower pivot bolt often seizes, and it can snap. Soak it in penetrating oil well before the job, and put a trace of anti-seize on it when refitting.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "other engine",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/alternator-removal-help/86930",
+       "title": "Alternator removal.. Help! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #7 to #10 (Mk2 cars)",
+       "says": "Seized or snapped pivot bolt on several cars",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+       "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "Copper grease on the bolts to save later trouble",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A growl from the belt area is not always the timing belt parts. Take the alternator belt off and run the engine briefly: if the noise stops, suspect the alternator or water pump bearing.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.8",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/noise-from-timing-belt-area-diagnosis-edit-solved/151349",
+       "title": "Noise from timing belt area diagnosis EDIT SOLVED (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#1, #5, #9 (1995 1.8)",
+       "says": "Growl after a belt job turned out to be the alternator bearing",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "12 mm and 14 mm sockets",
+     "for": "12 mm for the alternator bolts on a 1.6; 14 mm was named for the pivot bolt head on Mk2 cars",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "belt section (1.6)",
+       "says": "Alternator bolts 12 mm",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/alternator-removal-help/86930",
+       "title": "Alternator removal.. Help! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#10 (Mk2)",
+       "says": "14 mm pivot bolt head",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "mount_right": {
+   "gotchas": [
+    {
+     "text": "The bracket between block and rubber mount can break at its bolt holes. The 1.6 and 1.8 brackets are different, so order for the 1.6.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/engine-mount-question/100104",
+       "title": "Engine mount question (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #6, #8",
+       "says": "Metal bracket snapped at the holes; bracket differs between 1.6 and 1.8 engines",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "oil_filter": {
+   "gotchas": [
+    {
+     "text": "Mazda filters come in two diameters, so one cup wrench may not fit the filter that is on the car. Check it before you drain the oil.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/oil-filter-removal/83366",
+       "title": "oil filter removal (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #13 (1992 car)",
+       "says": "Two filter sizes; the new cup fitted the new filter but not the old one",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "There are two ways in: from above past the intake, or through the wheel arch. Several owners prefer to take the right front wheel off and reach in there.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-oil-filter-change-what-a-pig/94194",
+       "title": "NA oil filter change - what a pig!! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#12, #13",
+       "says": "Right front wheel off, reach through the inner wing",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-engine-oil-change-na-mk1-nb-mk2/16767",
+       "title": "How to... Engine oil change--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 step 6 (club guide)",
+       "says": "From above, or through the wheel well with the wheels turned left",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The oil gauge can read zero for some seconds after a filter change. If it stays at zero and the top end ticks, stop the engine and check the pressure with a real gauge.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/reading-zero-oil-pressure/33806",
+       "title": "Reading Zero Oil Pressure (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "thread (1997 car)",
+       "says": "Zero reading with ticking; advice was not to run it and to measure the pressure",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The large early pressure sender is easiest to reach from above while the filter is off.",
+     "when": "both",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/changing-oil-sender-on-the-mk1/37575",
+       "title": "Changing oil sender on the Mk1 (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #5, #10, #12",
+       "says": "Change the sender with the filter off; early sender is much larger and hard to start in its thread",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "19 mm spanner",
+     "for": "Oil drain plug, 1990-97",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-engine-oil-change-na-mk1-nb-mk2/16767",
+       "title": "How to... Engine oil change--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "19 mm on 1990-97 cars",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/torque-figures-na-mk1-nb-mk2/16221",
+       "title": "Torque figures--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Drain plug listed as 19 mm",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "name": "Three-jaw or cup filter wrench",
+     "for": "Stuck filter; set the tool on the filter first, then add the ratchet",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/oil-filter-removal/83366",
+       "title": "oil filter removal (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#14, #17",
+       "says": "Three-jaw tool worked in the tight space",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "name": "32 mm socket",
+     "for": "Early large oil pressure sender",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/changing-oil-sender-on-the-mk1/37575",
+       "title": "Changing oil sender on the Mk1 (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #10",
+       "says": "32 mm socket used on the new sender body by two posters",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "rear_water": {
+   "gotchas": [
+    {
+     "text": "The hoses behind the head are hard to reach with the engine in the car. With the coil pack off, or the engine out, replace them as a matter of course.",
+     "when": "both",
+     "kind": "replace",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-coolant-hoses/98730",
+       "title": "MK1 coolant hoses (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "thread",
+       "says": "Owners advise replacing all the hoses while the coolant is out",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "plugs": {
+   "gotchas": [
+    {
+     "text": "Oil down the plug wells comes from the cam cover gasket, not from the cylinder. Mop it out before you unscrew the plug, or it runs into the bore.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "INFERRED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-the-cam-cover-gasket-na-mk1-nb-mk2/16771",
+       "title": "How to....Change the cam Cover Gasket NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Oil in the plug holes points to the cam cover gasket",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/burning-oil-and-oil-in-spark-plug-well-even-after-changing-cam-cover-gasket/138116",
+       "title": "Burning oil and oil in spark plug well even after changing cam cover gasket (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4, #5",
+       "says": "Oil in the well does not come from the cylinder; tell well and electrode apart",
+       "checked": "2026-12-22"
+      }
+     ],
+     "reasoning": "The club guide names the gasket. Mopping up first follows from oil lying on top of the plug seat."
+    }
+   ],
+   "tools": [
+    {
+     "name": "16 mm plug socket",
+     "for": "Spark plugs",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "tool list",
+       "says": "16 mm plug wrench",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "pump_pulley": {
+   "gotchas": [
+    {
+     "text": "Slacken the three pulley bolts while the belt is still tight; the belt then stops the pulley turning.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "GENERAL KNOWLEDGE",
+     "applies": "all NA",
+     "sources": [],
+     "reasoning": "Ordinary workshop practice. No opened source for this engine says it."
+    }
+   ],
+   "tools": [
+    {
+     "name": "10 mm socket",
+     "for": "Three water pump pulley bolts",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "belt section",
+       "says": "Pump pulley held by three 10 mm bolts",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "crank_pulley": {
+   "gotchas": [
+    {
+     "text": "Your engine's 4-slot pulley means the short-nose crank. The pulley splits off with its four small bolts, so the belt can be changed without touching the big centre bolt.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-belt/98394",
+       "title": "Timing Belt (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#13",
+       "says": "Four smaller bolts split the pulley on an early Eunos; leave the main bolt alone",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/is-my-crankshaft-wobbling-video-attached-mk1-1-6-with-short-nosed-crank/91468",
+       "title": "Is my crankshaft wobbling? Video attached. Mk1 1.6 with Short Nosed Crank... (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#15, #17",
+       "says": "Pulley splits by the four small bolts; belt can be changed",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "crank pulley section",
+       "says": "Did the whole belt job with the four 10 mm bolts",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The four small bolts can snap, and drilling one out is a miserable job. If one feels as if it will not move, stop and use penetrating oil.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-belt/98394",
+       "title": "Timing Belt (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#13",
+       "says": "One of the four was already snapped and had to be drilled",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#22",
+       "says": "Same owner warns about snapping them",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Tight small bolts do not prove the pulley is sound. With the alternator belt off, try to rock the pulley by hand; any wobble means the sprocket is loose on the crank.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/is-my-crankshaft-wobbling-video-attached-mk1-1-6-with-short-nosed-crank/91468",
+       "title": "Is my crankshaft wobbling? Video attached. Mk1 1.6 with Short Nosed Crank... (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4, #12",
+       "says": "Rock test with the belt off; tight small bolts do not rule out wobble",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Losing power and a drooping idle in the months after a belt job are warning signs. On one 1.6 this was a wobbling pulley, and the engine was written off.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/is-my-crankshaft-wobbling-video-attached-mk1-1-6-with-short-nosed-crank/91468",
+       "title": "Is my crankshaft wobbling? Video attached. Mk1 1.6 with Short Nosed Crank... (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #14",
+       "says": "Power loss and idle droop after a belt job, then engine written off",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "10 mm socket",
+     "for": "Four small pulley bolts",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "crank pulley section",
+       "says": "Four 10 mm bolts",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+       "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#9",
+       "says": "Four 10 mm bolts split the pulley",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "cam_cover": {
+   "gotchas": [
+    {
+     "text": "These bolts need very little torque: 4.9-8.8 N·m. Owners shear them often, once with the wrench set to about 22 N·m.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/help-cam-cover-bolt-sheared/73540",
+       "title": "Help ! Cam cover bolt sheared (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "thread",
+       "says": "Set 22 N·m and sheared a bolt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-gasket-failed/116843",
+       "title": "Cam Cover gasket failed? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6, #11, #16 (1992 1.6)",
+       "says": "4.9-8.8 N·m; another owner sheared one with a torque wrench",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-gasket-replacement/125167",
+       "title": "Cam Gasket replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Sheared a bolt with a torque wrench",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Go round the bolts several times. As the gasket squashes, the bolts you did first go loose again. Check them once more after the first heat cycle, when the engine is cold.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-gasket-failed/116843",
+       "title": "Cam Cover gasket failed? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#19",
+       "says": "Neighbouring bolts loosen as the gasket compresses",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-gasket-replacement/125167",
+       "title": "Cam Gasket replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "Recheck when cool after the first heat cycle",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Use the genuine gasket. Cheap ones leaked for several owners; one tried two new cheap gaskets, then the old Mazda one sealed at once.",
+     "when": "on",
+     "kind": "replace",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-gasket-failed/116843",
+       "title": "Cam Cover gasket failed? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5 (1.8)",
+       "says": "Two cheap gaskets leaked, old Mazda gasket sealed",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-sealant/93716",
+       "title": "Cam cover sealant (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Leaks with aftermarket gaskets, cured by a genuine one",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Six very small dabs of sealant are enough. Let them stiffen for about 20 minutes before the cover goes on, and leave everything overnight before starting.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-sealant/93716",
+       "title": "Cam cover sealant (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Small blobs, left about 20 minutes",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-gasket-replacement/125167",
+       "title": "Cam Gasket replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "Left overnight to set",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A bolt can be rusted in, and its head then shears on the way out. Put penetrating oil on all of them well in advance. Lift the coil pack aside first.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "other engine",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#23 (Mk2 1.8)",
+       "says": "Rusted cover screw sheared; took longer than the rest of the job",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "coil section (1.6)",
+       "says": "Coil pack only needs to be moved aside",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "10 mm socket",
+     "for": "Cam cover bolts",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "cam cover section",
+       "says": "10 mm bolts",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "name": "Low-range torque wrench, such as a bicycle one",
+     "for": "4.9-8.8 N·m is below most car wrenches",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-gasket-failed/116843",
+       "title": "Cam Cover gasket failed? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#11, #12",
+       "says": "Wrenches this low are rare; a bicycle wrench worked",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "belt_covers": {
+   "gotchas": [],
+   "tools": [
+    {
+     "name": "10 mm socket",
+     "for": "Three belt covers, eight bolts",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "belt cover section",
+       "says": "Three covers, eight 10 mm bolts",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "timing_belt": {
+   "gotchas": [
+    {
+     "text": "Quick check: with the marks at the top, count 19 belt teeth between the E mark on the intake pulley and the I mark on the exhaust pulley.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-belt-timing-marks-on-1-6/38884",
+       "title": "Cam belt timing marks on 1.6??? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4 (1.6)",
+       "says": "19 teeth between the cam marks",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-worries/122447",
+       "title": "Timing worries (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #15 (1.6)",
+       "says": "19 teeth",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/noise-from-timing-belt-area-diagnosis-edit-solved/151349",
+       "title": "Noise from timing belt area diagnosis EDIT SOLVED (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#1 (1.8)",
+       "says": "19 teeth after a finished job",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "19 teeth only proves the two cams agree with each other. Both can still be wrong against the crank, so check the crank mark as well.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-worries/122447",
+       "title": "Timing worries (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#18",
+       "says": "Both cams can be out by the same amount against the crank",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Without the belt, the valve springs flip the cams off their marks. Hold them with two adjustable wrenches on the hexagons, clamped together, or with a cam locking tool.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/have-i-ruined-my-engines-timing-belt-jumped-and-everything-went-awry/143478",
+       "title": "Have I ruined my engines timing? (belt jumped and everything went awry) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #7 (1.8)",
+       "says": "Cams will not stay put; two wrenches and a clamp",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #27",
+       "says": "Two adjustables clamped together",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#10",
+       "says": "Prefers a cam tool to wrenches",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Copy your paint marks from the old belt to the new one tooth for tooth. After you turn the engine, the belt marks no longer line up: from then on only the pulley marks count.",
+     "when": "both",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "belt section",
+       "says": "Marks transferred to the new belt; ignore them after turning",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-worries/122447",
+       "title": "Timing worries (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6",
+       "says": "Belt position becomes random, only the pulley marks matter",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "One tooth out still runs, but badly. A 1991 car pulled poorly below about 2,500 rpm and popped in the exhaust until the exhaust cam was moved one tooth.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/no-start-no-compression-and-no-spark/47980",
+       "title": "No start: No compression and no spark. (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#32, #33 (1991 car)",
+       "says": "Exhaust cam one tooth out; fixed by resetting it",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A snapped belt does not normally bend valves on a standard engine. A 1991 car showed 160 psi on every cylinder after a new belt. A heavily skimmed head may change that.",
+     "when": "both",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/no-start-no-compression-and-no-spark/47980",
+       "title": "No start: No compression and no spark. (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #32 (1991 car)",
+       "says": "Belt snapped; 160 psi on all four after a new belt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-worries/122447",
+       "title": "Timing worries (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#15",
+       "says": "Non-interference as standard; heavy skimming could change it",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "tensioner": {
+   "gotchas": [
+    {
+     "text": "The spring only takes up slack on its own side. Pull the belt tight between the cams and down the other side by moving the cams slightly before you let the spring work.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5, #15",
+       "says": "Tensioner acts only on the run it touches",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-worries/122447",
+       "title": "Timing worries (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6 (1.6)",
+       "says": "Move all slack to the tensioner side",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "If the belt still has slack after the spring has done its work, a specialist helps the tensioner a little with a pry bar, then locks it. Check the belt deflection afterwards.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.8",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/have-i-ruined-my-engines-timing-belt-jumped-and-everything-went-awry/143478",
+       "title": "Have I ruined my engines timing? (belt jumped and everything went awry) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#10 (1.8)",
+       "says": "Push the tensioner slightly further, then lock the 14 mm bolt",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Ignore the forum rule to replace the spring if it is not longer than 59.2 mm: a new one is 58.8 mm by the factory figure. A tired spring gets longer, not shorter.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "CONTESTED",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Quotes a 59.2 mm free length rule",
+       "checked": "2026-12-22"
+      }
+     ],
+     "reasoning": "The manual extract gives 58.8 mm as standard, so the forum rule would reject a new spring. That stretching makes a spring longer is plain mechanics.",
+     "positions": [
+      {
+       "claim": "Replace the spring if its free length is not greater than 59.2 mm.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+         "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#4",
+         "says": "Text as posted",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Standard free length is 58.8 mm; no limit is given.",
+       "sources": [
+        {
+         "url": "",
+         "title": "1990 factory manual, page B-59, as extracted in research/guide_manual.json",
+         "type": "factory manual",
+         "where": "B-59",
+         "says": "Standard 58.8 mm (project extract, page not reopened here)",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "14 mm socket",
+     "for": "Tensioner lock bolt",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "tensioner section (1.6)",
+       "says": "14 mm bolt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/have-i-ruined-my-engines-timing-belt-jumped-and-everything-went-awry/143478",
+       "title": "Have I ruined my engines timing? (belt jumped and everything went awry) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#10 (1.8)",
+       "says": "14 mm",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "crank_sprocket": {
+   "gotchas": [
+    {
+     "text": "Leave the centre bolt alone unless the front seal leaks or the sprocket is loose. If it has been out, owners and the club's technical writer fit a new bolt and a new key.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+       "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5, #7",
+       "says": "Do not remove unless the seal leaks; always a new bolt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "New bolt, key, pulley and seal in this repair",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-coolant-hoses/98730",
+       "title": "MK1 coolant hoses (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#11",
+       "says": "New key and bolt if you must remove it",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Before refitting, put the new key in the crank slot and try to slide a feeler gauge beside it. One slot that looked fine had 0.229 mm of play, and the machine shop had missed it.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "Keyway looked fine at first",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://blog.miataracer.com/2014/03/miata-engine-rebuild-complications.html",
+       "title": "Miata Engine Rebuild Complications....",
+       "type": "other",
+       "where": "post text",
+       "says": "0.229 mm feeler went between new key and slot; first clue was a centre bolt only hand tight",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The torque depends on the crank. A 4-slot pulley takes 108-118 N·m; the 157-165 N·m figure is for the later 8-slot long nose. Count the slots, not the build date.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/torque-figures-na-mk1-nb-mk2/16221",
+       "title": "Torque figures--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 (club table)",
+       "says": "1990 to early 1991: 108-118 N·m; late 1991 on: 157-165 N·m; Loctite 242 on both",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "4 slots short nose, 8 slots long nose",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/determining-crank-bolt-torque/95788",
+       "title": "Determining Crank Bolt torque (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "thread",
+       "says": "Owner of a December 1990 car had an 8-slot pulley",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A worn slot has no agreed cure. Loctite is the cheap fix, but several people call it temporary. A garage has repaired one by welding and machining.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "CONTESTED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+       "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6, #7",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Loctite repair is short term only.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+         "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#6",
+         "says": "Not permanent, a short-term fix",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://blog.miataracer.com/2014/03/miata-engine-rebuild-complications.html",
+         "title": "Miata Engine Rebuild Complications....",
+         "type": "other",
+         "where": "post text",
+         "says": "Rejected it as a get-you-by repair and changed the crank",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+         "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#2",
+         "says": "Doubts that glue repairs last",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Weld the slot and machine it back to size.",
+       "sources": [
+        {
+         "url": "https://ameblo.jp/kimura-jidousha/entry-12430884031.html",
+         "title": "Kimura Jidosha garage blog, NA6CE B6 engine overhaul (Japanese)",
+         "type": "specialist",
+         "where": "post text",
+         "says": "Garage repaired an NA6CE crank this way",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+         "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#7",
+         "says": "Suggests the same",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Fit a stepped key and a shim, with bearing-fit Loctite on the key.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+         "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#2",
+         "says": "The writer's own repair",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "A stuck sprocket cracks easily. It broke on two early engines during removal. On one of them three-jaw pullers had failed, and a plate bolted to the sprocket face pulled it off.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "Three-jaw pullers failed, sprocket broke; a custom plate worked",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forums.24hoursoflemons.com/viewtopic.php?id=41952",
+       "title": "24 Hours of Lemons forum, 1990 Miata sprocket and cooling thread",
+       "type": "forum",
+       "where": "thread (1990 car)",
+       "says": "Rear lip of the sintered sprocket cracked during removal",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Hold the crank with a proper tool, not gear and footbrake. The clutch and driveline give, so the torque reading is unreliable. Many bolt-on tools do not fit the 4-slot pulley.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "CONTESTED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://www.jassperformance.com/shop/Mazda-mx5/Crankshaft_Tool",
+       "title": "Jass Performance crankshaft tool, product page",
+       "type": "parts maker",
+       "where": "product text",
+       "says": "This tool does not fit the 1989-90 4-slot pulley",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Use a locking tool.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+         "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#19 (MX-5 specialist)",
+         "says": "Advises against the gearbox and brake method",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+         "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#2",
+         "says": "Gear and clutch gives an inaccurate torque",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Gear and footbrake has always been good enough.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+         "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#9, #22",
+         "says": "Has always used it, partly to spare the small bolts",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": [
+    {
+     "name": "21 mm six-point socket",
+     "for": "Crank centre bolt",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "21 mm head",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "timing section",
+       "says": "21 mm socket turns the crank",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  "cam_pulleys": {
+   "gotchas": [
+    {
+     "text": "Hold each camshaft by its cast hexagon while you undo the pulley bolt. The hexagon size varies, so try your wrench or locking tool first. A locking tool only holds; do not lever with it.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://www.jassperformance.com/shop/Mazda-mx5/camshaft-locking-tool",
+       "title": "Jass Performance camshaft locking tool, product page",
+       "type": "parts maker",
+       "where": "product text",
+       "says": "Two ends for two hexagon sizes; not a spanner for turning",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#15, #17",
+       "says": "Hexagons vary; the tool fits both sizes",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "camshafts": {
+   "gotchas": [
+    {
+     "text": "Old cam seals can be hooked out with the caps on, but do not touch the shaft: a scratch will leak. A small self-tapping screw in the seal gives you something to pull on.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/removing-camshaft-oil-seals-heeelllllp/32929",
+       "title": "Removing camshaft oil seals - Heeelllllp!!! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4, #6",
+       "says": "Dug out with a screwdriver; another used a small self-tapper",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/oh-no-scratched-the-crank-when-removing-the-rear-oil-seal/115083",
+       "title": "Oh No..scratched the crank when removing the rear oil seal (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#1 (rear crank seal)",
+       "says": "A screw used this way scratched the crank",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Do not put sealant on the bearing faces of the caps. It adds clearance to a machined bearing. Only the corners beside the front caps and the sensor housing get it.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "CONTESTED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-seal-replacement/95963",
+       "title": "cam seal replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Only the corners; never between cap and head bearing faces.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/cam-seal-replacement/95963",
+         "title": "cam seal replacement (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#4",
+         "says": "Sealant there increases the bearing clearance",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Put sealer between the faces of the front cap and the head.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/removing-camshaft-oil-seals-heeelllllp/32929",
+         "title": "Removing camshaft oil seals - Heeelllllp!!! (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#3, #10",
+         "says": "Advice for the front caps",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Dab under the feet of the rear cap over the sensor.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+         "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#8",
+         "says": "Suggestion against a stubborn leak",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "lifters": {
+   "gotchas": [
+    {
+     "text": "Clean or replace? The factory manual says do not repair lifters. A B6 garage takes them apart, cleans out black sludge, refills them under oil and replaces any with too much plunger travel.",
+     "when": "both",
+     "kind": "tip",
+     "confidence": "CONTESTED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/hamham0044/entry-12821625354.html",
+       "title": "B6 engine assembly and HLA cleaning, Car's garage blog (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Strip, clean and bleed them submerged in oil.",
+       "sources": [
+        {
+         "url": "https://ameblo.jp/hamham0044/entry-12821625354.html",
+         "title": "B6 engine assembly and HLA cleaning, Car's garage blog (Japanese)",
+         "type": "specialist",
+         "where": "post text",
+         "says": "B6 garage; most recover once clean",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+         "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#3",
+         "says": "Cleaned the lifters during a head rebuild",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Do not try to repair a lifter; replace it.",
+       "sources": [
+        {
+         "url": "",
+         "title": "1990 factory manual, page B-54, as extracted in research/guide_manual.json",
+         "type": "factory manual",
+         "where": "B-54",
+         "says": "Do not try to repair a lifter (read from the project extract, page not reopened here)",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Ticking after a long lay-up often fades after a run once the oil is hot. If it stays, check the oil pressure before blaming the lifters.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk-1-ticking-noise/45219",
+       "title": "mk 1 ticking noise (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #3, #13",
+       "says": "Tick after lay-up went away with driving on two cars",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/reading-zero-oil-pressure/33806",
+       "title": "Reading Zero Oil Pressure (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7, #26 (1997 car)",
+       "says": "Ticking with zero oil pressure was a gummed-up pressure valve",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "An engine flush before the oil change is disputed. A specialist swears by it; others report new noise or blocked oilways afterwards.",
+     "when": "both",
+     "kind": "caution",
+     "confidence": "CONTESTED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/ticking-noise-at-idle-cold/135577",
+       "title": "Ticking noise at idle / cold (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "thread (1.8)",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Flush, then fresh oil and filter.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/ticking-noise-at-idle-cold/135577",
+         "title": "Ticking noise at idle / cold (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#2, #11",
+         "says": "Specialist recommendation",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/mk-1-ticking-noise/45219",
+         "title": "mk 1 ticking noise (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#8",
+         "says": "Same specialist",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Do not flush.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/ticking-noise-at-idle-cold/135577",
+         "title": "Ticking noise at idle / cold (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#6, #10, #13, #21",
+         "says": "Noise began after a flush; reports of blocked oilways",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Lifters can fall out when the head or engine is turned over. Lay them out in a numbered egg box.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "Lifters fell out on the engine stand; labelled egg crate",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "seal_plate": {
+   "gotchas": [
+    {
+     "text": "Thermostat cover bolts are notorious for shearing. Heat and penetrating oil did not save one owner. If one snaps, the housing only comes off with the belt and cam pulleys out of the way.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-thermostat-housing/18381",
+       "title": "Replacing Thermostat Housing (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #5 (1.6)",
+       "says": "Cover bolts seized and sheared; housing is behind the seal plate",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forums.24hoursoflemons.com/viewtopic.php?id=41952",
+       "title": "24 Hours of Lemons forum, 1990 Miata sprocket and cooling thread",
+       "type": "forum",
+       "where": "thread (1990 car)",
+       "says": "Thermostat housing bolt heads broke",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-belt/98394",
+       "title": "Timing Belt (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#13",
+       "says": "Thermostat housing bolt snapped on an early Eunos",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The housing's thin steel pipes rust through, and there are two pipe sizes. Inspect them now, because reaching the housing later means doing the belt job again.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/remove-thermostat-housing/93369",
+       "title": "Remove thermostat housing (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #4, #5 (1990 1.6)",
+       "says": "Small pipe eroded; housing sits behind the belt; two sizes exist",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mx5-mk1-thermostat-how-easy-is-it-to-change/86766",
+       "title": "MX5 Mk1 Thermostat - How Easy Is It To Change? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Pipes around the housing can be fragile",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A genuine thermostat gasket goes on clean and dry, with its coloured ring toward the thermostat.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mx5-mk1-thermostat-how-easy-is-it-to-change/86766",
+       "title": "MX5 Mk1 Thermostat - How Easy Is It To Change? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "No sealant; green ring faces the thermostat",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Compare a parts-store thermostat with the old one. The housing takes a 52 mm unit; a shorter one fits, a taller one does not.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/comparing-thermostats-mazda-oem-vs-napa.html",
+       "title": "Comparing thermostats - Mazda OEM vs NAPA",
+       "type": "other",
+       "where": "post text",
+       "says": "52 mm (2 1/16 in) thermostat; height matters",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "head_off": {
+   "gotchas": [
+    {
+     "text": "Oil on the block just below the head may be the head gasket, not the cam cover. The B6 is known for seeping at the front and rear corners on the exhaust side.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/c-and-e-auto2007/entry-12753237556.html",
+       "title": "NA6CE head gasket and oil pan seal oil leak repair, C&E Auto garage blog (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "Garage: common B6 leak, exhaust side front and rear",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+       "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "1.6 head gaskets leak at the rear oil drain on the UK passenger side",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+       "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#12",
+       "says": "Oil below the rear corner of the head is the gasket",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Clean the head bolt threads in the block with a tap before assembly, so the bolts tighten to a true torque.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/head-gasket-genuine-or-pattern/55815",
+       "title": "Head gasket.... Genuine or pattern? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4 (1990 1.6 thread)",
+       "says": "Chases the block threads so the bolts tighten correctly",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Genuine or pattern gasket is disputed. Everyone agrees on one thing: avoid no-name parts, and have the head checked for flatness first.",
+     "when": "on",
+     "kind": "replace",
+     "confidence": "CONTESTED",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/head-gasket-genuine-or-pattern/55815",
+       "title": "Head gasket.... Genuine or pattern? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 to #7",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Genuine only.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/head-gasket-genuine-or-pattern/55815",
+         "title": "Head gasket.... Genuine or pattern? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#3, #4, #6",
+         "says": "Several owners and a specialist",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "A pattern gasket from a good maker is fine.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/head-gasket-genuine-or-pattern/55815",
+         "title": "Head gasket.... Genuine or pattern? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#5, #7",
+         "says": "A parts specialist had fitted them without trouble",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "valve_springs": {
+   "gotchas": [
+    {
+     "text": "While the head is apart, fit new valve stem seals. A complete top-end gasket set includes them.",
+     "when": "on",
+     "kind": "replace",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+       "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Set included stem seals, fitted while the head was off",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://ameblo.jp/hamham0044/entry-12821625354.html",
+       "title": "B6 engine assembly and HLA cleaning, Car's garage blog (Japanese)",
+       "type": "specialist",
+       "where": "post text (B6)",
+       "says": "New stem seals fitted at assembly",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "flywheel": {
+   "gotchas": [
+    {
+     "text": "Replace the small pilot bearing in the flywheel while the clutch is out. One owner's seized without warning and the gearbox had to come off again.",
+     "when": "on",
+     "kind": "replace",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/anything-else-i-should-replace-check-while-replacing-rear-crankshaft-oil-seal/59479",
+       "title": "Anything else I should replace/check while replacing rear crankshaft oil seal? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5",
+       "says": "Pilot bearing seized suddenly; a cheap part, a dear repair",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/getting-the-most-out-of-a-clutch-change/77173",
+       "title": "Getting the most out of a clutch change (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Replace it with the clutch",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Look at the gearbox input seal at the same time. Oil thrown by it also soaks the clutch and looks like a rear crank seal leak.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/clutch-slip-on-new-fitted-clutch/25900",
+       "title": "Clutch slip on new fitted clutch (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#8 (1992 1.6)",
+       "says": "Bellhousing soaked; traced to the gearbox front seal",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "sump": {
+   "gotchas": [
+    {
+     "text": "Oil at the front or rear of the pan is easily mistaken for a crank seal. The rubber end strips of the pan leak first on most cars, says an NA garage.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/c-and-e-auto2007/entry-12753237556.html",
+       "title": "NA6CE head gasket and oil pan seal oil leak repair, C&E Auto garage blog (Japanese)",
+       "type": "specialist",
+       "where": "post text (B6)",
+       "says": "Pan seals usually leak before the crank seals",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/front-crank-seal-keeps-leaking-mk1-na/141518",
+       "title": "Front Crank Seal Keeps Leaking ... Mk1 NA (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5",
+       "says": "Strip between oil pump and pan leaks and is confused with the front seal",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The two rubber end strips are different sizes. Lay them in place dry first.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "other engine",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+       "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 step 22 (1999 car)",
+       "says": "Front and rear end gaskets differ and have small tabs",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Can the pan come off with the engine in the car? It has been done, with the engine hung from above and the front subframe lowered. The books disagree.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "CONTESTED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+       "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #4 (1999 car)",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Possible in the car.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+         "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#2",
+         "says": "Done at home by lowering the subframe; allow three days",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/reading-zero-oil-pressure/33806",
+         "title": "Reading Zero Oil Pressure (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#7",
+         "says": "Gives the same two options",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Not possible with the engine in.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+         "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#4",
+         "says": "Reports that the Mk1 Enthusiast's manual says so, while the Mk1 Haynes gives the steps; neither book was opened",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Do not yank the baffle off with the pan. It sticks to the sealant and can bend the pickup pipe. Cut the sealant first.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "other engine",
+     "sources": [
+      {
+       "url": "http://raysmiatabuild.blogspot.com/2016/12/",
+       "title": "Ray's Miata build blog, December 2016",
+       "type": "other",
+       "where": "post text (1.8)",
+       "says": "Baffle stuck to the pan; pickup tube can bend",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "pickup": {
+   "gotchas": [
+    {
+     "text": "Bolt the baffle and pickup up dry before using any sealant. Tightening the pickup can pull the baffle away from the block and smear the fresh sealant.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "other engine",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+       "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 step 21 (1999 car)",
+       "says": "Pickup pulled the freshly sealed baffle off the block",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Look into the strainer for strings of old sealant. That is what a rebuilder found in a 1.6.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "Probable pan sealant in the pickup",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "water_pump": {
+   "gotchas": [
+    {
+     "text": "Replace the pump whenever the belt is off. A pump that leaks later means doing the whole job again.",
+     "when": "on",
+     "kind": "replace",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/timing-belt/98394",
+       "title": "Timing Belt (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#13",
+       "says": "Always replace it with the belt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://masutaka.co.jp/breakdown/58326/",
+       "title": "Masutaka garage, 1991 NA6 coolant leak repair (Japanese)",
+       "type": "specialist",
+       "where": "page text (1991 NA6)",
+       "says": "Leaking pump replaced together with the belt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+       "title": "前期B6エンジンをバラす (stripping an early B6 engine, Japanese)",
+       "type": "other",
+       "where": "page text (1990 NA6)",
+       "says": "Old seep found under the pump; replace with the belt",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "A dried green trail below the pump means it has been seeping. Slow coolant loss with no puddle fits the same fault.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+       "title": "前期B6エンジンをバラす (stripping an early B6 engine, Japanese)",
+       "type": "other",
+       "where": "page text (1990 NA6)",
+       "says": "Dried coolant trail below the pump on a stripped engine",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Clean the inlet housing bolts and their threads. With corrosion in the threads they go tight before the housing is clamped, and the joint leaks.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+       "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Corroded threads stop the bolts clamping",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+       "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5 (1.6)",
+       "says": "Asker found one of the bolts corroded",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Before fitting an aftermarket pump, hold it in place dry. The impeller must turn free, and the pulley must line up with the others.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-water-pump-gasket/117781",
+       "title": "MK1 Water Pump Gasket (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Dry fit; check impeller clearance and pulley line",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Gasket or sealant only? The factory uses new gaskets. Some sellers say sealant alone, and one owner had no leak after 9,000 miles that way.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "CONTESTED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+       "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 to #7",
+       "says": "See positions",
+       "checked": "2026-12-22"
+      }
+     ],
+     "positions": [
+      {
+       "claim": "Metal gaskets, clean faces, at most a smear of sealant.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+         "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#4, #7",
+         "says": "Dealer pump set includes both gaskets and the O-ring",
+         "checked": "2026-12-22"
+        }
+       ]
+      },
+      {
+       "claim": "Liquid sealant without a gasket.",
+       "sources": [
+        {
+         "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+         "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#3",
+         "says": "No leaks after 9,000 miles",
+         "checked": "2026-12-22"
+        },
+        {
+         "url": "https://forum.mx5oc.co.uk/t/mk1-water-pump-gasket/117781",
+         "title": "MK1 Water Pump Gasket (MX-5 Owners Club forum)",
+         "type": "forum",
+         "where": "#1",
+         "says": "Seller says to use a liquid gasket",
+         "checked": "2026-12-22"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "oil_pump": {
+   "gotchas": [
+    {
+     "text": "Buy the short-nose pump. Its bore for the crank and its front seal are smaller than on the later pump, because the later pumps are made for the thicker crank nose.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/04/everything-you-never-wanted-to-know.html",
+       "title": "Everything you never wanted to know about Miata oil pumps",
+       "type": "other",
+       "where": "post text",
+       "says": "Several pump versions; the short-nose pump has a smaller bore and seal",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The 1.6 pump seals with a paper gasket. Later 1.8 pumps use sealant and an O-ring. Do not mix the two methods.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/04/everything-you-never-wanted-to-know.html",
+       "title": "Everything you never wanted to know about Miata oil pumps",
+       "type": "other",
+       "where": "post text",
+       "says": "1.6 paper gasket, later 1.8 sealant plus O-ring",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "The front seal's lip folds under very easily, and you can hardly see it. Check it all the way round after fitting.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.8",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/front-crank-seal-keeps-leaking-mk1-na/141518",
+       "title": "Front Crank Seal Keeps Leaking ... Mk1 NA (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4 (1.8 thread)",
+       "says": "Lip folds inside out easily, even on the bench",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Fill the pump with oil before fitting, and build pressure on the starter with the plugs out before the first start.",
+     "when": "on",
+     "kind": "tip",
+     "confidence": "GENERAL KNOWLEDGE",
+     "applies": "all NA",
+     "sources": [],
+     "reasoning": "Ordinary engine-building practice. No source opened for the B6 describes priming, and the manual extract does not mention it."
+    }
+   ],
+   "tools": []
+  },
+  "oil_pump_strip": {
+   "gotchas": [
+    {
+     "text": "Clean the relief valve before you condemn the pump. On a 1997 car it was gummed up and gave zero pressure; a weekend in cleaner freed it.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/reading-zero-oil-pressure/33806",
+       "title": "Reading Zero Oil Pressure (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#26 (1997 car)",
+       "says": "Valve soaked over a weekend; the old pump stayed in use",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "rear_seal": {
+   "gotchas": [
+    {
+     "text": "Make sure it is this seal. Oil from the cam angle sensor or the head gasket runs down to the same place. Look for oil inside the bellhousing, at the weep hole below.",
+     "when": "off",
+     "kind": "check",
+     "confidence": "VERIFIED",
+     "applies": "all NA",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/anything-else-i-should-replace-check-while-replacing-rear-crankshaft-oil-seal/59479",
+       "title": "Anything else I should replace/check while replacing rear crankshaft oil seal? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6, #10",
+       "says": "May be the sensor O-ring; the weep hole shows a real seal leak",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/list-of-engine-oil-seals/58844",
+       "title": "List of engine oil seals? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7 (1.6)",
+       "says": "Loosen a lower bellhousing bolt and look for oil",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://ameblo.jp/c-and-e-auto2007/entry-12753237556.html",
+       "title": "NA6CE head gasket and oil pan seal oil leak repair, C&E Auto garage blog (Japanese)",
+       "type": "specialist",
+       "where": "post text (B6)",
+       "says": "Other leaks are easily confused with crank seals",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Do not drive a screw into this seal to pull it. An owner scratched the crank that way. Use a proper seal puller.",
+     "when": "off",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/oh-no-scratched-the-crank-when-removing-the-rear-oil-seal/115083",
+       "title": "Oh No..scratched the crank when removing the rear oil seal (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#1, #8",
+       "says": "Self-tapping screw scratched the crank sealing face and the block",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Never fit the seal dry. Oil the lip and the crank.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "unclear",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/oh-no-scratched-the-crank-when-removing-the-rear-oil-seal/115083",
+       "title": "Oh No..scratched the crank when removing the rear oil seal (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5",
+       "says": "Never fit oil seals dry",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "rods": {
+   "gotchas": [
+    {
+     "text": "Punch-mark each rod and its cap before undoing them. The main caps already carry numbers, so do not punch those.",
+     "when": "off",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "Rods marked with a punch; main caps are already numbered",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "Weak hot oil pressure or a knock? The big-end shells can be changed from below once the pan is off, one rod at a time.",
+     "when": "both",
+     "kind": "tip",
+     "confidence": "SINGLE SOURCE",
+     "applies": "other engine",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+       "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2 step 19 (1999 car)",
+       "says": "All four sets changed with the engine in the car",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "piston_strip": {
+   "gotchas": [
+    {
+     "text": "New Mazda top rings may not carry the R mark from the old manual; they can have a dot, a bevel or nothing. If you cannot tell which side is up, ask the supplier. Do not guess.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/03/more-engine-rebuild-complications-miata.html",
+       "title": "More engine rebuild complications - Miata Piston Rings",
+       "type": "other",
+       "where": "post text",
+       "says": "New rings had no R; a bevel was only just visible and went upward, and a white paint mark had no known meaning",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "crank": {
+   "gotchas": [
+    {
+     "text": "After any crank machining, take out the oil gallery plugs and clean behind them. A garage found a lot of debris there on a B6.",
+     "when": "on",
+     "kind": "caution",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/kimura-jidousha/entry-12430884031.html",
+       "title": "Kimura Jidosha garage blog, NA6CE B6 engine overhaul (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "Debris behind the gallery plugs after machining",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "text": "If the sprocket was loose, have the crank nose checked for run-out as well as the slot. On one NA6 the run-out had to be corrected too.",
+     "when": "both",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/kimura-jidousha/entry-12430884031.html",
+       "title": "Kimura Jidosha garage blog, NA6CE B6 engine overhaul (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "Run-out corrected, journals ground, oversize mains fitted",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  "oil_jets": {
+   "gotchas": [
+    {
+     "text": "Count the four jets before the crank goes in. A garage opened a B6 whose earlier rebuilder had left them out.",
+     "when": "on",
+     "kind": "check",
+     "confidence": "SINGLE SOURCE",
+     "applies": "1.6",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/kimura-jidousha/entry-12430884031.html",
+       "title": "Kimura Jidosha garage blog, NA6CE B6 engine overhaul (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "Oil jets missing from an earlier rebuild, put back; new pump fitted to hold pressure",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "tools": []
+  }
+ },
+ "conflicts": [
+  {
+   "topic": "Crank bolt torque and which nose the engine has",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Short nose, 4 slots: 108-118 N·m. The club table gives this for 1990 to early 1991.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/torque-figures-na-mk1-nb-mk2/16221",
+       "title": "Torque figures--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "108-118 N·m",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "110-118 N·m, short nose",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Long nose, 8 slots: 157-165 N·m; one owner used 160 N·m on a December 1990 car.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/torque-figures-na-mk1-nb-mk2/16221",
+       "title": "Torque figures--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "157-165 N·m",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/determining-crank-bolt-torque/95788",
+       "title": "Determining Crank Bolt torque (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 and thread",
+       "says": "160 N·m with Loctite 242",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "note": "Date is not a safe guide. Count the slots."
+  },
+  {
+   "topic": "Crank centre bolt head size",
+   "applies": "1.6",
+   "positions": [
+    {
+     "claim": "21 mm",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/01/my-spec-miata-16-engine-rebuild-has.html",
+       "title": "My Spec Miata 1.6 Engine Rebuild has begun!",
+       "type": "other",
+       "where": "post text",
+       "says": "21 mm",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://kyoutan.jpn.org/uts/car/camshaftdrivebelt/",
+       "title": "ユーノスロードスター 自分でタイミングベルト交換 (DIY timing belt, Eunos Roadster, Japanese)",
+       "type": "other",
+       "where": "timing section",
+       "says": "21 mm socket",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "22 mm",
+     "sources": [
+      {
+       "url": "https://www.jassperformance.com/shop/Mazda-mx5/Crankshaft_Tool",
+       "title": "Jass Performance crankshaft tool, product page",
+       "type": "parts maker",
+       "where": "product text",
+       "says": "Says 22 mm",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "note": "Two first-hand 1.6 sources say 21 mm. The tool seller's page covers several engines."
+  },
+  {
+   "topic": "Thread sealant and new bolt at the crank",
+   "applies": "1.6",
+   "positions": [
+    {
+     "claim": "Loctite 242 (blue) on the bolt, and a new bolt.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/torque-figures-na-mk1-nb-mk2/16221",
+       "title": "Torque figures--NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Loctite 242 listed for both cranks",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+       "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5",
+       "says": "Single-use bolt",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "The factory manual extract gives neither.",
+     "sources": [
+      {
+       "url": "",
+       "title": "1990 factory manual, page B-75, as extracted in research/guide_manual.json",
+       "type": "factory manual",
+       "where": "B-75",
+       "says": "No statement on bolt reuse or sealant (project extract, page not reopened here)",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Cure for a worn crank keyway",
+   "applies": "1.6",
+   "positions": [
+    {
+     "claim": "Loctite repair is short term only.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+       "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6",
+       "says": "Not permanent, a short-term fix",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://blog.miataracer.com/2014/03/miata-engine-rebuild-complications.html",
+       "title": "Miata Engine Rebuild Complications....",
+       "type": "other",
+       "where": "post text",
+       "says": "Rejected it as a get-you-by repair and changed the crank",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Doubts that glue repairs last",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Weld the slot and machine it back to size.",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/kimura-jidousha/entry-12430884031.html",
+       "title": "Kimura Jidosha garage blog, NA6CE B6 engine overhaul (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "Garage repaired an NA6CE crank this way",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+       "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "Suggests the same",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Fit a stepped key and a shim, with bearing-fit Loctite on the key.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "The writer's own repair",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Holding the crank: locking tool or gear and footbrake",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Use a locking tool.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#19 (MX-5 specialist)",
+       "says": "Advises against the gearbox and brake method",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Gear and clutch gives an inaccurate torque",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Gear and footbrake has always been good enough.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cambelt-tensioner-tools-worth-it-or-not/99844",
+       "title": "Cambelt Tensioner Tools, worth it or not ? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#9, #22",
+       "says": "Has always used it, partly to spare the small bolts",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Tightening the cam cover: torque wrench or by feel",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Torque wrench, 4.9-8.8 N·m.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-the-cam-cover-gasket-na-mk1-nb-mk2/16771",
+       "title": "How to....Change the cam Cover Gasket NA (MK1) NB (MK2) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "43-78 inch-pounds with a torque wrench",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "By feel only.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/help-cam-cover-bolt-sheared/73540",
+       "title": "Help ! Cam cover bolt sheared (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#12, #15 (specialist)",
+       "says": "Just nip them up, never a torque wrench",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-cover-gasket-failed/116843",
+       "title": "Cam Cover gasket failed? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Two-finger pressure",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "note": "The bolts sheared with wrenches that were set wrongly or did not click so low."
+  },
+  {
+   "topic": "Sealant under the camshaft caps",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Only the corners; never between cap and head bearing faces.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/cam-seal-replacement/95963",
+       "title": "cam seal replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Sealant there increases the bearing clearance",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Put sealer between the faces of the front cap and the head.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/removing-camshaft-oil-seals-heeelllllp/32929",
+       "title": "Removing camshaft oil seals - Heeelllllp!!! (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #10",
+       "says": "Advice for the front caps",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Dab under the feet of the rear cap over the sensor.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/na-cas-oring-changed-still-leaking/91711",
+       "title": "NA CAS ORing changed - still leaking (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#8",
+       "says": "Suggestion against a stubborn leak",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Repairing hydraulic lifters",
+   "applies": "1.6",
+   "positions": [
+    {
+     "claim": "Strip, clean and bleed them submerged in oil.",
+     "sources": [
+      {
+       "url": "https://ameblo.jp/hamham0044/entry-12821625354.html",
+       "title": "B6 engine assembly and HLA cleaning, Car's garage blog (Japanese)",
+       "type": "specialist",
+       "where": "post text",
+       "says": "B6 garage; most recover once clean",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-engine-rebuild/98173",
+       "title": "Mk1 engine rebuild (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Cleaned the lifters during a head rebuild",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Do not try to repair a lifter; replace it.",
+     "sources": [
+      {
+       "url": "",
+       "title": "1990 factory manual, page B-54, as extracted in research/guide_manual.json",
+       "type": "factory manual",
+       "where": "B-54",
+       "says": "Do not try to repair a lifter (read from the project extract, page not reopened here)",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Engine flush against lifter noise",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Flush, then fresh oil and filter.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/ticking-noise-at-idle-cold/135577",
+       "title": "Ticking noise at idle / cold (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2, #11",
+       "says": "Specialist recommendation",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk-1-ticking-noise/45219",
+       "title": "mk 1 ticking noise (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#8",
+       "says": "Same specialist",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Do not flush.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/ticking-noise-at-idle-cold/135577",
+       "title": "Ticking noise at idle / cold (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#6, #10, #13, #21",
+       "says": "Noise began after a flush; reports of blocked oilways",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Can the cam angle sensor go in half a turn out",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "It only fits one way, so it cannot go in half a turn out.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-cas-o-ring-na-mk1/16758",
+       "title": "How to....change CAS O Ring--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Goes in only one way",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-change-the-cam-angle-sensor-on-a-mk1-1-6/69282",
+       "title": "how to change the cam angle sensor on a mk1 1.6 (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3 (1.6)",
+       "says": "Lines up only one way",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+       "title": "Rallyways, CAS O-ring oil leak guide",
+       "type": "other",
+       "where": "guide text",
+       "says": "Offset tangs, one way only",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "The drive is symmetric, so it can be right or 180 degrees out.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-1-8-cas-o-ring-and-heater-hose-replacement/135119",
+       "title": "Mk1 1.8 CAS O-ring and heater hose replacement (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "Alignment is either right or 180 degrees out",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Oil pan with the engine in the car",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Possible in the car.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+       "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "Done at home by lowering the subframe; allow three days",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/reading-zero-oil-pressure/33806",
+       "title": "Reading Zero Oil Pressure (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#7",
+       "says": "Gives the same two options",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Not possible with the engine in.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/replacing-big-end-bearings-with-engine-in-car-including-removing-sump/47235",
+       "title": "Replacing big-end bearings with engine in car including removing sump (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4",
+       "says": "Reports that the Mk1 Enthusiast's manual says so, while the Mk1 Haynes gives the steps; neither book was opened",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Water pump: gasket or sealant",
+   "applies": "all NA",
+   "positions": [
+    {
+     "claim": "Metal gaskets, clean faces, at most a smear of sealant.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+       "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#4, #7",
+       "says": "Dealer pump set includes both gaskets and the O-ring",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Liquid sealant without a gasket.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/should-i-use-gasket-sealant-on-water-pump-gaskets/62085",
+       "title": "Should I use gasket sealant on water pump gaskets? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3",
+       "says": "No leaks after 9,000 miles",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-water-pump-gasket/117781",
+       "title": "MK1 Water Pump Gasket (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#1",
+       "says": "Seller says to use a liquid gasket",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Head gasket: genuine or pattern",
+   "applies": "1.6",
+   "positions": [
+    {
+     "claim": "Genuine only.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/head-gasket-genuine-or-pattern/55815",
+       "title": "Head gasket.... Genuine or pattern? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#3, #4, #6",
+       "says": "Several owners and a specialist",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "A pattern gasket from a good maker is fine.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/head-gasket-genuine-or-pattern/55815",
+       "title": "Head gasket.... Genuine or pattern? (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5, #7",
+       "says": "A parts specialist had fitted them without trouble",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Cleaning the throttle body",
+   "applies": "1.6",
+   "positions": [
+    {
+     "claim": "A rebuilder brushed it clean.",
+     "sources": [
+      {
+       "url": "https://blog.miataracer.com/2014/03/cleaning-cleaning-cleaning-engine-parts.html",
+       "title": "Cleaning, cleaning, cleaning engine parts for the rebuild",
+       "type": "other",
+       "where": "post text",
+       "says": "Throttle body brushed clean",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "The factory manual extract says to leave the sealing coat on.",
+     "sources": [
+      {
+       "url": "",
+       "title": "1990 factory manual, as extracted in research/guide_manual.json (throttle_strip)",
+       "type": "factory manual",
+       "where": "see guide_manual.json",
+       "says": "Do not clean off the thin sealing coat (project extract, page not reopened here)",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "note": "Follow the factory."
+  }
+ ],
+ "not_found": [
+  "Head bolts: reuse limit and socket size for the 1.6.",
+  "Oil pump priming on the B6: only general practice is given, marked as such.",
+  "Heater hose and rear outlet on the 1.6: no 1.6-specific access guide; the detailed account is for a 1.8.",
+  "Throttle body coolant hoses on the 1.6: no guide opened.",
+  "Injector lower seals on the 1.6: only a 1.8 report of leaks.",
+  "Crank thrust wear, end float in practice: nothing beyond the manual.",
+  "Piston orientation: nothing beyond the manual.",
+  "Valves, valve guides, end plate, heat shield, lifting hangers: no owner source worth quoting.",
+  "Starter on the 1.6: one post only, engine size not stated."
+ ],
+ "access": {
+  "refused": [
+   "miata.net and forum.miata.net",
+   "miataturbo.net",
+   "grassrootsmotorsports.com",
+   "949racing.com",
+   "bofiracing.com",
+   "minkara.carview.co.jp",
+   "motor-talk.de",
+   "mx-5.de (login)",
+   "forum.wscc.co.uk (login)",
+   "mx5nutz.com (bot gateway)",
+   "flyinmiata.com (rate limit)",
+   "mx5mania.com.au (rate limit)",
+   "mx5atlanta.com",
+   "mx5world.com",
+   "mazda626.net (server error)",
+   "goo-net.com (timeout)",
+   "jassperformance.com (rate limit on three further pages; two product pages opened earlier)"
+  ],
+  "note": "None of these were worked around. forum.mx5oc.co.uk opened normally; its robots.txt blocks named training crawlers and allows other agents, and it was read with pauses."
+ },
+ "leads": [
+  {
+   "url": "https://www.mx5atlanta.com/forum/mx5-atlanta/miata-talk/1857-oil-priming-after-rebuild",
+   "why": "Oil pump priming after a rebuild; refused (403)"
+  },
+  {
+   "url": "https://mazda626.net/topic/39305-cleaning-hydraulic-lash-adjusters-hlas/",
+   "why": "Cleaning lifters; server error 525"
+  },
+  {
+   "url": "https://jassperformance.com/shop/crankshaft_seal_tool",
+   "why": "Front crank seal tool, short-nose fit; rate limited (429)"
+  }
+ ]
+}

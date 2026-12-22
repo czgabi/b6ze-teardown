@@ -221,6 +221,45 @@
      "checked": "2026-12-22"
     }
    ]
+  },
+  "cam_lift_curve": {
+   "value": {
+    "intake": {
+     "0": 7.9,
+     "5": 7.8,
+     "10": 7.6,
+     "15": 7.2,
+     "30": 5.2,
+     "45": 1.9,
+     "60": 0.1,
+     "75": 0
+    },
+    "exhaust": {
+     "0": 7.9,
+     "5": 7.8,
+     "10": 7.6,
+     "15": 7.3,
+     "30": 5.5,
+     "45": 2.5,
+     "60": 0.1,
+     "75": 0
+    }
+   },
+   "unit": "mm",
+   "tolerance_or_range": "+/-0.2",
+   "name": "Cam lift curve, cam degrees either side of peak",
+   "confidence": "INFERRED",
+   "reasoning": "Measured table for the 1986 turbo B6, usable for the animation because lobe height and durations match the Miata (see valve lift).",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 3 (PDF page 97), item 326 d",
+     "says": "Cam lift at 5, 10, 15, 30, 45, 60, 75 degrees either side of peak",
+     "checked": "2026-12-22"
+    }
+   ]
   }
  },
  "interference_contrary": [
@@ -328,33 +367,33 @@
   },
   "intake_valve_springs": {
    "outer_diameter": {
-    "value": 24,
+    "value": 26.1,
     "unit": "mm",
-    "confidence": "INVENTED",
-    "method": "fits inside the 30 mm lifter",
+    "confidence": "INFERRED",
+    "method": "Mazda's homologation form for the 1986 turbo B6; not proven to be the same spring",
     "error": null
    },
    "wire": {
-    "value": 3.4,
+    "value": 3.7,
     "unit": "mm",
-    "confidence": "INVENTED",
-    "method": "filler",
+    "confidence": "INFERRED",
+    "method": "Mazda's homologation form for the 1986 turbo B6; not proven to be the same spring",
     "error": null
    }
   },
   "exhaust_valve_springs": {
    "outer_diameter": {
-    "value": 24,
+    "value": 26.1,
     "unit": "mm",
-    "confidence": "INVENTED",
-    "method": "fits inside the 30 mm lifter",
+    "confidence": "INFERRED",
+    "method": "Mazda's homologation form for the 1986 turbo B6; not proven to be the same spring",
     "error": null
    },
    "wire": {
-    "value": 3.4,
+    "value": 3.7,
     "unit": "mm",
-    "confidence": "INVENTED",
-    "method": "filler",
+    "confidence": "INFERRED",
+    "method": "Mazda's homologation form for the 1986 turbo B6; not proven to be the same spring",
     "error": null
    }
   },
@@ -652,6 +691,70 @@
     "method": "Cometic C4165-030 for the B6ZE",
     "error": null
    }
+  },
+  "main_bearings_upper": {
+   "width": {
+    "value": 17.5,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 46",
+    "error": null
+   },
+   "wall": {
+    "value": 2,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 46",
+    "error": null
+   }
+  },
+  "main_bearings_lower": {
+   "width": {
+    "value": 17.5,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 46",
+    "error": null
+   },
+   "wall": {
+    "value": 2,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 46",
+    "error": null
+   }
+  },
+  "oil_pump_rotor_inner": {
+   "outer_diameter": {
+    "value": 57.486,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 59",
+    "error": null
+   },
+   "thickness": {
+    "value": 10,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 59",
+    "error": null
+   }
+  },
+  "oil_pump_rotor_outer": {
+   "outer_diameter": {
+    "value": 72,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 59",
+    "error": null
+   },
+   "thickness": {
+    "value": 10,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Miki Press book on the NA (sample pages), printed p. 59",
+    "error": null
+   }
   }
  },
  "dims_drop": {
@@ -805,6 +908,66 @@
    {
     "url": "https://www.cometic.com/applications/automotive/mazda/miata/1990",
     "says": "C4165-030 exhaust B6ZE: oval 1.772 x 1.024 in; C4779-060 intake B6ZE: 1.847 x 1.765 in, shape 'stock'",
+    "checked": "2026-12-22"
+   }
+  ],
+  "main_bearings_upper": [
+   {
+    "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+    "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+    "type": "book",
+    "where": "printed p. 46, lower caption",
+    "says": "Bearing thickness 2.0, width 17.5 mm; clearance 0.018-0.036; block-side shell grooved, cap side plain",
+    "checked": "2026-12-22"
+   }
+  ],
+  "main_bearings_lower": [
+   {
+    "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+    "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+    "type": "book",
+    "where": "printed p. 46, lower caption",
+    "says": "Bearing thickness 2.0, width 17.5 mm; clearance 0.018-0.036; block-side shell grooved, cap side plain",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_rotor_inner": [
+   {
+    "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+    "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+    "type": "book",
+    "where": "printed p. 59, caption",
+    "says": "Outer rotor 72.0 x 10.0, inner rotor 57.486 x 10.0; relief valve opens at 4.0 +/-0.5 kg/cm2",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_rotor_outer": [
+   {
+    "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+    "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+    "type": "book",
+    "where": "printed p. 59, caption",
+    "says": "Outer rotor 72.0 x 10.0, inner rotor 57.486 x 10.0; relief valve opens at 4.0 +/-0.5 kg/cm2",
+    "checked": "2026-12-22"
+   }
+  ],
+  "intake_valve_springs": [
+   {
+    "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+    "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+    "type": "other",
+    "where": "Group N form page 4 (PDF page 98), items 327-328",
+    "says": "One spring per valve, outside 26.1, wire 3.7, 8 coils, max free length 47.2 mm",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_valve_springs": [
+   {
+    "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+    "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+    "type": "other",
+    "where": "Group N form page 4 (PDF page 98), items 327-328",
+    "says": "One spring per valve, outside 26.1, wire 3.7, 8 coils, max free length 47.2 mm",
     "checked": "2026-12-22"
    }
   ]

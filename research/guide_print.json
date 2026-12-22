@@ -1,0 +1,2724 @@
+{
+ "facts": [
+  {
+   "topic": "Crankshaft material (B6-ZE)",
+   "value": "Ductile (spheroidal graphite) cast iron, not forged",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "The book names B6-ZE[RS] in the same passage. Mazda's own 1986 form for the earlier turbo B6 also says cast iron, moulded, which supports it but is a different crank. The book does not say whether its crank is the short-nose or the later one; its car is a 1991 V Special. For the short-nose part B616-11-300B the material is therefore carried over.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 47 (PDF page 4)",
+     "says": "Heading and text say the crankshaft is made of ductile cast iron and explain why",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 3, item 319",
+     "says": "Crankshaft one piece, material cast-iron, box \"moulded\" ticked, \"stamped\" empty (1986 turbo B6)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Crankshaft material (later 1.8, for contrast)",
+   "value": "Forged steel",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.8",
+   "reasoning": "Shows that \"Miata cranks are forged\" is true of the 1.8 only.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "page 5, item 319",
+     "says": "Single piece, steel, box \"forged\" ticked, 5 bearings, mains 50.0, crankpins 45.0 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Crankshaft overall length",
+   "value": 437.5,
+   "unit": "mm",
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "Given with 50.0 journals, 45.0 crankpins and 41.8 throw, which match the factory manual. Nose version not stated, so do not use it as the short-nose length without a caveat.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 47, photo caption",
+     "says": "Length 437.5, journal 50.0, pin 45.0, crank radius 41.8 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Crankshaft oil drillings",
+   "value": "H-shaped passages: a cross drilling in the main journal and one in the crankpin, joined by a slanted drilling; blind plugs close the drilled ends",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "The book says this limits oil loss to centrifugal force at high speed. Cylinders 1 and 4 are drilled at a slightly different line from 2 and 3.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed pp. 46-47",
+     "says": "Drawing, photo callouts and text describe the H-type oil passage",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Main bearing shell size",
+   "value": {
+    "wall": 2,
+    "width": 17.5
+   },
+   "unit": "mm",
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "Replaces the filler width of 19 mm in parts.json; the 2.0 mm wall matches the filler. Consistent with the 54.0 mm in the FISA form: 50 mm journal + 2 x 2.0 mm.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 46, lower caption",
+     "says": "Bearing thickness 2.0, width 17.5 mm; clearance 0.018-0.036; block-side shell grooved, cap side plain",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 3, item 319 f",
+     "says": "Diameter of bearings 54.0 mm, printed in Japanese as the bearing outside diameter (1986 turbo B6)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Main and thrust bearing lining",
+   "value": "Aluminium alloy",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "The book adds that aluminium suits a ductile iron crank better than copper-lead (kelmet).",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 46, upper text",
+     "says": "Crank bearings and thrust metals are both aluminium alloy",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Oil pump rotor sizes",
+   "value": {
+    "outer_od": 72,
+    "inner_od": 57.486,
+    "width": 10
+   },
+   "unit": "mm",
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "Replaces the filler values 80 and 62 mm in parts.json; the 10 mm width agrees.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 59, caption",
+     "says": "Outer rotor 72.0 x 10.0, inner rotor 57.486 x 10.0; relief valve opens at 4.0 +/-0.5 kg/cm2",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Sump casting: why it is aluminium",
+   "value": "Newly designed for the car; stiffens the block, clears the steering gear and helps cool the oil. The rest of the lubrication system is the front-drive Familia's.",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "Book commentary, not a factory statement.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 59",
+     "says": "Text on the alloy oil pan and the shared Familia oil system",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Valve angle",
+   "value": "25 degrees intake + 25 degrees exhaust = 50 degrees included",
+   "unit": "deg",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Mazda declares 25/25 for the later 1.8 MX-5 head. The 1.8 is the same engine family with the same 221.5 mm block height, 132.9 mm rod and belt-driven direct-acting layout, so the figure is carried over to the 1.6. It lands on the project's own estimate of about 50. No opened source states it for the B6-ZE itself.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "page 5, item 321 e and f",
+     "says": "Angle between intake valve and vertical 25 degree; exhaust valve 25 degree",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Valve lift per side",
+   "value": "7.9 intake, 7.9 exhaust (cam lift, +/-0.2)",
+   "unit": "mm",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Declared by Mazda for the 1986 turbo B6. Base circle 33.0 and lobe height 40.9 mm there match the 1990 factory lobe heights 40.888 / 40.889, and the seat-to-seat durations are the same: intake 5 BTDC / 51 ABDC in both; exhaust 248 degrees in both (69 BBDC / 1 BTDC there, 53 BBDC / 15 ATDC on the Miata). So the lobes appear to be the same and only the exhaust phasing differs.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 3 (PDF page 97), items 325 g and 326",
+     "says": "A 33.0, B 40.9 mm both cams; lift 7.9 +/-0.2 mm both; intake 5 BTDC / 51 ABDC; exhaust 69 BBDC / 1 BTDC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 4, item 326 e",
+     "says": "Maximum valve lift 8.1 mm inlet and exhaust, clearance 0 (same car, slightly higher declared figure)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Cam lobe lift curve (cam degrees from peak)",
+   "value": {
+    "intake": {
+     "0": 7.9,
+     "5": 7.8,
+     "10": 7.6,
+     "15": 7.2,
+     "30": 5.2,
+     "45": 1.9,
+     "60": 0.1,
+     "75": 0
+    },
+    "exhaust": {
+     "0": 7.9,
+     "5": 7.8,
+     "10": 7.6,
+     "15": 7.3,
+     "30": 5.5,
+     "45": 2.5,
+     "60": 0.1,
+     "75": 0
+    }
+   },
+   "unit": "mm, +/-0.2, symmetrical",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Measured table for the 1986 turbo B6, usable for the animation because lobe height and durations match the Miata (see valve lift).",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 3 (PDF page 97), item 326 d",
+     "says": "Cam lift at 5, 10, 15, 30, 45, 60, 75 degrees either side of peak",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Valve lift against crank angle after opening",
+   "value": {
+    "intake": {
+     "0": 0,
+     "20": 1.5,
+     "40": 3.8,
+     "60": 5.7,
+     "80": 7,
+     "100": 7.7,
+     "120": 7.8,
+     "140": 7.2,
+     "160": 6.1,
+     "180": 4.4,
+     "200": 2.2,
+     "220": 0.2,
+     "240": 0
+    },
+    "exhaust": {
+     "0": 0,
+     "20": 0.9,
+     "40": 3.1,
+     "60": 5,
+     "80": 6.5,
+     "100": 7.4,
+     "120": 7.8,
+     "140": 7.6,
+     "160": 6.9,
+     "180": 5.7,
+     "200": 3.9,
+     "220": 1.7,
+     "240": 0.1,
+     "260": 0
+    }
+   },
+   "unit": "mm, +/-0.2",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "As above. The angles start at the opening point; for the Miata use its own opening points, 5 BTDC and 53 BBDC.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 4 (PDF page 98), item 326 e",
+     "says": "Lift every 20 crank degrees from opening",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Piston position at TDC",
+   "value": "Crown edge level with the block deck, 0 +/-0.1",
+   "unit": "mm",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Declared for the 1986 turbo B6. Rod, stroke and block height are the same on the Miata, and its piston compression height (31.90 aftermarket) is within the declared 31.8 +/-0.1.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96), item 317 e",
+     "says": "Distance between piston top at TDC and block gasket plane 0 +/-0.1 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Piston pin centre to crown",
+   "value": "31.8 +/-0.1",
+   "unit": "mm",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "1986 turbo B6 figure; supports the 31.90 in the project. The Miata piston itself is a different part.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96), item 317 d",
+     "says": "31.8 +/-0.1 mm; aluminium alloy, 3 rings, 266 g minimum",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Crank centre to deck",
+   "value": 206.5,
+   "unit": "mm",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "41.8 throw + 132.9 rod + 31.8 pin height + 0 deck clearance. Independent check of the project's 206.6 +/-1.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96)",
+     "says": "Pin height 31.8 +/-0.1 and piston level with the deck 0 +/-0.1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 3, items 316 and 318",
+     "says": "Stroke 83.6, rod 132.9 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Head gasket thickness, tightened",
+   "value": "1.2 +/-0.1",
+   "unit": "mm",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "1986 turbo B6 gasket. The project uses 1.0 from an aftermarket seller. The Miata gasket (B6F4-10-271A) may differ.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 3 (PDF page 97), item 322",
+     "says": "Thickness of the tightened cylinder head gasket 1.2 +/-0.1 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Combustion chamber volumes",
+   "value": {
+    "chamber_in_head_min": 37.2,
+    "piston_bowl": 14.2,
+    "total_min": 57,
+    "compression": 7.9
+   },
+   "unit": "cm3",
+   "confidence": "SINGLE SOURCE",
+   "applies": "other engine",
+   "reasoning": "1986 turbo B6 only. Useful as the base for the next estimate.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96), items 308-310 and 317 f",
+     "says": "Total 57.0, in head 37.2, piston volume 14.2 +/-0.5 cm3, ratio 7.9:1",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Miata piston crown recess (dish + valve pockets)",
+   "value": 4.5,
+   "unit": "cm3, roughly 4 to 5",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "399.5 cm3 per cylinder at 9.4:1 leaves 47.6 cm3. Less 37.2 in the head and 5.7-6.0 for a 1.2 mm gasket gives 4.3-4.6. Assumes the Miata head has the same chamber volume as the 1986 turbo head, which is not confirmed.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96)",
+     "says": "Head chamber 37.2 cm3, and gasket 1.2 mm on page 3",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Piston crown form (turbo B6)",
+   "value": "Dished crown with valve cut-outs breaking into the rim; three ring grooves; slipper skirt",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "other engine",
+   "reasoning": "Photograph of the 1986 turbo piston. The Miata crown is shallower (see recess volume).",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 10 (PDF page 104), photo AA",
+     "says": "Piston profile photograph",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Piston-to-valve clearance",
+   "value": "Not found; still open",
+   "unit": null,
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "7.9 mm lift at 25 degrees moves a valve about 7.2 mm along the bore. With the piston level with the deck and a 1.2 mm gasket, contact depends on how far the valve faces sit up in the chamber and on pocket depth, and no opened source gives either. The new figures narrow the sum but do not settle it.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form pages 2-4",
+     "says": "Lift, deck clearance and gasket thickness only; no clearance figure",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "page 5, item 321",
+     "says": "Valve angles",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Interference wording in a print manual",
+   "value": "Haynes tells owners of the related 1.8 DOHC to stop if resistance is felt when turning the engine over, because valves may be touching pistons",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "other engine",
+   "reasoning": "A blanket caution printed for every DOHC engine in that book, so it is weak evidence and not proof of interference for the 1.6.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-11, step 54 (scan leaf 65)",
+     "says": "Caution about valves contacting pistons with wrong timing",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Block height, and what it measures",
+   "value": "221.5 (min 221.3): full height of the block, deck to bottom face",
+   "unit": "mm",
+   "confidence": "VERIFIED",
+   "applies": "all NA",
+   "reasoning": "The FISA/FIA form asks for block height against a small drawing with arrows from top to bottom of an upright block, and Mazda ticked that drawing for both engines. This settles the \"deck height\" conflict: 221.5 is not crank centre to deck.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96), item 311",
+     "says": "Minimum height 221.3 mm, upright-block drawing marked (1.6)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "page 4, item 311",
+     "says": "Minimum height 221.5 mm, upright-block drawing ticked (1.8)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 35, cylinder block table",
+     "says": "Prints 221.5 / 221.3 mm but labels it \"Deck Height\"",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Cylinder head height",
+   "value": "133.8 minimum, top face to bottom face",
+   "unit": "mm",
+   "confidence": "VERIFIED",
+   "applies": "1.6",
+   "reasoning": "Agrees with the 1990 factory figure 133.8-134.0 and says where it is measured.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 2 (PDF page 96), item 321 c and d",
+     "says": "133.8 mm, from top to bottom of the cylinder head",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 36, cylinder head table",
+     "says": "133.81-134.01 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Block material",
+   "value": "Cast iron, no separate sleeves",
+   "unit": null,
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Mazda declares it for the 1986 turbo B6 and for the later 1.8 MX-5; the 1.6 Miata block belongs to the same family. Neither form covers the B6-ZE itself.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 3, items 312-313",
+     "says": "Block cast-iron, sleeves no; main caps cast-iron",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "pages 4-5",
+     "says": "Block cast iron, no sleeves; main caps cast iron",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Main bearing cap material",
+   "value": "Cast iron",
+   "unit": null,
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Declared for the 1986 B6 and the later 1.8; the Miata 1.6 sits between them.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 3, item 319 g",
+     "says": "Bearing caps cast-iron",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "page 5, item 319 g",
+     "says": "Bearing caps cast iron",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Connecting rod material",
+   "value": "Steel",
+   "unit": null,
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Same 132.9 mm rod length and 48.0 mm big end as the Miata rod. Forging is not stated on the form.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 3, item 318",
+     "says": "Steel, split big end, 48.0 mm bore, 132.9 +/-0.1 mm, 530 g minimum",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+     "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+     "type": "other",
+     "where": "page 4, item 318",
+     "says": "Steel, 48.0 mm, 132.9 +/-0.1 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Bore spacing",
+   "value": "85 +/-2",
+   "unit": "mm",
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Main journal centres scaled on the book's side-on crank photo, using the stated 437.5 mm length: outer mains about 340 mm apart, so 85 each. Perspective and pixel error allow +/-2. Leans to the project's 85.5 rather than 87.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 47, top photo",
+     "says": "Side view of the crank; overall length 437.5 mm in the caption",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Valve spring (turbo B6)",
+   "value": {
+    "outer_diameter": 26.1,
+    "wire": 3.7,
+    "coils": 8,
+    "free_length_max": 47.2,
+    "load_at_40mm_kg": 20
+   },
+   "unit": "mm, kg",
+   "confidence": "SINGLE SOURCE",
+   "applies": "other engine",
+   "reasoning": "Better basis than the invented 24 and 3.4 mm in parts.json. Not the same spring: the Miata's free length is 48.0 / 48.3 mm.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "Group N form page 4 (PDF page 98), items 327-328",
+     "says": "One spring per valve, outside 26.1, wire 3.7, 8 coils, max free length 47.2 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Port shapes at the manifold faces",
+   "value": {
+    "intake": "35 high; two 13 mm radius ends 19 apart with a small 7 mm radius arch 9 high on top for the injector",
+    "exhaust_head": "slot, 12 mm radius ends, 19 between centres",
+    "exhaust_manifold": "slot, 13 mm radius ends, 19 between centres"
+   },
+   "unit": "mm",
+   "confidence": "SINGLE SOURCE",
+   "applies": "other engine",
+   "reasoning": "Dimensioned drawing for the 1986 turbo head. The Miata has its own intake manifold; do not assume the port is identical.",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+     "type": "other",
+     "where": "page 14, drawings I-IV",
+     "says": "Dimensioned views of the inlet and exhaust ports",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Tachometer redline",
+   "value": 7000,
+   "unit": "rpm",
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "Mazda's own launch brochure, so stronger than the 7,200 from Wikipedia. This is the dial marking; the fuel-cut speed was not found.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/0_20261020_20261020_1637",
+     "title": "1990 Mazda Miata brochure, USA, July 1989, part no. 9999-92-0105-90",
+     "type": "other",
+     "where": "specification page, interior features (image 09)",
+     "says": "8000-rpm tachometer with 7000-rpm redline",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Power and torque from Mazda",
+   "value": "116 hp SAE net at 6500 rpm; 100 lb-ft at 5500 rpm",
+   "unit": null,
+   "confidence": "VERIFIED",
+   "applies": "1.6",
+   "reasoning": "Manufacturer brochure for the US 1990 car, plus Mitchell for the power. Settles 116 against 115 hp.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/0_20261020_20261020_1637",
+     "title": "1990 Mazda Miata brochure, USA, July 1989, part no. 9999-92-0105-90",
+     "type": "other",
+     "where": "specification page (image 09)",
+     "says": "116 at 6500 rpm, 100 lb-ft at 5500 rpm, compression 9.4:1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 33",
+     "says": "Manual gearbox 116 at 6500",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Cam cover lettering",
+   "value": "Recessed (cast in)",
+   "unit": null,
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "In Mazda's 1989 studio photo the light falls from the right, seen from the highlights on both cam tunnels, and the letters are dark along their right-hand edges, as a recess would be. A second, low-resolution photo in the Japanese book looks the same. Read from photos, not stated.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/0_20261020_20261020_1637",
+     "title": "1990 Mazda Miata brochure, USA, July 1989, part no. 9999-92-0105-90",
+     "type": "other",
+     "where": "page 8, engine photo (image 05)",
+     "says": "Top view of the engine with DOHC 16-VALVE on the intake side and MAZDA on the exhaust side",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "cover photo (PDF page 1)",
+     "says": "Engine out of a 1991 car, same lettering",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Cam cover screws visible",
+   "value": "12 visible: four down each outer side, two in the plug valley, two at the front edge; the coil and leads may hide more",
+   "unit": null,
+   "confidence": "INFERRED",
+   "applies": "1.6",
+   "reasoning": "Counted on the brochure photo. Neither 11 nor 13 is confirmed by it.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/0_20261020_20261020_1637",
+     "title": "1990 Mazda Miata brochure, USA, July 1989, part no. 9999-92-0105-90",
+     "type": "other",
+     "where": "page 8, engine photo (image 05)",
+     "says": "Top view of the engine",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Crank timing pulley bolt torque by model year",
+   "value": "109-118 for 1986-91; 157-167 for 1992-95",
+   "unit": "N m",
+   "confidence": "SINGLE SOURCE",
+   "applies": "all NA",
+   "reasoning": "Same publisher as the project's 157-167 figure, but this article splits it by year. It explains that conflict: the high value belongs to the later crank. The split by year is coarse because the crank changed during 1991. Never use 157-167 on a short-nose crank.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11, torque table",
+     "says": "Crankshaft/timing belt sprocket bolt: 1986-91 80-87 ft-lb, 1992-95 116-123 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Timing belt interval",
+   "value": "60,000 miles; from 1993, 105,000 miles in California with inspections at 60,000 and 90,000",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "all NA",
+   "reasoning": "Mitchell's summary of the maker's schedule.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 1",
+     "says": "Schedule for 1992 and earlier, and for 1993-95",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 12",
+     "says": "60,000 miles / 96,000 km",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Short-nose crank in NHTSA owner complaints",
+   "value": "At least 6 crank, crank pulley or timing-belt-service complaints for 1990-91 cars received 1995-2004; three mention failure after a 60,000-mile belt service",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "Unverified owner statements. They show the pattern of trouble after belt service, not a failure rate.",
+   "sources": [
+    {
+     "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_1995-1999.zip",
+     "title": "NHTSA owner complaints flat file, received 1995-1999",
+     "type": "other",
+     "where": "records 518509 and 531339",
+     "says": "Crankshaft failure on a 1990 car; belt pulley came loose on a 1991 car",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2000-2004.zip",
+     "title": "NHTSA owner complaints flat file, received 2000-2004",
+     "type": "other",
+     "where": "records 717720, 724598, 867485, 736703",
+     "says": "Failures after belt service, sheared pulley pins, and one that blames bolt torque or key fitting",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "topic": "Mazda bulletin on the crank nose",
+   "value": "None among Mazda bulletins for 1990-93 Miatas received by NHTSA in 1995-1999; none of those is about the engine",
+   "unit": null,
+   "confidence": "SINGLE SOURCE",
+   "applies": "1.6",
+   "reasoning": "NHTSA's file starts in 1995, so a bulletin from 1990-94 would not be in it. Absence here proves little.",
+   "sources": [
+    {
+     "url": "https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_1995-1999.zip",
+     "title": "NHTSA manufacturer communications flat file, received 1995-1999",
+     "type": "other",
+     "where": "all rows for Miata 1990-1993, and the read-me TSBS.txt",
+     "says": "Clutch pedal, wiper, A/C dye, battery, airbag, body and trim items only; coverage starts 1 January 1995",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "claims": {
+  "exhaust": [
+   {
+    "text": "Tighten the manifold nuts evenly from the centre outwards, alternating sides, on a new gasket.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 7",
+      "says": "Start at the centre and alternate outward; new gasket, clean flat faces",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "intake": [
+   {
+    "text": "Tighten the manifold from the centre bolt outwards, alternating, with a new gasket on clean flat faces.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 7",
+      "says": "Centre first, alternating outward",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "throttle_strip": [
+   {
+    "text": "After refitting the cable, leave 1-3 mm of free play.",
+    "kind": "check",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 7",
+      "says": "Throttle cable free play 1-3 mm",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "fuel_strip": [
+   {
+    "text": "With the rail bolted down, each injector should still turn by hand. One that will not turn is cocked in its O-ring.",
+    "kind": "check",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 7",
+      "says": "Injectors must twist freely and not be cocked in the insulator rings",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "starter": [
+   {
+    "text": "Take the lowest mounting bolt out last, so the starter stays supported until then.",
+    "kind": "order",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/starter.pdf",
+      "title": "Mitchell: 1990-92 Mazda starters, direct drive",
+      "type": "other",
+      "where": "p. 8",
+      "says": "Remove the lowest mounting bolt last; the starter comes out from below",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "alternator": [
+   {
+    "text": "Check belt tension with the engine cold, or at least 30 minutes after it was run.",
+    "kind": "check",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/drive_belt_routing.pdf",
+      "title": "Mitchell: 1990-93 drive belt routing and adjustment, MX-5 Miata",
+      "type": "other",
+      "where": "p. 7, note",
+      "says": "Engine cold or off for 30 minutes",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "A belt counts as used after about 5 minutes of running. Then use the looser setting: 43-50 kg on a tension gauge instead of 50-60 kg.",
+    "kind": "tip",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/drive_belt_routing.pdf",
+      "title": "Mitchell: 1990-93 drive belt routing and adjustment, MX-5 Miata",
+      "type": "other",
+      "where": "p. 8, tension table",
+      "says": "New 50-60 kg, used 43-50 kg; footnote on 5 minutes",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "crank_pulley": [
+   {
+    "text": "The outer pulley comes off with its small bolts only. The centre bolt can stay for a belt change.",
+    "kind": "tip",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 12, removal step 2",
+      "says": "Remove the crankshaft pulley bolts and the pulley only",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Print sources disagree on whether the hub bolt must also come out for a belt change.",
+    "kind": "check",
+    "when": "off",
+    "confidence": "CONTESTED",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 12, removal step 2",
+      "says": "Pulley bolts and pulley only",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+      "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+      "type": "other",
+      "where": "p. 6, removal step 2",
+      "says": "Miata section: also removes the hub bolt and hub",
+      "checked": "2026-12-22"
+     }
+    ],
+    "positions": [
+     {
+      "says": "Outer pulley only; the hub stays",
+      "source": {
+       "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+       "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+       "type": "other",
+       "where": "p. 12, removal step 2",
+       "says": "Pulley bolts and pulley only",
+       "checked": "2026-12-22"
+      }
+     },
+     {
+      "says": "Hub bolt and hub come off too",
+      "source": {
+       "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+       "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+       "type": "other",
+       "where": "p. 6, removal step 2",
+       "says": "Miata section: also removes the hub bolt and hub",
+       "checked": "2026-12-22"
+      }
+     }
+    ]
+   }
+  ],
+  "timing_belt": [
+   {
+    "text": "Any drag while turning the engine over by hand after fitting the belt means stop and recheck the marks.",
+    "kind": "caution",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "other engine",
+    "sources": [
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-11, step 54",
+      "says": "Related 1.8 DOHC: do not force it, valves may be touching pistons",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Before fitting: crank pulley notch at 12 o'clock against the oil pump mark. Then keep the belt tight on the side away from the tensioner as it goes over the cam pulleys.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 12, installation step 1",
+      "says": "Notch at 12 o'clock; belt pulled tight on the right side, facing the engine",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "If the belt is still too slack after a second try, replace the tensioner spring. Do not lever the tensioner tighter.",
+    "kind": "replace",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "other engine",
+    "sources": [
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-11, steps 55 and 59",
+      "says": "Related 1.8 DOHC: the spring sets the tension; fit a new spring if deflection stays wrong",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "crank_sprocket": [
+   {
+    "text": "Use the bolt torque for the crank you have. A 1991 trade manual prints 157-167 N m for this bolt, but the same publisher's belt article gives 109-118 N m for 1986-91 engines and the higher figure only from 1992.",
+    "kind": "caution",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+      "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+      "type": "other",
+      "where": "p. 11",
+      "says": "109-118 N m for 1986-91; 157-167 N m for 1992-95",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 31",
+      "says": "157-167 N m with no year split",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Fit the key with its tapered side towards the oil pump.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 10, step 2",
+      "says": "Woodruff key, tapered side toward the oil pump body",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "If the pulley sticks, use a puller. When refitting, tap it on lightly with a brass hammer: a bruised end makes the pulley run out of line.",
+    "kind": "caution",
+    "when": "both",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "pp. 9-10",
+      "says": "Steering-wheel puller off; light taps with a brass hammer on; do not deform the end",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Several owners reported crank or pulley failure after a 60,000-mile belt service. Treat this bolt and key as the critical part of that job.",
+    "kind": "caution",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2000-2004.zip",
+      "title": "NHTSA owner complaints flat file, received 2000-2004",
+      "type": "other",
+      "where": "records 717720, 724598, 736703",
+      "says": "Failures reported after belt service on 1990 cars",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "cam_pulleys": [
+   {
+    "text": "Mark each pulley to its cam before taking it off. On the 1.6 the intake cam is the one with the slot for the angle sensor.",
+    "kind": "tip",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 16, note",
+      "says": "Match-mark cams and sprockets; the intake cam has the sensor slot",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "camshafts": [
+   {
+    "text": "Put a thin film of silicone sealant on the head where the front caps, the ones that hold the seals, sit.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 16",
+      "says": "Small amount of silicone sealant at the head / camshaft seal cap contact, both cams",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-15, fig. 9.36b",
+      "says": "Related 1.8 DOHC: the same four patches at the front caps",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Do not borrow the cap bolt order from a 1.8 manual. Its numbers differ from the 1.6 factory order.",
+    "kind": "caution",
+    "when": "on",
+    "confidence": "INFERRED",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-15, fig. 9.37b",
+      "says": "1.8 DOHC order; compared with the factory order in parts.json",
+      "checked": "2026-12-22"
+     }
+    ],
+    "reasoning": "The two orders were compared side by side: the numbers printed for the 1.8 do not match the 1990 factory figure on B-41 and B-73."
+   },
+   {
+    "text": "Caps are numbered and carry arrows. Refit them in number order with the arrows as they were.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "other engine",
+    "sources": [
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-15, step 37",
+      "says": "Related 1.8 DOHC: stamped numbers and arrows",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "lifters": [
+   {
+    "text": "Squeeze each lifter between finger and thumb. If the plunger moves, replace it.",
+    "kind": "check",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 15",
+      "says": "Replace the adjuster if the plunger compresses under the thumb",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-14, step 18",
+      "says": "Related 1.8 DOHC: same test, replace if the plunger moves",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Oil each lifter and check that it slides freely in its own bore. A small magnet helps to move it.",
+    "kind": "check",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 25",
+      "says": "Coat with engine oil and test movement with a small magnet",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "head_off": [
+   {
+    "text": "Clean the bolt threads and run a tap through the block holes before refitting. Blow the holes out: dirt or liquid in them falsifies the torque.",
+    "kind": "check",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 8, inspection",
+      "says": "Clean the head bolt threads and tap the block holes",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-18, step 27",
+      "says": "Related 1.8 DOHC: same, blow the holes dry, and replace any bolt that sheds metal in the die",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "First pass 47-54 N m, second pass 76-81 N m, in sequence.",
+    "kind": "torque",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 32",
+      "says": "Step 1 47-54, step 2 76-81 N m",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Tighten from the centre outwards. Mitchell prints the same order for the 1.6 as the factory manual, and Haynes prints it for the 1.8.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "VERIFIED",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 9, fig. 4",
+      "says": "8-4-1-5-9 on one row, 7-3-2-6-10 on the other, equal to the factory order in parts.json",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://archive.org/details/haynes-61015",
+      "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+      "type": "book",
+      "where": "p. 2A-18, fig. 11.33",
+      "says": "1.8 DOHC: 8-4-1-5-9 over 7-3-2-6-10, equal to the factory 1.6 order in parts.json",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "guides": [
+   {
+    "text": "Press new stem seals on by hand only until they touch the head, with the seal set 18.3-18.5 mm deep on the tool. Oil the lip lightly.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 21",
+      "says": "Tool depth 18.3-18.5 mm, hand pressure only",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Heat the head in water to about 90 C before driving guides, and keep it hot between them so it does not warp.",
+    "kind": "caution",
+    "when": "both",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 23",
+      "says": "Heat gradually in water to 194 F; keep hot to avoid warping (its metric conversion is misprinted as 94 C)",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "flywheel": [
+   {
+    "text": "Remove all old sealant from the bolt threads and use fresh locking sealant. Tighten in a star pattern.",
+    "kind": "replace",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 18",
+      "says": "Clean off old sealant, apply lock-type sealant, 96-103 N m in a star pattern",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "sump": [
+   {
+    "text": "On the car the pan will not come out until the front crossmember is lowered, leaving about 100 mm between pan and steering rack.",
+    "kind": "tip",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 19",
+      "says": "Support the engine, lower the crossmember to about 4 inches of clearance",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "The baffle is glued too. If it bends while being pried off, replace it.",
+    "kind": "replace",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 19",
+      "says": "Pry the baffle off without bending it; replace it if deformed",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "pickup": [
+   {
+    "text": "Look into the strainer mesh before cleaning it. Metal flakes there tell you the engine has been wearing inside.",
+    "kind": "check",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+      "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+      "type": "book",
+      "where": "printed p. 59, caption",
+      "says": "Large metal flakes found on the strainer of the book's engine",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "oil_pump": [
+   {
+    "text": "Tap the new front seal in only until it is flush with the pump face. Do not drive it to the bottom.",
+    "kind": "caution",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 10, step 1",
+      "says": "Flush with the edge of the pump body; do not bottom it",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "rear_seal": [
+   {
+    "text": "Same rule at the back: flush with the carrier, not bottomed, with a light coat of oil on the lip.",
+    "kind": "caution",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 18",
+      "says": "Flush with the rear cover edge; do not bottom",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "rods": [
+   {
+    "text": "Measure rod side play and bearing clearance before removing the caps, so you know what you had.",
+    "kind": "check",
+    "when": "off",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 26, step 1",
+      "says": "Record side play and oil clearance before removal",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "pistons": [
+   {
+    "text": "Slip short pieces of rubber hose over the rod bolts so they cannot scratch the crankpins or bores.",
+    "kind": "tip",
+    "when": "both",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 26, step 2",
+      "says": "Rubber hose over the rod bolts before pushing the piston out",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "piston_strip": [
+   {
+    "text": "Set the two compression ring gaps 30 degrees either side of the pin axis, on the same side, and the oil rail gaps opposite. The piston mark faces the front.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 26, fig. 13",
+      "says": "Ring gap diagram and piston front mark",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ],
+  "crank": [
+   {
+    "text": "Check end play with the crank and caps fitted but the rods still off.",
+    "kind": "check",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 27, thrust bearing",
+      "says": "Measure end play without rods; do not turn the crank until the bearings are oiled",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "Grooved shells go in the block, plain shells in the caps.",
+    "kind": "order",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+      "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+      "type": "book",
+      "where": "printed p. 46, lower caption",
+      "says": "Block-side shell has the oil groove, cap side is plain",
+      "checked": "2026-12-22"
+     }
+    ]
+   },
+   {
+    "text": "First pass 30-37 N m, final 54-58 N m.",
+    "kind": "torque",
+    "when": "on",
+    "confidence": "SINGLE SOURCE",
+    "applies": "1.6",
+    "sources": [
+     {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 32",
+      "says": "Main cap bolts in two steps",
+      "checked": "2026-12-22"
+     }
+    ]
+   }
+  ]
+ },
+ "torque_cross_checks": [
+  {
+   "fastener": "head_bolts",
+   "value": "76-81",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Step 1 is 47-54",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "Step 1 47-54, step 2 76-81",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "56-60 ft-lb = 76-81 N m",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "main_bearing_cap_bolts",
+   "value": "54-58",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Factory 54-59; Mitchell rounds 43 ft-lb down",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "Step 1 30-37, step 2 54-58",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "rod_nuts",
+   "value": "50-54",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 31",
+     "says": "50-54",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "oil_jets",
+   "value": "12-18",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "12-18",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "cam_cap_bolts",
+   "value": "11.3-14.1",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "11.3-14.1",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "cam_pulley_bolts",
+   "value": "49-61",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 31",
+     "says": "49-61",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11",
+     "says": "49-61",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "36-45 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "crank_pulley_bolt",
+   "value": "109-118",
+   "unit": "N m",
+   "agrees": true,
+   "note": "For 1986-91 engines. 157-167 applies from 1992 in the same table.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11",
+     "says": "1986-91 109-118; 1992-95 157-167",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "crank_pulley_bolt",
+   "value": "157-167",
+   "unit": "N m",
+   "agrees": false,
+   "note": "Printed without a year split; explained by the entry above. The Haynes figure is for 1990-2000 323/Protege cranks.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 31",
+     "says": "157-167",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "116-123 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "crank_pulley_bolt",
+   "value": "11.0-12.0 (printed as Nm; must be kgf m = 108-118 N m)",
+   "unit": "as printed",
+   "agrees": true,
+   "note": "The unit is a misprint: 11-12 N m is impossible for this bolt. Reading it as kgf m is our inference.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+     "type": "book",
+     "where": "printed p. 4",
+     "says": "Says the pulley lock bolt is held at 11.0-12.0 Nm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "crank_pulley_small_bolts",
+   "value": "12-17",
+   "unit": "N m",
+   "agrees": true,
+   "note": "The same Mitchell article also prints 12-18 on p. 31",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "12-17",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11",
+     "says": "12-17",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "109-152 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "tensioner_lock_bolt",
+   "value": "37-52",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "37-52",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11",
+     "says": "DOHC 37-52",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "28-38 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "idler_bolt",
+   "value": "38-52",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Related engine only",
+   "sources": [
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "28-38 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "timing_cover_bolts",
+   "value": "8-11",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Related engine only",
+   "sources": [
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "70-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "water_pump_pulley_bolts",
+   "value": "8-11",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 33",
+     "says": "8-11",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "70-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "cam_cover_bolts",
+   "value": "5-9",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Haynes gives the two end bolts of the 1.8 cover a higher 8-11 N m; nothing opened says that for the 1.6",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "5-9",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11",
+     "says": "5-9",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "Top screws 43-78 in-lb; two end bolts 69-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "water_pump bolts",
+   "value": "19-26",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "19-26",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "oil_pump_assembly bolts",
+   "value": "19-26",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "19-26",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "14-19 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "oil_pickup_strainer fasteners",
+   "value": "8-11",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 33",
+     "says": "8-11",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "69-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "oil_pan_bolts",
+   "value": "8-11",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 33",
+     "says": "8-11",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "69-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "oil pan to transmission bolts",
+   "value": "52-69",
+   "unit": "N m",
+   "agrees": false,
+   "note": "Factory 64-89. Mitchell calls it \"oil pan support to transaxle\", so it may not be the same bolt. Keep the factory value.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "52-69",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "engine_end_plate bolts",
+   "value": "8-11",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Related engine only",
+   "sources": [
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "69-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "clutch cover bolts",
+   "value": "18-26",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 18",
+     "says": "18-26, star pattern",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "spark_plugs",
+   "value": "15-23",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "15-23",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "intake_manifold fasteners",
+   "value": "19-26",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "19-26",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "14-19 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "fuel_rail bolts",
+   "value": "19-26",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "19-26",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "exhaust_manifold_nuts",
+   "value": "38-46",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "38-46",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "28-34 ft-lb through 1998",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "exhaust_manifold_heat_shield bolts",
+   "value": "8-11",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Related engine only",
+   "sources": [
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "69-95 in-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "front exhaust pipe flange nuts",
+   "value": "31-46",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "31-46",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "engine_mount_bracket_right bolts",
+   "value": "37-54",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "Motor mount to engine 37-54",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "engine_mount_bracket_left bolts",
+   "value": "37-54",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "Motor mount to engine 37-54",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "engine mount nuts",
+   "value": "57-77",
+   "unit": "N m",
+   "agrees": true,
+   "note": "Factory 57-78",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "Engine mount to frame nut 57-77",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "alternator lower bolt",
+   "value": "37-52",
+   "unit": "N m",
+   "agrees": true,
+   "note": "The table only says bolt \"B\"",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/drive_belt_routing.pdf",
+     "title": "Mitchell: 1990-93 drive belt routing and adjustment, MX-5 Miata",
+     "type": "other",
+     "where": "p. 8",
+     "says": "Alternator bolt B 37-52",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "alternator_adjuster bolt",
+   "value": "19-25",
+   "unit": "N m",
+   "agrees": true,
+   "note": "The table only says bolt \"A\"",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/drive_belt_routing.pdf",
+     "title": "Mitchell: 1990-93 drive belt routing and adjustment, MX-5 Miata",
+     "type": "other",
+     "where": "p. 8",
+     "says": "Alternator bolt A 19-25",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "starter_motor bolts",
+   "value": "31-46",
+   "unit": "N m",
+   "agrees": false,
+   "note": "Factory 37-52. The Mitchell line covers several Mazdas and its ft-lb figure (23-24) does not match its own N m, so it is not reliable.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/starter.pdf",
+     "title": "Mitchell: 1990-92 Mazda starters, direct drive",
+     "type": "other",
+     "where": "p. 8",
+     "says": "23-24 ft-lb (31-46 N m)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "flywheel_bolts",
+   "value": "96-103",
+   "unit": "N m",
+   "agrees": true,
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "pp. 18 and 32",
+     "says": "96-103",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/haynes-61015",
+     "title": "Haynes 61015, Mazda 323 and Protege 1990-2000 (user upload on archive.org)",
+     "type": "book",
+     "where": "p. 2A-3, torque table (1.8 DOHC, related engine)",
+     "says": "71-76 ft-lb",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "fastener": "intake_manifold_support bolts",
+   "value": "19-26",
+   "unit": "N m",
+   "agrees": false,
+   "note": "Factory 36-54. Already listed as a conflict in parts.json; the same publisher, so no new weight.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 32",
+     "says": "19-26",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Redline",
+   "positions": [
+    {
+     "says": "7,000 rpm",
+     "source": {
+      "url": "https://archive.org/details/0_20261020_20261020_1637",
+      "title": "1990 Mazda Miata brochure, USA, July 1989, part no. 9999-92-0105-90",
+      "type": "other",
+      "where": "specification page",
+      "says": "7000-rpm redline",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "7,200 rpm",
+     "source": "Wikipedia, as recorded in parts.json rev_limit"
+    }
+   ],
+   "note": "Prefer the brochure for the dial marking."
+  },
+  {
+   "topic": "Block height 221.5 mm labelled deck height",
+   "positions": [
+    {
+     "says": "Full block height",
+     "source": {
+      "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+      "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+      "type": "other",
+      "where": "Group N page 2, item 311",
+      "says": "Marked on the upright-block drawing",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "Deck height",
+     "source": {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 35",
+      "says": "Label only",
+      "checked": "2026-12-22"
+     }
+    }
+   ],
+   "note": "Resolved in favour of full height."
+  },
+  {
+   "topic": "Crank timing pulley bolt",
+   "positions": [
+    {
+     "says": "109-118 N m for 1986-91",
+     "source": {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+      "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+      "type": "other",
+      "where": "p. 11",
+      "says": "Split by year",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "157-167 N m",
+     "source": {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 31",
+      "says": "No split",
+      "checked": "2026-12-22"
+     }
+    }
+   ],
+   "note": "Two articles by the same publisher. The factory 1990 value matches the first."
+  },
+  {
+   "topic": "Bearing and rotor filler sizes in parts.json",
+   "positions": [
+    {
+     "says": "Main shells 17.5 wide, rotors 72.0 / 57.486 mm",
+     "source": {
+      "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+      "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+      "type": "book",
+      "where": "printed pp. 46 and 59",
+      "says": "Captions",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "19 wide, 80 / 62 mm",
+     "source": "parts.json, rated INVENTED"
+    }
+   ],
+   "note": "Replace the filler. The model needs a smaller pump rotor."
+  },
+  {
+   "topic": "Head gasket thickness",
+   "positions": [
+    {
+     "says": "1.2 +/-0.1 mm tightened, 1986 turbo B6",
+     "source": {
+      "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+      "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+      "type": "other",
+      "where": "Group N page 3, item 322",
+      "says": "1.2 +/-0.1 mm",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "1.0 mm",
+     "source": "aftermarket seller, in parts.json"
+    }
+   ],
+   "note": "Different gaskets; neither is a Miata factory figure."
+  },
+  {
+   "topic": "Maximum valve lift of the 1986 turbo B6",
+   "positions": [
+    {
+     "says": "7.9 mm",
+     "source": {
+      "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+      "title": "FISA Group N homologation form N-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+      "type": "other",
+      "where": "Group N page 3",
+      "says": "Cam lift",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "8.1 mm",
+     "source": {
+      "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+      "title": "FISA Group A homologation form A-5286, Mazda Familia 4WD BFMR (1986, turbo B6 DOHC 1.6)",
+      "type": "other",
+      "where": "page 4",
+      "says": "Maximum valve lift",
+      "checked": "2026-12-22"
+     }
+    }
+   ],
+   "note": "The two forms for one car differ by the stated 0.2 mm tolerance."
+  },
+  {
+   "topic": "Alternator bolt names",
+   "positions": [
+    {
+     "says": "\"Top bolt\" 37-52 N m",
+     "source": {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 31",
+      "says": "Alternator top bolt 37-52",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "Adjuster 19-25, lower bolt 37-52 N m",
+     "source": "factory manual, in parts.json"
+    }
+   ],
+   "note": "Mitchell's name looks wrong; its belt article has both values as A and B."
+  },
+  {
+   "topic": "A/C compressor",
+   "positions": [
+    {
+     "says": "Compressor to bracket 15-22 N m",
+     "source": {
+      "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+      "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+      "type": "other",
+      "where": "p. 31",
+      "says": "15-22",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "Compressor bracket bolts 37-52 N m",
+     "source": "factory manual, in parts.json"
+    }
+   ],
+   "note": "Probably two different joints. Out of the engine's scope, so not chased."
+  },
+  {
+   "topic": "Crank material by generation",
+   "positions": [
+    {
+     "says": "B6-ZE ductile cast iron",
+     "source": {
+      "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+      "title": "Light Weight Sports ROADSTER, sample pages from the publisher Miki Press (Japanese)",
+      "type": "book",
+      "where": "printed p. 47",
+      "says": "Ductile cast iron",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "says": "1.8 forged steel",
+     "source": {
+      "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601074501/homologation_form_number_3_group_n.pdf",
+      "title": "FIA homologation form N-GT 003 / JAF JG-001, Mazda MX-5 (1839.6 cc 1.8, the later car)",
+      "type": "other",
+      "where": "page 5",
+      "says": "Forged steel",
+      "checked": "2026-12-22"
+     }
+    }
+   ],
+   "note": "Not a contradiction: different engines. Avoid saying \"Miata crank\" without the size."
+  }
+ ],
+ "leads": [
+  {
+   "url": "https://car.motor-fan.jp/tech/10019279",
+   "what": "Motor Fan article on the sister B5 DOHC; a search summary said 50 degree valve angle and a head shared with the B6",
+   "why_not_used": "HTTP 403. If a person opens it, it could confirm the 1.6 valve angle directly."
+  },
+  {
+   "url": "https://www.miata.net/garage/tsb/s011_91.html",
+   "what": "Mazda bulletin 011/91 on lifter noise, with an improved lifter having a larger oil passage",
+   "why_not_used": "miata.net returned 403 to every request tried; no other route was attempted"
+  },
+  {
+   "url": "https://www.miata.net/garage/tsb/s004_93.html",
+   "what": "Mazda bulletin 004/93 on cold noise from carbon",
+   "why_not_used": "miata.net 403"
+  },
+  {
+   "url": "https://www.miata.net/garage/crankshaft.html",
+   "what": "Short-nose crank page with VIN ranges",
+   "why_not_used": "miata.net 403"
+  },
+  {
+   "url": "https://www.manualslib.com/manual/820325/Mazda-323-1988.html",
+   "what": "1988 Mazda 323 factory manual with a B6 DOHC section: likely source for turbo B6 data and wording on belts",
+   "why_not_used": "HTTP 403"
+  },
+  {
+   "url": "https://archive.org/details/miatamx5guide0000lamm",
+   "what": "Lamm, Miata MX-5 Guide",
+   "why_not_used": "Lending only"
+  },
+  {
+   "url": "https://archive.org/details/miatamazdamx5reb0000yama",
+   "what": "Yamaguchi, Miata: Mazda MX-5, the rebirth of the sports car. Best chance for engineering detail such as valve angle and crank",
+   "why_not_used": "Lending only"
+  },
+  {
+   "url": "https://archive.org/details/mazdamx5miataaut0000ahls",
+   "what": "Haynes MX-5 Miata manual",
+   "why_not_used": "Lending only"
+  },
+  {
+   "url": "https://archive.org/details/chiltonsmazda3230000unse_s8d7",
+   "what": "Chilton 323/Protege/MX3/MX6/626/Miata 1990-93",
+   "why_not_used": "Lending only"
+  },
+  {
+   "url": "https://archive.org/details/1994mitchellimpo0002unse",
+   "what": "1994 Mitchell imported cars: could date the crank bolt torque change",
+   "why_not_used": "Lending only"
+  },
+  {
+   "url": "https://archive.org/details/chiltonsimportca0000unse_c7l4",
+   "what": "Chilton import car manual 1990-94",
+   "why_not_used": "Lending only"
+  },
+  {
+   "url": "https://archive.org/details/mazdamiatamx5per0000tann",
+   "what": "Tanner, Miata performance projects",
+   "why_not_used": "Restricted"
+  },
+  {
+   "url": "https://www.auto-motor-und-sport.de/fahrbericht/original-test-mazda-mx-5-1989-v1/",
+   "what": "auto motor und sport, original 1989 test",
+   "why_not_used": "Only the introduction is open"
+  },
+  {
+   "url": "https://saemobilus.sae.org/",
+   "what": "SAE papers on the B6 DOHC or MX-5",
+   "why_not_used": "No matching paper found by search; full texts are paid"
+  },
+  {
+   "url": "https://www.mikipress.com/",
+   "what": "Miki Press: the book Light Weight Sports ROADSTER, of which only 7 sheets are free",
+   "why_not_used": "Paid book; other chapters should cover head, pistons, cams and block"
+  },
+  {
+   "url": "https://archive.org/details/1990-08jp-roadster-brochure-01",
+   "what": "Japanese Eunos Roadster brochure, August 1990 (NA6CE, regular fuel)",
+   "why_not_used": "Open, but the text layer shows only power and torque; images not read"
+  },
+  {
+   "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19860911.2.114.2",
+   "what": "The Press (NZ), 11 September 1986, article on Mazdas",
+   "why_not_used": "Page loaded but no article text came through; not read"
+  },
+  {
+   "url": "https://hagerty.com/media/?p=130853",
+   "what": "Hagerty buyer guide 1990-97 Miata",
+   "why_not_used": "HTTP 403"
+  }
+ ],
+ "not_found": [
+  "Measured piston-to-valve clearance, or any factory statement on interference",
+  "Valve angle stated for the B6-ZE by name",
+  "Cam centre distance",
+  "Miata piston pocket depth (only a volume estimate)",
+  "Bore spacing as a printed figure",
+  "Mazda bulletin on the short-nose crank, or a factory VIN list for it, in an open source",
+  "FIA or FISA form for the 1.6 MX-5; the FIA database lists only the 1.8",
+  "NA6CE Japanese workshop manual, openly readable",
+  "Open SAE paper or Mazda Technical Review article on the B6 DOHC",
+  "Open full scans of Road & Track, Car and Driver, Motor Trend or Autocar MX-5 tests; archive.org had only yearly indexes",
+  "Fuel-cut speed",
+  "A dated list of factory changes during 1990-93 beyond the catalogue VIN breaks already in the project"
+ ]
+}

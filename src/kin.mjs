@@ -27,23 +27,19 @@ export function makeKin(D) {
   const clEx = durEx / 2 - ev.ec;   // before gas-exchange TDC
   const baseR = D.baseD / 2, lift = D.lobeH - D.baseD;
   const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
-  function profile(durCrank, Lmax) {
-    const half = durCrank / 4, end = half + RAMP, N = 1200, h = end * RAD / N; // cam degrees
-    const solve = f1 => { // nose deceleration until f1, opening acceleration after it
-      const w1 = x => 1 - ss(f1 - 5, f1 + 5, x), w2 = x => ss(f1 - 5, f1 + 5, x) * (1 - ss(end - 12, end, x));
-      let i1 = 0, i2 = 0; for (let k = 0; k < N; k++) { const x = (k + .5) * end / N; i1 += w1(x) * h; i2 += w2(x) * h; }
-      const q = i1 / i2; // B = q * A
-      let v = 0, s = 0; const S = [0], V = [0], W = [-1];
-      for (let k = 0; k < N; k++) { const a = -w1((k + .5) * end / N) + q * w2((k + .5) * end / N); s += v * h + a * h * h / 2; v += a * h; S.push(s); V.push(v); W.push(-w1((k + 1) * end / N) + q * w2((k + 1) * end / N)); }
-      const A = Lmax / -s; return { A, S: S.map(x => Lmax + x * A), V: V.map(x => x * A), W: W.map(x => x * A), f1 };
-    };
-    // widest nose whose opening flank stays buildable
-    let best = null; for (let f = 20; f < end - 15; f += .5) { const c = solve(f); const at = c.S[Math.round(N * half / end)]; if (at <= 0.35 && (!best || c.A < best.A)) best = c; }
+  // The curve shape (ramp r, flank end c, blend w, nose half-width f, all in cam degrees) is fitted to the lift table Mazda declared for the
+  // 1986 B6 with the same base circle, lobe height and events (spec cam_lift_curve). tests/mechanism.test.mjs holds it within the table's tolerance.
+  function profile(durCrank, Lmax, { r, c, w, f }) {
+    const half = durCrank / 4, end = half + r, N = 1200, h = end * RAD / N; // cam degrees
+    const w1 = x => 1 - ss(f - w, f + w, x), w2 = x => ss(f - w, f + w, x) * (1 - ss(end - c, end, x));
+    let i1 = 0, i2 = 0; for (let k = 0; k < N; k++) { const x = (k + .5) * end / N; i1 += w1(x) * h; i2 += w2(x) * h; }
+    const q = i1 / i2; let v = 0, s = 0; const S = [0], V = [0], W = [-1];
+    for (let k = 0; k < N; k++) { const a = -w1((k + .5) * end / N) + q * w2((k + .5) * end / N); s += v * h + a * h * h / 2; v += a * h; S.push(s); V.push(v); W.push(-w1((k + 1) * end / N) + q * w2((k + 1) * end / N)); }
+    const A = Lmax / -s, best = { A, S: S.map(x => Lmax + x * A), V: V.map(x => x * A), W: W.map(x => x * A) };
     const at = (T, x) => { const u = abs(x) / end * N; if (u >= N) return 0; const i = u | 0, t = u - i; return T[i] * (1 - t) + T[i + 1] * t; };
     return { end, half, noseAccel: best.A, liftAt: x => Math.max(0, at(best.S, x)), velAt: x => at(best.V, x) * Math.sign(x), accAt: x => at(best.W, x), liftAtEvent: at(best.S, half) };
   }
-  const RAMP = 7; // cam degrees of quiet ramp outside the quoted events (INVENTED)
-  const profIn = profile(durIn, lift), profEx = profile(durEx, D.spec('cam_lobe_height_exhaust') - D.baseD);
+  const profIn = profile(durIn, lift, { r: 7, c: 6, w: 3, f: 42 }), profEx = profile(durEx, D.spec('cam_lobe_height_exhaust') - D.baseD, { r: 8, c: 12, w: 3, f: 46 });
   // Cam angle from lobe centre for cylinder c. Cams turn at half crank speed.
   const camPhase = (th, c, intake) => { const centre = FIRE_AT[c] + 360 + (intake ? clIn : -clEx); return mod((th - centre) / 2 + 180, 360) - 180; };
   const valveLift = (th, c, intake) => (intake ? profIn : profEx).liftAt(camPhase(th, c, intake));

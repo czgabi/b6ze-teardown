@@ -25,7 +25,7 @@ for (const id of ov.add) order.push([id, ov.groups[id]]);
 // The scan's section E pages sit at leaf = page + 129; one research file had them one too high.
 const fixLeaf = o => { if (Array.isArray(o)) o.forEach(fixLeaf); else if (o && typeof o === 'object') { const m = /^E-(\d+)$/.exec(o.page || ''); if (m && o.leaf) o.leaf = +m[1] + 129; Object.values(o).forEach(fixLeaf); } };
 [spec, mat, geo].forEach(fixLeaf);
-for (const [id, patch] of Object.entries(ov.specs)) Object.assign(spec.specs.find(s => s.id === id), patch, { decided_in: 'research/overrides.json' });
+for (const [id, patch] of Object.entries(ov.specs)) { let s = spec.specs.find(x => x.id === id); if (!s) spec.specs.push(s = { id }); Object.assign(s, patch, { decided_in: 'research/overrides.json' }); }
 spec.interference.contrary = ov.interference_contrary;
 if (ov.interference_new) { spec.interference.supporting.push(...ov.interference_new.sources.map(s => ({ page: null, leaf: null, ...s }))); spec.interference.later_findings = ov.interference_new.notes; }
 // A shape whose every size is filler is INVENTED, whatever the research file called it.

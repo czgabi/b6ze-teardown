@@ -16,6 +16,6 @@ for (const mod of want) {
         const big = n > 65535, ix = big ? m.idx : new Uint16Array(m.idx); man.meshes[key] = { n, t: ix.length / 3, big, lo, sc, hi, p: push(q), f: push(nf), i: push(ix) }; }
       rows.push({ mesh: key, ...(it.at ? { at: it.at.map(x => +x.toFixed(6)) } : {}), ...(it.mot ? { mot: it.mot } : {}) }); } };
   const m = await import(pathToFileURL(path.join(dir, mod + '.mjs'))); await m.default({ ...C, L, add });
-  fs.writeFileSync(path.join(out, mod + '.bin'), Buffer.concat(chunks)); fs.writeFileSync(path.join(out, mod + '.json'), JSON.stringify(man));
+  for (const [ext, data] of [['.bin', Buffer.concat(chunks)], ['.json', JSON.stringify(man)]]) { const f = path.join(out, mod + ext); fs.writeFileSync(f + '.tmp', data); fs.renameSync(f + '.tmp', f); } // rename, so a reader never sees half a file
   const tri = Object.values(man.meshes).reduce((a, x) => a + x.t, 0); console.log(`${mod}: ${Object.keys(man.parts).length} parts, ${Object.keys(man.meshes).length} meshes, ${(tri / 1000).toFixed(0)}k triangles, ${(off / 1e6).toFixed(1)} MB, ${((Date.now() - t0) / 1000).toFixed(1)} s`);
 }
