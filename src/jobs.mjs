@@ -82,7 +82,7 @@ export const NEEDS = {
   'plugs:dipstick': '',
   'plugs:dipstick_tube': 'way plugs:dipstick',
   'hangers:breather_hose': '',
-  'hangers:engine_hanger_front': 'way hangers:breather_hose',
+  'hangers:engine_hanger_front': 'tool hangers:breather_hose',
   'hangers:engine_hanger_rear': 'tool intake:fuel_pressure_regulator, way intake:regulator_vacuum_hose',
   'pump_pulley:water_pump_pulley_bolts': '',
   'pump_pulley:water_pump_pulley': 'way alternator:alternator_belt, way pump_pulley:water_pump_pulley_bolts, way water_side:water_bypass_hose',
@@ -100,7 +100,7 @@ export const NEEDS = {
   'cam_cover:cam_cover_gasket': 'way cam_cover:cam_cover, way cam_cover:pcv_valve',
   'belt_covers:timing_cover_bolts': 'tool alternator:alternator_belt, tool crank_pulley:crank_accessory_pulley, tool intake:air_valve_outlet_hose',
   'belt_covers:timing_cover_upper': 'way alternator:alternator_belt, way belt_covers:timing_cover_bolts, way cam_cover:breather_metal_pipe, way cam_cover:cam_cover, way cam_cover:cam_cover_bolts, way cam_cover:cam_cover_gasket, way hangers:breather_hose, way pump_pulley:water_pump_pulley',
-  'belt_covers:timing_cover_middle': 'way alternator:alternator, way alternator:alternator_belt, way belt_covers:timing_cover_bolts, way belt_covers:timing_cover_upper, way intake:air_valve_outlet_hose, way pump_pulley:water_pump_pulley, way water_side:water_bypass_hose',
+  'belt_covers:timing_cover_middle': 'way alternator:alternator_belt, way belt_covers:timing_cover_bolts, way belt_covers:timing_cover_upper, way intake:air_valve_outlet_hose, way pump_pulley:water_pump_pulley, way pump_pulley:water_pump_pulley_bolts, way water_side:water_bypass_hose',
   'belt_covers:timing_cover_lower': 'way alternator:alternator_belt, way belt_covers:timing_cover_bolts, way crank_pulley:crank_accessory_pulley, way pump_pulley:water_pump_pulley',
   'belt_covers:timing_cover_gaskets': 'way belt_covers:timing_cover_lower, way belt_covers:timing_cover_middle, way belt_covers:timing_cover_upper',
   'timing_belt:timing_belt': 'way alternator:alternator_belt, way belt_covers:timing_cover_lower, way belt_covers:timing_cover_middle, way belt_covers:timing_cover_upper, way cam_cover:cam_cover, way crank_pulley:crank_accessory_pulley, way crank_pulley:timing_belt_guide_plate, way crank_pulley:timing_belt_outer_plate, way intake:air_valve_outlet_hose, way pump_pulley:water_pump_pulley, way water_side:water_bypass_hose',
@@ -122,7 +122,7 @@ export const NEEDS = {
   'camshafts:intake_camshaft': 'way cam_cover:cam_cover, way cam_cover:cam_cover_baffles, way cam_cover:cam_cover_gasket, way cam_cover:pcv_valve, way cam_pulleys:cam_pulley_bolts, way cam_pulleys:intake_cam_pulley, way camshafts:cam_bearing_caps, way camshafts:cam_cap_bolts, way camshafts:cam_seals',
   'camshafts:exhaust_camshaft': 'way cam_cover:cam_cover, way cam_cover:cam_cover_baffles, way cam_cover:cam_cover_gasket, way cam_cover:oil_filler_cap, way cam_pulleys:cam_pulley_bolts, way cam_pulleys:exhaust_cam_pulley, way camshafts:cam_bearing_caps, way camshafts:cam_cap_bolts, way camshafts:cam_seals',
   'lifters:hydraulic_lifters': 'way cam_cover:cam_cover, way cam_cover:cam_cover_baffles, way cam_cover:oil_filler_cap, way cam_cover:pcv_valve, way camshafts:cam_bearing_caps, way camshafts:cam_cap_bolts, way camshafts:exhaust_camshaft, way camshafts:intake_camshaft',
-  'seal_plate:timing_seal_plate': 'way belt_covers:timing_cover_bolts, way belt_covers:timing_cover_gaskets, way belt_covers:timing_cover_middle, way belt_covers:timing_cover_upper, way cam_cover:cam_cover, way cam_cover:cam_cover_gasket, way cam_pulleys:cam_pulley_bolts, way cam_pulleys:exhaust_cam_pulley, way cam_pulleys:intake_cam_pulley, way timing_belt:timing_belt',
+  'seal_plate:timing_seal_plate': 'way belt_covers:timing_cover_bolts, way belt_covers:timing_cover_gaskets, way belt_covers:timing_cover_middle, way belt_covers:timing_cover_upper, way cam_cover:breather_metal_pipe, way cam_cover:cam_cover, way cam_cover:cam_cover_gasket, way cam_pulleys:cam_pulley_bolts, way cam_pulleys:exhaust_cam_pulley, way cam_pulleys:intake_cam_pulley, way hangers:breather_hose, way timing_belt:timing_belt',
   'seal_plate:water_thermoswitch': '',
   'seal_plate:thermostat_housing': 'with seal_plate:thermostat, with seal_plate:thermostat_case, with seal_plate:thermostat_gasket, way seal_plate:water_thermoswitch',
   'seal_plate:thermostat_gasket': 'with seal_plate:thermostat, with seal_plate:thermostat_housing',
@@ -252,6 +252,8 @@ export const FIXES = [
   { id: 'seal_before_clip', nodes: ['guides:valve_guide_clips'], add: ['guides:valve_stem_seals'], page: 'B-40', why: 'The stem seal sits on the guide and comes off first (items 14 and 15).' },
   { id: 'caps_before_pistons', nodes: ['pistons:pistons'], add: ['rods:rod_caps'], page: 'B-45', why: 'The rod cap comes off first (items 1 and 2), or the rod stays on the crank.' },
   { id: 'thermostat_cover', nodes: ['seal_plate:thermostat', 'seal_plate:thermostat_gasket', 'seal_plate:thermostat_housing'], drop: ['seal_plate:thermostat_case'], page: 'E-8', why: 'Only the cover comes off. The case stays on the head.' },
+  { id: 'pump_under_thermostat', nodes: ['water_pump:water_pump', 'water_pump:water_pump_gasket'], drop: ['seal_plate:thermostat_case'], page: 'E-9', why: 'In the 3D guide the pump slides straight forward, where the thermostat housing would hang in its way. The manual takes the pump out with the housing on.' },
+  { id: 'alternator_beside_bracket', nodes: ['alternator:alternator', 'alternator:alternator_adjuster'], drop: ['manifold_stay:intake_manifold_support'], page: 'D-9', why: 'The manifold bracket leaves no room for a long straight socket. The manual takes the alternator off with the bracket on.' },
   { id: 'fan_switch_stays', nodes: ['seal_plate:thermostat_housing', 'seal_plate:thermostat_case', 'seal_plate:thermostat_housing_oring'], drop: ['seal_plate:water_thermoswitch'], page: 'E-8', why: 'The fan switch stays in its housing. The manual only unplugs it (item 2).' },
 ];
 
@@ -262,14 +264,14 @@ export const FREE = {
 };
 const BATTERY = ['Negative battery cable. Get the radio code first'], COOLANT = ['Drain the coolant'], FUEL = ['Release the fuel pressure. No sparks or flames'];
 const n = (step, ...parts) => parts.map(p => `${step}:${p}`);
-const BELT = [['Air intake pipe'], ['Upper radiator hose'], ['Water hoses at the thermostat housing', n('intake', 'air_valve_outlet_hose')], ['Power steering or air conditioning belt'], ['Alternator belt', n('alternator', 'alternator_belt')], ['Water pump pulley', n('pump_pulley', 'water_pump_pulley_bolts', 'water_pump_pulley')], ['Plate', n('crank_pulley', 'crank_pulley_small_bolts', 'crank_pulley_plate')], ['Crank pulley', n('crank_pulley', 'crank_accessory_pulley')], ['Outer guide plate', n('crank_pulley', 'timing_belt_outer_plate')], ['Inner guide plate', n('crank_pulley', 'timing_belt_guide_plate')], ['Ignition coil and leads', n('ignition', 'plug_wires', 'plug_wire_protectors', 'coil_pack')], ['Spark plugs', n('plugs', 'spark_plugs')], ['Cylinder head cover', [...n('intake', 'pcv_hose'), ...n('hangers', 'breather_hose'), ...n('cam_cover', 'cam_cover_bolts', 'breather_metal_pipe', 'cam_cover', 'cam_cover_baffles', 'cam_cover_gasket')]], ['Upper, middle and lower belt covers', n('belt_covers', 'timing_cover_bolts', 'timing_cover_upper', 'timing_cover_middle', 'timing_cover_lower', 'timing_cover_gaskets')], ['Timing belt', n('timing_belt', 'timing_belt')]];
+const BELT = [['Air intake pipe'], ['Upper radiator hose'], ['Water hoses at the thermostat housing', [...n('intake', 'air_valve_outlet_hose'), ...n('water_side', 'water_bypass_hose')]], ['Power steering or air conditioning belt'], ['Alternator belt', n('alternator', 'alternator_belt')], ['Water pump pulley', n('pump_pulley', 'water_pump_pulley_bolts', 'water_pump_pulley')], ['Plate', n('crank_pulley', 'crank_pulley_small_bolts', 'crank_pulley_plate')], ['Crank pulley', n('crank_pulley', 'crank_accessory_pulley')], ['Outer guide plate', n('crank_pulley', 'timing_belt_outer_plate')], ['Inner guide plate', n('crank_pulley', 'timing_belt_guide_plate')], ['Ignition coil and leads', n('ignition', 'plug_wires', 'plug_wire_protectors', 'coil_pack')], ['Spark plugs', n('plugs', 'spark_plugs')], ['Cylinder head cover', [...n('intake', 'pcv_hose'), ...n('hangers', 'breather_hose'), ...n('cam_cover', 'cam_cover_bolts', 'breather_metal_pipe', 'cam_cover', 'cam_cover_baffles', 'cam_cover_gasket')]], ['Upper, middle and lower belt covers', n('belt_covers', 'timing_cover_bolts', 'timing_cover_upper', 'timing_cover_middle', 'timing_cover_lower', 'timing_cover_gaskets')], ['Timing belt', n('timing_belt', 'timing_belt')]];
 const PULLEYS = [['Tensioner and spring', n('tensioner', 'tensioner_lock_bolt', 'tensioner_spring', 'tensioner_pulley')], ['Idler', n('tensioner', 'idler_bolt', 'idler_pulley')]];
 const PAN = [['Under cover'], ['Drain the oil', n('oil_filter', 'oil_drain_plug', 'oil_drain_washer')], ['Oil level gauge and pipe', n('plugs', 'dipstick', 'dipstick_tube')], ['Intermediate shaft of the steering'], ['Engine mount nuts, then lift the engine slightly'], ['Crossmember bolts and nuts, then lower it about 100 mm. Mind the brake, steering and air conditioning hoses'], ['Oil pan, with its end gaskets', n('sump', 'oil_pan_bolts', 'oil_pan', 'oil_pan_gasket_a', 'oil_pan_gasket_b')]];
 const HEAD = [BATTERY, FUEL, COOLANT, ['Air cleaner assembly'], ['Accelerator cable'], ['Hoses'], ['Wiring harnesses'], ['Exhaust manifold insulator', n('heat_shield', 'exhaust_manifold_heat_shield')], ['Water bypass pipe', n('water_side', 'water_bypass_pipe')], ...BELT, ['Front exhaust pipe'], ['Intake manifold bracket', n('manifold_stay', 'intake_manifold_support')], ['Cylinder head bolts', n('head_off', 'head_bolts', 'head_bolt_washers')], ['Cylinder head, with camshafts and manifolds', n('head_off', 'cylinder_head')]];
 
 // Work on the car itself that the manual lists with these parts. It is outside this model: named here, not explained.
 export const CAR = [
-  { page: 'B-12', when: n('timing_belt', 'timing_belt'), items: [...[BATTERY, COOLANT, ...BELT].filter(x => !x[1]).map(x => x[0]), 'Any other water hose at the thermostat housing'] },
+  { page: 'B-12', when: n('timing_belt', 'timing_belt'), items: [BATTERY, COOLANT, ...BELT].filter(x => !x[1]).map(x => x[0]) },
   { page: 'B-24', when: n('oil_pump_strip', 'front_main_seal'), items: [BATTERY[0], 'Under cover'] },
   { page: 'B-16', when: n('head_off', 'cylinder_head'), items: HEAD.filter(x => !x[1]).map(x => x[0]) },
   { page: 'B-26', when: n('flywheel', 'flywheel'), items: [BATTERY[0], 'Transmission', 'Clutch cover and disc'] },
@@ -285,7 +287,7 @@ export const CAR = [
 ];
 
 // Hoses that a job only pulls off: the guide step they belong to is about something else, so its text and warnings are left out.
-export const SMALL = n('intake', 'pcv_hose', 'air_valve_outlet_hose').concat(n('hangers', 'breather_hose'));
+export const SMALL = n('intake', 'pcv_hose', 'air_valve_outlet_hose').concat(n('hangers', 'breather_hose'), n('water_side', 'water_bypass_hose'));
 
 // goal: the nodes the job is after. manual: [item, nodes] in the manual's order, or [item] alone for work on the car. also: guide notes that advise more work while you are there.
 export const JOBS = [
