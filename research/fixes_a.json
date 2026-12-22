@@ -164,9 +164,586 @@
     "method": "two head photos: 345 and 350",
     "error": "+/-6"
    }
+  },
+  "exhaust_manifold": {
+   "flange_length": {
+    "value": 339,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   },
+   "flange_height": {
+    "value": 75,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   },
+   "runner_outer_diameter": {
+    "value": 38,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "34.8, 37.2 and 39.6 read on three tubes; three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   },
+   "collector_diameter": {
+    "value": 74,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-5"
+   },
+   "outlet_offset_from_flange": {
+    "value": 105,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "middle of the outlet face, outward from the outer face of the head flange; three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-6"
+   },
+   "outlet_centre_xy": {
+    "value": [
+     248,
+     41
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-6"
+   },
+   "outlet_axis": {
+    "value": [
+     0.66,
+     -0.67,
+     0.34
+    ],
+    "unit": null,
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "outlet_bore": {
+    "value": 50,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   },
+   "outlet_pipe_inner": {
+    "value": 42,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   },
+   "outlet_stud_triangle": {
+    "value": [
+     83,
+     84,
+     56
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   },
+   "outlet_stud_protrusion": {
+    "value": 29,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three photos of the genuine B61P-13-450B, cameras solved on the nine stud holes (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   }
+  },
+  "exhaust_manifold_gasket": {
+   "length": {
+    "value": 336,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "plane fit on one photo of the genuine gasket, scaled on the stud pattern (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   },
+   "bolt_holes": {
+    "value": 11,
+    "unit": "pcs",
+    "confidence": "SINGLE SOURCE",
+    "method": "counted on the photo of the genuine gasket (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "extra_holes_xy": {
+    "value": [
+     [
+      0,
+      267
+     ],
+     [
+      257,
+      266
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same fit; the head has two threaded holes without studs there (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   },
+   "port_opening": {
+    "value": [
+     46,
+     26
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same fit; only the width was measured (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   }
+  },
+  "exhaust_manifold_studs": {
+   "protrusion": {
+    "value": 27,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photos of a new genuine head: tips measured from below with the camera solved on the head bolt holes; in the close-up the bare stud is about 2.7 times its own diameter (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   }
+  },
+  "oxygen_sensor": {
+   "length": {
+    "value": 88,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo, scaled on an assumed 22 mm hexagon; the part is tilted in the photo (checked in research/check_shapes.json)",
+    "error": "+/-10"
+   },
+   "cage_diameter": {
+    "value": 11.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same photo and same assumed hexagon (checked in research/check_shapes.json)",
+    "error": "+/-1.5"
+   },
+   "wires": {
+    "value": 1,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "photo of the genuine part and a Denso listing: one wire, not heated (checked in research/check_shapes.json)",
+    "error": null
+   }
+  },
+  "coil_pack": {
+   "coils": {
+    "value": 2,
+    "unit": "pcs",
+    "confidence": "SINGLE SOURCE",
+    "method": "counted on the photo of the genuine part (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "tower_diameter": {
+    "value": 14,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   },
+   "tower_visible_length": {
+    "value": 63,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-6"
+   },
+   "tower_pitch": {
+    "value": [
+     25,
+     38,
+     25
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   },
+   "coil_body_width": {
+    "value": 42,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   }
+  },
+  "coil_bracket": {
+   "ear_hole_spacing": {
+    "value": 146,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-5"
+   },
+   "shield_width": {
+    "value": 182,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-13"
+   },
+   "height": {
+    "value": 130,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-10"
+   },
+   "foot_width": {
+    "value": 39,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   },
+   "foot_hole_diameter": {
+    "value": 19,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   },
+   "foot_hole_below_ears": {
+    "value": 87,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine part seen straight on; all sizes rest on the 146 mm between the two ears, which was measured in a cam cover photo (checked in research/check_shapes.json)",
+    "error": "+/-7"
+   },
+   "upper_mount_points_xz": {
+    "value": [
+     [
+      323,
+      -23
+     ],
+     [
+      331,
+      122.5
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "straight-down photo of a bare cam cover, scaled on the plug holes; which seller listing it came from was not recorded (checked in research/check_shapes.json)",
+    "error": "+/-5"
+   }
+  },
+  "plug_wires": {
+   "relative_lengths": {
+    "value": [
+     1,
+     0.7,
+     0.47,
+     0.36
+    ],
+    "unit": null,
+    "confidence": "INFERRED",
+    "method": "photo of a four-lead set for this engine (checked in research/check_shapes.json)",
+    "error": "+/-0.1"
+   }
+  },
+  "cam_angle_sensor": {
+   "body_diameter": {
+    "value": 76,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of the genuine 1.6 part, by its ratio to the 44 mm neck (checked in research/check_shapes.json)",
+    "error": "+/-8"
+   },
+   "spigot": {
+    "value": 44,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "the 38 x 3.5 O-ring belongs in a 44 bore; no page states it for this sensor (checked in research/check_shapes.json)",
+    "error": "+/-1.5"
+   },
+   "rear_face_of_head_x": {
+    "value": 346,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of a new genuine head (checked in research/check_shapes.json)",
+    "error": "+/-6"
+   }
+  },
+  "cam_angle_sensor_oring": {
+   "section": {
+    "value": 3.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "one page gives AS-222, 38 x 3.5, for a 1.8 car; the Mazda number fits a metric P38 ring, also 3.5 (checked in research/check_shapes.json)",
+    "error": "+/-0.3"
+   }
+  },
+  "cas_housing_cap": {
+   "sensor_bore_diameter": {
+    "value": 44.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "has to fit the 44 mm neck of the sensor (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   },
+   "rear_face_x": {
+    "value": 346,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of a new genuine head (checked in research/check_shapes.json)",
+    "error": "+/-6"
+   }
+  },
+  "intake_manifold_gasket": {
+   "thickness": {
+    "value": 0.5,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Ajusa prints 345 x 90 x 0.5 (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "overall_size": {
+    "value": [
+     345,
+     90
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Ajusa prints 345 x 90 x 0.5 (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "fixing_positions_xy": {
+    "value": [
+     [
+      -34.6,
+      282.8
+     ],
+     [
+      42.7,
+      282.8
+     ],
+     [
+      129,
+      282.8
+     ],
+     [
+      215.3,
+      282.8
+     ],
+     [
+      292.6,
+      282.8
+     ],
+     [
+      9,
+      214.5
+     ],
+     [
+      90.4,
+      214.5
+     ],
+     [
+      167.6,
+      214.5
+     ],
+     [
+      249,
+      214.5
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "read from photos of the faces and set to the 86 mm spacing; the Ajusa gasket photo agrees within 2 mm",
+    "error": "+/-2"
+   },
+   "port_opening": {
+    "value": [
+     44.6,
+     45.2
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on the Ajusa photo, scaled on the printed length (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "slot": {
+    "value": [
+     46,
+     11
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "coolant slot between ports 3 and 4, same photo",
+    "error": null
+   },
+   "round_hole": {
+    "value": 15,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "coolant hole between ports 1 and 2, same photo",
+    "error": null
+   }
+  },
+  "intake_manifold": {
+   "flange_length": {
+    "value": 345,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "assumes the flange is as long as its gasket, printed 345 by Ajusa (checked in research/check_shapes.json)",
+    "error": "+/-3"
+   },
+   "port_at_face": {
+    "value": [
+     45,
+     35
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "dimensioned drawing in the FIA form of the sister engine (B6 DOHC turbo), height with the injector notch (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   },
+   "flange_bolts_x_top": {
+    "value": [
+     -34.6,
+     42.7,
+     129,
+     215.3,
+     292.6
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "as the gasket",
+    "error": "+/-2"
+   },
+   "flange_bolts_x_bottom": {
+    "value": [
+     9,
+     90.4,
+     167.6,
+     249
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "as the gasket",
+    "error": "+/-2"
+   }
+  },
+  "throttle_body": {
+   "flange_square": {
+    "value": 86,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure 05U0FX-110, scaled on the 55 mm bore (checked in research/check_shapes.json)",
+    "error": "+/-5"
+   },
+   "bolt_pattern": {
+    "value": [
+     62,
+     71,
+     63
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top pair apart, bottom pair apart, height between them; factory figure 05U0FX-110, scaled on the 55 mm bore (checked in research/check_shapes.json)",
+    "error": "+/-4"
+   },
+   "water_pipe_outer_diameter": {
+    "value": 8.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure 05U0FX-110, scaled on the 55 mm bore (checked in research/check_shapes.json)",
+    "error": "+/-1.5"
+   }
+  },
+  "throttle_position_sensor": {
+   "height": {
+    "value": 70,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure 05U0FX-110, scaled on the 55 mm bore (checked in research/check_shapes.json)",
+    "error": "+/-8"
+   }
+  },
+  "injector_seals_lower": {
+   "outer_diameter": {
+    "value": 15,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo ratio of 1.68 to the 9 mm bore (checked in research/check_shapes.json)",
+    "error": "+/-1"
+   },
+   "inner_diameter": {
+    "value": 9,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Febest prints 9 for JE06-13-257 (checked in research/check_shapes.json)",
+    "error": null
+   },
+   "lobes": {
+    "value": 12,
+    "unit": "pcs",
+    "confidence": "SINGLE SOURCE",
+    "method": "counted on the Ajusa photo (checked in research/check_shapes.json)",
+    "error": null
+   }
+  },
+  "injector_seals_upper": {
+   "outer_diameter": {
+    "value": 11.6,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "the O-ring: Ajusa prints 11.6 x 7.8 x 1.9, DR Motor 7.7 inside (checked in research/check_shapes.json)",
+    "error": "+/-0.2"
+   },
+   "section": {
+    "value": 1.9,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Ajusa prints 1.9",
+    "error": null
+   }
+  },
+  "fuel_rail": {
+   "length": {
+    "value": 304,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure 05U0FX-173, scaled on the injector spacing (checked in research/check_shapes.json)",
+    "error": "+/-8"
+   },
+   "section": {
+    "value": 16,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure 05U0FX-173, scaled on the injector spacing (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   }
+  },
+  "fuel_injectors": {
+   "length": {
+    "value": 75,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure only; it cannot size the part, so the margin is wide (checked in research/check_shapes.json)",
+    "error": "+/-11"
+   }
+  },
+  "fuel_pressure_regulator": {
+   "diameter": {
+    "value": 38,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory figure 05U0FX-173, scaled on the injector spacing (checked in research/check_shapes.json)",
+    "error": "+/-6"
+   }
   }
  },
- "dims_drop": {},
+ "dims_drop": {
+  "coil_pack": [
+   "width_z"
+  ],
+  "throttle_position_sensor": [
+   "diameter"
+  ]
+ },
  "dims_sources": {
   "head_gasket": [
    {
@@ -214,14 +791,266 @@
     "says": "Head gasket photo that places the deck holes",
     "checked": "2026-12-22"
    }
+  ],
+  "exhaust_manifold": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+    "says": "Three photos of the genuine B61P-13-450B: flange outline, tube route, collector, outlet flange, shield clips",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_manifold_gasket": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+    "says": "Photo of the genuine B695-13-460A: eleven holes, a round ear at each, two small tabs on the lower edge",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_manifold_studs": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+    "says": "Studs in place: plain collar between the two threads, flat tip",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_manifold_nuts": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-lock-nut-1353",
+    "says": "Photo: hexagon nut with a wide round flange, 14 across flats",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_manifold_heat_shield": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-heat-shield-na-16-2620/2576",
+    "says": "Photo of the genuine B61P-13-380D: outline, folds, dimples, raised hand and HOT mark",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oxygen_sensor": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+    "says": "Photo of B61R-18-861A: slotted cage, brass-coloured collar, crimped sleeve in steps, one-pin plug",
+    "checked": "2026-12-22"
+   }
+  ],
+  "coil_pack": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+    "says": "Photo of the genuine coil pack: two coils, four long towers, plate, harness with three plugs",
+    "checked": "2026-12-22"
+   }
+  ],
+  "coil_bracket": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+    "says": "Photo of the genuine coil pack with its bracket",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+    "says": "Engine from above: the two ears bolt to the cam cover (confirms the mounting, not the size)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "plug_wires": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-ngk-ignition-lead-set-6mm-blue-199",
+    "says": "Photo of a replacement set: angled coil caps, ribbed necks, long plug tubes, four lengths",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cam_angle_sensor": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-camshaft-position-sensor-16-1420",
+    "says": "Photo of the genuine B61P-18-230A: slotted ear, ribs in the open face, two-lug drive, plug",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+    "says": "O-ring of the sensor: AS-222, 38 x 3.5 (written about a 1.8 car)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cam_angle_sensor_oring": [
+   {
+    "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+    "says": "AS-222, 38 x 3.5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cas_housing_cap": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+    "says": "Rear of the intake cam: separate cap with two bolts and three threaded lugs around the bore",
+    "checked": "2026-12-22"
+   }
+  ],
+  "intake_manifold_gasket": [
+   {
+    "url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+    "says": "345 x 90 x 0.5; photo gives ports, bolt holes and coolant holes",
+    "checked": "2026-12-22"
+   }
+  ],
+  "intake_manifold": [
+   {
+    "url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+    "says": "Gasket of the head flange: length and hole places",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+    "says": "Drawing of the manifold port at the head side, sister engine",
+    "checked": "2026-12-22"
+   }
+  ],
+  "throttle_body": [
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+    "says": "Figure 05U0FX-110: throttle body from the front, with flange, bolts and air slots",
+    "checked": "2026-12-22"
+   }
+  ],
+  "throttle_body_gasket": [
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+    "says": "Figure 05U0FX-110: flange outline and openings that the gasket has to follow",
+    "checked": "2026-12-22"
+   }
+  ],
+  "throttle_position_sensor": [
+   {
+    "url": "https://spareto.com/products/meat-and-doria-sensor-throttle-position/83089",
+    "says": "Photo: flat square black box, metal plate, two slotted ears, three-pin plug",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/facet-sensor-throttle-position/10-5066",
+    "says": "Photo of the same form from a second maker",
+    "checked": "2026-12-22"
+   }
+  ],
+  "injector_seals_lower": [
+   {
+    "url": "https://spareto.com/products/ajusa-gasket-seal/00897300",
+    "says": "Photo: thick ring with twelve rounded lobes",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/febest-seal-ring-nozzle-holder/tt-sjr",
+    "says": "Inner diameter 9, lists JE06-13-257",
+    "checked": "2026-12-22"
+   }
+  ],
+  "injector_seals_upper": [
+   {
+    "url": "https://spareto.com/products/ajusa-seal-ring-injector/16096900",
+    "says": "11.6 x 7.8 x 1.9",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+    "says": "Figure 05U0FX-173: thin O-ring above a separate thick grommet",
+    "checked": "2026-12-22"
+   }
+  ],
+  "fuel_rail": [
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+    "says": "Figure 05U0FX-173: square bar, four cups, feed pipe looped over the front, regulator at the rear",
+    "checked": "2026-12-22"
+   }
+  ],
+  "fuel_pressure_regulator": [
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+    "says": "Figure 05U0FX-173: round can with a rolled rim and a two-ear plate",
+    "checked": "2026-12-22"
+   }
+  ],
+  "idle_air_control_valve": [
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+    "says": "Figure 05U0FX-110: valve block under the throttle body, about 50 high, with air inlet and two coolant pipes",
+    "checked": "2026-12-22"
+   }
   ]
  },
  "geometry_set": {
   "head_gasket": {
-   "geom_confidence": "VERIFIED",
+   "geom_confidence": "INFERRED",
    "description": "Fibre sheet with a folded steel ring round each of the four 79.5 mm bores. The hole pattern is not symmetrical: split oval slots at both exhaust corners and at the rear intake corner, an oval slot and a slanted slot on bumps of the intake edge, four round water holes on the exhaust side, small holes between the cylinders.",
    "position": "On the block deck, Y 206.6 to 207.8.",
    "reasoning": "Outline and holes measured on the Elring 016.590 photo (0.39 mm per pixel); Corteco and Payen show the same pattern. The outline of the bumps between the measured points is drawn by eye, about 2 mm."
+  },
+  "exhaust_manifold": {
+   "position": "Against the exhaust port face, head flange Z 82 to 92, outlet near X 248, Y 41, Z 197.",
+   "reasoning": "Shape and place come from three photos of the genuine part, with the cameras solved on the stud pattern. The part shown is 450B; the US 1990 number is 450A, and no difference between them was found or ruled out."
+  },
+  "exhaust_manifold_gasket": {
+   "description": "Thin plate with four oval ports, eleven bolt holes each in its own round ear, scalloped edges between them, and a small tab beside each of the two outer lower holes.",
+   "position": "On the exhaust port face of the head, Z 80 to 81.",
+   "reasoning": "Outline measured on one photo of the genuine 1.6 gasket."
+  },
+  "exhaust_manifold_studs": {
+   "description": "Studs threaded at both ends, with a plain collar of the same diameter between the threads."
+  },
+  "exhaust_manifold_nuts": {
+   "description": "Hexagon nuts with a wide round flange; the hexagon is only the upper part.",
+   "reasoning": "Form from one photo of the genuine spare nut B6S7-13-465. That US 1990 cars left the factory with this type is not shown."
+  },
+  "exhaust_manifold_heat_shield": {
+   "description": "One pressed sheet in the shape of a T: a long upper edge with a narrow folded lip, a roof that bulges over the tubes and a tongue that tapers over the collector. A raised hand with the word HOT sits below the middle of the long edge. Four bolts, each in a shallow dimple.",
+   "reasoning": "Outline, folds and mark follow one photo of the genuine 380D, a later number, with its camera solved on the four bolt holes. The holes sit on the four clips measured on the manifold. Depth between the holes is by eye."
+  },
+  "oxygen_sensor": {
+   "description": "Slotted round cage, thread, large hexagon, short brass-coloured collar, plain tube and a crimped sleeve in three steps. One wire leads to a one-pin plug."
+  },
+  "coil_pack": {
+   "description": "Two moulded coils side by side, each with two long upright round towers, so four parallel tubes stand in a row. Gold cross-head screws hold them to the bracket. A short harness ends in a white plug, a black plug and a grey three-pin plug at one upper corner.",
+   "reasoning": "Shape from one clear photo of the genuine part. The catalogue changes the coil assembly at VIN 152930; which one the photo shows is not stated. Depth along the engine is by eye."
+  },
+  "coil_bracket": {
+   "description": "One black pressed plate standing upright behind the coils, with a rolled top edge and swept wings. A flat ear at each end takes one upright bolt into the cam cover. Below the coils the plate narrows to a single foot with a large hole, bolted to the back of the head.",
+   "reasoning": "Front view from a photo of the genuine part, mounting points from a photo of a cam cover. The bend of the plate seen from the side, and the place and size of the foot bolt, are inferred from the parts it has to clear."
+  },
+  "cam_angle_sensor": {
+   "description": "Grey cast body with a stepped neck. Its open face shows ribs around a hub and a drive with two lugs. One large three-cornered ear with two pockets carries the long curved slot for the lock bolt. A black square plug stands out beside the ear. Turning the sensor sets the timing."
+  },
+  "intake_manifold_gasket": {
+   "geom_confidence": "INFERRED",
+   "description": "Thin sheet with four ports, each with an injector notch, nine bolt holes in ears, a coolant slot between ports 3 and 4 and a round coolant hole between ports 1 and 2. A wide web joins the two middle lower holes.",
+   "position": "Between head and intake manifold, Z -100 to -100.5.",
+   "reasoning": "Openings and holes follow the photo of the Ajusa 13095100 gasket. The outer edge between the holes is drawn after the same photo, not measured point by point."
+  },
+  "throttle_position_sensor": {
+   "geom_confidence": "INFERRED",
+   "description": "Flat, nearly square black box with rounded corners on a metal plate. Two slotted ears on opposite sides take the screws. A three-pin plug leaves one side.",
+   "reasoning": "Form from photos of two replacement makers; the factory figure also draws a box. Height scaled from that figure. Width, depth and which way the plug points are by eye."
+  },
+  "injector_seals_lower": {
+   "geom_confidence": "INFERRED",
+   "description": "Thick rubber ring with twelve rounded lobes round the outside and a plain bore.",
+   "reasoning": "Form from the Ajusa photo; the factory figure draws the same lobes. Its height is by eye."
+  },
+  "injector_seals_upper": {
+   "geom_confidence": "INFERRED",
+   "description": "Two pieces for each injector: a thin O-ring in the cup of the fuel rail and, below it, a separate thick black grommet with one groove round it.",
+   "reasoning": "O-ring size printed by two makers. The grommet follows the factory figure; its size is by eye."
+  },
+  "fuel_rail": {
+   "geom_confidence": "INFERRED",
+   "description": "Straight square bar with four round cups at the injector spacing and two mounting lugs. A steel feed pipe loops over the top at the front, held by a small post. The regulator sits at the rear end.",
+   "reasoning": "Drawn after factory figure 05U0FX-173. Where the open end of the feed pipe points is by eye."
+  },
+  "idle_air_control_valve": {
+   "description": "Cast block under the throttle body. On the front a round air inlet beside a fluted cap, on the engine side a round black solenoid with its plug. One coolant pipe leaves straight, the other is bent downwards."
+  },
+  "cas_housing_cap": {
+   "geom_confidence": "INFERRED",
+   "description": "Separate cap over the bore of the cam angle sensor, held by two flanged bolts.",
+   "reasoning": "Form follows a photo of a new genuine head; the bore follows the neck of the sensor."
   }
  }
 }

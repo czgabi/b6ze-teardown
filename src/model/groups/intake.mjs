@@ -6,7 +6,7 @@ export default function ({ D, V, L, add, parts }) {
   const fb = (d, L) => bolt({ d, L, af: { 6: 10, 8: 12, 10: 14 }[d], flange: { 6: 14, 8: 17.5, 10: 21 }[d], finish: 'zinc' }), nut8 = nut({ d: 8, af: 12, flange: 17.5, finish: 'zinc' }); // nut 99940-0801
   const cast = (f, b, e, m, t) => sculpt(L, f, b, e, m, t);
   const { hypot, min, max, abs, sin, cos, PI, round } = Math;
-  const CX = D.cylX, P = CX[1] - CX[0], PY = 249, FACE = -100.5, BACK = -113, KX = P / 85.5, kx = a => a.map(x => x * KX);   // head flange: machined face behind a 0.5 mm gasket, and outer side. Bolt places were read on a pitch of 85.5; the Ajusa gasket confirms them on 86 within half a millimetre
+  const CX = D.cylX, P = CX[1] - CX[0], PY = 249, FACE = -100.5, BACK = -113, KX = P / 85.5, kx = a => a.map(x => x * KX);   // head flange: machined face behind a 0.5 mm gasket, and outer side. Bolt places were read on a pitch of 85.5; on 86 the photo of the Ajusa gasket agrees within 2 mm
   const TOPB = kx([-34.4, 42.5, 128.25, 214, 290.9]).map(x => [x, 282.8]), BOTB = kx([8.9, 89.9, 166.6, 247.6]).map(x => [x, 214.5]), FB = [...TOPB, ...BOTB];
   const PLY = 330, PLZ = -200, TBY = 304, TBZ = -215, XF = -70;                      // plenum axis; throttle axis (lower and further out: engine bay photos eng1, eng2, eng3); throttle face
   const WALL = 5, st = (a, b, x) => { const t = max(0, min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
