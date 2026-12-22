@@ -110,8 +110,117 @@
    ]
   },
   "hla_diameter": {
-   "confidence": "INVENTED",
-   "reasoning": "Placeholder: no page that could be opened states it. Seen only in search-result text, which does not count as evidence."
+   "confidence": "VERIFIED",
+   "reasoning": "Two makers agree; linked to this engine by Mazda number.",
+   "value": 30,
+   "sources": [
+    {
+     "url": "https://www.winparts.co.uk/engine-parts-accessories/engine-parts/valves-accessories/rocker-tapper/c1977/rocker-tappet/p663680.html",
+     "says": "INA 420 0176 10, hydraulic, diameter 30 mm, height 24 mm, OE FS12-12-101; listed there for a 626 1.8",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://catalog.elginind.com/engine/part/5edad3f8-04c6-438b-bcea-56166b883688/",
+     "says": "Elgin HL-9002 hydraulic bucket lifter: max OD 1.179 in, length 0.949 in; Mazda 1597 cc 1986-96 among applications, noted 1990-97 with DOHC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://partxl.nl/product/tappet-85005200",
+     "says": "Aftermarket tappet that lists B660-12-101, FS12-12-101 and KL01-12-101B as OE numbers for the same part",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://rimmerbros.com/Item--i-RY1181",
+     "says": "BGA HL6309 sold for MX-5 Mk1 1.6 (NA6C) 1990-98; no dimensions",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://fab9tuning.com/supertech-shim-under-bucket-lifters",
+     "says": "Supertech solid bucket for all 1990-05 Miata: diameter 30 mm, length 26 mm",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  "belt_tooth_count": {
+   "confidence": "VERIFIED",
+   "reasoning": "Bosch and ContiTech listings and the HKS size code agree.",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/bosch-timing-belt/1-987-949-164",
+     "says": "Bosch 1 987 949 164: 145 teeth, pitch 8 mm, width 22 mm, length 1160 mm; OE B6S7-12-205A/B/C/D; trade number HTDA 1160 8M 22",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+     "says": "ContiTech CT769: 145 teeth, pitch 8 mm, width 22 mm; OE B6S7-12-205 family",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.hks-power.co.jp/en/product_db/engine/db/33994",
+     "says": "HKS lists NA6CE B6-ZE belt size 145YU22, stock B6S7-12-205-A (overseas)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  "belt_width": {
+   "confidence": "VERIFIED",
+   "reasoning": "Bosch and ContiTech listings and the HKS size code agree.",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/bosch-timing-belt/1-987-949-164",
+     "says": "Bosch 1 987 949 164: 145 teeth, pitch 8 mm, width 22 mm, length 1160 mm; OE B6S7-12-205A/B/C/D; trade number HTDA 1160 8M 22",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+     "says": "ContiTech CT769: 145 teeth, pitch 8 mm, width 22 mm; OE B6S7-12-205 family",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.hks-power.co.jp/en/product_db/engine/db/33994",
+     "says": "HKS lists NA6CE B6-ZE belt size 145YU22, stock B6S7-12-205-A (overseas)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  "belt_pitch": {
+   "confidence": "VERIFIED",
+   "reasoning": "Bosch and ContiTech listings agree.",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/bosch-timing-belt/1-987-949-164",
+     "says": "Bosch 1 987 949 164: 145 teeth, pitch 8 mm, width 22 mm, length 1160 mm; OE B6S7-12-205A/B/C/D; trade number HTDA 1160 8M 22",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+     "says": "ContiTech CT769: 145 teeth, pitch 8 mm, width 22 mm; OE B6S7-12-205 family",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.hks-power.co.jp/en/product_db/engine/db/33994",
+     "says": "HKS lists NA6CE B6-ZE belt size 145YU22, stock B6S7-12-205-A (overseas)",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  "tensioner_and_idler_diameter": {
+   "value": 52,
+   "tolerance_or_range": null,
+   "confidence": "VERIFIED",
+   "reasoning": "Idler from two makers; the tensioner roller from one (SKF VKM 74201).",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/snr-deflection-guide-pulley-timing-belt/ge370-09",
+     "says": "SNR GE370.09: outer diameter 52 mm, width 31 mm; OE B660-12-730, A, B, C; MX-5 1990-2005",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.winparts.co.uk/engine-parts-accessories/timing-and-belts/belt-tensioner-and-pulley/c603/deflection-guide-pulley-timing-belt-adm57614-blue-print/p310368.html",
+     "says": "Blue Print ADM57614: outer diameter 52 mm, width 31 mm, roller contact width 25 mm, metal; lists MX-5 NA 1.6 B6ZE",
+     "checked": "2026-12-22"
+    }
+   ]
   }
  },
  "interference_contrary": [
@@ -371,6 +480,177 @@
     "confidence": "SINGLE SOURCE",
     "method": "spacing measured from a printable port cover made to fit the 1.6 head (Thingiverse 7326616); height above the crank inferred from a photo",
     "error": "+/-0.7 on spacing"
+   },
+   "port_opening": {
+    "value": [
+     46.9,
+     44.8
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Cometic C4779-060 for the B6ZE; the height includes the injector notch",
+    "error": null
+   }
+  },
+  "hydraulic_lifters": {
+   "diameter": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "two makers: INA 30 mm, Elgin 1.179 in (29.95 mm); tied to this engine by the Mazda number and the Elgin application list",
+    "error": null
+   },
+   "height": {
+    "value": 24,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "two makers: INA 24 mm, Elgin 0.949 in (24.1 mm)",
+    "error": null
+   }
+  },
+  "timing_belt": {
+   "width": {
+    "value": 22,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Bosch and ContiTech listings, HKS size code",
+    "error": null
+   },
+   "teeth": {
+    "value": 145,
+    "unit": "teeth",
+    "confidence": "VERIFIED",
+    "method": "Bosch and ContiTech listings, HKS size code",
+    "error": null
+   },
+   "pitch": {
+    "value": 8,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Bosch and ContiTech listings",
+    "error": null
+   }
+  },
+  "tensioner_pulley": {
+   "diameter": {
+    "value": 52,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "SKF VKM 74201, listed for the Mazda number and the MX-5",
+    "error": null
+   },
+   "width": {
+    "value": 25,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "SKF VKM 74201",
+    "error": null
+   }
+  },
+  "idler_pulley": {
+   "diameter": {
+    "value": 52,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "SNR GE370.09 and Blue Print ADM57614",
+    "error": null
+   },
+   "width": {
+    "value": 25,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "belt face, Blue Print ADM57614",
+    "error": null
+   },
+   "overall_width": {
+    "value": 31,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "SNR GE370.09 and Blue Print ADM57614",
+    "error": null
+   }
+  },
+  "flywheel_ring_gear": {
+   "teeth": {
+    "value": 112,
+    "unit": "teeth",
+    "confidence": "INFERRED",
+    "method": "from a flywheel sold for the 323 and MX-3 with the same engine family; the page does not list the MX-5",
+    "error": null
+   },
+   "outer_diameter": {
+    "value": 288.7,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "from a flywheel sold for the 323 and MX-3 with the same engine family; the page does not list the MX-5",
+    "error": null
+   },
+   "inner_diameter": {
+    "value": 259.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "from a flywheel sold for the 323 and MX-3 with the same engine family; the page does not list the MX-5",
+    "error": null
+   }
+  },
+  "flywheel": {
+   "ring_gear_diameter": {
+    "value": 288.7,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "from a flywheel sold for the 323 and MX-3 with the same engine family; the page does not list the MX-5. Replaces 248 scaled from an exploded drawing that is not to scale",
+    "error": null
+   }
+  },
+  "starter_motor": {
+   "length": {
+    "value": 202,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "replacement for B61R-18-400",
+    "error": null
+   },
+   "flange_spigot": {
+    "value": 74,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "replacement for B61R-18-400",
+    "error": null
+   },
+   "pinion_teeth": {
+    "value": 8,
+    "unit": "teeth",
+    "confidence": "SINGLE SOURCE",
+    "method": "replacement for B61R-18-400",
+    "error": null
+   }
+  },
+  "oil_filter": {
+   "diameter": {
+    "value": 68,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Champion COF100783S; a genuine Mazda can may differ",
+    "error": null
+   },
+   "length": {
+    "value": 66,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Champion COF100783S; a genuine Mazda can may differ",
+    "error": null
+   }
+  },
+  "exhaust_manifold_gasket": {
+   "port_opening": {
+    "value": [
+     45,
+     26
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Cometic C4165-030 for the B6ZE",
+    "error": null
    }
   }
  },
@@ -418,6 +698,114 @@
     "url": "https://www.ebay.com/itm/920150931423",
     "says": "Squared-up photo of a remanufactured 1990-93 1.6 head: row spacing agrees within perspective error and places the rows above the deck",
     "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.cometic.com/applications/automotive/mazda/miata/1990",
+    "says": "C4165-030 exhaust B6ZE: oval 1.772 x 1.024 in; C4779-060 intake B6ZE: 1.847 x 1.765 in, shape 'stock'",
+    "checked": "2026-12-22"
+   }
+  ],
+  "hydraulic_lifters": [
+   {
+    "url": "https://www.winparts.co.uk/engine-parts-accessories/engine-parts/valves-accessories/rocker-tapper/c1977/rocker-tappet/p663680.html",
+    "says": "INA 420 0176 10, hydraulic, diameter 30 mm, height 24 mm, OE FS12-12-101; listed there for a 626 1.8",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://catalog.elginind.com/engine/part/5edad3f8-04c6-438b-bcea-56166b883688/",
+    "says": "Elgin HL-9002 hydraulic bucket lifter: max OD 1.179 in, length 0.949 in; Mazda 1597 cc 1986-96 among applications, noted 1990-97 with DOHC",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://partxl.nl/product/tappet-85005200",
+    "says": "Aftermarket tappet that lists B660-12-101, FS12-12-101 and KL01-12-101B as OE numbers for the same part",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://rimmerbros.com/Item--i-RY1181",
+    "says": "BGA HL6309 sold for MX-5 Mk1 1.6 (NA6C) 1990-98; no dimensions",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://fab9tuning.com/supertech-shim-under-bucket-lifters",
+    "says": "Supertech solid bucket for all 1990-05 Miata: diameter 30 mm, length 26 mm",
+    "checked": "2026-12-22"
+   }
+  ],
+  "timing_belt": [
+   {
+    "url": "https://spareto.com/products/bosch-timing-belt/1-987-949-164",
+    "says": "Bosch 1 987 949 164: 145 teeth, pitch 8 mm, width 22 mm, length 1160 mm; OE B6S7-12-205A/B/C/D; trade number HTDA 1160 8M 22",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+    "says": "ContiTech CT769: 145 teeth, pitch 8 mm, width 22 mm; OE B6S7-12-205 family",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.hks-power.co.jp/en/product_db/engine/db/33994",
+    "says": "HKS lists NA6CE B6-ZE belt size 145YU22, stock B6S7-12-205-A (overseas)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "tensioner_pulley": [
+   {
+    "url": "https://spareto.com/products/skf-tensioner-pulley-timing-belt/vkm-74201",
+    "says": "SKF VKM 74201: diameter 52 mm, width 25 mm; OE B660-12-700A to F; MX-5 1990-2005",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.mecatechnic.com/en-GB/p/timing-belt-tensioner-for-mazda-mx5-na_MX18016",
+    "says": "Tensioner for all NA engines is B660-12-700F; no dimensions",
+    "checked": "2026-12-22"
+   }
+  ],
+  "idler_pulley": [
+   {
+    "url": "https://spareto.com/products/snr-deflection-guide-pulley-timing-belt/ge370-09",
+    "says": "SNR GE370.09: outer diameter 52 mm, width 31 mm; OE B660-12-730, A, B, C; MX-5 1990-2005",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.winparts.co.uk/engine-parts-accessories/timing-and-belts/belt-tensioner-and-pulley/c603/deflection-guide-pulley-timing-belt-adm57614-blue-print/p310368.html",
+    "says": "Blue Print ADM57614: outer diameter 52 mm, width 31 mm, roller contact width 25 mm, metal; lists MX-5 NA 1.6 B6ZE",
+    "checked": "2026-12-22"
+   }
+  ],
+  "flywheel_ring_gear": [
+   {
+    "url": "https://www.phoenixfriction.com/p-30133-fw593-flywheel-mazda-323-mx-3.aspx",
+    "says": "FW593: 112 teeth, ring gear OD 11.365 in, ID 10.22 in",
+    "checked": "2026-12-22"
+   }
+  ],
+  "flywheel": [
+   {
+    "url": "https://www.phoenixfriction.com/p-30133-fw593-flywheel-mazda-323-mx-3.aspx",
+    "says": "FW593: 112 teeth, ring gear OD 11.365 in, ID 10.22 in",
+    "checked": "2026-12-22"
+   }
+  ],
+  "starter_motor": [
+   {
+    "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+    "says": "Replacement for B61R-18-400: 8 teeth, 0.95 kW, flange 74.00, total length 202.0 mm, distances as given",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_filter": [
+   {
+    "url": "https://spareto.com/products/champion-oil-filter/cof100783s",
+    "says": "Champion COF100783S: height 66, OD 68, thread M20 x 1.5, seal 55 to 63 mm; lists B6Y1-14-302 and MX-5 1990-2005",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_manifold_gasket": [
+   {
+    "url": "https://www.cometic.com/applications/automotive/mazda/miata/1990",
+    "says": "C4165-030 exhaust B6ZE: oval 1.772 x 1.024 in; C4779-060 intake B6ZE: 1.847 x 1.765 in, shape 'stock'",
+    "checked": "2026-12-22"
    }
   ]
  },
@@ -429,5 +817,30 @@
    ]
   }
  },
- "filler_note": "No size or shape data was found for this part. What the model shows is plausible filler."
+ "filler_note": "No size or shape data was found for this part. What the model shows is plausible filler.",
+ "interference_new": {
+  "topic": "piston_to_valve_interference",
+  "value": "Probably non-interference in stock form; still no measured clearance",
+  "unit": null,
+  "applies_to": "B6 / MX-5 family",
+  "confidence": "INFERRED",
+  "sources": [
+   {
+    "url": "https://forum.mx5oc.co.uk/t/cambelt-fail-advice/100802",
+    "says": "A member relays an Autodata email: the belt book lists the MX-5 as interference by default, but research shows a 'freewheeling type engine'. The member's own belt snapped at 70 mph and the car ran after a belt-only repair; car and engine size not given. Thread starter's car is a 1997 1.8",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://yarchive.net/car/timing_belt.html",
+    "says": "Owner of a 1988 323GT 1.6 16V turbo lost cam drive at about 4500 rpm when the crank end broke: no head damage. The table's general Mazda row still says damage is likely",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://forum.mx5oc.co.uk/t/broken-cam-belt-bent-valve/30841",
+    "says": "Members call it non-interference; one relays a garage saying clearance is tight and odds are 50/50; bent valves were claimed by a garage but never confirmed",
+    "checked": "2026-12-22"
+   }
+  ],
+  "notes": "Best first-hand case is a sister engine (B6T, different pistons, lower compression), not a B6ZE. No confirmed bent-valve case and no first-hand 1.6 MX-5 belt failure was opened. Keep the 'reported non-interference, not measured' label. Autodata may be the root of some 'interference' listings."
+ }
 }

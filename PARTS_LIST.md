@@ -31,7 +31,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Pilot bearing | F801-11-303 | 1 | VERIFIED | INVENTED | filler |
 | Oil jets | B660-10-580A | 4 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Piston pin clips | 0221-11-205 | 8 | VERIFIED | INVENTED | filler |
-| Flywheel ring gear | B367-11-502 | 1 | VERIFIED | INVENTED | filler |
+| Flywheel ring gear | B367-11-502 | 1 | VERIFIED | INFERRED | measured or factory |
 | Oil jet valves | SE01-10-730 | 4 | VERIFIED | INVENTED | filler |
 | Oil jet gaskets | SE01-10-715 | 8 | VERIFIED | INVENTED | filler |
 | Engine end plate | B61P-10-901A | 1 | VERIFIED | INVENTED | filler |
@@ -50,7 +50,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Cam bearing caps | not found | 10 | NOT FOUND | INFERRED | measured or factory |
 | Cam cap bolts | B660-10-126 | 20 | VERIFIED | INVENTED | filler |
 | Cam seals | F801-10-602 | 2 | VERIFIED | INFERRED | measured or factory |
-| Hydraulic lifters | B660-12-101 | 16 | VERIFIED | INVENTED | filler |
+| Hydraulic lifters | B660-12-101 | 16 | VERIFIED | INFERRED | measured or factory |
 | Intake valves | B6S7-12-111 | 8 | VERIFIED | INFERRED | measured or factory |
 | Exhaust valves | B660-12-121 | 8 | VERIFIED | INFERRED | measured or factory |
 | Intake valve springs | BJ01-12-125 | 8 | VERIFIED | INFERRED | measured or factory |
@@ -114,7 +114,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Oil pan bolts | 99796-0620 | not found | VERIFIED | INVENTED | by eye from a figure or photo |
 | Oil drain plug | B6S7-10-404A | 1 | VERIFIED | INVENTED | filler |
 | Oil drain washer | 99564-1800 | 1 | VERIFIED | INVENTED | filler |
-| Oil filter | B6Y1-14-302 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Oil filter | B6Y1-14-302 | 1 | VERIFIED | INFERRED | measured or factory |
 | Oil pressure sender | B61P-18-501 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Dipstick | B61P-10-450C | 1 | VERIFIED | INVENTED | filler |
 | Dipstick tube | B61P-10-440 | 1 | VERIFIED | INVENTED | filler |
@@ -171,7 +171,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Exhaust manifold | B61P-13-450A | 1 | VERIFIED | INFERRED | measured or factory |
-| Exhaust manifold gasket | B695-13-460A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Exhaust manifold gasket | B695-13-460A | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold heat shield | B61P-13-380B | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Exhaust manifold studs | B660-10-104A | 9 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold nuts | B6S7-13-465 | 9 | VERIFIED | INVENTED | filler |
@@ -190,7 +190,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Alternator | B61P-18-300D | 1 | VERIFIED | INVENTED | filler |
 | Alternator adjuster | B61P-18-360A | 1 | VERIFIED | INVENTED | filler |
 | Alternator belt | B6S7-18-381B | 1 | VERIFIED | INVENTED | filler |
-| Starter motor | B61R-18-400A | 1 | VERIFIED | INVENTED | filler |
+| Starter motor | B61R-18-400A | 1 | VERIFIED | INFERRED | measured or factory |
 | Engine hanger front | B660-10-561 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Engine hanger rear | B61P-10-565 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Engine mount bracket left | NA01-39-030 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |

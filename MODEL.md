@@ -35,11 +35,11 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Crank ends | snout r 10.75 x -107..-85; seal land r 14.5 x -85..-72; pump drive r 16.5 with two flats (30 across) x -72..-54.25; rear: seal land r 41.5 x 310.75..331; flange face x=331; six M10 holes on r 35, pilot bore r 14.5, 14 deep |
 | Oil pump body | x -84..-58; front seal bore OD 44, seal x -84..-76; bottom flange y=-14.9; alternator pivot eye axis along X at y=10, z=-144, x -84..-58, hole r 5.1; lower covers' bolts go into it |
 | Rear seal | housing x 317..327, seal OD 100 ID 83, x 317..327 |
-| Flywheel | x 331..356 (face x=356), ring gear OD 248 x 333..343, bolts on r 35; starter axis y=55, z=-126 parallel to X |
+| Flywheel | x 331..356 (face x=356), ring gear OD 288.7 / ID 259.6, 112 teeth, x 333..343, bolts on r 35; starter axis y=61, z=-139.7 parallel to X (pinion 8 teeth, meshes with the ring; motor 202 long, spigot 74) |
 | Engine end plate | x 317..318.5, open centre r 128 except where it meets the block/sump, starter hole r 34 at the starter axis |
 | Sump | baffle sheet y -16.4..-14.9 (its half tube radius 90 about crank axis), sump flange top y=-16.4, flange z +/-100, x -60..317, floor y=-147 (deep part at the rear x 150..317, shallow front floor y=-95), bellhousing half-flange at x 303..317. Sump bolts from below at z=+/-92, x = -45, 5, 55, 105, 155, 205, 255, 300 |
 | Block side pads | engine mount brackets: flat pads at z=-92 (intake) x -5..70, y 95..165 and z=+90 (exhaust) x 20..95, y 95..165; M10 holes 24 deep at pad corners: intake (x,y) (5,155) (60,155) (32,105); exhaust (30,155) (85,155) (57,105) |
-| Oil filter | axis along -Z at x=115, y=62; block face z=-96, joint (hollow stub) M20; can r 40, z -98..-173. Sender boss: x=165, y=118, face z=-88, sender axis along -Z. Block stays inside z>-84 for x 160..317, y 10..100 (starter lives there) |
+| Oil filter | axis along -Z at x=115, y=62; block face z=-96, joint (hollow stub) M20; can r 34, z -98..-164. Sender boss: x=165, y=118, face z=-88, sender axis along -Z. Block stays inside z>-84 for x 160..317, y 10..100 (starter lives there) |
 | Dipstick | hole in the exhaust-side rail boss at x=292, y=60, z=84 r 4.6; tube rises to about (300, 372, 128) |
 | Water pump | block hole r 39.5 at y=155, z=-4, front face x=-58, 5 bolts M8 on (y,z): (200,-42) (200,36) (120,-46) (112,38) (165,46). Pump body fills x -84..-58 inside |z+4|<44, snout r 30 to x=-114; hub/pulley seat x=-116. Must stay clear of the timing belt (x -107..-85, runs cross z -48..-30 and +33..+48 between y 60 and 230, see `timing.path`) |
 | Pump and accessory belt plane | V groove centre x=-122. Water pump pulley disc r 67.5; alternator pulley r 34 |
