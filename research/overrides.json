@@ -837,6 +837,24 @@
     "method": "standard flange head for M8 in the sourced head table; the M8 thread itself is still filler",
     "error": null
    }
+  },
+  "exhaust_manifold": {
+   "outlet_studs": {
+    "value": 3,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "Mazda catalogue leaf n924 lists stud 13-456, quantity 3; B-83 shows one high at the rear and two low at the front",
+    "error": null
+   }
+  },
+  "exhaust_manifold_heat_shield": {
+   "bolts": {
+    "value": 4,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "counted in B-83, figure 05U0BX-257",
+    "error": null
+   }
   }
  },
  "dims_drop": {
@@ -1067,6 +1085,12 @@
     "The lettering is RECESSED into the casting: in three photos from different viewpoints the visible letter walls are always the far ones.",
     "Whether the lettering is raised or recessed is contested; see the note. The model shows it raised."
    ]
+  },
+  "exhaust_manifold": {
+   "replace": [
+    "Oval outlet flange with two studs.",
+    "Outlet flange with three studs."
+   ]
   }
  },
  "filler_note": "No size or shape data was found for this part. What the model shows is plausible filler.",
@@ -1275,6 +1299,67 @@
      "checked": "2026-12-22"
     }
    ]
+  }
+ },
+ "geometry_set": {
+  "engine_mount_bracket_left": {
+   "position": "EXHAUST side of the block, low. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-82 (figure 05U0BX-252), about +/-10 mm."
+  },
+  "engine_mount_bracket_right": {
+   "position": "INTAKE side of the block, low, just ahead of the starter. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-244), about +/-10 mm."
+  },
+  "engine_mount_rubbers": {
+   "position": "One on each mount bracket, hanging beside the sump, stud pointing outward and down.",
+   "description": "Rubber block in a steel cup, about 79 mm wide, with one stud.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 and B-82, about +/-10 mm."
+  },
+  "dipstick": {
+   "position": "EXHAUST side, rear. The handle stands just behind cylinder 4 above the cover edge; the blade reaches down into the sump, to about Y -120.",
+   "reasoning": "The blade must reach the oil in the sump; its end is inferred."
+  },
+  "dipstick_tube": {
+   "position": "Pushed with an O-ring into a boss on the exhaust side of the SUMP (B-79), about X 252, and rises beside the block to the cam cover.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-79 and B-82, about +/-10 mm."
+  },
+  "water_inlet_pipe": {
+   "position": "Exhaust side at the front, on the water pump. It runs rearward along the block and ends facing outward at about X 55, Y 90.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-254) and B-34, about +/-20 mm."
+  },
+  "water_bypass_pipe": {
+   "position": "Along the exhaust side of the block, from the inlet elbow to the rear, held by one stay near the rear at about X 230.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83, about +/-20 mm."
+  },
+  "rear_water_outlet_cover": {
+   "position": "Rear face of the head near the centre line, about Y 247. The pipe points sideways to the exhaust side.",
+   "description": "Short outlet pipe with a two-bolt flange, bolts on a diagonal, and a gasket. It feeds the heater hose and carries the temperature sensor upright on top.",
+   "reasoning": "Place inferred from B-79 (figure 05U0BX-241) and one seller photo of a bare head whose year is not stated."
+  },
+  "intake_manifold_support": {
+   "position": "Intake side, between oil filter and alternator: from a lug under the runners down to one bolt just above the sump rail, about X 75 to 89.",
+   "description": "Long cast channel with one bolt at the foot.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-248) and the catalogue figure, leaf n923, about +/-15 mm."
+  },
+  "exhaust_manifold_heat_shield": {
+   "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. A small embossed do-not-touch hand sits in the middle. Four bolts.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-257), about +/-15 mm."
+  },
+  "oil_drain_plug": {
+   "position": "INTAKE side of the sump, low, in a recess just ahead of the rear flange (D-7, D-8).",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, D-7 and D-8, about +/-15 mm."
+  },
+  "tensioner_spring": {
+   "position": "Between the two runs of the belt, nearly level: from the tensioner's lever to a point just under the thermostat housing.",
+   "reasoning": "Length is factory (B-59). Place read from B-14, B-39 and B-75, about +/-8 mm. What its fixed end hooks on is not shown; the model uses a pin on the water pump."
+  },
+  "cas_housing_cap": {
+   "position": "Over the sensor bore at the rear intake corner of the head.",
+   "description": "Plain two-bolt cap. The threaded ears for the sensor's lock bolt are on the head, not on this cap."
+  },
+  "thermostat_case": {
+   "position": "Front of the head, its flange behind the seal plate.",
+   "description": "Lower half of the thermostat housing, with two hose nipples side by side at the bottom (E-8): one from the air valve, one to the water inlet pipe."
   }
  }
 }

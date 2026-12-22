@@ -40,6 +40,7 @@ const sizeBasis = g => { const D = Object.values(g.dimensions || {}).filter(Bool
   return D.some(d => /by eye/.test(d.method || '')) ? 'by eye from a figure or photo' : 'filler'; };
 // Dimensions changed after Phase 1, each with its reason.
 for (const [id, set] of Object.entries(ov.dims || {})) { if (!order.some(o => o[0] === id)) throw new Error('dims override for unknown part ' + id); let g = pick(G, id); if (!g.id) g = G[id] = { id, geom_confidence: 'INFERRED' }; g.dimensions ||= {}; Object.assign(g.dimensions, set); for (const k of ov.dims_drop?.[id] || []) delete g.dimensions[k]; }
+for (const [id, set] of Object.entries(ov.geometry_set || {})) { if (!order.some(o => o[0] === id)) throw new Error('geometry text for unknown part ' + id); let g = pick(G, id); if (!g.id) g = G[id] = { id, geom_confidence: 'INFERRED' }; Object.assign(g, set); } // place and shape as corrected in the geometry review
 // a bolt, nut or stud that is a part of its own: filler sizes give way to the researched fastener record
 for (const [id] of order) if (/(bolts?|nuts?|studs?)$/.test(id)) { const h = hardware(id), g = pick(G, id), one = k => new Set(h.map(e => e[k])).size === 1 && h[0][k] != null; if (!h.length || !g?.dimensions) continue;
   const put = (key, value, e) => { const o = g.dimensions[key]; if (!o || norm(o.confidence) !== 'INVENTED') return; g.dimensions[key] = { value, unit: 'mm', confidence: e.confidence, method: e.reasoning || e.what, error: null }; g.from_hardware = true; };

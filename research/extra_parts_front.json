@@ -1,0 +1,136 @@
+{
+ "parts": [
+  {
+   "id": "water_bypass_hose",
+   "name": "Water bypass hose, thermostat to pump inlet",
+   "group": "cooling",
+   "oem_name": "HOSE, WATER BY-PASS",
+   "oem_number": "B61P-15-261A",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "Water bypass hose clamps",
+     "torque_name": null,
+     "mazda_number": "JF02-15-538",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "spring band clip",
+     "size": null,
+     "d": null,
+     "pitch": null,
+     "length": null,
+     "confidence": "VERIFIED",
+     "reasoning": "Section 1500 lists two of this clamp and its figure draws them on the two ends of this hose.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n938_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1500-4, leaf n938",
+       "says": "15-538 CLAMP, WATER HOSE, JF02-15-538, quantity 2",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Drawn as a flexible hose in the figures; no source opened names the rubber.",
+   "function": "Carries coolant from the thermostat housing straight to the water inlet pipe at the pump, without passing through the radiator.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 17.8,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "outside; plausible size for the stubs as drawn, no measurement",
+      "error": "unknown, allow 20% or more"
+     },
+     "bore": {
+      "value": 11.4,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "follows the two stubs as modelled",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the exhaust-side nipple under the thermostat housing (X=-155, Y=213, Z=33) across the front of the engine, then straight down to the upright pipe on the front of the water inlet (X=-118, Y=130, Z=118).",
+    "description": "Short black hose with one bend, a spring clamp on each end.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "Both ends and the shape (across, then down) are read from three factory figures: B-83, E-2 and E-8. Lengths, bend radii and diameters are by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "leaf": 935,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "15-104 HOSE, WATER BY-PASS, B61P-15-261A, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "position",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-83, leaf 109",
+     "leaf": 109,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n109_w1600.jpg",
+     "says": "Figure 05U0BX-254: a clamped hose runs from the bottom of the thermostat housing down the front of the engine to a bent pipe on the front of the water inlet pipe.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-2, leaf 131",
+     "leaf": 131,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n131_w1600.jpg",
+     "says": "Coolant flow drawing: arrows run from the thermostat housing through a short clamped hose into the water inlet at the pump.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "position",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-8, leaf 137",
+     "leaf": 137,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "says": "Two hose nipples sit side by side under the thermostat housing, each with a clamped hose.",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "teardown": [
+  {
+   "step": "water_side",
+   "id": "water_bypass_hose",
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "dist": 120,
+   "phase": 0,
+   "flex": true,
+   "why": "Joins the thermostat housing to the water inlet pipe, so it must be off before the inlet pipe moves. Order INFERRED: the manual does not list the hose separately."
+  }
+ ],
+ "not_modelled": [
+  {
+   "what": "CLIP, HOSE-SUB T. & WATER H",
+   "number": "B61P-15-547",
+   "leaf": 937,
+   "note": "Listed with quantity 1 and drawn beside the bypass hose. The figure does not show what it holds, so it is not modelled."
+  }
+ ]
+}

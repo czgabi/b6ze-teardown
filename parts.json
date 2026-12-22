@@ -12,9 +12,9 @@
    "INVENTED": "Plausible filler"
   },
   "counts": {
-   "parts": 164,
+   "parts": 166,
    "part_number": {
-    "VERIFIED": 149,
+    "VERIFIED": 151,
     "SINGLE SOURCE": 0,
     "INFERRED": 3,
     "INVENTED": 0,
@@ -23,18 +23,18 @@
    "geometry": {
     "VERIFIED": 0,
     "SINGLE SOURCE": 0,
-    "INFERRED": 69,
-    "INVENTED": 95,
+    "INFERRED": 70,
+    "INVENTED": 96,
     "NOT FOUND": 0
    },
    "dimensions": {
-    "VERIFIED": 124,
+    "VERIFIED": 126,
     "INFERRED": 156,
-    "INVENTED": 150,
-    "SINGLE SOURCE": 28
+    "INVENTED": 153,
+    "SINGLE SOURCE": 27
    },
    "invented_geometry_basis": {
-    "by eye from a figure or photo": 39,
+    "by eye from a figure or photo": 40,
     "filler": 56
    }
   }
@@ -39771,10 +39771,10 @@
       "error": "not measured"
      }
     },
-    "position": "Between tensioner plate and a pin on the engine, intake side.",
+    "position": "Between the two runs of the belt, nearly level: from the tensioner's lever to a point just under the thermostat housing.",
     "description": "Small extension spring with hooked ends, sleeved.",
     "finish": "Plated or dark steel",
-    "reasoning": "Length is factory.",
+    "reasoning": "Length is factory (B-59). Place read from B-14, B-39 and B-75, about +/-8 mm. What its fixed end hooks on is not shown; the model uses a pin on the water pump.",
     "size_basis": "measured or factory"
    },
    "sources": [
@@ -43375,10 +43375,10 @@
       "error": "not measured"
      }
     },
-    "position": "Low on the pan's side. Side of car not confirmed.",
+    "position": "INTAKE side of the sump, low, in a recess just ahead of the rear flange (D-7, D-8).",
     "description": "Hex plug.",
     "finish": "Plated steel",
-    "reasoning": "Form from the figure.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, D-7 and D-8, about +/-15 mm.",
     "size_basis": "filler"
    },
    "sources": [
@@ -43797,10 +43797,10 @@
       "error": "not measured"
      }
     },
-    "position": "EXHAUST side, rear, handle just behind cylinder 4 and above the cover edge.",
+    "position": "EXHAUST side, rear. The handle stands just behind cylinder 4 above the cover edge; the blade reaches down into the sump, to about Y -120.",
     "description": "Flat blade with a yellow loop handle.",
     "finish": "Yellow plastic loop",
-    "reasoning": "Position clear in three photo sources.",
+    "reasoning": "The blade must reach the oil in the sump; its end is inferred.",
     "size_basis": "filler"
    },
    "sources": [
@@ -43908,10 +43908,10 @@
       "error": "not measured"
      }
     },
-    "position": "Rises from the exhaust-side rear of the block to beside the cover.",
+    "position": "Pushed with an O-ring into a boss on the exhaust side of the SUMP (B-79), about X 252, and rises beside the block to the cam cover.",
     "description": "Thin steel tube with a bracket and O-ring at its foot.",
     "finish": "Black or plated steel",
-    "reasoning": "Route from figure and photos.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-79 and B-82, about +/-10 mm.",
     "size_basis": "filler"
    },
    "sources": [
@@ -45096,10 +45096,10 @@
       "error": "unknown, allow 20% or more"
      }
     },
-    "position": "Exhaust side at the front, joining the water pump low down.",
+    "position": "Exhaust side at the front, on the water pump. It runs rearward along the block and ends facing outward at about X 55, Y 90.",
     "description": "Cast elbow with a two-bolt flange and gasket onto the water pump. A separate steel bypass pipe plugs into it with an O-ring and runs back along the exhaust side of the block, with one stay bracket.",
     "finish": "Cast aluminium and plated steel",
-    "reasoning": "Photo and figure agree on form.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-254) and B-34, about +/-20 mm.",
     "size_basis": "by eye from a figure or photo"
    },
    "sources": [
@@ -45333,10 +45333,10 @@
       "error": null
      }
     },
-    "position": "Rear face of the head, exhaust side of centre, low: Z about +35 (by eye), Y about 250.",
-    "description": "Short outlet pipe with a two-bolt flange and gasket. It feeds the heater hose and carries the engine-control temperature sensor.",
+    "position": "Rear face of the head near the centre line, about Y 247. The pipe points sideways to the exhaust side.",
+    "description": "Short outlet pipe with a two-bolt flange, bolts on a diagonal, and a gasket. It feeds the heater hose and carries the temperature sensor upright on top.",
     "finish": "Cast aluminium",
-    "reasoning": "The factory calls it the water outlet pipe.",
+    "reasoning": "Place inferred from B-79 (figure 05U0BX-241) and one seller photo of a bare head whose year is not stated.",
     "size_basis": "measured or factory"
    },
    "sources": [
@@ -46004,10 +46004,10 @@
       "error": "unknown, allow 20% or more"
      }
     },
-    "position": "From under the runners down to the block's intake side.",
-    "description": "Long shallow channel with a cranked middle and a widened foot. Two bolts at the top, one or two at the bottom.",
+    "position": "Intake side, between oil filter and alternator: from a lug under the runners down to one bolt just above the sump rail, about X 75 to 89.",
+    "description": "Long cast channel with one bolt at the foot.",
     "finish": "Dull grey cast alloy",
-    "reasoning": "Seven thumbnails show a ribbed cast channel, not a plain steel strip.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-248) and the catalogue figure, leaf n923, about +/-15 mm.",
     "size_basis": "by eye from a figure or photo"
    },
    "sources": [
@@ -47484,15 +47484,15 @@
       "error": "unknown, allow 20% or more"
      },
      "outlet_studs": {
-      "value": 2,
+      "value": 3,
       "unit": "pcs",
-      "confidence": "SINGLE SOURCE",
-      "method": "one photo set",
+      "confidence": "VERIFIED",
+      "method": "Mazda catalogue leaf n924 lists stud 13-456, quantity 3; B-83 shows one high at the rear and two low at the front",
       "error": null
      }
     },
     "position": "Flange on the head's exhaust face, Y about 236. Runners go out to Z about +190, then sweep DOWN and REARWARD to an outlet near X=256, well below the head.",
-    "description": "Welded TUBULAR steel header, not a casting. Flat flange plate. Four bent tubes; the cylinder 1 tube is longest, runs outermost and crosses the others. All four enter one short round collector. Oxygen sensor screws into the collector's rear side. Oval outlet flange with two studs. Three small welded clips hold the heat shield.",
+    "description": "Welded TUBULAR steel header, not a casting. Flat flange plate. Four bent tubes; the cylinder 1 tube is longest, runs outermost and crosses the others. All four enter one short round collector. Oxygen sensor screws into the collector's rear side. Outlet flange with three studs. Three small welded clips hold the heat shield.",
     "finish": "Bare steel, brown-orange rust and blue-grey heat tint when used",
     "reasoning": "Three good photos fix the form. Its angle in the car comes from factory figures.",
     "size_basis": "measured or factory"
@@ -47835,17 +47835,17 @@
       "error": "unknown, allow 20% or more"
      },
      "bolts": {
-      "value": 3,
+      "value": 4,
       "unit": "pcs",
       "confidence": "INFERRED",
-      "method": "clips on the manifold",
+      "method": "counted in B-83, figure 05U0BX-257",
       "error": null
      }
     },
     "position": "Over the manifold's outer side, Z about +190, from the cover edge down.",
-    "description": "One pressed shell, wide at the top and tapering to a rear-leaning tongue over the collector. Rolled edge. A small embossed do-not-touch hand symbol in a slanted frame sits in the middle; it is not a Mazda logo. Three bolt holes.",
+    "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. A small embossed do-not-touch hand sits in the middle. Four bolts.",
     "finish": "Dull silver aluminised steel; goes brown with age",
-    "reasoning": "Outline is consistent across a dozen thumbnails and two bay photos.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-257), about +/-15 mm.",
     "size_basis": "by eye from a figure or photo"
    },
    "sources": [
@@ -50499,10 +50499,10 @@
       "error": "unknown, allow 20% or more"
      }
     },
-    "position": "EXHAUST side of the block (+Z), about X 60-120, low.",
+    "position": "EXHAUST side of the block, low. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
     "description": "Pressed steel triangular bracket, three bolts to the block, deep raised centre with a hole for the rubber mount. Left and right mirror each other but are not identical.",
     "finish": "Black painted steel",
-    "reasoning": "Side is factory; X position is approximate.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-82 (figure 05U0BX-252), about +/-10 mm.",
     "size_basis": "by eye from a figure or photo"
    },
    "sources": [
@@ -50660,10 +50660,10 @@
       "error": "unknown, allow 20% or more"
      }
     },
-    "position": "INTAKE side of the block (-Z), about X 60-120, low.",
+    "position": "INTAKE side of the block, low, just ahead of the starter. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
     "description": "Pressed steel triangular bracket, three bolts to the block, deep raised centre with a hole for the rubber mount. Left and right mirror each other but are not identical.",
     "finish": "Black painted steel",
-    "reasoning": "Side is factory; X position is approximate.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-244), about +/-10 mm.",
     "size_basis": "by eye from a figure or photo"
    },
    "sources": [
@@ -51918,8 +51918,8 @@
    "part_number_notes": "CONFLICT inside the factory catalogue: the illustration's code 15-176B points at the ring gasket and 15-160C at the case, while the table names say the reverse. Which number is the bare case is unresolved.",
    "geometry": {
     "dimensions": {},
-    "position": null,
-    "description": null,
+    "position": "Front of the head, its flange behind the seal plate.",
+    "description": "Lower half of the thermostat housing, with two hose nipples side by side at the bottom (E-8): one from the air valve, one to the water inlet pipe.",
     "finish": null,
     "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
     "size_basis": "filler"
@@ -51973,10 +51973,10 @@
    "part_number_notes": null,
    "geometry": {
     "dimensions": {},
-    "position": null,
+    "position": "Along the exhaust side of the block, from the inlet elbow to the rear, held by one stay near the rear at about X 230.",
     "description": "Long steel pipe along the exhaust side of the block, O-ring into the inlet elbow.",
     "finish": null,
-    "reasoning": "Form taken from the cited figure or photo; no measured size.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83, about +/-20 mm.",
     "size_basis": "filler"
    },
    "sources": [
@@ -52164,10 +52164,10 @@
    "part_number_notes": null,
    "geometry": {
     "dimensions": {},
-    "position": null,
-    "description": null,
+    "position": "One on each mount bracket, hanging beside the sump, stud pointing outward and down.",
+    "description": "Rubber block in a steel cup, about 79 mm wide, with one stud.",
     "finish": null,
-    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 and B-82, about +/-10 mm.",
     "size_basis": "filler"
    },
    "sources": [
@@ -52396,8 +52396,8 @@
    "part_number_notes": null,
    "geometry": {
     "dimensions": {},
-    "position": null,
-    "description": "Two-bolt cap over the sensor bore at the head's rear intake corner.",
+    "position": "Over the sensor bore at the rear intake corner of the head.",
+    "description": "Plain two-bolt cap. The threaded ears for the sensor's lock bolt are on the head, not on this cap.",
     "finish": null,
     "reasoning": "Form taken from the cited figure or photo; no measured size.",
     "size_basis": "filler"
@@ -53206,6 +53206,199 @@
      "leaf": null,
      "image": null,
      "says": "Cable end held at the bracket on the outside of the plenum",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "exhaust_manifold_gasket_second",
+   "name": "Exhaust manifold gasket, second",
+   "group": "exhaust",
+   "oem_name": "GASKET, EX.MANIFOLD",
+   "oem_number": "B695-13-462",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1310",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [],
+   "material": "Not stated",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "The catalogue marks 13-460A NON ASBESTOS but prints nothing beside 13-462. No source opened names the material.",
+   "function": "Second of the two stacked gaskets that seal the exhaust manifold to the head.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INFERRED"
+   },
+   "part_number_notes": "Catalogue reference 13-462A carries part number B695-13-462; reference 13-462 carries B695-13-460A. Easy to mix up.",
+   "geometry": {
+    "dimensions": {
+     "count": {
+      "value": 1,
+      "unit": "pcs",
+      "confidence": "VERIFIED",
+      "method": "QTY column, Mazda catalogue 1310",
+      "error": null
+     },
+     "thickness": {
+      "value": 1,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "filler: plausible size, no measurement",
+      "error": "not measured"
+     }
+    },
+    "position": "Against the manifold flange, outside the first gasket (B695-13-460A), which lies against the head. INFERRED from the order in which the catalogue figure stacks them.",
+    "description": "Thin plate with four oval ports and an ear round each stud, same outline as the first gasket.",
+    "finish": "Bright steel",
+    "reasoning": "Three factory figures draw two gaskets with no visible difference between them, so the second reuses the outline of the first: INFERRED.",
+    "size_basis": "filler"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "leaf": 924,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "13-462A GASKET, EX.MANIFOLD B695-13-462, quantity 1, listed beside 13-462 (B695-13-460A), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "leaf": 924,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "Two gaskets stacked: reference 13-462 on the head side, 13-462A on the manifold side",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-34",
+     "leaf": 60,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n60_w1600.jpg",
+     "says": "Two gaskets side by side, both to be replaced; no difference shown",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-82",
+     "leaf": 108,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n108_w1600.jpg",
+     "says": "Two gaskets side by side, both to be replaced; no difference shown",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "water_bypass_hose",
+   "name": "Water bypass hose, thermostat to pump inlet",
+   "group": "cooling",
+   "oem_name": "HOSE, WATER BY-PASS",
+   "oem_number": "B61P-15-261A",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "Water bypass hose clamps",
+     "torque_name": null,
+     "mazda_number": "JF02-15-538",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "spring band clip",
+     "size": null,
+     "d": null,
+     "pitch": null,
+     "length": null,
+     "confidence": "VERIFIED",
+     "reasoning": "Section 1500 lists two of this clamp and its figure draws them on the two ends of this hose.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n938_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1500-4, leaf n938",
+       "says": "15-538 CLAMP, WATER HOSE, JF02-15-538, quantity 2",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Drawn as a flexible hose in the figures; no source opened names the rubber.",
+   "function": "Carries coolant from the thermostat housing straight to the water inlet pipe at the pump, without passing through the radiator.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 17.8,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "outside; plausible size for the stubs as drawn, no measurement",
+      "error": "unknown, allow 20% or more"
+     },
+     "bore": {
+      "value": 11.4,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "follows the two stubs as modelled",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the exhaust-side nipple under the thermostat housing (X=-155, Y=213, Z=33) across the front of the engine, then straight down to the upright pipe on the front of the water inlet (X=-118, Y=130, Z=118).",
+    "description": "Short black hose with one bend, a spring clamp on each end.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "Both ends and the shape (across, then down) are read from three factory figures: B-83, E-2 and E-8. Lengths, bend radii and diameters are by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "leaf": 935,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "15-104 HOSE, WATER BY-PASS, B61P-15-261A, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "position",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-83, leaf 109",
+     "leaf": 109,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n109_w1600.jpg",
+     "says": "Figure 05U0BX-254: a clamped hose runs from the bottom of the thermostat housing down the front of the engine to a bent pipe on the front of the water inlet pipe.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-2, leaf 131",
+     "leaf": 131,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n131_w1600.jpg",
+     "says": "Coolant flow drawing: arrows run from the thermostat housing through a short clamped hose into the water inlet at the pump.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "position",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-8, leaf 137",
+     "leaf": 137,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "says": "Two hose nipples sit side by side under the thermostat housing, each with a clamped hose.",
      "checked": "2026-12-22"
     }
    ]

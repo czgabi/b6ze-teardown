@@ -1,6 +1,6 @@
 # Parts list
 
-Generated from parts.json by `npm run list`. 164 parts. Bearings and rings are sold as engine sets, so the number shown is the set's.
+Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are sold as engine sets, so the number shown is the set's.
 
 ## Bottom end (30)
 
@@ -127,7 +127,7 @@ Generated from parts.json by `npm run list`. 164 parts. Bearings and rings are s
 | Oil pump cover screws | FE1H-14-124 | 6 | VERIFIED | INVENTED | filler |
 | Oil strainer gasket | 0810-14-171A | 1 | VERIFIED | INVENTED | filler |
 
-## Cooling (14)
+## Cooling (15)
 
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
@@ -145,6 +145,7 @@ Generated from parts.json by `npm run list`. 164 parts. Bearings and rings are s
 | Water bypass pipe | B61P-15-290B | 1 | VERIFIED | INVENTED | filler |
 | Water thermoswitch | N350-18-840 | 1 | INFERRED | INVENTED | filler |
 | Thermostat housing oring | not found | not found | NOT FOUND | INVENTED | filler |
+| Water bypass hose, thermostat to pump inlet | B61P-15-261A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
 ## Induction fuel (21)
 
@@ -172,7 +173,7 @@ Generated from parts.json by `npm run list`. 164 parts. Bearings and rings are s
 | Vacuum hose, manifold to pressure regulator | not found | 1 | NOT FOUND | INVENTED | by eye from a figure or photo |
 | Accelerator cable bracket | B61P-13-665 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
-## Exhaust (6)
+## Exhaust (7)
 
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
@@ -182,6 +183,7 @@ Generated from parts.json by `npm run list`. 164 parts. Bearings and rings are s
 | Exhaust manifold studs | B660-10-104A | 9 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold nuts | B6S7-13-465 | 9 | VERIFIED | INFERRED | measured or factory |
 | Oxygen sensor | B61R-18-861A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Exhaust manifold gasket, second | B695-13-462 | 1 | VERIFIED | INFERRED | filler |
 
 ## Electrical accessory (18)
 

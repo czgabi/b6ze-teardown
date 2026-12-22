@@ -612,6 +612,90 @@
      "checked": "2026-12-22"
     }
    ]
+  },
+  {
+   "id": "exhaust_manifold_gasket_second",
+   "name": "Exhaust manifold gasket, second",
+   "group": "exhaust",
+   "oem_name": "GASKET, EX.MANIFOLD",
+   "oem_number": "B695-13-462",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1310",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [],
+   "material": "Not stated",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "The catalogue marks 13-460A NON ASBESTOS but prints nothing beside 13-462. No source opened names the material.",
+   "function": "Second of the two stacked gaskets that seal the exhaust manifold to the head.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INFERRED"
+   },
+   "part_number_notes": "Catalogue reference 13-462A carries part number B695-13-462; reference 13-462 carries B695-13-460A. Easy to mix up.",
+   "geometry": {
+    "dimensions": {
+     "count": {
+      "value": 1,
+      "unit": "pcs",
+      "confidence": "VERIFIED",
+      "method": "QTY column, Mazda catalogue 1310",
+      "error": null
+     },
+     "thickness": {
+      "value": 1,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "filler: plausible size, no measurement",
+      "error": "not measured"
+     }
+    },
+    "position": "Against the manifold flange, outside the first gasket (B695-13-460A), which lies against the head. INFERRED from the order in which the catalogue figure stacks them.",
+    "description": "Thin plate with four oval ports and an ear round each stud, same outline as the first gasket.",
+    "finish": "Bright steel",
+    "reasoning": "Three factory figures draw two gaskets with no visible difference between them, so the second reuses the outline of the first: INFERRED.",
+    "size_basis": "filler"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "leaf": 924,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "13-462A GASKET, EX.MANIFOLD B695-13-462, quantity 1, listed beside 13-462 (B695-13-460A), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "leaf": 924,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "Two gaskets stacked: reference 13-462 on the head side, 13-462A on the manifold side",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-34",
+     "leaf": 60,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n60_w1600.jpg",
+     "says": "Two gaskets side by side, both to be replaced; no difference shown",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-82",
+     "leaf": 108,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n108_w1600.jpg",
+     "says": "Two gaskets side by side, both to be replaced; no difference shown",
+     "checked": "2026-12-22"
+    }
+   ]
   }
  ],
  "teardown": [
@@ -748,6 +832,19 @@
    "phase": 0,
    "flex": false,
    "why": "Bolted on from outside. The manual gives no order for it; placed here before the bare manifold moves."
+  },
+  {
+   "step": "exhaust",
+   "id": "exhaust_manifold_gasket_second",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dist": 205,
+   "phase": 2,
+   "flex": false,
+   "why": "Same phase as the first gasket; 205 against its 170 keeps the two apart once they are off."
   }
  ],
  "not_modelled": [
