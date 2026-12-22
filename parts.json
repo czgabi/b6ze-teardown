@@ -23,18 +23,18 @@
    "geometry": {
     "VERIFIED": 0,
     "SINGLE SOURCE": 0,
-    "INFERRED": 70,
-    "INVENTED": 96,
+    "INFERRED": 72,
+    "INVENTED": 94,
     "NOT FOUND": 0
    },
    "dimensions": {
     "VERIFIED": 126,
-    "INFERRED": 156,
-    "INVENTED": 153,
+    "INFERRED": 160,
+    "INVENTED": 149,
     "SINGLE SOURCE": 27
    },
    "invented_geometry_basis": {
-    "by eye from a figure or photo": 40,
+    "by eye from a figure or photo": 38,
     "filler": 56
    }
   }
@@ -43229,7 +43229,7 @@
       "error": "not measured"
      }
     },
-    "position": "Along both pan rails, plus the long rear bolts.",
+    "position": "Eight along each pan rail and two up into the oil pump at the front, plus the long rear bolts.",
     "description": "Small flange bolts; two or more long bolts at the rear corners.",
     "finish": "Plated steel",
     "reasoning": "No published count found.",
@@ -43375,7 +43375,7 @@
       "error": "not measured"
      }
     },
-    "position": "INTAKE side of the sump, low, in a recess just ahead of the rear flange (D-7, D-8).",
+    "position": "INTAKE side of the sump, low, about X 259, in a recess just ahead of the rear flange (D-7, D-8).",
     "description": "Hex plug.",
     "finish": "Plated steel",
     "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, D-7 and D-8, about +/-15 mm.",
@@ -43571,10 +43571,10 @@
       "error": null
      }
     },
-    "position": "INTAKE side of the block, axis along -Z, X about 100, Y about 60, under the intake manifold.",
+    "position": "INTAKE side of the block, axis along -Z, about X 115, Y 90, under the intake manifold.",
     "description": "Plain spin-on can, horizontal.",
     "finish": "Painted can; colour varies by maker",
-    "reasoning": "Side is certain from the block photo and factory page.",
+    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-244), and a photo of a bare block, about +/-10 mm.",
     "size_basis": "measured or factory"
    },
    "sources": [
@@ -43703,7 +43703,7 @@
       "error": "not measured"
      }
     },
-    "position": "Intake side, above and behind the filter.",
+    "position": "Intake side, above and behind the filter, about X 168, Y 120.",
     "description": "Fat round can on a hex with one terminal (gauge type, not a small switch).",
     "finish": "Yellow-zinc can",
     "reasoning": "The 1990-94 car has a true gauge sender. Seen in a thumbnail only.",
@@ -43908,7 +43908,7 @@
       "error": "not measured"
      }
     },
-    "position": "Pushed with an O-ring into a boss on the exhaust side of the SUMP (B-79), about X 252, and rises beside the block to the cam cover.",
+    "position": "Pushed with an O-ring into a boss on the exhaust side of the SUMP (B-79), about X 250, and rises beside the block to the cam cover.",
     "description": "Thin steel tube with a bracket and O-ring at its foot.",
     "finish": "Black or plated steel",
     "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-79 and B-82, about +/-10 mm.",
@@ -45991,24 +45991,24 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": "A surge-tank bracket B61P-13-140 is listed separately.",
    "geometry": {
     "dimensions": {
      "length": {
-      "value": 230,
+      "value": 265,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "scaled from B-80, figure 05U0BX-248",
+      "error": "+/-15"
      }
     },
-    "position": "Intake side, between oil filter and alternator: from a lug under the runners down to one bolt just above the sump rail, about X 75 to 89.",
-    "description": "Long cast channel with one bolt at the foot.",
+    "position": "Intake side, between oil filter and alternator: from a lug under runner 1 (X about 13) down to a boss on the block just above the sump rail (X about 78).",
+    "description": "Long cast channel with two bolts, one down into the manifold lug and one into the block.",
     "finish": "Dull grey cast alloy",
     "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-248) and the catalogue figure, leaf n923, about +/-15 mm.",
-    "size_basis": "by eye from a figure or photo"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -47477,11 +47477,11 @@
       "error": "unknown, allow 20% or more"
      },
      "outlet_offset_from_flange": {
-      "value": 235,
+      "value": 100,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "scaled from B-83, figures 05U0BX-256 and 257: distance of the outlet centre out from the head flange",
+      "error": "+/-15"
      },
      "outlet_studs": {
       "value": 3,
@@ -47491,8 +47491,8 @@
       "error": null
      }
     },
-    "position": "Flange on the head's exhaust face, Y about 236. Runners go out to Z about +190, then sweep DOWN and REARWARD to an outlet near X=256, well below the head.",
-    "description": "Welded TUBULAR steel header, not a casting. Flat flange plate. Four bent tubes; the cylinder 1 tube is longest, runs outermost and crosses the others. All four enter one short round collector. Oxygen sensor screws into the collector's rear side. Outlet flange with three studs. Three small welded clips hold the heat shield.",
+    "position": "Flange on the head's exhaust face, Y about 236. The runners reach out to Z about +240, then sweep DOWN and REARWARD to an outlet near X 269, Y 28, tilted about 45 degrees.",
+    "description": "Welded TUBULAR steel header, not a casting. Flat flange plate. Four bent tubes; the cylinder 1 tube is longest, runs outermost and crosses the others. All four enter one short round collector. Oxygen sensor screws into the collector's rear side. Three-cornered outlet flange with three studs. Four small welded clips hold the heat shield.",
     "finish": "Bare steel, brown-orange rust and blue-grey heat tint when used",
     "reasoning": "Three good photos fix the form. Its angle in the car comes from factory figures.",
     "size_basis": "measured or factory"
@@ -47614,10 +47614,10 @@
    "geometry": {
     "dimensions": {
      "count": {
-      "value": 2,
+      "value": 1,
       "unit": "pcs",
       "confidence": "VERIFIED",
-      "method": "two factory figures, B-34 and F-115",
+      "method": "Mazda catalogue leaf n924 lists B695-13-460A once and the second gasket, B695-13-462, as a part of its own",
       "error": null
      },
      "length": {
@@ -47638,7 +47638,7 @@
       "error": null
      }
     },
-    "position": "Between head and manifold, two layers.",
+    "position": "Against the head, under the second gasket.",
     "description": "Thin plate with four ovals and scalloped bolt ears.",
     "finish": "Bright steel",
     "reasoning": "Factory page shows two stacked gaskets.",
@@ -47815,24 +47815,24 @@
    ],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": "No interchange between -380A and -380B is printed; bracket B61P-13-468 arrives at the same VIN.",
    "geometry": {
     "dimensions": {
      "width_x": {
-      "value": 300,
+      "value": 366,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "scaled from B-83, figure 05U0BX-257",
+      "error": "+/-15"
      },
      "height": {
-      "value": 260,
+      "value": 272,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "scaled from B-83, figure 05U0BX-257",
+      "error": "+/-15"
      },
      "bolts": {
       "value": 4,
@@ -47842,11 +47842,11 @@
       "error": null
      }
     },
-    "position": "Over the manifold's outer side, Z about +190, from the cover edge down.",
+    "position": "Over the manifold's outer side, from just under the cam cover edge (Y about 287) down to the collector, out to Z about +258.",
     "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. A small embossed do-not-touch hand sits in the middle. Four bolts.",
     "finish": "Dull silver aluminised steel; goes brown with age",
     "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-257), about +/-15 mm.",
-    "size_basis": "by eye from a figure or photo"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -50499,7 +50499,7 @@
       "error": "unknown, allow 20% or more"
      }
     },
-    "position": "EXHAUST side of the block, low. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
+    "position": "EXHAUST side of the block, low. Three bolts just above the sump rail in the rear half: two one above the other at X 146, Y 36 and 3, one at X 236, Y 3.",
     "description": "Pressed steel triangular bracket, three bolts to the block, deep raised centre with a hole for the rubber mount. Left and right mirror each other but are not identical.",
     "finish": "Black painted steel",
     "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-82 (figure 05U0BX-252), about +/-10 mm.",
@@ -50660,7 +50660,7 @@
       "error": "unknown, allow 20% or more"
      }
     },
-    "position": "INTAKE side of the block, low, just ahead of the starter. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
+    "position": "INTAKE side of the block, low, just ahead of the starter. Three bolts just above the sump rail in the rear half: two one above the other at X 146, Y 36 and 3, one at X 236, Y 3.",
     "description": "Pressed steel triangular bracket, three bolts to the block, deep raised centre with a hole for the rubber mount. Left and right mirror each other but are not identical.",
     "finish": "Black painted steel",
     "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-244), about +/-10 mm.",
@@ -51489,7 +51489,7 @@
    "part_number_notes": null,
    "geometry": {
     "dimensions": {},
-    "position": null,
+    "position": "Between block and gearbox. One short bolt holds it to the block (B-43 and catalogue section 1040 draw one).",
     "description": "Thin plate between block and gearbox with a large open centre and a round starter hole.",
     "finish": null,
     "reasoning": "Form taken from the cited figure or photo; no measured size.",

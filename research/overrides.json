@@ -711,6 +711,13 @@
     "confidence": "SINGLE SOURCE",
     "method": "Cometic C4165-030 for the B6ZE",
     "error": null
+   },
+   "count": {
+    "value": 1,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "Mazda catalogue leaf n924 lists B695-13-460A once and the second gasket, B695-13-462, as a part of its own",
+    "error": null
    }
   },
   "main_bearings_upper": {
@@ -845,6 +852,13 @@
     "confidence": "VERIFIED",
     "method": "Mazda catalogue leaf n924 lists stud 13-456, quantity 3; B-83 shows one high at the rear and two low at the front",
     "error": null
+   },
+   "outlet_offset_from_flange": {
+    "value": 100,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from B-83, figures 05U0BX-256 and 257: distance of the outlet centre out from the head flange",
+    "error": "+/-15"
    }
   },
   "exhaust_manifold_heat_shield": {
@@ -854,6 +868,29 @@
     "confidence": "INFERRED",
     "method": "counted in B-83, figure 05U0BX-257",
     "error": null
+   },
+   "width_x": {
+    "value": 366,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from B-83, figure 05U0BX-257",
+    "error": "+/-15"
+   },
+   "height": {
+    "value": 272,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from B-83, figure 05U0BX-257",
+    "error": "+/-15"
+   }
+  },
+  "intake_manifold_support": {
+   "length": {
+    "value": 265,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from B-80, figure 05U0BX-248",
+    "error": "+/-15"
    }
   }
  },
@@ -1088,8 +1125,8 @@
   },
   "exhaust_manifold": {
    "replace": [
-    "Oval outlet flange with two studs.",
-    "Outlet flange with three studs."
+    "Oval outlet flange with two studs. Three small welded clips hold the heat shield.",
+    "Three-cornered outlet flange with three studs. Four small welded clips hold the heat shield."
    ]
   }
  },
@@ -1303,11 +1340,11 @@
  },
  "geometry_set": {
   "engine_mount_bracket_left": {
-   "position": "EXHAUST side of the block, low. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
+   "position": "EXHAUST side of the block, low. Three bolts just above the sump rail in the rear half: two one above the other at X 146, Y 36 and 3, one at X 236, Y 3.",
    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-82 (figure 05U0BX-252), about +/-10 mm."
   },
   "engine_mount_bracket_right": {
-   "position": "INTAKE side of the block, low, just ahead of the starter. Three bolts just above the sump rail in the rear half: two one above the other at X 150, Y 33 and -5, one at X 242, Y -5.",
+   "position": "INTAKE side of the block, low, just ahead of the starter. Three bolts just above the sump rail in the rear half: two one above the other at X 146, Y 36 and 3, one at X 236, Y 3.",
    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-244), about +/-10 mm."
   },
   "engine_mount_rubbers": {
@@ -1320,7 +1357,7 @@
    "reasoning": "The blade must reach the oil in the sump; its end is inferred."
   },
   "dipstick_tube": {
-   "position": "Pushed with an O-ring into a boss on the exhaust side of the SUMP (B-79), about X 252, and rises beside the block to the cam cover.",
+   "position": "Pushed with an O-ring into a boss on the exhaust side of the SUMP (B-79), about X 250, and rises beside the block to the cam cover.",
    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-79 and B-82, about +/-10 mm."
   },
   "water_inlet_pipe": {
@@ -1337,16 +1374,17 @@
    "reasoning": "Place inferred from B-79 (figure 05U0BX-241) and one seller photo of a bare head whose year is not stated."
   },
   "intake_manifold_support": {
-   "position": "Intake side, between oil filter and alternator: from a lug under the runners down to one bolt just above the sump rail, about X 75 to 89.",
-   "description": "Long cast channel with one bolt at the foot.",
+   "position": "Intake side, between oil filter and alternator: from a lug under runner 1 (X about 13) down to a boss on the block just above the sump rail (X about 78).",
+   "description": "Long cast channel with two bolts, one down into the manifold lug and one into the block.",
    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-248) and the catalogue figure, leaf n923, about +/-15 mm."
   },
   "exhaust_manifold_heat_shield": {
    "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. A small embossed do-not-touch hand sits in the middle. Four bolts.",
-   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-257), about +/-15 mm."
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-257), about +/-15 mm.",
+   "position": "Over the manifold's outer side, from just under the cam cover edge (Y about 287) down to the collector, out to Z about +258."
   },
   "oil_drain_plug": {
-   "position": "INTAKE side of the sump, low, in a recess just ahead of the rear flange (D-7, D-8).",
+   "position": "INTAKE side of the sump, low, about X 259, in a recess just ahead of the rear flange (D-7, D-8).",
    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, D-7 and D-8, about +/-15 mm."
   },
   "tensioner_spring": {
@@ -1360,6 +1398,25 @@
   "thermostat_case": {
    "position": "Front of the head, its flange behind the seal plate.",
    "description": "Lower half of the thermostat housing, with two hose nipples side by side at the bottom (E-8): one from the air valve, one to the water inlet pipe."
+  },
+  "exhaust_manifold": {
+   "position": "Flange on the head's exhaust face, Y about 236. The runners reach out to Z about +240, then sweep DOWN and REARWARD to an outlet near X 269, Y 28, tilted about 45 degrees."
+  },
+  "exhaust_manifold_gasket": {
+   "position": "Against the head, under the second gasket."
+  },
+  "oil_filter": {
+   "position": "INTAKE side of the block, axis along -Z, about X 115, Y 90, under the intake manifold.",
+   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-244), and a photo of a bare block, about +/-10 mm."
+  },
+  "oil_pressure_sender": {
+   "position": "Intake side, above and behind the filter, about X 168, Y 120."
+  },
+  "engine_end_plate": {
+   "position": "Between block and gearbox. One short bolt holds it to the block (B-43 and catalogue section 1040 draw one)."
+  },
+  "oil_pan_bolts": {
+   "position": "Eight along each pan rail and two up into the oil pump at the front, plus the long rear bolts."
   }
  }
 }

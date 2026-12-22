@@ -30,7 +30,8 @@ export default function ({ D, V, L, add, parts }) {
   const Q = Math.SQRT1_2, AO = 1.5, avA = (y, z) => (y - PLY) * Q + (z - PLZ) * Q - AO, avB = (y, z) => (y - PLY) * Q - (z - PLZ) * Q;
   const avBox = (x0, x1, a0, a1, b0, b1, r) => { const f = S.box(x0, a0, b0, x1, a1, b1, r); return (x, y, z) => f(x, avA(y, z), avB(y, z)); };
   const avPt = (x, a, b) => [x, PLY + (a + AO + b) * Q, PLZ + (a + AO - b) * Q], avUp = [0, Q, Q];
-  const TOPZ = 160, FOOTZ = 74, FOOTX = 145;                                           // support: seat on the manifold, seat on the block boss at (FOOTX, 150)
+  // support stay: its bolt goes down through a lug under runner 1 along uS, clear of the runner; the foot sits on the block just above the sump rail (B-80, figures 247 and 248; catalogue 1300)
+  const uS = [0, cos(25 * RAD), -sin(25 * RAD)], sAt = (x, h, o = 147) => [x, o * -sin(25 * RAD) + h * uS[1], o * -cos(25 * RAD) + h * uS[2]], LUGX = 13, LUG0 = 290, LUG1 = 317, FOOT = [78, 3, -116.5];
   const LOW = [[68, 28], [138, 22]], STR = [85, 119];                                  // air valve: lower screws, straps
   const railX = [21.5, 235], RW = -12.6, POST = 67; // rail posts: offset towards the plenum, top along the injector line
   //                                                            // rail posts
@@ -46,7 +47,7 @@ export default function ({ D, V, L, add, parts }) {
   const outer = S.U(10, S.U(7, plenum(0), runner(0)), tFlange,
     S.U(7, flange2, web, ...CX.map(x => S.cyl(iAt(x, -6), iAt(x, 18), 13, 1.5)), ...railX.map(x => S.cyl(iAt(x, -4, RW), iAt(x, POST + 1, RW), 8.5, 1.2)), tie(railX[0]), tie(railX[1])),
     S.U(12, avBox(60, 147, 20, 46, -13, 37, 4), S.cap(avPt(14, 24, 6), avPt(76, 33, 8), 8, 16)),
-    S.U(4, S.box(114, 206, -163, 142, 246, -135, 4), S.cyl([128, 214, -162], [128, 214, -106], 8.6, 2)),  // support boss underneath, deep enough for the M10x50
+    ...[LUGX, 76].map(x => S.U(5, S.cyl(sAt(x, LUG0 - 4), sAt(x, LUG1 + 3), 13, 1.5), S.cap(sAt(x, LUG0 + 12, 138), sAt(x, LUG0 + 14, 122), 10, 14))),  // two like lugs, under runners 1 and 2; the stay uses the front one
     S.box(31, 304, -265, 55, 346, -225, 3),                                            // cable bracket pad, standing out between runners 1 and 2 (eng1, eng2)
     ...NIP.map(([p, d, , , q, l]) => S.cyl(p.map((v, i) => v - d[i] * l), p, q, 2)));
   const inner = S.U(6, plenum(WALL), runner(WALL));
@@ -58,7 +59,7 @@ export default function ({ D, V, L, add, parts }) {
     ...CX.flatMap(x => [place(cylY(-20, 20, 7.6), iAt(x, 0), iD), place(cylY(12, 24, 10.1), iAt(x, 0), iD)]),
     ...railX.map(x => place(U(cylY(POST - 18.5, POST + 9, 4.05), cylY(POST, POST + 40, 10.4)), iAt(x, 0, RW), iD)),
     ...[-33, 33].flatMap(a => [-33, 33].map(b => cylX(-80, -52, 4.1, TBY + a, TBZ + b))), exX(slot(TBZ - 12, TBY - 38, TBZ + 12, TBY - 38, 1.8), -80, -64),
-    box(100, 195, -180, 156, 226.6, -TOPZ), cylZ(-170, -110.5, 5.05, 128, 214),
+    ...[LUGX, 76].flatMap(x => [place(cylY(-30, 0, 22), sAt(x, LUG0), uS), place(cylY(0, 40, 12.8), sAt(x, LUG1), uS), place(cylY(-20, 60, 5.4), sAt(x, LUG0), uS)]),
     ...STR.map(x => place(cylY(28, 60, 3.1), avPt(x, 0, 26), avUp)), ...LOW.map(([x, b]) => place(cylY(28, 60, 3.1), avPt(x, 0, b), avUp)), place(box(-43.5, 45.95, -40, 46.5, 70, 40), avPt(102, 0, 10), avUp).intersect(box(57, 330, -220, 158, 400, -100)),
     place(cylY(34, 60, 6), avPt(102, 0, 0), avUp),
     ...NIP.map(([p, d, q, , , , w = 34]) => place(cylY(-w, 10, q * .62), p, d)),
@@ -84,16 +85,18 @@ export default function ({ D, V, L, add, parts }) {
     const g = exZ(cs, FACE, FACE + 1); add('intake_manifold_gasket', [fin(cut(g, ...CX.map(x => T(exZ(portCs.offset(.8, 'Round', 2, 24), -103, -98), x)), ...FB.map(([x, y]) => cylZ(-103, -98, 4.8, x, y)), exZ(slot(200.5, 232.4, 227, 232.4, 4.4), -103, -98), cylZ(-103, -98, 7, 42.5, 250)), 'gasket')]); }
 
   // ---------------- support to the block ----------------
-  // The catalogue draws one bolt at each end: M10x50 (99794-1050) at the top, M10x35 (99794-1035B) at the bottom.
-  { const bx = 128, W = 13.8, t = 1.5, mid = [[-TOPZ - t, 226 - t], [-TOPZ - t, 196], [-FOOTZ - t, 170], [-FOOTZ - t, 137]].map(([z, y]) => [z, y, 0]), ln = bend(mid, 10, 8), chain = (P, f) => u2(P.slice(1).map((q, i) => f(P[i], q, i)));
-    const strip = chain(ln, (p, q) => h2(circ(t, p[0], p[1], 24), circ(t, q[0], q[1], 24))), n = ln.length;
-    // edges rolled outwards along the sloping middle, fading out before the two flat ends
-    const N0 = nrm([-(198 - 170), -(TOPZ - FOOTZ), 0]).map((v, i) => [-28, -(TOPZ - FOOTZ)][i] ?? 0), dir = nrm([N0[0], N0[1], 0]), dense = []; for (let i = 0; i < n - 1; i++) for (let k = 0; k < 4; k++) dense.push(ln[i].map((v, j) => v + (ln[i + 1][j] - v) * k / 4)); dense.push(ln[n - 1]);
-    const lift = dense.map(p => { const e = 9 * st(207, 194, p[1]) * st(160, 174, p[1]); return [p[0] + dir[0] * e, p[1] + dir[1] * e]; }), lipCs = chain(dense, (p, q, i) => h2(circ(t, p[0], p[1], 16), circ(t, q[0], q[1], 16), circ(t, ...lift[i], 16), circ(t, ...lift[i + 1], 16)));
-    let s = U(exX(strip, bx - W, bx + W, .4), exX(lipCs, bx - W, bx - W + 3, .4), exX(lipCs, bx + W - 3, bx + W, .4)).intersect(exZ(roundCs(rect(bx - W, 139.5, bx + W, 226), 5), -200, -60));
-    s = s.refineToLength(6).warp(v => { v[0] += (FOOTX - bx) * st(166, 200, 366 - v[1]); });
-    s = cut(fin(s, 'blackPaint'), fin(U(cylZ(-180, -140, 5.4, 128, 214), cylZ(-100, -60, 5.4, FOOTX, 150)), 'steel'));
-    add('intake_manifold_support', [s, { geo: fb(10, 50), at: frameY([128, 214, -TOPZ - 3], [0, 0, -1]) }, { geo: fb(10, 35), at: frameY([FOOTX, 150, -FOOTZ - 3], [0, 0, -1]) }]); }
+  // One bolt at each end: M10x50 (99794-1050) down through the lug, M10x35 (99794-1035B) into the block.
+  // Aluminium casting: a broad head under the lug, then a narrower channel with a web between two pockets, and a foot with one bolt.
+  { const T0 = sAt(LUGX, LUG0), dn = uS.map(v => -v), H = 11, FZ = FOOT[2], ln = bend([T0, T0.map((v, i) => v + dn[i] * 30), [0, 50, FZ - H - 14], [0, 24, FZ - H], [0, -11, FZ - H]].map(([, y, z]) => [y, z, 0]), 24, 8).map(p => [p[0], p[1]]); // centre line in (y, z)
+    const seg = ln.slice(1).map((b, i) => { const a = ln[i], d = [b[0] - a[0], b[1] - a[1]], l = hypot(...d); return [a[0], a[1], d[0] / l, d[1] / l, l]; }), F = seg.length - 1;
+    const off = (y, z) => { let bd = 1e9, o = 0; for (let i = 0; i <= F; i++) { const s = seg[i], py = y - s[0], pz = z - s[1], t = py * s[2] + pz * s[3], k = i === 0 ? min(s[4], t) : i === F ? max(0, t) : max(0, min(s[4], t)), ey = py - s[2] * k, ez = pz - s[3] * k, d = hypot(ey, ez); if (d < bd) { bd = d; o = s[3] * py - s[2] * pz < 0 ? d : -d; } } return o; }; // > 0 towards the block
+    const X0 = y => -5 + 40 * st(182, 146, y) + 19 * st(130, 8, y), X1 = y => 60 + 15 * st(180, 60, y) + 26 * st(34, 12, y); // front and rear edges
+    const outl = t => (x, y) => max(X0(y) + t - x, x - X1(y) + t) * .94, both = (a, b, k) => { const h = max(k - abs(a - b), 0) / k; return max(a, b) + h * h * k * .25; };
+    const body = (x, y, z) => both(both(outl(0)(x, y), abs(off(y, z)) - H, 4), -11 - y, 4);
+    const pocket = sg => (x, y, z) => both(both(outl(5)(x, y), 2.2 - sg * off(y, z), 3), both(y - (sg > 0 ? 158 : 170), (sg > 0 ? 34 : 20) - y, 3), 3);
+    let sty = cast(S.D(1.5, body, pocket(1), pocket(-1)), [-10, -16, -275, 108, 212, -108], 2.2, 'castAl', .08);
+    sty = cut(sty, fin(U(place(cylY(0, 40, 70), T0, uS), box(-20, -40, FZ, 120, 60, -60), place(cylY(-27, 1, 5.1), T0, uS), cylZ(FZ - 40, FZ + 5, 5.4, FOOT[0], FOOT[1]), cylZ(FZ - 40, FZ - 11, 12.5, FOOT[0], FOOT[1])), 'machAl'));
+    add('intake_manifold_support', [sty, { geo: fb(10, 50), at: frameY(sAt(LUGX, LUG1), uS) }, { geo: fb(10, 35), at: frameY([FOOT[0], FOOT[1], FZ - 11], [0, 0, -1]), mot: { t: 'spin', y: 0, z: 0, k: 0, end: 'rear' } /* does not turn: the label lets the teardown draw the foot bolt outwards and the top bolt upwards */ }]); }
 
   // ---------------- throttle body ----------------
   const XG = XF - 1, SX = -106, COL = -114, TS = [[-17, 17], [17, -17]];                                                        // shaft station
@@ -183,12 +186,12 @@ export default function ({ D, V, L, add, parts }) {
     const st = ([x1, y, z, , , l]) => avPt(x1 - l, y, -z), F = [-1, 0, 0], W = 9.8, WR = 7.25, WB = 8.15; // water hoses, 20 outside (photos), all with the one clip JF02-15-538
     const A0 = st([54, 66, 0, 0, 0, 21]), A1 = st([58, 62, 22, 0, 0, 20]);
     const mv = ([x, y, z]) => [x, y + TBY - 322, z + TBZ + 204], I0 = mv([-100, 262, -264]), I1 = mv([-80 + 22 * Q, 262, -183 + 22 * Q]), IO = [0, 0, -1], II = [Q, 0, Q];
-    const n2 = NIP[4], X = sub(n2[0], n2[1], n2[3]), XD = n2[1], TC = [-141, 251, -50], TD = nrm([.35, -.05, -.94]); // manifold outlet; nipple on the thermostat case
-    const run = (p, d, q, e, mid) => spline([sub(p, d, -14), sub(p, d, -5), sub(p, d, 5), ...mid, sub(q, e, 5), sub(q, e, -5), sub(q, e, -14)], 6);
+    const n2 = NIP[4], X = sub(n2[0], n2[1], n2[3]), XD = n2[1], TC = [-160, 207.9, -31.6], TD = nrm([0, -.622, -.783]); // manifold outlet; nipple under the thermostat case, down and outwards (manual E-8)
+    const run = (p, d, q, e, mid, g = 14) => spline([sub(p, d, -14), sub(p, d, -5), sub(p, d, 5), ...mid, sub(q, e, 5), sub(q, e, -5), sub(q, e, -g)], 6);
     if (has('pcv_hose')) { const p = [142, 392, -133.57], d = [0, .5, -.866], n = NIP[0], q = sub(n[0], n[1], n[3]), e = n[1], R = 8;
       add('pcv_hose', [hose(spline([sub(p, d, -13), sub(p, d, -5), sub(p, d, 3), [146, 402, -150], [157, 411, -160], [168, 408, -164], sub(q, e, 1), sub(q, e, -8), sub(q, e, -19)], 6), R, 4.2, [[sub(p, d, 1), d, 5.25], [sub(q, e, 1), e, 6.45]]), at(p, d, -8, R, [1, 0, 0]), at(q, e, -13, R, [1, 0, 0])]); }
     if (has('air_valve_inlet_hose')) add('air_valve_inlet_hose', [hose(run(I1, II, A1, F, [[-50, 252, -159], [-48, 272, -156.5], [-50, 300, -157], [-46, 330, -157.5], [-26, 352, -156], [4, 364, -146], [20, 365, -140]]), W, WR, [[I1, II, WB], [A1, F, WB]]), at(I1, II, -9, W), at(A1, F, -9, W, [0, 0, 1])]);
-    if (has('air_valve_outlet_hose')) add('air_valve_outlet_hose', [hose(run(A0, F, TC, TD, [[14, 383, -158], [-6, 387, -150], [-26, 378, -138], [-46, 356, -134], [-51, 325, -133], [-53, 294, -133], [-68, 269, -136], [-100, 262, -137], [-130, 261, -126], [-143, 256, -94]]), W, WR, [[A0, F, WB], [TC, TD, WB]]), at(A0, F, -9, W), at(TC, TD, -9, W)]);
+    if (has('air_valve_outlet_hose')) add('air_valve_outlet_hose', [hose(run(A0, F, TC, TD, [[14, 383, -158], [-6, 387, -150], [-26, 378, -138], [-46, 356, -134], [-51, 325, -133], [-53, 294, -133], [-68, 269, -136], [-100, 260, -138], [-127, 242, -136], [-147, 220, -120], [-156, 201, -96], [-159, 192.5, -72], [-160, 195, -51]], 17.5), W, WR, [[A0, F, WB], [TC, TD, WB]]), at(A0, F, -9, W), at(TC, TD, -12.3, W)]);
     if (has('throttle_water_hose')) add('throttle_water_hose', [hose(run(X, XD, I0, IO, [[-56, 220, -160], [-62, 211, -184], [-70, 208, -215], [-82, 210, -258], [-95, 226, -290]]), W, WR, [[X, XD, WB], [I0, IO, WB]]), at(X, XD, -9, W), at(I0, IO, -9, W)]);
     if (has('regulator_vacuum_hose')) { const n = NIP[1], p = sub(n[0], n[1], n[3]), d = n[1], q = iAt(324, 83, -13), e = [1, 0, 0];
       add('regulator_vacuum_hose', hose(spline([sub(p, d, -12), sub(p, d, -4), sub(p, d, 5), [222, 400, -160], [262, 396, -152], [306, 378, -146], [338, 354, -144], sub(q, e, 12), sub(q, e, 2), sub(q, e, -4), sub(q, e, -11)], 6), 4.8, 2.5, [[sub(p, d, 1), d, 4.35], [sub(q, e, 1), e, 3.35]])); }

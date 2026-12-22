@@ -153,7 +153,7 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 |---|---|---|---|---|---|
 | Intake manifold | B61P-13-100D | 1 | VERIFIED | INFERRED | measured or factory |
 | Intake manifold gasket | B61P-13-111 | 1 | VERIFIED | INFERRED | measured or factory |
-| Intake manifold support | B61P-13-121 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Intake manifold support | B61P-13-121 | 1 | VERIFIED | INFERRED | measured or factory |
 | Throttle body | B61P-13-640B | 1 | VERIFIED | INFERRED | measured or factory |
 | Throttle body gasket | B6S7-13-655 | 1 | VERIFIED | INVENTED | filler |
 | Throttle position sensor | B630-18-911 | 1 | VERIFIED | INVENTED | filler |
@@ -179,7 +179,7 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 |---|---|---|---|---|---|
 | Exhaust manifold | B61P-13-450A | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold gasket | B695-13-460A | 1 | VERIFIED | INFERRED | measured or factory |
-| Exhaust manifold heat shield | B61P-13-380B | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Exhaust manifold heat shield | B61P-13-380B | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold studs | B660-10-104A | 9 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold nuts | B6S7-13-465 | 9 | VERIFIED | INFERRED | measured or factory |
 | Oxygen sensor | B61R-18-861A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
