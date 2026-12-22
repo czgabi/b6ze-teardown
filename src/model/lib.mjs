@@ -127,32 +127,44 @@ export const S = {
 };
 
 // ---- fasteners. Built along +Y: seat at y = 0, head above, shank below. ----
+export const pitchOf = d => d <= 4.5 ? .7 : d <= 5.5 ? .8 : d <= 7 ? 1 : d <= 12.5 ? 1.25 : 1.5; // JIS pitches common on this engine
+const threadProfile = (y0, y1, d) => { const P = pitchOf(d), n = Math.max(1, Math.round((y1 - y0) / P)), h = (y1 - y0) / n, o = []; for (let i = 0; i < n; i++) o.push([y0 + i * h, d / 2 - .02], [y0 + (i + .5) * h, d / 2 - P * .54]); return o; };
 export function bolt({ d, L, af, head = d * .65, flange = 0, washer = 0, finish = 'phosphate', headFinish, thread = true, pointed = true, twelve = false }) {
   const parts = []; let hexC = hexCs(af); if (twelve) hexC = hexC.add(hexC.rotate(30));
   const fh = flange ? max(1.2, d * .18) : 0; const hx = prism(hexC, head + fh, 0).intersect(lathe([[0, af * .62], [head + fh - af * .07, af * .62], [head + fh, af * .49]], 36)); parts.push(toY(hx));
   if (flange) parts.push(latheY([[0, flange / 2 - .3], [.3, flange / 2], [fh * .7, flange / 2], [fh * 1.6, af / 2]], 32));
   if (washer) parts.push(latheY([[0, washer / 2], [1.4, washer / 2]], 32));
-  const p = d * .16, prof = [[-L, d / 2 - p * 1.3]]; const top = -min(L * .35, d * 1.2); if (thread) { for (let y = -L + p * 1.2; y < top; y += p * 2) prof.push([y, d / 2 - .02], [y + p, d / 2 - p * .7]); } prof.push([top, d / 2 - .02], [0.01, d / 2 - .02]);
-  parts.push(latheY(prof, 20)); return fin(U(parts), finish); }
+  const c = pitchOf(d) * .9, prof = [[-L, d / 2 - c]]; const top = -min(L * .35, d * 1.2); if (thread) prof.push(...threadProfile(-L + c, top, d)); prof.push([top, d / 2 - .02], [0.01, d / 2 - .02]);
+  parts.push(latheY(prof, 16)); return fin(U(parts), finish); }
 export function nut({ d, af, h = d * .85, flange = 0, finish = 'phosphate' }) { const m = toY(prism(hexCs(af), h, 0).intersect(lathe([[0, af * .56], [af * .035, af * .6], [h - af * .06, af * .62], [h, af * .49]], 36))); return fin(cut(flange ? U(m, latheY([[0, flange / 2], [1.4, flange / 2], [2.2, af / 2]], 32)) : m, cylY(-1, h + 1, d / 2 + .03, 0, 0, 20)), finish); }
 export const washerY = (od, id, t, finish = 'steel') => fin(latheRing([[0, id / 2], [0, od / 2 - .25], [.25, od / 2], [t - .25, od / 2], [t, od / 2 - .25], [t, id / 2]], 40).transform(ZY), finish);
-export const stud = (d, L, finish = 'steel') => { const p = d * .16, prof = []; for (let y = 0; y < L - p * 2; y += p * 2) prof.push([y, d / 2 - .02], [y + p, d / 2 - p * .7]); prof.push([L - p, d / 2 - .02], [L, d / 2 - p]); return fin(latheY(prof, 16), finish); };
+export const stud = (d, L, finish = 'steel') => { const c = pitchOf(d) * .9, prof = [...threadProfile(0, L - c, d), [L - c, d / 2 - .02], [L, d / 2 - c]]; return fin(latheY(prof, 16), finish); };
 
 // ---- toothed pulley outline, round teeth ----
 export function toothOutline(teeth, pitch, ro, phase = 0) { let c = circ(ro, 0, 0, teeth * 4); const g = []; const R = teeth * pitch / (2 * PI); for (let i = 0; i < teeth; i++) { const a = (i + phase) * 2 * PI / teeth; g.push(circ(pitch * .315, (R - .9) * sin(a), (R - .9) * cos(a), 12)); } return c.subtract(u2(g)); }
 
 // ---- mesh export: crease-aware normals, castings use their own field gradient ----
-export function toMesh(m, crease = 38) {
+export function toMesh(m, crease = 33) {
   const g = m.getMesh(), np = g.numProp, vp = g.vertProperties, tv = g.triVerts, nT = tv.length / 3; const map = new Uint32Array(vp.length / np).map((_, i) => i); if (g.mergeFromVert) for (let i = 0; i < g.mergeFromVert.length; i++) map[g.mergeFromVert[i]] = g.mergeToVert[i];
   const P = i => [vp[i * np], vp[i * np + 1], vp[i * np + 2]]; const tri = new Uint32Array(tv.length).map((_, i) => map[tv[i]]);
   const fn = new Float32Array(nT * 3), ang = new Float32Array(nT * 3), fk = new Uint8Array(nT), oid = new Uint32Array(nT);
   for (let r = 0; r < g.runOriginalID.length; r++) { const id = g.runOriginalID[r], k = finishOf.get(id); if (k === undefined && g.runIndex[r + 1] > g.runIndex[r]) throw new Error('surface without a finish'); for (let t = g.runIndex[r] / 3; t < g.runIndex[r + 1] / 3; t++) { fk[t] = k; oid[t] = id; } }
-  const inc = new Map();
-  for (let t = 0; t < nT; t++) { const a = P(tri[t * 3]), b = P(tri[t * 3 + 1]), c = P(tri[t * 3 + 2]); const n = crs(b.map((v, i) => v - a[i]), c.map((v, i) => v - a[i])); const l = hypot(...n) || 1; for (let i = 0; i < 3; i++) fn[t * 3 + i] = n[i] / l; const Q = [a, b, c]; for (let i = 0; i < 3; i++) { const u = Q[(i + 1) % 3].map((v, j) => v - Q[i][j]), w = Q[(i + 2) % 3].map((v, j) => v - Q[i][j]); const d = (u[0] * w[0] + u[1] * w[1] + u[2] * w[2]) / ((hypot(...u) * hypot(...w)) || 1); ang[t * 3 + i] = Math.acos(max(-1, min(1, d))); const v = tri[t * 3 + i]; let L = inc.get(v); if (!L) inc.set(v, L = []); L.push(t * 3 + i); } }
-  const cc = cos(crease * RAD), key = new Map(), pos = [], nor = [], fi = [], idx = new Uint32Array(nT * 3);
+  const inc = new Map(), alt = new Float32Array(nT), long = new Uint8Array(nT);
+  for (let t = 0; t < nT; t++) { const a = P(tri[t * 3]), b = P(tri[t * 3 + 1]), c = P(tri[t * 3 + 2]); const n = crs(b.map((v, i) => v - a[i]), c.map((v, i) => v - a[i])); const l = hypot(...n) || 1; for (let i = 0; i < 3; i++) fn[t * 3 + i] = n[i] / l; const Q = [a, b, c]; let best = 0; for (let i = 0; i < 3; i++) { const e = hypot(...Q[(i + 1) % 3].map((v, j) => v - Q[i][j])); if (e > best) { best = e; long[t] = i; } } alt[t] = best ? l / best : 0; for (let i = 0; i < 3; i++) { const u = Q[(i + 1) % 3].map((v, j) => v - Q[i][j]), w = Q[(i + 2) % 3].map((v, j) => v - Q[i][j]); const d = (u[0] * w[0] + u[1] * w[1] + u[2] * w[2]) / ((hypot(...u) * hypot(...w)) || 1); ang[t * 3 + i] = Math.acos(max(-1, min(1, d))); const v = tri[t * 3 + i]; let L = inc.get(v); if (!L) inc.set(v, L = []); L.push(t * 3 + i); } }
+  // slivers left by booleans have unreliable normals: they borrow one from the neighbour across their longest edge, and never vote
+  { const edge = new Map(); for (let t = 0; t < nT; t++) for (let i = 0; i < 3; i++) edge.set(tri[t * 3 + i] * 4294967 + tri[t * 3 + (i + 1) % 3], t); for (let t = 0; t < nT; t++) if (alt[t] < .02) { let s = t, k = 0; while (alt[s] < .02 && k++ < 12) { const i = long[s], o = edge.get(tri[s * 3 + (i + 1) % 3] * 4294967 + tri[s * 3 + i]); if (o === undefined || o === t) break; s = o; } if (alt[s] >= .02) for (let i = 0; i < 3; i++) fn[t * 3 + i] = fn[s * 3 + i]; } }
+  // flat facets (connected coplanar triangles). Their area weights the averaging, so a big flat face stays flat beside a small chamfer;
+  // points cut into the middle of a facet of a round surface get a normal interpolated between the facet's smooth edges, which keeps bores streak-free.
+  const cc = cos(crease * RAD), grp = new Int32Array(nT).fill(-1), gA = [], gE = [], nb = new Int32Array(nT * 3).fill(-1); { const edge = new Map(); for (let t = 0; t < nT; t++) for (let i = 0; i < 3; i++) edge.set(tri[t * 3 + i] * 4294967 + tri[t * 3 + (i + 1) % 3], t); for (let t = 0; t < nT; t++) for (let i = 0; i < 3; i++) { const o = edge.get(tri[t * 3 + (i + 1) % 3] * 4294967 + tri[t * 3 + i]); if (o !== undefined) nb[t * 3 + i] = o; }
+    const dt = (s, o) => fn[s * 3] * fn[o * 3] + fn[s * 3 + 1] * fn[o * 3 + 1] + fn[s * 3 + 2] * fn[o * 3 + 2], area = t => { const [a, b, c] = [0, 1, 2].map(i => P(tri[t * 3 + i])); return hypot(...crs(b.map((v, i) => v - a[i]), c.map((v, i) => v - a[i]))) / 2; };
+    for (let t = 0; t < nT; t++) { if (grp[t] >= 0) continue; const g = gA.length; gA.push(0); gE.push([]); const st = [t]; grp[t] = g; while (st.length) { const s = st.pop(); gA[g] += area(s); for (let i = 0; i < 3; i++) { const o = nb[s * 3 + i]; if (o >= 0 && grp[o] < 0 && dt(t, o) > .99995) { grp[o] = g; st.push(o); } } } }
+    for (let t = 0; t < nT; t++) for (let i = 0; i < 3; i++) { const o = nb[t * 3 + i]; if (o >= 0 && grp[o] !== grp[t] && oid[o] === oid[t] && dt(t, o) >= cc) { const p = P(tri[t * 3 + i]), q = P(tri[t * 3 + (i + 1) % 3]), l = hypot(...q.map((v, j) => v - p[j])); if (l < .02) continue; const wa = gA[grp[t]], wb = gA[grp[o]]; const n = [0, 1, 2].map(j => fn[t * 3 + j] * wa + fn[o * 3 + j] * wb), ln = hypot(...n) || 1; gE[grp[t]].push({ p, d: q.map((v, j) => (v - p[j]) / l), n: n.map(x => x / ln) }); } } }
+  const lineDist = (e, p) => { const w = p.map((v, j) => v - e.p[j]); return hypot(...crs(w, e.d)); };
+  const key = new Map(), pos = [], nor = [], fi = [], idx = new Uint32Array(nT * 3);
   for (let t = 0; t < nT; t++) { const f = sdfOf.get(oid[t]); for (let i = 0; i < 3; i++) { const v = tri[t * 3 + i], p = P(v); let n = null; const F0 = [fn[t * 3], fn[t * 3 + 1], fn[t * 3 + 2]];
     if (f) { const e = .12, gx = f(p[0] + e, p[1], p[2]) - f(p[0] - e, p[1], p[2]), gy = f(p[0], p[1] + e, p[2]) - f(p[0], p[1] - e, p[2]), gz = f(p[0], p[1], p[2] + e) - f(p[0], p[1], p[2] - e); const l = hypot(gx, gy, gz); if (l > 1e-9) { n = [gx / l, gy / l, gz / l]; let d = n[0] * F0[0] + n[1] * F0[1] + n[2] * F0[2]; if (d < 0) { n = n.map(x => -x); d = -d; } if (d < .6) n = null; } }
-    if (!n) { let x = 0, y = 0, z = 0; for (const c of inc.get(v)) { const s = c / 3 | 0; const d = fn[s * 3] * F0[0] + fn[s * 3 + 1] * F0[1] + fn[s * 3 + 2] * F0[2]; if (d >= cc) { x += fn[s * 3] * ang[c]; y += fn[s * 3 + 1] * ang[c]; z += fn[s * 3 + 2] * ang[c]; } } const l = hypot(x, y, z); n = l > 1e-9 ? [x / l, y / l, z / l] : F0; }
+    if (!n && gE[grp[t]].length > 1 && gE[grp[t]].length < 40) { const E = gE[grp[t]].map(e => ({ e, d: lineDist(e, p) })); if (E.every(o => o.d > .004)) { let x = 0, y = 0, z = 0; for (const { e, d } of E) { x += e.n[0] / d; y += e.n[1] / d; z += e.n[2] / d; } const l = hypot(x, y, z); if (l > 1e-9) n = [x / l, y / l, z / l]; } }
+    if (!n) { let x = 0, y = 0, z = 0; for (const c of inc.get(v)) { const s = c / 3 | 0; if (alt[s] < .02) continue; const d = fn[s * 3] * F0[0] + fn[s * 3 + 1] * F0[1] + fn[s * 3 + 2] * F0[2]; if (d >= cc) { const w = ang[c] * gA[grp[s]]; x += fn[s * 3] * w; y += fn[s * 3 + 1] * w; z += fn[s * 3 + 2] * w; } } const l = hypot(x, y, z); n = l > 1e-9 ? [x / l, y / l, z / l] : F0; }
     const q = n.map(x => Math.round(x * 127)); const k = v + '|' + q + '|' + fk[t]; let j = key.get(k); if (j === undefined) { j = pos.length / 3; key.set(k, j); pos.push(...p); nor.push(...q); fi.push(fk[t]); } idx[t * 3 + i] = j; } }
   return { pos: new Float32Array(pos), nor: new Int8Array(nor), fin: new Uint8Array(fi), idx };
 }

@@ -842,5 +842,109 @@
    }
   ],
   "notes": "Best first-hand case is a sister engine (B6T, different pistons, lower compression), not a B6ZE. No confirmed bent-valve case and no first-hand 1.6 MX-5 belt failure was opened. Keep the 'reported non-interference, not measured' label. Autodata may be the root of some 'interference' listings."
- }
+ },
+ "torques_add": [
+  {
+   "fastener": "air_valve fasteners",
+   "min": 4.9,
+   "max": 7.8,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-99",
+     "leaf": 242,
+     "says": "4.9-7.8 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "idle_air_control_valve fasteners",
+   "min": 2.8,
+   "max": 4.0,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-99",
+     "leaf": 242,
+     "says": "2.8-4.0 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "injector harness bracket fasteners",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-95",
+     "leaf": 238,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "starter_motor nut 1 (G-24)",
+   "min": 10,
+   "max": 12,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-24",
+     "leaf": 307,
+     "says": "10-12 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "starter_motor bolt 3 (G-24)",
+   "min": 16,
+   "max": 23,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "The printed ft-lb figure (5.0-7.2) does not match the printed N m and m-kg on the same page.",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-24",
+     "leaf": 307,
+     "says": "16-23 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Page G-24 prints 5.0-7.2 ft-lb beside 16-23 N m; the units disagree with each other."
+   ]
+  }
+ ]
 }

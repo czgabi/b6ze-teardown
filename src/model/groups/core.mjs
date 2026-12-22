@@ -41,12 +41,15 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     const ibeam = S.I(1.5, beam, (x, y) => Math.max(18 - y, y - (Lr - 6)));
     // recessed web of the I section
     const pocket = (x, y, z) => { const t = Math.min(1, Math.max(0, (y - 20) / (Lr - 30))); return Math.max(Math.abs(z) - (8.6 - 3.2 * t), 3.1 - Math.abs(x), 41 - y, y - (Lr - 23)); };
-    const f = S.D(2.4, S.U(9, big, small, ibeam), pocket);
+    // four forged pockets per face, above and below the joint, leave a machined land at the joint line and round the bore
+    const pk = (y, up) => S.U(3, ...[-1, 1].flatMap(sx => [-1, 1].map(sz => S.cap([sx * (W + 1.5), y, sz * 35.5], [sx * (W + 1.5), y + up * 3, sz * 40], 5.2))));
+    const f = S.D(1.6, S.D(2.4, S.U(9, big, small, ibeam), pocket), pk(9.5, 1));
     const body = cast(f, [-13, -40, -40, 13, Lr + 20, 40], 1.9, 'forged', .025);
-    const mach = U(fin(U(cylX(-20, 20, Rb), latheX([[-W - 1, Rb + 1.6], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 1.6]], 72)), 'ground'), fin(cylX(-20, 20, rs, Lr, 0), 'ground'), fin(box(-20, -60, -60, 20, 0, 60), 'machAl'), ...[-1, 1].map(s => fin(box(-30, -60, -60, -W - .0, Lr + 40, 60).mirror(s > 0 ? [1, 0, 0] : [0, 1, 0]).intersect(box(-60, -45, -60, 60, Lr + 30, 60)), 'machIron')), ...[-zb, zb].map(z => fin(cylY(-1, 30, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(12, 26, 7.6, 0, z, 24), 'machIron')), fin(cylY(Lr + 8, Lr + 20, 2, 0, 0, 10), 'ground'));
+    const mach = U(fin(U(cylX(-20, 20, Rb, 0, 0, 72), latheX([[-W - 1, Rb + 2.2], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 2.2]], 72)), 'ground'), fin(cylX(-20, 20, rs, Lr, 0), 'ground'), fin(box(-20, -60, -60, 20, 0, 60), 'machAl'), ...[-1, 1].map(s => fin(box(-30, -60, -60, -W - .0, Lr + 40, 60).mirror(s > 0 ? [1, 0, 0] : [0, 1, 0]).intersect(box(-60, -45, -60, 60, Lr + 30, 60)), 'machIron')), ...[-zb, zb].map(z => fin(cylY(-1, 30, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(12, 26, 7.6, 0, z, 24), 'machIron')), fin(cylY(Lr + 8, Lr + 20, 2, 0, 0, 10), 'ground'));
     const rodG = cut(body, mach); add('connecting_rods', cyl.map(c => ({ geo: rodG, mot: { t: 'rod', c } })));
     const capF = S.I(2, S.U(5, S.cyl([-W, 0, 0], [W, 0, 0], 30, 2), S.box(-W, -22, -36.5, W, 13, 36.5, 5), S.box(-6, -33.5, -13, 6, 0, 13, 4)), (x, y) => Math.abs(x) - W);
-    const cap = cut(cast(capF, [-13, -40, -40, 13, 20, 40], 1.9, 'forged', .025), fin(U(cylX(-20, 20, Rb), latheX([[-W - 1, Rb + 1.6], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 1.6]], 72)), 'ground'), fin(box(-20, 0, -60, 20, 60, 60), 'machIron'), ...[-zb, zb].map(z => fin(cylY(-40, 1, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(-40, -19, 7.9, 0, z, 24), 'machIron')));
+    const capP = S.D(1.6, capF, pk(-9.5, -1));
+    const cap = cut(cast(capP, [-13, -40, -40, 13, 20, 40], 1.9, 'forged', .025), fin(U(cylX(-20, 20, Rb, 0, 0, 72), latheX([[-W - 1, Rb + 2.2], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 2.2]], 72)), 'ground'), fin(box(-20, 0, -60, 20, 60, 60), 'machIron'), ...[-zb, zb].map(z => fin(cylY(-40, 1, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(-40, -19, 7.9, 0, z, 24), 'machIron')));
     add('rod_caps', cyl.map(c => ({ geo: cap, mot: { t: 'rod', c } })));
     const bt = fin(U(T(L.stud(8, 39, 'phosphate'), 0, -27, 0), latheY([[12, 6.4], [15.2, 7], [16, 6.2]], 24), latheY([[10, 4], [12, 4]], 16)), 'phosphate'); const nt = nut({ d: 8, af: D.d('rod_nuts', 'across_flats'), h: 7.4 });
     add('rod_bolts', cyl.flatMap(c => [-zb, zb].map(z => ({ geo: bt, at: tr(0, 0, z), mot: { t: 'rod', c } }))));
@@ -60,16 +63,18 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     const prof = [[bot, R - .25], [bot + 1, R], [g3 - 4.03, R], [g3 - 4.03, R - 3.6], [g3, R - 3.6], [g3, R - .15], [g2 - 1.53, R - .15], [g2 - 1.53, R - 3.7], [g2, R - 3.7], [g2, R - .2], [g1 - 1.53, R - .2], [g1 - 1.53, R - 3.7], [g1, R - 3.7], [g1, R - .25], [top - .6, R - .3], [top, R - .9]];
     let p = fin(latheY(prof, 96), 'machAl');
     const inner = cast(S.D(5, S.I(4, S.cyl([0, bot - 20, 0], [0, top - 8.5, 0], R - 5.2, 9), S.box(-31, bot - 30, -45, 31, 60, 45, 6)), S.cyl([-40, 0, 0], [-12.5, 0, 0], 15, 1), S.cyl([12.5, 0, 0], [40, 0, 0], 15, 1), S.box(-40, 0, -9, -12.5, 30, 9, 1), S.box(12.5, 0, -9, 40, 30, 9, 1)), [-40, bot - 5, -40, 40, top - 6, 40], 2.2, 'castAl');
-    // slipper skirt: the sides over the pin bosses are cut away below the rings
-    const side = s => cast(S.I(3, S.U(3, S.box(s > 0 ? 28.5 : -60, bot - 20, -24, s > 0 ? 60 : -28.5, g3 - 7, 24, 5)), S.D(2, S.box(-60, -60, -60, 60, 60, 60, 1), S.cyl([s * 20, 0, 0], [s * 33, 0, 0], 15.5, 1))), [s > 0 ? 24 : -44, bot - 6, -30, s > 0 ? 44 : -24, g3, 30], 2.2, 'castAl');
+    // full round skirt: a shallow flat panel round each pin bore, and the lower edge arched up under it (genuine B6 pistons in photos)
+    const arch = roundCs(u2(h2(circ(6, -17, -15), circ(6, 17, -15), circ(6, -23, bot - 14), circ(6, 23, bot - 14))), 1), panel = roundCs(rect(-15.5, -13.6, 15.5, g3 - 5), 2);
+    const side = s => U(fin(exX(arch, s > 0 ? 12 : -60, s > 0 ? 60 : -12), 'castAl'), fin(exX(panel, s > 0 ? 35.6 : -60, s > 0 ? 60 : -35.6), 'machAl'));
     // crown: shallow dish and four valve reliefs parallel to the valve heads
     const dish = fin(latheY([[top - 1.6, 27], [top - 1.4, 28.2], [top + 1, 30.6]], 72), 'machAl');
     const relief = []; for (const [inl, hd, ln] of [[true, D.valveIn, 0], [false, D.valveEx, 0]]) for (const s of [-1, 1]) { const u = valveUp(inl), b = valvePt(0, s, inl, V.bottom); const q = [b[0], b[1] - K.pinY(0, 0), b[2]]; const drop = D.d('pistons', 'valve_relief_travel'); const p0 = q.map((v, i) => v - u[i] * drop); relief.push(fin(cylY(0, 40, hd / 2 + 1.6, 0, 0, 48).transform(frameY(p0, u)), 'machAl')); }
     const pin = fin(cylX(-50, 50, D.pinD / 2 + .004), 'ground'); const clipG = [-1, 1].map(s => fin(ringX([[s * 30.4 - .8, 9], [s * 30.4 + .8, 9], [s * 30.4 + .8, 10.9], [s * 30.4 - .8, 10.9]], 48), 'ground'));
     const oil = []; for (let k = 0; k < 8; k++) { const a = (k + .5) * 45 * RAD; oil.push(sweep([[32 * cos(a), g3 - 2, 32 * sin(a)], [36 * cos(a), g3 - 2, 36 * sin(a)]], 1.4, { n: 8 })); }
     p = cut(p, inner, side(1), side(-1), dish, ...relief, pin, ...clipG, fin(U(oil), 'machAl'));
-    // front mark
-    p = cut(p, fin(U(box(-35, top - .5, -2, -34.2, top + 1, 2), box(-35, top - .5, 1.2, -31.5, top + 1, 2), box(-35, top - .5, -.6, -32.4, top + 1, .2)), 'castAl'));
+    // front mark: a dimple by the crown edge, and a raised F beside the pin bore
+    p = cut(p, fin(latheY([[top - .9, .1], [top - .2, 1.1], [top + 1, 1.3]], 16).translate([-34, 0, 0]), 'castAl'));
+    p = U(p, fin(U(box(-36.1, -9, 11, -35.4, -4.5, 11.7), box(-36.1, -5.2, 11, -35.4, -4.5, 13.6), box(-36.1, -7.2, 11, -35.4, -6.5, 13)), 'castAl'));
     add('pistons', cyl.map(c => ({ geo: p, mot: { t: 'piston', c } })));
     const gp = fin(cut(latheX([[-29.5, 8.9], [-28.6, D.pinD / 2], [28.6, D.pinD / 2], [29.5, 8.9]], 56), latheX([[-31, 6.6], [-24, 5.8], [24, 5.8], [31, 6.6]], 32)), 'ground'); add('piston_pins', cyl.map(c => ({ geo: gp, mot: { t: 'piston', c } })));
     const arc = []; for (let a = 25; a <= 335; a += 10) arc.push([0, 10.15 * cos(a * RAD), 10.15 * sin(a * RAD)]); const clip = fin(sweep(arc, .7, { n: 8 }), 'steel'); add('piston_pin_clips', cyl.flatMap(c => [-30.4, 30.4].map(x => ({ geo: clip, at: tr(x, 0, 0), mot: { t: 'piston', c } }))));
@@ -139,5 +144,5 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     function tensHub() { const plate = roundCs(u2(h2(circ(17, tp.z, tp.y), circ(9, tp.z - 26, tp.y + 14)), h2(circ(6, tp.z + 4, tp.y + 14), circ(5.5, tp.z - 12, tp.y + 34))), 2); return fin(cut(U(exX(plate, -82.9, -80, .4), cylX(-101, -82, 14, tp.y, tp.z)), exX(slot(tp.z - 4, tp.y, tp.z + 4, tp.y, 5.1), -120, -60), cylX(-90, -78, 2.2, tp.y + 34, tp.z - 12, 14)), 'zinc'); }
     const lb = bolt({ d: 10, L: 35, head: 6, af: 14, flange: 25, finish: 'zinc' }); const face = mul(tr(-101, 0, 0), L.rotZ(PI / 2)); add('tensioner_lock_bolt', { geo: lb, at: mul(tr(0, tp.y, tp.z), face) }); add('idler_bolt', { geo: lb, at: mul(tr(0, ip.y, ip.z), face) });
     // extension spring from the tensioner finger to a pin on the engine
-    { const a = [-76, tp.y + 34, tp.z - 12], b = [-76, tp.y + 92, tp.z - 32], d = L.nrm(b.map((v, i) => v - a[i])), H = Math.hypot(...b.map((v, i) => v - a[i])), pts = []; const n = 16; pts.push([0, -1, 0], [4, 2, 0], [4, 7, 0]); for (let i = 0; i <= n * 14; i++) { const t = i / 14 * 2 * PI; pts.push([4 * cos(t), 8 + i / (n * 14) * (H - 16), 4 * sin(t)]); } pts.push([4, H - 7, 0], [4, H - 2, 0], [0, H + 1, 0]); add('tensioner_spring', { geo: fin(sweep(pts, .75, { n: 6 }), 'phosphate'), at: frameY(a, d) }); } }
+    { const a = [-76, tp.y + 34, tp.z - 12], b = [-76, tp.y + 92, tp.z - 32], d = L.nrm(b.map((v, i) => v - a[i])), H = Math.hypot(...b.map((v, i) => v - a[i])), pts = []; const n = 16; pts.push(...L.spline([[0, -1, 0], [1.6, .6, 0], [3.6, 3, 0], [4, 7, 0]], 5)); for (let i = 0; i <= n * 14; i++) { const t = i / 14 * 2 * PI; pts.push([4 * cos(t), 8 + i / (n * 14) * (H - 16), 4 * sin(t)]); } pts.push(...L.spline([[4, H - 7, 0], [3.6, H - 3, 0], [1.6, H - .6, 0], [0, H + 1, 0]], 5)); add('tensioner_spring', { geo: fin(sweep(pts, .75, { n: 8 }), 'phosphate'), at: frameY(a, d) }); } }
 }

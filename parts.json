@@ -4881,6 +4881,108 @@
     }
    ],
    "conflicts": []
+  },
+  {
+   "fastener": "air_valve fasteners",
+   "min": 4.9,
+   "max": 7.8,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-99",
+     "leaf": 242,
+     "says": "4.9-7.8 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "idle_air_control_valve fasteners",
+   "min": 2.8,
+   "max": 4,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-99",
+     "leaf": 242,
+     "says": "2.8-4.0 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "injector harness bracket fasteners",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-95",
+     "leaf": 238,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "starter_motor nut 1 (G-24)",
+   "min": 10,
+   "max": 12,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-24",
+     "leaf": 307,
+     "says": "10-12 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "starter_motor bolt 3 (G-24)",
+   "min": 16,
+   "max": 23,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "The printed ft-lb figure (5.0-7.2) does not match the printed N m and m-kg on the same page.",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-24",
+     "leaf": 307,
+     "says": "16-23 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Page G-24 prints 5.0-7.2 ft-lb beside 16-23 N m; the units disagree with each other."
+   ]
   }
  ],
  "tightening_sequences": {
@@ -6877,14 +6979,5653 @@
    "CONTESTED"
   ],
   "counts": {
-   "VERIFIED": 0,
+   "VERIFIED": 105,
    "SINGLE SOURCE": 0,
-   "INFERRED": 0,
+   "INFERRED": 5,
    "GENERAL KNOWLEDGE": 0,
    "CONTESTED": 0
   },
-  "steps_with_factory_text": 0,
-  "steps": {},
+  "steps_with_factory_text": 45,
+  "steps": {
+   "heat_shield": {
+    "gotchas": [],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "exhaust_manifold_heat_shield bolts"
+    ],
+    "missing": [
+     "The number of bolts in words: the fitting drawing shows four."
+    ],
+    "disassemble": {
+     "text": "Remove the bolts and lift the shield off the exhaust manifold. It is the first part off on this side.",
+     "page": "B-34",
+     "leaf": 60,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the shield over the manifold and tighten to 7.8-11 N·m."
+     ],
+     "page": "B-83",
+     "leaf": 109,
+     "confidence": "VERIFIED"
+    }
+   },
+   "exhaust": {
+    "gotchas": [
+     {
+      "text": "Unplug the oxygen sensor before removing it.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-139",
+        "leaf": 282,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New manifold gaskets. The drawing shows two, one on the other.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-34",
+        "leaf": 60,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Manifold face distortion on the head",
+      "standard": null,
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "exhaust_manifold_nuts",
+     "oxygen_sensor",
+     "front exhaust pipe flange nuts"
+    ],
+    "missing": [
+     "A tightening order for the manifold nuts.",
+     "Whether anti-seize goes on the sensor threads or studs."
+    ],
+    "disassemble": {
+     "text": "Remove the nuts and take the manifold off with its two gaskets. The factory order leaves the oxygen sensor in the manifold.",
+     "page": "B-34",
+     "leaf": 60,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Clean the joint face.",
+      "Fit new gaskets and the manifold, and tighten the nuts to 38-46 N·m.",
+      "If the oxygen sensor was out, tighten it to 29-49 N·m.",
+      "On the car, join the front pipe with a new gasket, 31-46 N·m."
+     ],
+     "page": "B-83",
+     "leaf": 109,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-34",
+       "leaf": 60
+      },
+      {
+       "page": "F-139",
+       "leaf": 282
+      },
+      {
+       "page": "B-16",
+       "leaf": 42
+      }
+     ]
+    }
+   },
+   "water_side": {
+    "gotchas": [
+     {
+      "text": "New O-ring on the bypass pipe and new inlet pipe gasket.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-83",
+        "leaf": 109,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The bypass pipe shares an exhaust manifold stud, so that nut holds both.",
+      "kind": "tip",
+      "when": "both",
+      "confidence": "INFERRED",
+      "applies": "1.6",
+      "reasoning": "B-18 calls it an exhaust manifold nut and draws it on a stud between two runners.",
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-18",
+        "leaf": 44,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The A/C compressor bracket uses two torques: 19-25 N·m for the small bolt, 37-52 N·m for the others.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-83",
+        "leaf": 109,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "water_inlet_pipe bolts",
+     "water bypass pipe nut",
+     "A/C compressor bracket bolts",
+     "P/S pump bracket bolts",
+     "A/C idler bolts"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Undo the bypass pipe where it is held near the exhaust manifold and pull it out of its O-ring. The water inlet pipe comes off after the A/C compressor bracket.",
+     "page": "B-34",
+     "leaf": 60,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Clean the joint face, fit a new gasket and the water inlet pipe, and tighten to 19-25 N·m.",
+      "Wet a new O-ring with coolant and push the bypass pipe in.",
+      "Tighten the bypass pipe fastener to 38-46 N·m."
+     ],
+     "page": "B-83",
+     "leaf": 109,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-82",
+       "leaf": 108
+      }
+     ]
+    }
+   },
+   "mount_left": {
+    "gotchas": [
+     {
+      "text": "When the engine goes back in, fit the mount nuts loosely first, then tighten to 57-78 N·m.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-85",
+        "leaf": 111,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "engine_mount_bracket_left bolts",
+     "engine mount nuts"
+    ],
+    "missing": [
+     "A tightening order.",
+     "Any wear limit for the rubber."
+    ],
+    "disassemble": {
+     "text": "Remove the three bolts and take the mount off the exhaust side of the block.",
+     "page": "B-34",
+     "leaf": 60,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the mount and tighten to 36-54 N·m."
+     ],
+     "page": "B-82",
+     "leaf": 108,
+     "confidence": "VERIFIED"
+    }
+   },
+   "ignition": {
+    "gotchas": [
+     {
+      "text": "Pull on the boot, never on the wire.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-20",
+        "leaf": 303,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the negative battery cable.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-12",
+        "leaf": 38,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Ohmmeter",
+      "number": null,
+      "page": "G-21",
+      "leaf": 304,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "500 V megger",
+      "number": null,
+      "page": "G-21",
+      "leaf": 304,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Coil primary resistance at 20 °C",
+      "standard": "0.78-0.94",
+      "limit": null,
+      "unit": "Ω",
+      "page": "G-21",
+      "leaf": 304,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Coil secondary resistance at 20 °C",
+      "standard": "11.2-15.2",
+      "limit": null,
+      "unit": "kΩ",
+      "page": "G-21",
+      "leaf": 304,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Coil insulation resistance, 500 V",
+      "standard": null,
+      "limit": "10 min",
+      "unit": "MΩ",
+      "page": "G-21",
+      "leaf": 304,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Lead resistance per 1 m",
+      "standard": "16",
+      "limit": null,
+      "unit": "kΩ",
+      "page": "G-22",
+      "leaf": 305,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "coil_pack bolts"
+    ],
+    "missing": [
+     "A lead routing drawing with cylinder numbers was not found on the pages used."
+    ],
+    "disassemble": {
+     "text": "Pull the leads by their boots and unplug the coil connector, then remove the bolts and the coil.",
+     "page": "G-21",
+     "leaf": 304,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit the ignition coil and tighten to 19-25 N·m.",
+      "Connect the high-tension leads."
+     ],
+     "page": "B-81",
+     "leaf": 107,
+     "confidence": "VERIFIED"
+    }
+   },
+   "cas": {
+    "gotchas": [
+     {
+      "text": "Do not ground the blue 1-pin power connector; that blows the 20 A wiper fuse.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-19",
+        "leaf": 302,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Take great care at the diagnosis connector: a wrong connection causes a malfunction.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-19",
+        "leaf": 302,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Fit a new O-ring.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-81",
+        "leaf": 107,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Mark the sensor position before you loosen it, so the first start is close to correct timing.",
+      "kind": "tip",
+      "when": "off",
+      "confidence": "INFERRED",
+      "applies": "1.6",
+      "reasoning": "The manual does not ask for a mark. It says timing is set by turning this sensor, so a mark keeps the old setting.",
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-19",
+        "leaf": 302,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Timing light",
+      "number": null,
+      "page": "G-19",
+      "leaf": 302,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Tachometer",
+      "number": null,
+      "page": "G-19",
+      "leaf": 302,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Diagnosis connector adapter, or a jumper wire",
+      "number": "49 B019 9A0",
+      "page": "G-19",
+      "leaf": 302,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Ignition timing at idle, TEN grounded",
+      "standard": "10 ± 1",
+      "limit": null,
+      "unit": "degrees BTDC",
+      "page": "G-19",
+      "leaf": 302,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Idle speed",
+      "standard": "850 ± 50",
+      "limit": null,
+      "unit": "rpm",
+      "page": "G-19",
+      "leaf": 302,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "cam_angle_sensor bolt"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Unplug the sensor, remove its bolt and pull it out of the back of the head.",
+     "page": "B-37",
+     "leaf": 63,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Grease a new O-ring and the drive blade.",
+      "Fit the sensor with its bolt loose and plug it in.",
+      "Warm the engine with all accessories off, connect a timing light and tachometer to IG-, then bridge TEN and GND in the diagnosis connector.",
+      "Idle at 850 ± 50 rpm and turn the sensor until the yellow mark reads 10 ± 1 degrees BTDC.",
+      "Tighten the bolt to 19-25 N·m and remove the bridge."
+     ],
+     "page": "G-19",
+     "leaf": 302,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-81",
+       "leaf": 107
+      },
+      {
+       "page": "B-8",
+       "leaf": 34
+      }
+     ]
+    }
+   },
+   "manifold_stay": {
+    "gotchas": [],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "intake_manifold_support bolts"
+    ],
+    "missing": [
+     "Whether to start both bolts by hand before tightening either."
+    ],
+    "disassemble": {
+     "text": "Remove the bolt at each end and take the bracket off.",
+     "page": "B-37",
+     "leaf": 63,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the bracket and tighten to 36-54 N·m."
+     ],
+     "page": "B-80",
+     "leaf": 106,
+     "confidence": "VERIFIED"
+    }
+   },
+   "intake": {
+    "gotchas": [
+     {
+      "text": "Release the fuel pressure first: with the engine running, unplug the circuit opening relay, let the engine stall, switch off and plug the relay back in.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-101",
+        "leaf": 244,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Hold a rag over the fuel hose as you pull it off, then plug the hoses.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-17",
+        "leaf": 43,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New manifold gasket.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-80",
+        "leaf": 106,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
+      "kind": "check",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-101",
+        "leaf": 244,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Manifold face distortion on the head",
+      "standard": null,
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Throttle cable deflection",
+      "standard": "1-3",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-19",
+      "leaf": 45,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "intake_manifold fasteners",
+     "intake_manifold_support bolts"
+    ],
+    "missing": [
+     "A tightening order for the manifold fasteners."
+    ],
+    "disassemble": {
+     "text": "Release the fuel pressure. On the car, take off the throttle body, air valve, vacuum hoses, throttle cable, fuel hoses, injector plugs, fuel rail with injectors, harness and bracket, then the manifold.",
+     "page": "F-95",
+     "leaf": 238,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Clean the joint face.",
+      "Fit a new gasket and the manifold, and tighten to 19-25 N·m.",
+      "Fit the bracket underneath, 36-54 N·m.",
+      "On the car, set the throttle cable free play to 1-3 mm."
+     ],
+     "page": "B-80",
+     "leaf": 106,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-19",
+       "leaf": 45
+      }
+     ]
+    }
+   },
+   "throttle_strip": {
+    "gotchas": [
+     {
+      "text": "Do not clean off the thin sealing coat on the throttle valve and bore.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-94",
+        "leaf": 237,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New gaskets for the throttle body, air valve and idle valve.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "INFERRED",
+      "applies": "1.6",
+      "reasoning": "The throttle body gasket is on F-94, the other two are on F-99.",
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-99",
+        "leaf": 242,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Feeler gauges, 0.4 and 0.7 mm",
+      "number": null,
+      "page": "F-137",
+      "leaf": 280,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Throttle sensor tester, or an ohmmeter",
+      "number": "49 9200 165 / 49 9200 166",
+      "page": "F-137",
+      "leaf": 280,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Idle valve resistance at 20 °C",
+      "standard": "12 ± 1",
+      "limit": null,
+      "unit": "Ω",
+      "page": "F-99",
+      "leaf": 242,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Throttle sensor IDL-TL with 0.4 mm feeler",
+      "standard": "continuity",
+      "limit": null,
+      "unit": "",
+      "page": "F-137",
+      "leaf": 280,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Throttle sensor IDL-TL with 0.7 mm feeler",
+      "standard": "no continuity",
+      "limit": null,
+      "unit": "",
+      "page": "F-137",
+      "leaf": 280,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Throttle sensor POW-TL, wide open",
+      "standard": "continuity",
+      "limit": null,
+      "unit": "",
+      "page": "F-137",
+      "leaf": 280,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Air valve tightening torque",
+      "standard": "4.9-7.8",
+      "limit": null,
+      "unit": "N·m",
+      "page": "F-99",
+      "leaf": 242,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Idle valve tightening torque",
+      "standard": "2.8-4.0",
+      "limit": null,
+      "unit": "N·m",
+      "page": "F-99",
+      "leaf": 242,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "throttle_body fasteners",
+     "throttle_position_sensor screws"
+    ],
+    "missing": [
+     "Dashpot setting and removal.",
+     "Any instruction about the throttle stop screw."
+    ],
+    "disassemble": {
+     "text": "Drain some coolant before taking the water hoses off. Unplug the idle valve and throttle sensor, then unbolt the throttle body. The air valve is unbolted separately.",
+     "page": "F-94",
+     "leaf": 237,
+     "confidence": "INFERRED",
+     "reasoning": "Throttle body from F-94; the separate air valve removal is on F-98."
+    },
+    "assemble": {
+     "text": [
+      "Fit a new gasket and the throttle body, and tighten to 19-25 N·m.",
+      "Fit the air valve with a new gasket, 4.9-7.8 N·m.",
+      "If the throttle sensor was moved, set it: loosen the two screws, turn it about 30 degrees clockwise, then back until continuity just appears with a 0.4 mm feeler at the stop. With 0.7 mm there must be none.",
+      "Tighten the sensor screws to 1.6-2.4 N·m without moving it, work the throttle a few times and check again."
+     ],
+     "page": "F-137",
+     "leaf": 280,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "F-94",
+       "leaf": 237
+      },
+      {
+       "page": "F-99",
+       "leaf": 242
+      }
+     ]
+    }
+   },
+   "fuel_strip": {
+    "gotchas": [
+     {
+      "text": "Release the fuel pressure first: with the engine running, unplug the circuit opening relay, let the engine stall, switch off and plug the relay back in.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-101",
+        "leaf": 244,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New injector O-rings and new insulators.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-114",
+        "leaf": 257,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
+      "kind": "check",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-101",
+        "leaf": 244,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Ohmmeter",
+      "number": null,
+      "page": "F-112",
+      "leaf": 255,
+      "confidence": "INFERRED",
+      "reasoning": "The page gives a resistance to measure.",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Injector resistance",
+      "standard": "12-16",
+      "limit": null,
+      "unit": "Ω",
+      "page": "F-112",
+      "leaf": 255,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Injector leak test",
+      "standard": "no leak",
+      "limit": "1 drop after 1 minute is acceptable",
+      "unit": "",
+      "page": "F-113",
+      "leaf": 256,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "fuel_rail bolts",
+     "fuel_pressure_regulator bolts"
+    ],
+    "missing": [
+     "Regulator and rail pressures were not extracted for this file."
+    ],
+    "disassemble": {
+     "text": "With the fuel pressure released, unplug the injectors and take off the fuel rail with its regulator. Then lift out the grommets, injectors and insulators.",
+     "page": "F-113",
+     "leaf": 256,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit new O-rings to the injectors and wet them with a little clean engine oil.",
+      "Fit the injectors with new insulators; the O-rings must not twist or pinch.",
+      "Fit the fuel rail and tighten to 19-25 N·m.",
+      "If the regulator was off, fit a new O-ring and tighten its bolts to 7.8-11 N·m."
+     ],
+     "page": "F-114",
+     "leaf": 257,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "F-112",
+       "leaf": 255
+      }
+     ]
+    }
+   },
+   "alternator": {
+    "gotchas": [
+     {
+      "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the negative battery cable.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-12",
+        "leaf": 38,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Set a new belt to the middle of the new-belt range.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-16",
+        "leaf": 299,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Belt tension gauge",
+      "number": "49 9200 020",
+      "page": "G-16",
+      "leaf": 299,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Belt deflection at 98 N, new belt",
+      "standard": "8.0-9.0",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-6",
+      "leaf": 32,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Belt deflection at 98 N, used belt",
+      "standard": "9.0-10.0",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-6",
+      "leaf": 32,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Belt tension, new belt",
+      "standard": "491-589",
+      "limit": null,
+      "unit": "N",
+      "page": "G-16",
+      "leaf": 299,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Belt tension, used belt",
+      "standard": "422-491",
+      "limit": null,
+      "unit": "N",
+      "page": "G-16",
+      "leaf": 299,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "alternator lower bolt",
+     "alternator_adjuster bolt",
+     "alternator_bracket bolts",
+     "alternator pulley nut",
+     "A/C idler bolts"
+    ],
+    "missing": [
+     "How long a belt must run before it counts as used, on the pages read."
+    ],
+    "disassemble": {
+     "text": "Slacken the two alternator bolts, back off the adjusting bolt and slip the belt off. Then take the bolts out and remove the alternator.",
+     "page": "G-16",
+     "leaf": 299,
+     "confidence": "INFERRED",
+     "reasoning": "G-16 describes slackening for belt adjustment; full removal is read from the drawings on B-37 and B-80."
+    },
+    "assemble": {
+     "text": [
+      "Fit the alternator bracket, 36-54 N·m.",
+      "Fit the alternator with its bolts loose, then the belt.",
+      "Turn the adjusting bolt until the belt deflection is right at 98 N.",
+      "Tighten the upper (adjuster) bolt to 19-25 N·m and the lower bolt to 37-52 N·m."
+     ],
+     "page": "G-16",
+     "leaf": 299,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-80",
+       "leaf": 106
+      },
+      {
+       "page": "B-6",
+       "leaf": 32
+      }
+     ]
+    }
+   },
+   "mount_right": {
+    "gotchas": [
+     {
+      "text": "When the engine goes back in, fit the mount nuts loosely first, then tighten to 57-78 N·m.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-85",
+        "leaf": 111,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "engine_mount_bracket_right bolts",
+     "engine mount nuts"
+    ],
+    "missing": [
+     "A tightening order.",
+     "Any wear limit for the rubber."
+    ],
+    "disassemble": {
+     "text": "Remove the three bolts and take the mount off the intake side of the block.",
+     "page": "B-37",
+     "leaf": 63,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the mount and tighten to 36-54 N·m."
+     ],
+     "page": "B-80",
+     "leaf": 106,
+     "confidence": "VERIFIED"
+    }
+   },
+   "oil_filter": {
+    "gotchas": [
+     {
+      "text": "New drain plug gasket.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "D-5",
+        "leaf": 121,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "After filling with oil, run the engine, look for leaks and check the oil level again.",
+      "kind": "check",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "D-5",
+        "leaf": 121,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Oil filter wrench",
+      "number": null,
+      "page": "B-79",
+      "leaf": 105,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Oil pressure gauge",
+      "number": "49 0187 280",
+      "page": "D-4",
+      "leaf": 120,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Oil pressure at 1000 rpm, warm",
+      "standard": "196-294",
+      "limit": null,
+      "unit": "kPa",
+      "page": "D-4",
+      "leaf": 120,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Oil pressure at 3000 rpm, warm",
+      "standard": "294-392",
+      "limit": null,
+      "unit": "kPa",
+      "page": "D-4",
+      "leaf": 120,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Oil filter capacity",
+      "standard": "0.17",
+      "limit": null,
+      "unit": "L",
+      "page": "D-5",
+      "leaf": 121,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "oil_drain_plug",
+     "oil_pressure_sender"
+    ],
+    "missing": [
+     "Whether the sender threads need sealant.",
+     "How to fit the threaded filter joint."
+    ],
+    "disassemble": {
+     "text": "Drain the engine oil, then take off the filter and the oil pressure sender.",
+     "page": "B-37",
+     "leaf": 63,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Clean the filter seat on the engine.",
+      "Oil the rubber seal of the new filter and screw it on by hand until the seal touches.",
+      "Turn it a further 1 and 1/6 turn with a filter wrench.",
+      "Fit the pressure sender, 12-18 N·m.",
+      "Fit the drain plug with a new gasket, 29-41 N·m."
+     ],
+     "page": "B-79",
+     "leaf": 105,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "D-5",
+       "leaf": 121
+      }
+     ]
+    }
+   },
+   "starter": {
+    "gotchas": [
+     {
+      "text": "Disconnect the battery before touching the starter wiring.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-24",
+        "leaf": 307,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "starter_motor bolts",
+     "transmission to engine bolts"
+    ],
+    "missing": [
+     "Starter no-load and wear figures were not extracted from section G."
+    ],
+    "disassemble": {
+     "text": "Disconnect the negative battery cable, then the wiring and the starter bracket. Raise the front of the car on stands, remove the bolts and take the starter out.",
+     "page": "G-24",
+     "leaf": 307,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Bolt the starter to the transmission housing, 37-52 N·m.",
+      "Then tighten the bracket bolt, 37-52 N·m.",
+      "Reconnect the wiring and the battery."
+     ],
+     "page": "B-84",
+     "leaf": 110,
+     "confidence": "INFERRED",
+     "reasoning": "The first two actions are on B-84; reconnecting is the reverse of the removal on G-24."
+    }
+   },
+   "rear_water": {
+    "gotchas": [
+     {
+      "text": "New outlet gasket.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-79",
+        "leaf": 105,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New washer under the temperature sensor.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "F-136",
+        "leaf": 279,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Temperature sensor at -20 °C",
+      "standard": "14.6-17.8",
+      "limit": null,
+      "unit": "kΩ",
+      "page": "F-136",
+      "leaf": 279,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Temperature sensor at 20 °C",
+      "standard": "2.2-2.7",
+      "limit": null,
+      "unit": "kΩ",
+      "page": "F-136",
+      "leaf": 279,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Temperature sensor at 80 °C",
+      "standard": "0.29-0.35",
+      "limit": null,
+      "unit": "kΩ",
+      "page": "F-136",
+      "leaf": 279,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "rear_water_outlet_cover bolts",
+     "coolant_temp_sensor"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Remove the temperature sensor and unbolt the water outlet from the back of the head.",
+     "page": "B-37",
+     "leaf": 63,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Clean the joint face.",
+      "Fit a new gasket and the outlet, and tighten to 19-25 N·m.",
+      "Fit the temperature sensor with a new washer, 25-29 N·m."
+     ],
+     "page": "B-79",
+     "leaf": 105,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "F-136",
+       "leaf": 279
+      }
+     ]
+    }
+   },
+   "plugs": {
+    "gotchas": [
+     {
+      "text": "New O-ring on the dipstick pipe.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-79",
+        "leaf": 105,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Look at the plug insulator, electrodes, carbon deposits and gasket.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-20",
+        "leaf": 303,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Compression gauge",
+      "number": null,
+      "page": "B-10",
+      "leaf": 36,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Spark plug gap",
+      "standard": "1.0-1.1",
+      "limit": null,
+      "unit": "mm",
+      "page": "G-20",
+      "leaf": 303,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Compression at 300 rpm",
+      "standard": "1324",
+      "limit": "932 min, 196 max difference between cylinders",
+      "unit": "kPa",
+      "page": "B-10",
+      "leaf": 36,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "spark_plugs",
+     "dipstick_tube nut"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Pull the leads by their boots and unscrew the plugs. Then pull out the dipstick, undo the nut on its pipe bracket and pull the pipe out of the oil pan.",
+     "page": "G-20",
+     "leaf": 303,
+     "confidence": "INFERRED",
+     "reasoning": "The plugs are on G-20; the dipstick pipe is the reverse of its fitting on B-79."
+    },
+    "assemble": {
+     "text": [
+      "Put anti-seize or molybdenum lubricant on the plug threads and tighten to 15-23 N·m.",
+      "Oil a new O-ring, push the dipstick pipe into the oil pan and tighten the bracket nut to 7.8-11 N·m.",
+      "Put the dipstick back."
+     ],
+     "page": "B-79",
+     "leaf": 105,
+     "confidence": "VERIFIED"
+    }
+   },
+   "hangers": {
+    "gotchas": [],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "engine_hanger bolts"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Unbolt the front and rear engine hangers.",
+     "page": "B-37",
+     "leaf": 63,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the front hanger on the exhaust side and the rear hanger on the intake side.",
+      "Tighten to 37-52 N·m."
+     ],
+     "page": "B-78",
+     "leaf": 104,
+     "confidence": "INFERRED",
+     "reasoning": "The torque is printed; the sides are read from the drawing."
+    }
+   },
+   "pump_pulley": {
+    "gotchas": [],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "water_pump_pulley_bolts"
+    ],
+    "missing": [
+     "How to stop the pulley turning while the bolts are tightened."
+    ],
+    "disassemble": {
+     "text": "Remove the drive belts, then the bolts and the water pump pulley.",
+     "page": "B-12",
+     "leaf": 38,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the pulley and tighten to 7.8-11 N·m.",
+      "Fit and tension the drive belts."
+     ],
+     "page": "B-77",
+     "leaf": 103,
+     "confidence": "INFERRED",
+     "reasoning": "B-77 covers the pulley; refitting the belts is the reverse of the removal order on B-12."
+    }
+   },
+   "crank_pulley": {
+    "gotchas": [
+     {
+      "text": "The inner guide plate only fits correctly one way. Follow the profile drawing on the page.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-77",
+        "leaf": 103,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Ring gear brake, stops the flywheel turning",
+      "number": "49 E301 060",
+      "page": "B-39",
+      "leaf": 65,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "crank_pulley_small_bolts"
+    ],
+    "missing": [
+     "A tightening order for the four bolts."
+    ],
+    "disassemble": {
+     "text": "Hold the flywheel with the special tool and remove the small bolts. Take off the plate, the pulley, the outer belt guide plate and the inner belt guide plate, in that order.",
+     "page": "B-39",
+     "leaf": 65,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit the inner guide plate the right way round, as drawn on the page.",
+      "Add the outer guide plate, the pulley and the plate.",
+      "Tighten the bolts to 12-17 N·m.",
+      "Take the holding tool off the flywheel."
+     ],
+     "page": "B-77",
+     "leaf": 103,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-15",
+       "leaf": 41
+      }
+     ]
+    }
+   },
+   "cam_cover": {
+    "gotchas": [
+     {
+      "text": "The gasket alone is not enough: six spots need silicone.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-77",
+        "leaf": 103,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "cam_cover_bolts"
+    ],
+    "missing": [
+     "A tightening order for the cover bolts.",
+     "Whether the cover gasket must be new is not stated in the fitting text."
+    ],
+    "disassemble": {
+     "text": "Remove the coil, leads and spark plugs, then the cover.",
+     "page": "B-12",
+     "leaf": 38,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Put silicone sealant on the six spots shown: both sides of each front camshaft cap, and both sides of the crank angle sensor housing at the rear.",
+      "Fit the cover and tighten to 4.9-8.8 N·m."
+     ],
+     "page": "B-77",
+     "leaf": 103,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-15",
+       "leaf": 41
+      }
+     ]
+    }
+   },
+   "belt_covers": {
+    "gotchas": [
+     {
+      "text": "The ignition timing scale is on the lower cover.",
+      "kind": "tip",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "G-19",
+        "leaf": 302,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "timing_cover_bolts"
+    ],
+    "missing": [
+     "Which bolt length goes in which hole.",
+     "Whether the cover gaskets must be new."
+    ],
+    "disassemble": {
+     "text": "Take the covers off from the top down: upper, middle, lower.",
+     "page": "B-12",
+     "leaf": 38,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+    },
+    "assemble": {
+     "text": [
+      "Fit the lower cover, then the middle, then the upper.",
+      "Tighten the bolts to 7.8-11 N·m."
+     ],
+     "page": "B-76",
+     "leaf": 102,
+     "confidence": "VERIFIED"
+    }
+   },
+   "timing_belt": {
+    "gotchas": [
+     {
+      "text": "Never turn the crankshaft counterclockwise during this job.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-14",
+        "leaf": 40,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The letters look swapped: for belt timing the intake pulley uses its E mark and the exhaust pulley its I mark.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-14",
+        "leaf": 40,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Never twist the belt, turn it inside out or bend it tighter than 25 mm, and keep oil and grease off it.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-59",
+        "leaf": 85,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Protect the tensioner with a rag while you hold it back.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-39",
+        "leaf": 65,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the battery, and drain the coolant.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-12",
+        "leaf": 38,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Replace the belt if there is any oil or grease on it, or if it is worn, peeling, cracked or hardened.",
+      "kind": "replace",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-59",
+        "leaf": 85,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "After refitting on the car, fill the coolant, check for leaks and check the ignition timing.",
+      "kind": "check",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-15",
+        "leaf": 41,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Belt deflection midway between camshaft pulleys at 98 N",
+      "standard": "9.0-11.5",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-76",
+      "leaf": 102,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Smallest bend of the belt",
+      "standard": null,
+      "limit": "25 min",
+      "unit": "mm",
+      "page": "B-59",
+      "leaf": 85,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "tensioner_lock_bolt"
+    ],
+    "missing": [
+     "A replacement interval on the pages used here.",
+     "Whether valves touch pistons if the belt slips or is off."
+    ],
+    "disassemble": {
+     "text": "Turn the crankshaft until the timing marks line up and mark the belt's direction of travel. Slacken the tensioner lock bolt, hold the tensioner back with its spring fully stretched, then take the belt off.",
+     "page": "B-13",
+     "leaf": 39,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Line up the mark on the crank timing pulley with the timing mark on the oil pump body.",
+      "Line up the camshaft pulleys with the marks on the seal plate: the E mark on the intake pulley, the I mark on the exhaust pulley.",
+      "Fit the belt with no slack on the idler side or between the two camshaft pulleys, following the direction arrow you made.",
+      "Turn the crankshaft two turns clockwise back to the timing mark and check both camshaft marks. If they are off, take the belt off and start again from fitting the tensioner.",
+      "Turn the crankshaft 1 and 5/6 turns clockwise to the tension set mark, about 60 degrees before the timing mark.",
+      "Slacken the tensioner lock bolt so the spring tensions the belt, then tighten it to 37-52 N·m.",
+      "Turn the crankshaft 2 and 1/6 turns clockwise and check that all marks line up.",
+      "Press midway between the camshaft pulleys with 98 N (10 kg). The belt should give 9.0-11.5 mm; if not, repeat from slackening the lock bolt."
+     ],
+     "page": "B-76",
+     "leaf": 102,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-75",
+       "leaf": 101
+      },
+      {
+       "page": "B-13",
+       "leaf": 39
+      },
+      {
+       "page": "B-14",
+       "leaf": 40
+      }
+     ]
+    }
+   },
+   "tensioner": {
+    "gotchas": [
+     {
+      "text": "Do not wash the tensioner or idler in cleaning fluid; wipe them with a soft rag and do not scratch them.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-59",
+        "leaf": 85,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Turn each pulley by hand and check that it runs smoothly without noise.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-59",
+        "leaf": 85,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Tensioner spring free length",
+      "standard": "58.8",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-59",
+      "leaf": 85,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "idler_bolt",
+     "tensioner_lock_bolt"
+    ],
+    "missing": [
+     "A limit for the spring length; only the standard figure is given."
+    ],
+    "disassemble": {
+     "text": "With the belt off, remove the tensioner with its spring, then the idler.",
+     "page": "B-38",
+     "leaf": 64,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit the idler and tighten to 37-52 N·m.",
+      "Fit the tensioner and its spring.",
+      "Hold the tensioner with its spring fully stretched until the belt is on; the lock bolt gets its final torque during belt tensioning."
+     ],
+     "page": "B-75",
+     "leaf": 101,
+     "confidence": "VERIFIED"
+    }
+   },
+   "crank_sprocket": {
+    "gotchas": [
+     {
+      "text": "The key has a direction: tapered side toward the oil pump body.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-75",
+        "leaf": 101,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If the pulley is tight on the crankshaft, use a steering wheel puller.",
+      "kind": "tip",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-39",
+        "leaf": 65,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Ring gear brake, stops the flywheel turning",
+      "number": "49 E301 060",
+      "page": "B-39",
+      "leaf": 65,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Steering wheel puller",
+      "number": null,
+      "page": "B-39",
+      "leaf": 65,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "crank_pulley_bolt"
+    ],
+    "missing": [
+     "Any inspection or wear limit for the keyway or crank nose.",
+     "Whether the lock bolt may be reused, or needs thread sealant."
+    ],
+    "disassemble": {
+     "text": "Hold the flywheel with the special tool and remove the lock bolt. Take off the timing belt pulley, then its Woodruff key.",
+     "page": "B-39",
+     "leaf": 65,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit the timing belt pulley.",
+      "Fit the Woodruff key with its tapered side toward the oil pump body.",
+      "Hold the flywheel with the special tool turned round for tightening.",
+      "Fit the lock bolt and tighten to 108-118 N·m."
+     ],
+     "page": "B-75",
+     "leaf": 101,
+     "confidence": "VERIFIED"
+    }
+   },
+   "cam_pulleys": {
+    "gotchas": [
+     {
+      "text": "Do not wash the pulleys in cleaning fluid and do not scratch them. Wipe with a soft rag.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-59",
+        "leaf": 85,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Each pulley carries both letters. For fitting, I is up on the intake and E on the exhaust; later, for belt timing, the other letter is used.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "INFERRED",
+      "applies": "1.6",
+      "reasoning": "The first half is on B-73 and the belt timing marks are on B-75; comparing them is a conclusion.",
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-73",
+        "leaf": 99,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Wrench on the camshaft hexagon",
+      "number": null,
+      "page": "B-41",
+      "leaf": 67,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "cam_pulley_bolts"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Hold the camshaft with a wrench on its cast hexagon and remove the pulley lock bolt, then the pulley.",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Turn the camshafts until their dowel pins point straight up.",
+      "Fit the pulleys so that the I mark points straight up on the intake side and the E mark straight up on the exhaust side.",
+      "Hold each camshaft with a wrench on its hexagon and tighten the bolt to 49-61 N·m."
+     ],
+     "page": "B-74",
+     "leaf": 100,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-73",
+       "leaf": 99
+      }
+     ]
+    }
+   },
+   "camshafts": {
+    "gotchas": [
+     {
+      "text": "Keep the sealant off the camshaft journal surfaces.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-73",
+        "leaf": 99,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Measure the camshaft oil clearance with the hydraulic lifters out of the head.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-53",
+        "leaf": 79,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Fit new camshaft oil seals. Gaskets and oil seals are not to be reused.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-60",
+        "leaf": 86,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Oil clearance over the limit means replacing the cylinder head. End play over the limit means replacing the camshaft, the head, or both.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-54",
+        "leaf": 80,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The caps are marked I or E with a number 2 to 5 and an arrow; the front caps carry only the letter.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-53",
+        "leaf": 79,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Pipe of suitable size for the 48 mm seal, with a hammer",
+      "number": null,
+      "page": "B-73",
+      "leaf": 99,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Plastigage",
+      "number": null,
+      "page": "B-53",
+      "leaf": 79,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Camshaft runout",
+      "standard": null,
+      "limit": "0.03 max",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Lobe height, intake",
+      "standard": "40.888",
+      "limit": "40.688 min",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Lobe height, exhaust",
+      "standard": "40.889",
+      "limit": "40.689 min",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Journal diameter",
+      "standard": "25.940-25.965",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-53",
+      "leaf": 79,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Journal out-of-round",
+      "standard": null,
+      "limit": "0.05 max",
+      "unit": "mm",
+      "page": "B-53",
+      "leaf": 79,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Journal oil clearance",
+      "standard": "0.035-0.081",
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-54",
+      "leaf": 80,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Camshaft end play",
+      "standard": "0.07-0.19",
+      "limit": "0.20 max",
+      "unit": "mm",
+      "page": "B-54",
+      "leaf": 80,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Oil seal outer diameter (pipe size guide)",
+      "standard": "48",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-73",
+      "leaf": 99,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "cam_cap_bolts"
+    ],
+    "missing": [
+     "Torque values for the intermediate passes.",
+     "Which way the camshafts should be turned while the caps are tightened."
+    ],
+    "disassemble": {
+     "text": "Slacken the twenty cap bolts in the numbered order over two or three passes. Lift off the caps, take out the camshafts, then slide the oil seals off them.",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Oil the camshaft journals and bearings.",
+      "Lay the camshafts in the head. The one with the groove that drives the crank angle sensor is the intake camshaft.",
+      "Put silicone sealant on the shaded patches at the front edge of the head, either side of each front journal.",
+      "Fit the caps by their number and arrow.",
+      "Tighten the cap bolts in the numbered order, in two or three passes, to 11.3-14.2 N·m.",
+      "Oil the lip of each new seal, start it by hand, then tap it in evenly with a pipe until it is flush with the edge of the cap."
+     ],
+     "page": "B-73",
+     "leaf": 99,
+     "confidence": "VERIFIED"
+    },
+    "tighten": {
+     "rows_view": "Head seen from above, front of engine at left. First row is the intake side, last row the exhaust side; each row runs front to rear.",
+     "rows": [
+      [
+       18,
+       14,
+       11,
+       15,
+       19
+      ],
+      [
+       17,
+       13,
+       12,
+       16,
+       20
+      ],
+      [
+       8,
+       4,
+       1,
+       5,
+       9
+      ],
+      [
+       7,
+       3,
+       2,
+       6,
+       10
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-73",
+     "leaf": 99,
+     "confidence": "INFERRED",
+     "reasoning": "The page prints only the numbers on the drawing. Intake side is taken from the crank angle sensor end shown at the rear of the upper camshaft, which B-73 says belongs to the intake camshaft."
+    },
+    "loosen": {
+     "rows_view": "Head seen from above, front of engine at left. First row is the intake side, last row the exhaust side; each row runs front to rear.",
+     "rows": [
+      [
+       3,
+       7,
+       10,
+       6,
+       2
+      ],
+      [
+       4,
+       8,
+       9,
+       5,
+       1
+      ],
+      [
+       13,
+       17,
+       20,
+       16,
+       12
+      ],
+      [
+       14,
+       18,
+       19,
+       15,
+       11
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "INFERRED",
+     "reasoning": "The page prints only the numbers on the drawing. Intake side is taken from the crank angle sensor end shown at the rear of the upper camshaft, which B-73 says belongs to the intake camshaft."
+    }
+   },
+   "lifters": {
+    "gotchas": [
+     {
+      "text": "Do not try to repair a lifter.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-54",
+        "leaf": 80,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Press the plunger by hand. If it moves, replace the lifter.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-54",
+        "leaf": 80,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Look at the rubbing surfaces for wear or damage.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-54",
+        "leaf": 80,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Felt pen",
+      "number": null,
+      "page": "B-41",
+      "leaf": 67,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [],
+    "torques": [],
+    "missing": [
+     "Lifter diameter, bore size and clearance were not found on the pages used.",
+     "How to bleed or prime a lifter."
+    ],
+    "disassemble": {
+     "text": "Mark each lifter with a felt pen so it can go back in the same bore, then lift them out.",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Oil the rubbing surfaces.",
+      "Put reused lifters back in the bores they came from.",
+      "Check that each one moves smoothly in its bore."
+     ],
+     "page": "B-72",
+     "leaf": 98,
+     "confidence": "VERIFIED"
+    }
+   },
+   "seal_plate": {
+    "gotchas": [
+     {
+      "text": "Do not use an impact wrench on the thermoswitch. Fit it with a new O-ring wetted with coolant.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "E-13",
+        "leaf": 142,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New O-ring for the thermostat housing.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-72",
+        "leaf": 98,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New thermostat gasket, with the printed green face toward the thermostat.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "E-8",
+        "leaf": 137,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Thermostat starts to open, main valve",
+      "standard": "86.5-89.5",
+      "limit": null,
+      "unit": "°C",
+      "page": "E-8",
+      "leaf": 137,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Thermostat starts to open, sub valve",
+      "standard": "83.5-86.5",
+      "limit": null,
+      "unit": "°C",
+      "page": "E-8",
+      "leaf": 137,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Thermostat fully open",
+      "standard": "100",
+      "limit": null,
+      "unit": "°C",
+      "page": "E-8",
+      "leaf": 137,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Full lift, main valve",
+      "standard": null,
+      "limit": "8.0 min",
+      "unit": "mm",
+      "page": "E-8",
+      "leaf": 137,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Full lift, sub valve",
+      "standard": null,
+      "limit": "1.5 min",
+      "unit": "mm",
+      "page": "E-8",
+      "leaf": 137,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Fan thermoswitch: continuity",
+      "standard": "above 97 yes, below 90 no",
+      "limit": null,
+      "unit": "°C",
+      "page": "E-13",
+      "leaf": 142,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "thermostat_housing bolts",
+     "cam_seal_plate bolts",
+     "water thermoswitch (fan)"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Take off the seal plate, then the thermostat housing.",
+     "page": "B-40",
+     "leaf": 66,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Clean the thermostat housing face, fit a new O-ring and tighten the housing to 19-25 N·m.",
+      "Fit the seal plate and tighten to 7.8-11 N·m."
+     ],
+     "page": "B-72",
+     "leaf": 98,
+     "confidence": "VERIFIED"
+    }
+   },
+   "head_off": {
+    "gotchas": [
+     {
+      "text": "Do not damage the aluminium joint faces or the bearing surfaces, and clear away every scrap of old gasket before measuring.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-48",
+        "leaf": 74,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Before the head is ground flat, first check valve seat sinking, manifold face damage, and camshaft oil clearance and end play.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-48",
+        "leaf": 74,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "On the car, release the fuel pressure first and keep sparks and flames away.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-16",
+        "leaf": 42,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The head gasket is marked for replacement every time.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-70",
+        "leaf": 96,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "A washer sits under each head bolt; the oil goes on the seat faces as well as the threads.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-16",
+        "leaf": 42,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Head gasket face distortion, six directions",
+      "standard": null,
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-48",
+      "leaf": 74,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Head height",
+      "standard": "133.8-134.0",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-48",
+      "leaf": 74,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Head grinding allowance",
+      "standard": null,
+      "limit": "0.20 max",
+      "unit": "mm",
+      "page": "B-48",
+      "leaf": 74,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Manifold face distortion on the head",
+      "standard": null,
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Block top face distortion, six directions",
+      "standard": null,
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-54",
+      "leaf": 80,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Block height",
+      "standard": "221.5",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-54",
+      "leaf": 80,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Block grinding allowance",
+      "standard": null,
+      "limit": "0.20 max",
+      "unit": "mm",
+      "page": "B-54",
+      "leaf": 80,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Compression at 300 rpm",
+      "standard": "1324",
+      "limit": "932 min, 196 max difference between cylinders",
+      "unit": "kPa",
+      "page": "B-10",
+      "leaf": 36,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "head_bolts"
+    ],
+    "missing": [
+     "Torque values for the intermediate passes: only the final value is given.",
+     "Whether head bolts may be reused, and any stretch limit.",
+     "Which face of the gasket goes up."
+    ],
+    "disassemble": {
+     "text": "With the camshafts out of the way, slacken the ten head bolts in the numbered order over two or three passes, then take the bolts, head and gasket off.",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Clean the top of the block completely.",
+      "Lay a new head gasket and set the head on it.",
+      "Put clean engine oil on the bolt threads and on the faces the bolt heads seat against.",
+      "Fit the ten bolts and tighten in the numbered order, in two or three passes, to 76-81 N·m."
+     ],
+     "page": "B-72",
+     "leaf": 98,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-19",
+       "leaf": 45
+      },
+      {
+       "page": "B-70",
+       "leaf": 96
+      }
+     ]
+    },
+    "tighten": {
+     "rows_view": "Head seen from above, front of engine at left. First row is the intake side, last row the exhaust side; each row runs front to rear.",
+     "rows": [
+      [
+       8,
+       4,
+       1,
+       5,
+       9
+      ],
+      [
+       7,
+       3,
+       2,
+       6,
+       10
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-72",
+     "leaf": 98,
+     "confidence": "INFERRED",
+     "reasoning": "The page prints only the numbers on the drawing. Intake side is taken from the crank angle sensor end shown at the rear of the upper camshaft, which B-73 says belongs to the intake camshaft."
+    },
+    "loosen": {
+     "rows_view": "Head seen from above, front of engine at left. First row is the intake side, last row the exhaust side; each row runs front to rear.",
+     "rows": [
+      [
+       3,
+       7,
+       10,
+       6,
+       2
+      ],
+      [
+       4,
+       8,
+       9,
+       5,
+       1
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "INFERRED",
+     "reasoning": "The page prints only the numbers on the drawing. Intake side is taken from the crank angle sensor end shown at the rear of the upper camshaft, which B-73 says belongs to the intake camshaft."
+    }
+   },
+   "valve_springs": {
+    "gotchas": [
+     {
+      "text": "The closer-wound end of the spring goes toward the cylinder head.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-71",
+        "leaf": 97,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Mark identical parts so each goes back to its own cylinder.",
+      "kind": "tip",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-36",
+        "leaf": 62,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Valve spring lifter arm",
+      "number": "49 0636 100A",
+      "page": "B-41",
+      "leaf": 67,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Pivot",
+      "number": "49 B012 006",
+      "page": "B-41",
+      "leaf": 67,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Plastic hammer",
+      "number": null,
+      "page": "B-71",
+      "leaf": 97,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Spring free length, intake",
+      "standard": "48.0",
+      "limit": "47.0 min",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Spring free length, exhaust",
+      "standard": "48.3",
+      "limit": "47.3 min",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Spring out-of-square, intake",
+      "standard": null,
+      "limit": "1.68 max",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Spring out-of-square, exhaust",
+      "standard": null,
+      "limit": "1.69 max",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [],
+    "missing": [
+     "Spring force at a given length."
+    ],
+    "disassemble": {
+     "text": "Set the spring compressor against the upper spring seat, press the spring down and take out the keepers. Then remove the upper seat, spring and lower seat.",
+     "page": "B-41",
+     "leaf": 67,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit the lower spring seat, then the valve.",
+      "Fit the spring with its closer coils toward the head, then the upper seat.",
+      "Compress the spring and fit the keepers.",
+      "Tap the end of the stem lightly two or three times with a plastic hammer to check that the keepers are fully seated."
+     ],
+     "page": "B-71",
+     "leaf": 97,
+     "confidence": "VERIFIED"
+    }
+   },
+   "valves": {
+    "gotchas": [
+     {
+      "text": "Measure how far each stem stands out of the head. At 44.1-45.0 mm fit a washer under the spring seat; from 45.1 mm replace the head.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-52",
+        "leaf": 78,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Seat contact should run all the way round the valve face; check with Prussian blue.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-51",
+        "leaf": 77,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Prussian blue",
+      "number": null,
+      "page": "B-51",
+      "leaf": 77,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "45 degree valve seat cutter",
+      "number": null,
+      "page": "B-51",
+      "leaf": 77,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Valve length, intake",
+      "standard": "105.29",
+      "limit": "104.79 min",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Valve length, exhaust",
+      "standard": "105.39",
+      "limit": "104.89 min",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Margin thickness",
+      "standard": "1.0",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Stem diameter, intake",
+      "standard": "5.970-5.985",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Stem diameter, exhaust",
+      "standard": "5.965-5.980",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Stem to guide clearance, intake",
+      "standard": "0.025-0.060",
+      "limit": "0.20 max",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Stem to guide clearance, exhaust",
+      "standard": "0.030-0.065",
+      "limit": "0.20 max",
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Valve face angle",
+      "standard": "45",
+      "limit": null,
+      "unit": "degrees",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Stem protrusion",
+      "standard": "43.5",
+      "limit": "44.0 max without a washer",
+      "unit": "mm",
+      "page": "B-52",
+      "leaf": 78,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Seat contact width",
+      "standard": "0.8-1.4",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-51",
+      "leaf": 77,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [],
+    "missing": [
+     "Whether oil goes on the stem is not stated in the fitting text."
+    ],
+    "disassemble": {
+     "text": "With the springs off, take the valves out of the head.",
+     "page": "B-40",
+     "leaf": 66,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Slide each valve into its own guide before the spring goes on.",
+      "If seats or valves were cut or replaced, lap the valves and check stem height."
+     ],
+     "page": "B-71",
+     "leaf": 97,
+     "confidence": "INFERRED",
+     "reasoning": "B-71 only says to install the valve after the lower spring seat; the check after seat work is put together from B-51 and B-52."
+    }
+   },
+   "guides": {
+    "gotchas": [
+     {
+      "text": "Press the seals on. Do not hammer them.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-71",
+        "leaf": 97,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Check the driving direction before you start: the text says from the side opposite the combustion chamber, but the drawing shows the tool on the chamber side.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "INFERRED",
+      "applies": "1.6",
+      "reasoning": "Reading of figure 9MU0B2-112, where the combustion chambers face up toward the hammer.",
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-50",
+        "leaf": 76,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Intake and exhaust guides differ in shape, but the exhaust guide is the replacement part for both sides.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-50",
+        "leaf": 76,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Valve seal remover",
+      "number": "49 S120 170",
+      "page": "B-42",
+      "leaf": 68,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Valve guide remover",
+      "number": "49 B012 005",
+      "page": "B-50",
+      "leaf": 76,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Valve seal and guide installer set",
+      "number": "49 L012 0A0",
+      "page": "B-36",
+      "leaf": 62,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Guide height above the head",
+      "standard": "16.8-17.4",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-50",
+      "leaf": 76,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Guide inner diameter",
+      "standard": "6.01-6.03",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-49",
+      "leaf": 75,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Seal installer depth",
+      "standard": "18.3-18.5",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-71",
+      "leaf": 97,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Seat contact width",
+      "standard": "0.8-1.4",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-51",
+      "leaf": 77,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [],
+    "missing": [
+     "Heating the head for guide work.",
+     "Valve seat insert removal and fitting."
+    ],
+    "disassemble": {
+     "text": "Pull the stem seals with the special tool. Guides are only driven out if they need replacing, again with a special tool.",
+     "page": "B-42",
+     "leaf": 68,
+     "confidence": "INFERRED",
+     "reasoning": "The page gives the seal removal; that guides stay in unless worn follows from B-50, which says to replace them if necessary."
+    },
+    "assemble": {
+     "text": [
+      "Set the guide installer to a depth of 16.8-17.4 mm and tighten its locknut.",
+      "Tap the new guide in from the side opposite the combustion chamber until the tool touches the head, then check its height.",
+      "Set the seal installer to a depth of 18.3-18.5 mm.",
+      "Slide the seal onto the guide and press it down with the tool until the tool touches the head."
+     ],
+     "page": "B-50",
+     "leaf": 76,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-71",
+       "leaf": 97
+      }
+     ]
+    }
+   },
+   "flywheel": {
+    "gotchas": [
+     {
+      "text": "New bolts go in without sealant.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-69",
+        "leaf": 95,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If the old sealant cannot all be removed from a bolt, replace that bolt.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-69",
+        "leaf": 95,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Ring gear brake, stops the flywheel turning",
+      "number": "49 E301 060",
+      "page": "B-44",
+      "leaf": 70,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Clutch disc centering tool",
+      "number": "49 SE01 310",
+      "page": "B-70",
+      "leaf": 96,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "flywheel_bolts",
+     "clutch cover bolts"
+    ],
+    "missing": [
+     "The name or grade of the bolt sealant.",
+     "Torque values for the intermediate passes.",
+     "Runout limits were not looked up; the clutch section starts at H-14."
+    ],
+    "disassemble": {
+     "text": "Hold the flywheel with the special tool, remove the six bolts and take the flywheel off.",
+     "page": "B-44",
+     "leaf": 70,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Clean the old sealant out of the bolt holes in the crankshaft and off the bolts.",
+      "Put sealant on the bolts if they are being reused, none on new ones.",
+      "Hold the flywheel with the special tool and tighten in the numbered order, in two or three passes, to 96-103 N·m."
+     ],
+     "page": "B-69",
+     "leaf": 95,
+     "confidence": "VERIFIED"
+    },
+    "tighten": {
+     "pattern": "circle",
+     "rows_view": "Not rows: six bolts in a circle, seen from the gearbox side. The list starts at the top bolt and goes clockwise.",
+     "rows": [
+      [
+       1,
+       6,
+       4,
+       2,
+       5,
+       3
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-69",
+     "leaf": 95,
+     "confidence": "VERIFIED"
+    }
+   },
+   "end_plate": {
+    "gotchas": [],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "engine_end_plate bolts"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "With the flywheel off, unbolt the thin plate and lift it away.",
+     "page": "B-43",
+     "leaf": 69,
+     "confidence": "INFERRED",
+     "reasoning": "Read from the exploded drawing; the page gives no removal text for it."
+    },
+    "assemble": {
+     "text": [
+      "Fit the end plate and tighten to 7.8-11 N·m before the flywheel goes on."
+     ],
+     "page": "B-69",
+     "leaf": 95,
+     "confidence": "VERIFIED"
+    }
+   },
+   "sump": {
+    "gotchas": [
+     {
+      "text": "Do not force a tool between the block and the pan; it damages the joint faces.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-44",
+        "leaf": 70,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Do not scratch the faces when removing old sealant.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-44",
+        "leaf": 70,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The pan must be bolted up within 30 minutes of putting sealant on the baffle.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-68",
+        "leaf": 94,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New end gaskets at the oil pump and rear cover.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-69",
+        "leaf": 95,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Screwdriver or suitable pry tool",
+      "number": null,
+      "page": "B-44",
+      "leaf": 70,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Oil pan capacity",
+      "standard": "3.2",
+      "limit": null,
+      "unit": "L",
+      "page": "D-5",
+      "leaf": 121,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Oil filter capacity",
+      "standard": "0.17",
+      "limit": null,
+      "unit": "L",
+      "page": "D-5",
+      "leaf": 121,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Dipstick, L to F",
+      "standard": "0.8",
+      "limit": null,
+      "unit": "L",
+      "page": "D-5",
+      "leaf": 121,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "oil_pan_bolts",
+     "oil pan to transmission bolts"
+    ],
+    "missing": [
+     "A tightening order for the pan bolts.",
+     "How long the sealant must cure before oil goes in."
+    ],
+    "disassemble": {
+     "text": "Remove the pan bolts. Pry only at the two points shown on the page, using a screwdriver or similar tool, then lower the pan.",
+     "page": "B-44",
+     "leaf": 70,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Clean the joint faces.",
+      "Put silicone sealant on the curved seats of the oil pump body and rear cover.",
+      "Fit new end gaskets with their projections in the notches.",
+      "Run a continuous bead of silicone around the pan, inside the bolt holes, and overlap the ends.",
+      "Fit the pan and tighten to 7.8-11 N·m."
+     ],
+     "page": "B-69",
+     "leaf": 95,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-68",
+       "leaf": 94
+      },
+      {
+       "page": "D-8",
+       "leaf": 124
+      }
+     ]
+    }
+   },
+   "pickup": {
+    "gotchas": [
+     {
+      "text": "Do not bend the baffle while prying.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-44",
+        "leaf": 70,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "From the moment the baffle gets its sealant you have 30 minutes to secure the oil pan.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-68",
+        "leaf": 94,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New strainer gasket.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-68",
+        "leaf": 94,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Screwdriver or suitable pry tool",
+      "number": null,
+      "page": "B-44",
+      "leaf": 70,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "oil_pickup_strainer fasteners"
+    ],
+    "missing": [],
+    "disassemble": {
+     "text": "Take off the strainer, then ease the baffle off the block with a screwdriver.",
+     "page": "B-44",
+     "leaf": 70,
+     "confidence": "INFERRED",
+     "reasoning": "B-44 describes only the baffle. That the strainer comes off first is read from the exploded drawing on B-43 and the way it bolts over the baffle."
+    },
+    "assemble": {
+     "text": [
+      "Clean the joint faces.",
+      "Run a continuous bead of silicone along the baffle, inside the bolt holes, and fit it.",
+      "Fit the strainer with a new gasket and tighten to 7.8-11 N·m."
+     ],
+     "page": "B-68",
+     "leaf": 94,
+     "confidence": "VERIFIED"
+    }
+   },
+   "water_pump": {
+    "gotchas": [
+     {
+      "text": "Do not take the pump apart. If it is faulty, replace it as a unit.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "E-9",
+        "leaf": 138,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The gaskets are marked for replacement. The drawing shows a separate strip gasket besides the pump gasket.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "E-9",
+        "leaf": 138,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Look for cracks, a damaged mounting face, a bad bearing and signs of leakage.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "E-9",
+        "leaf": 138,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "water_pump bolts"
+    ],
+    "missing": [
+     "A wear limit for the bearing.",
+     "Which bolt length goes in which hole."
+    ],
+    "disassemble": {
+     "text": "Unbolt the pump from the front of the block and discard its gasket.",
+     "page": "E-9",
+     "leaf": 138,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Clean the mounting face.",
+      "Fit the pump with a new gasket and tighten to 19-25 N·m."
+     ],
+     "page": "B-68",
+     "leaf": 94,
+     "confidence": "VERIFIED"
+    }
+   },
+   "oil_pump": {
+    "gotchas": [
+     {
+      "text": "Do not scratch the pump when trimming the gasket.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-68",
+        "leaf": 94,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The seal must end up flush with the edge of the pump body.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "D-13",
+        "leaf": 129,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New gasket and new front oil seal.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-67",
+        "leaf": 93,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Pipe of suitable size for the 44 mm seal",
+      "number": null,
+      "page": "D-13",
+      "leaf": 129,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Screwdriver and rag",
+      "number": null,
+      "page": "D-12",
+      "leaf": 128,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Oil pressure gauge",
+      "number": "49 0187 280",
+      "page": "D-4",
+      "leaf": 120,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Front oil seal outer diameter (pipe size guide)",
+      "standard": "44",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-67",
+      "leaf": 93,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Oil pressure at 1000 rpm, warm",
+      "standard": "196-294",
+      "limit": null,
+      "unit": "kPa",
+      "page": "D-4",
+      "leaf": 120,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Oil pressure at 3000 rpm, warm",
+      "standard": "294-392",
+      "limit": null,
+      "unit": "kPa",
+      "page": "D-4",
+      "leaf": 120,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "oil_pump_assembly bolts"
+    ],
+    "missing": [
+     "Priming the pump before first start.",
+     "Which bolt length goes in which hole."
+    ],
+    "disassemble": {
+     "text": "Remove the pump from the front of the block. To change the front seal, lever it out with a screwdriver, with a rag protecting the pump body.",
+     "page": "B-44",
+     "leaf": 70,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Oil the lip of a new seal, start it by hand and press it in evenly with a pipe until flush with the edge of the pump body.",
+      "Clean the joint faces and fit a new gasket.",
+      "Fit the pump and tighten to 19-25 N·m.",
+      "Cut off the part of the gasket that sticks out toward the oil pan."
+     ],
+     "page": "B-67",
+     "leaf": 93,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-68",
+       "leaf": 94
+      }
+     ]
+    }
+   },
+   "oil_pump_strip": {
+    "gotchas": [
+     {
+      "text": "Wrap the screwdriver or protect the body with a rag when levering out the seal.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "D-12",
+        "leaf": 128,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The oil seal is marked for replacement.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "D-11",
+        "leaf": 127,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Look for a distorted cover or body, and for wear on the plunger.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "D-12",
+        "leaf": 128,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Screwdriver and rag",
+      "number": null,
+      "page": "D-12",
+      "leaf": 128,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Tooth tip clearance between rotors",
+      "standard": null,
+      "limit": "0.20 max",
+      "unit": "mm",
+      "page": "D-12",
+      "leaf": 128,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Outer rotor to body clearance",
+      "standard": null,
+      "limit": "0.22 max",
+      "unit": "mm",
+      "page": "D-12",
+      "leaf": 128,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Rotor side clearance",
+      "standard": null,
+      "limit": "0.14 max",
+      "unit": "mm",
+      "page": "D-12",
+      "leaf": 128,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Relief spring free length",
+      "standard": "45.5",
+      "limit": null,
+      "unit": "mm",
+      "page": "D-12",
+      "leaf": 128,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "oil pump cover screws"
+    ],
+    "missing": [
+     "Which face of each rotor goes toward the cover.",
+     "A tightening order for the cover screws.",
+     "Whether thread sealant is used on the cover screws."
+    ],
+    "disassemble": {
+     "text": "Take out the front seal, then the cover, outer rotor and inner rotor. The pressure relief valve comes apart after its retaining pin is pulled: spring seat, spring, plunger.",
+     "page": "D-11",
+     "leaf": 127,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Oil the inner rotor, outer rotor and relief valve plunger.",
+      "Assemble in the reverse of the removal order.",
+      "Tighten the cover screws to 5.9-8.8 N·m.",
+      "Fit a new seal with an oiled lip, pressed flush with the edge of the pump body."
+     ],
+     "page": "D-11",
+     "leaf": 127,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "D-13",
+       "leaf": 129
+      }
+     ]
+    }
+   },
+   "rear_seal": {
+    "gotchas": [
+     {
+      "text": "The seal must end up flush with the edge of the rear cover, not deeper.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-67",
+        "leaf": 93,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "New oil seal.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-67",
+        "leaf": 93,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Pipe of suitable size for the 100 mm seal",
+      "number": null,
+      "page": "B-67",
+      "leaf": 93,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Screwdriver and rag",
+      "number": null,
+      "page": "B-44",
+      "leaf": 70,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Rear oil seal outer diameter (pipe size guide)",
+      "standard": "100",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-67",
+      "leaf": 93,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "rear_main_seal_housing bolts"
+    ],
+    "missing": [
+     "A tightening order for the cover bolts.",
+     "Changing the seal with the cover still on the block is not described on this page."
+    ],
+    "disassemble": {
+     "text": "Lever the seal out of the rear cover with a screwdriver, with a rag protecting the cover.",
+     "page": "B-44",
+     "leaf": 70,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Oil the lip of a new seal and start it in the cover by hand.",
+      "Press it in evenly with a pipe until flush with the edge of the cover.",
+      "Put silicone sealant on the shaded area shown on the page.",
+      "Fit the cover and tighten to 7.8-11 N·m."
+     ],
+     "page": "B-67",
+     "leaf": 93,
+     "confidence": "VERIFIED"
+    }
+   },
+   "rods": {
+    "gotchas": [
+     {
+      "text": "The marks on rod and cap must line up.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-66",
+        "leaf": 92,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If side clearance is over the limit, replace the rod together with its cap.",
+      "kind": "replace",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-65",
+        "leaf": 91,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If oil clearance is over the limit, grind the crankshaft and fit undersize bearings.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-65",
+        "leaf": 91,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Mark identical parts so each goes back to the cylinder it came from.",
+      "kind": "tip",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-36",
+        "leaf": 62,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Plastigage",
+      "number": null,
+      "page": "B-65",
+      "leaf": 91,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Rod bearing oil clearance",
+      "standard": "0.028-0.068",
+      "limit": "0.10 max",
+      "unit": "mm",
+      "page": "B-65",
+      "leaf": 91,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Rod side clearance",
+      "standard": "0.110-0.262",
+      "limit": "0.30 max",
+      "unit": "mm",
+      "page": "B-65",
+      "leaf": 91,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "rod_nuts"
+    ],
+    "missing": [
+     "Torque values for the intermediate passes.",
+     "Whether rod bolts or nuts may be reused."
+    ],
+    "disassemble": {
+     "text": "Measure the side clearance of each rod before its cap comes off, then remove the nuts and cap and measure the oil clearance before the rod is pushed out.",
+     "page": "B-46",
+     "leaf": 72,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Check oil clearance with Plastigage, the same way as the main bearings.",
+      "Oil the crankpins and rod bearings generously.",
+      "Fit each cap with its matching mark lined up with the mark on the rod.",
+      "Tighten the nuts in two or three passes to 50-54 N·m.",
+      "Check the side clearance."
+     ],
+     "page": "B-66",
+     "leaf": 92,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-65",
+       "leaf": 91
+      }
+     ]
+    }
+   },
+   "pistons": {
+    "gotchas": [
+     {
+      "text": "Do not scratch the crank journals or the cylinder walls.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-46",
+        "leaf": 72,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Cover the rod bolts with rubber sleeves so they cannot mark the crankpins.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-65",
+        "leaf": 91,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The F mark on the piston faces the front of the engine.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-65",
+        "leaf": 91,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If one bore must be opened up, bore all four to the same oversize, chosen from the oversize piston.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-55",
+        "leaf": 81,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If the top of a bore has a wear ridge, remove it with a ridge reamer.",
+      "kind": "tip",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-55",
+        "leaf": 81,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Piston ring compressor",
+      "number": null,
+      "page": "B-65",
+      "leaf": 91,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Hammer handle",
+      "number": null,
+      "page": "B-46",
+      "leaf": 72,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Ridge reamer",
+      "number": null,
+      "page": "B-55",
+      "leaf": 81,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Bore, standard",
+      "standard": "78.006-78.013",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-55",
+      "leaf": 81,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Bore, 0.25 oversize",
+      "standard": "78.256-78.263",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-55",
+      "leaf": 81,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Bore, 0.50 oversize",
+      "standard": "78.506-78.513",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-55",
+      "leaf": 81,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Bore taper",
+      "standard": null,
+      "limit": "0.019 max",
+      "unit": "mm",
+      "page": "B-55",
+      "leaf": 81,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Bore out-of-round",
+      "standard": null,
+      "limit": "0.019 max",
+      "unit": "mm",
+      "page": "B-55",
+      "leaf": 81,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Piston to bore clearance",
+      "standard": "0.039-0.052",
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-56",
+      "leaf": 82,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Piston diameter, standard (16.5 mm below the oil ring land, 90 degrees to the pin)",
+      "standard": "77.954-77.974",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-56",
+      "leaf": 82,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Piston diameter, 0.25 oversize",
+      "standard": "78.211-78.217",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-56",
+      "leaf": 82,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Piston diameter, 0.50 oversize",
+      "standard": "78.461-78.467",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-56",
+      "leaf": 82,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [],
+    "missing": [
+     "A maximum bore diameter as a number, although the text refers to one."
+    ],
+    "disassemble": {
+     "text": "Clean off the Plastigage, then push each piston and rod out through the top of the bore with a hammer handle.",
+     "page": "B-46",
+     "leaf": 72,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Slip rubber sleeves over the rod bolts.",
+      "Oil the cylinder walls, pistons and rings generously.",
+      "Check that the ring gaps are where they should be.",
+      "Put each piston in with its F mark toward the front of the engine, using a ring compressor."
+     ],
+     "page": "B-65",
+     "leaf": 91,
+     "confidence": "VERIFIED"
+    }
+   },
+   "piston_strip": {
+    "gotchas": [
+     {
+      "text": "Do not open the rings further than needed.",
+      "kind": "caution",
+      "when": "off",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-46",
+        "leaf": 72,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If the pin will not go in easily, replace the connecting rod.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-61",
+        "leaf": 87,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If the big end does not drop under its own weight, replace the piston, the pin, or both.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-62",
+        "leaf": 88,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "A new piston needs new rings.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-56",
+        "leaf": 82,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Push each ring down to the bottom of ring travel with the piston before measuring its gap.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-56",
+        "leaf": 82,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Piston pin remover and installer",
+      "number": "49 0221 061A",
+      "page": "B-46",
+      "leaf": 72,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Piston ring expander",
+      "number": null,
+      "page": "B-62",
+      "leaf": 88,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Ring end gap, top",
+      "standard": "0.15-0.30",
+      "limit": "1.0 max",
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Ring end gap, second",
+      "standard": "0.15-0.30",
+      "limit": "1.0 max",
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Ring end gap, oil rail",
+      "standard": "0.20-0.70",
+      "limit": "1.0 max",
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Ring to land clearance, top and second (new ring)",
+      "standard": "0.03-0.07",
+      "limit": "0.15 max",
+      "unit": "mm",
+      "page": "B-56",
+      "leaf": 82,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Pin bore in piston",
+      "standard": "19.988-20.000",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Piston pin diameter",
+      "standard": "19.987-19.993",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Pin to piston clearance",
+      "standard": "-0.005 to 0.013",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Rod bush inner diameter",
+      "standard": "20.003-20.014",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Pin to rod bush clearance",
+      "standard": "0.010-0.027",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Rod bend per 50 mm",
+      "standard": null,
+      "limit": "0.075 max",
+      "unit": "mm",
+      "page": "B-57",
+      "leaf": 83,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [],
+    "missing": [],
+    "disassemble": {
+     "text": "Take the rings off with a ring expander. Mark which way round the rod sits, remove the pin clips and drive the piston pin out with the special tool.",
+     "page": "B-46",
+     "leaf": 72,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Fit one pin clip. Put piston and rod together in their original direction.",
+      "Oil the pin and insert it from the side opposite the clip, tapping with the special tool until it touches the clip. Fit the second clip.",
+      "Check that the big end drops under its own weight.",
+      "Fit the oil ring spacer with its ends pointing up, then the two rails; the rails are the same and can go either way up. Check they turn smoothly.",
+      "Oil the rings. Fit the second ring, scraper face down, then the top ring, both with the R mark up.",
+      "Set the gaps from the piston pin line: top ring 30 degrees to one side and second ring 30 degrees to the other at one end; at the opposite end the spacer on the line, the upper rail across from the second ring and the lower rail across from the top ring."
+     ],
+     "page": "B-62",
+     "leaf": 88,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-61",
+       "leaf": 87
+      },
+      {
+       "page": "B-63",
+       "leaf": 89
+      }
+     ]
+    }
+   },
+   "crank": {
+    "gotchas": [
+     {
+      "text": "Do not turn the crankshaft while Plastigage is in the bearings.",
+      "kind": "caution",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-63",
+        "leaf": 89,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "If the journals are ground, leave the rolled fillet (1.5 mm radius) at the ends alone.",
+      "kind": "caution",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-58",
+        "leaf": 84,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Replace bearings that are peeling, burned or damaged.",
+      "kind": "replace",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-60",
+        "leaf": 86,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "Undersize bearings are listed at 0.25, 0.50 and 0.75 mm for ground journals.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-58",
+        "leaf": 84,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     },
+     {
+      "text": "The grooved half of each main bearing goes in the block, not in the cap.",
+      "kind": "tip",
+      "when": "on",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-63",
+        "leaf": 89,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [
+     {
+      "name": "Plastigage",
+      "number": null,
+      "page": "B-63",
+      "leaf": 89,
+      "confidence": "VERIFIED",
+      "from": "manual"
+     },
+     {
+      "name": "Dial gauge for end play and runout",
+      "number": null,
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "INFERRED",
+      "reasoning": "The page draws a dial gauge on the crankshaft but does not list it as a tool.",
+      "from": "manual"
+     }
+    ],
+    "tutorials": [],
+    "checks": [
+     {
+      "what": "Main bearing oil clearance",
+      "standard": "0.018-0.036",
+      "limit": "0.10 max",
+      "unit": "mm",
+      "page": "B-64",
+      "leaf": 90,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Crankshaft end play",
+      "standard": "0.080-0.282",
+      "limit": "0.30 max",
+      "unit": "mm",
+      "page": "B-64",
+      "leaf": 90,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Thrust bearing width, standard",
+      "standard": "2.500-2.550",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-64",
+      "leaf": 90,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Thrust bearing width, 0.25 oversize",
+      "standard": "2.625-2.675",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-64",
+      "leaf": 90,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Thrust bearing width, 0.50 oversize",
+      "standard": "2.750-2.800",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-64",
+      "leaf": 90,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Thrust bearing width, 0.75 oversize",
+      "standard": "2.875-2.925",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-64",
+      "leaf": 90,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Crankshaft runout at centre journal",
+      "standard": null,
+      "limit": "0.04 max",
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Main journal diameter",
+      "standard": "49.938-49.956",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Crankpin diameter",
+      "standard": "44.940-44.956",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Journal out-of-round, mains and crankpins",
+      "standard": null,
+      "limit": "0.05 max",
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Main journal, 0.25 undersize",
+      "standard": "49.704-49.708",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Main journal, 0.50 undersize",
+      "standard": "49.454-49.458",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Main journal, 0.75 undersize",
+      "standard": "49.204-49.208",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Crankpin, 0.25 undersize",
+      "standard": "44.690-44.706",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Crankpin, 0.50 undersize",
+      "standard": "44.440-44.456",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     },
+     {
+      "what": "Crankpin, 0.75 undersize",
+      "standard": "44.190-44.206",
+      "limit": null,
+      "unit": "mm",
+      "page": "B-58",
+      "leaf": 84,
+      "confidence": "VERIFIED"
+     }
+    ],
+    "torques": [
+     "main_bearing_cap_bolts"
+    ],
+    "missing": [
+     "Torque values for the intermediate passes.",
+     "Whether main cap bolts may be reused.",
+     "Turning torque of the finished crankshaft."
+    ],
+    "disassemble": {
+     "text": "Measure the end play before the caps come off. Slacken the ten cap bolts in the numbered order over two or three passes and remove the caps, then measure the oil clearances. The crankshaft comes out next, followed by the main bearings and last the thrust bearings.",
+     "page": "B-47",
+     "leaf": 73,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Put the grooved upper main bearings in the block.",
+      "Fit the thrust bearings in the block with their oil grooves facing the crankshaft.",
+      "Check oil clearance with Plastigage, without turning the crankshaft.",
+      "Oil the main bearings, thrust bearings and journals generously and lay the crankshaft in.",
+      "Fit the caps by their number and arrow.",
+      "Tighten the bolts in the numbered order, in two or three passes, to 54-59 N·m.",
+      "Measure the end play."
+     ],
+     "page": "B-64",
+     "leaf": 90,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-63",
+       "leaf": 89
+      }
+     ]
+    },
+    "tighten": {
+     "rows_view": "Main caps drawn from below with the front of the engine at left, so the intake side is at the bottom of the drawing. Rows here are re-sorted: first row intake side, last row exhaust side, each front to rear.",
+     "rows": [
+      [
+       9,
+       5,
+       1,
+       4,
+       8
+      ],
+      [
+       10,
+       6,
+       2,
+       3,
+       7
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-63",
+     "leaf": 89,
+     "confidence": "INFERRED",
+     "reasoning": "The page does not name the sides. They were worked out from the oil filter mounting visible at the lower edge of the drawing, which is on the intake side."
+    },
+    "loosen": {
+     "rows_view": "Main caps drawn from below with the front of the engine at left, so the intake side is at the bottom of the drawing. Rows here are re-sorted: first row intake side, last row exhaust side, each front to rear.",
+     "rows": [
+      [
+       2,
+       6,
+       10,
+       7,
+       3
+      ],
+      [
+       1,
+       5,
+       9,
+       8,
+       4
+      ]
+     ],
+     "passes": "two or three passes",
+     "page": "B-47",
+     "leaf": 73,
+     "confidence": "INFERRED",
+     "reasoning": "The page does not name the sides. They were worked out from the oil filter mounting visible at the lower edge of the drawing, which is on the intake side."
+    }
+   },
+   "oil_jets": {
+    "gotchas": [
+     {
+      "text": "Blow air through each jet and check that the ball moves freely.",
+      "kind": "check",
+      "when": "both",
+      "confidence": "VERIFIED",
+      "applies": "1.6",
+      "reasoning": null,
+      "positions": null,
+      "sources": [
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Miata Workshop Manual",
+        "type": "factory manual",
+        "where": "B-55",
+        "leaf": 81,
+        "says": "",
+        "checked": "2026-12-22"
+       }
+      ],
+      "from": "manual",
+      "checked_twice": false
+     }
+    ],
+    "tools": [],
+    "tutorials": [],
+    "checks": [],
+    "torques": [
+     "oil_jets"
+    ],
+    "missing": [
+     "Opening pressure of the jets.",
+     "How to aim the nozzles, beyond the drawing."
+    ],
+    "disassemble": {
+     "text": "Unscrew the four oil jets from inside the block.",
+     "page": "B-45",
+     "leaf": 71,
+     "confidence": "VERIFIED"
+    },
+    "assemble": {
+     "text": [
+      "Blow through each jet: air must pass and the check ball must move smoothly.",
+      "Fit the jets with a washer on each side and tighten to 12-18 N·m."
+     ],
+     "page": "B-63",
+     "leaf": 89,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-55",
+       "leaf": 81
+      },
+      {
+       "page": "B-61",
+       "leaf": 87
+      }
+     ]
+    }
+   }
+  },
   "facts": [],
   "torque_cross_checks": [],
   "conflicts": [],
