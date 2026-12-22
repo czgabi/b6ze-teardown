@@ -25,7 +25,10 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
   // ---- outer casting: narrow lower block, port shelves, flared cam box with a flat rim ----
   const rimW = x => 112 + 6.5 * ss((-2 - x) / 58);
   const wEx = y => 75.5 + 10.5 * ss((y - 220) / 12) + 20 * ss((y - 286) / 20), wIn = y => 76 + 12 * ss((y - 220) / 12) + 18 * ss((y - 290) / 20);
-  const x0f = y => -62 - 14 * ss((y - 208) / 24);
+  // Front, side bosses and rear outlet are INFERRED: read off four photos of one bare head (rh/1 to rh/4, a retouched seller set of unstated year) and head1,
+  // with a camera fitted to each on the plug tubes and cam caps (error 2.5 to 3.5 px, about 1 mm; heights near the deck about 4 mm). Form agrees with B-40 and B-79.
+  const FF = -62, TY = 250, x0f = y => FF - .4 - 13.6 * ss((y - 276) / 22);      // flat lower front, flush with the deck; the cam box leans forward above it. Thermostat port at y TY
+  const xtf = y => -71.5 + 14.5 * ss((300 - y) / 20);                            // front wall of the tray follows it
   const shellO = (x, y, z) => { const az = abs(z), w = z > 0 ? wEx(y) : wIn(y); const a = (az - w) * .85, b = max(x0f(y) - x, x - 313); let f = rnd(a, b, 7);
     if (y > 318) { const g = rnd(rnd(az - rimW(x), abs(x - 118.5) - 201, 7), 333.5 - y, 2.4); f = sm(f, g, 5); } return max(f, y - 345); };
   const at2 = p => c2(p[0], p[1], p[0], p[1], 9.8);
@@ -34,17 +37,18 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
   const flanges = (x, y, z) => { if (y > 310 || abs(z) < 68) return 12; return z > 0 ? rnd(flE(x, y), abs(z - 88) - 12, 2.4) : rnd(rnd(flI(x, y), abs(z + 90) - 12, 2.4), y - 294.5, 2.4); };
   const bossY = (x, z, r, y0, y1) => cyl([x, y0, z], [x, y1, z], r);
   const ears = [...[...BI.map(x => [x, -1]), ...BE.map(x => [x, 1])].flatMap(([x, s]) => [cyl([x, s < 0 ? 321.5 : 315, s * BZ], [x, 347, s * BZ], x === 283 ? 8.1 : 8.7), s > 0 ? cap([x, 326, s * 108], [x, 306, s * 99], 7, 4) : cap([x, 336, -107], [x, 324, -101], 6, 3)])];
+  const HB = [-40, 51];                                                         // two square bosses under the cover flange; the front one carries the lifting eye
   const side = [...[42, 128.5, 215].map(x => box(x - 2.8, 288, 80, x + 2.8, 338, 108.5, 1.5)), ...C.flatMap(c => [102, -102].map(z => cap([c, 322, z], [c, 316, z * 1.034], 6, 3))),
-    box(41, 310, 90, 63, 334, 114, 2), cap([52, 312, 104], [52, 296, 92], 5, 4), box(-74, 312, -114, -54, 334, -90, 2), cyl([-62, 298, -80], [-62, 298, -108], 10), cyl([-55, 296, 70], [-55, 296, 101], 13), cyl([313, 297, -76], [313, 297, -101], 12.5), cyl([303, 276, 80], [303, 276, 95], 10)];
-  const PLB = [[291, 52], [291, -52], [240, 62], [240, -62]];                     // timing seal plate bolts, [y, z]
-  const frontF = [...[-1, 1].map(s => cyl([-81.6, CY, s * CZ], [-50, CY, s * CZ], 29.5)), near((x, y, z) => rnd((hypot(z / 1.75, y - 258) - 26) * .9, -82.6 - x, 2.4), -83, 228, -50, -60, 288, 50), ...PLB.map(([y, z], i) => cyl([-81.6, y, z], [-60, y, z], i < 2 ? 12 : 8.5)), box(-81.6, 332, -112, -70, 346, 112, 1.2)];
-  const OZ = 38, OY = 250;
-  const rearF = [near((x, y, z) => { const e = sm(hypot(y - OY, z - OZ) - 28.5, min(hypot(y - OY, z - OZ - 30), hypot(y - OY, z - OZ + 30)) - 9, 6); return rnd(e, x - 318.6, 2.4); }, 290, 212, -6, 318, 288, 82), box(300, 317, -12, 322, 338, 7, 2), cyl([299, 300, 64], [318.6, 300, 64], 11), cyl([298, CY, -CZ], [CAS_X + .6, CY, -CZ], 31), ...[-33, 33].map(q => cyl([329, 318, -CZ + q], [329, 347, -CZ + q], 9)), box(300, 317, -CZ - 40, CAS_X - .5, 334, -CZ + 40, 3), cyl([300, 326, -30], [CAS_X + .6, 326, -30], 8.8), cyl([300, 300, 92], [317.6, 300, 92], 9.5), cyl([300, 298, -86], [317.6, 298, -86], 9.5)];
+    ...HB.flatMap(x => [box(x - 10.5, 314, 88, x + 10.5, 347, 124.6, 2.4), cap([x, 316, 110], [x, 294, 94], 6, 4)]), box(-60, 314, -114.6, -38, 347, -90, 2.4), cyl([-62, 298, -80], [-62, 298, -108], 10), box(305, 314, -122.6, 329, 339.5, -90, 2.4), cyl([316, 303, -76], [316, 303, -106], 11), cyl([303, 276, 80], [303, 276, 95], 10)];
+  const PLB = [[263, 53], [263, -53], [334, 44.5], [334, -44.5], [334, 106], [334, -106]]; // timing seal plate bolts [y, z]: two on long horns beside the thermostat, four beside the cam bores (hidden by the pulleys; B-40 and rh/1)
+  const frontF = [...[-1, 1].map(s => cyl([-81.6, CY, s * CZ], [-50, CY, s * CZ], 29.5)), ...PLB.map(([y, z], i) => cyl([-81.6, y, z], [i < 2 ? -55 : -62, y, z], i < 2 ? 8 : 8.3)), box(-81.6, 332, -112, -70, 346, 112, 1.2)];
+  const OZ = 0, OY = 247, OX = 345, OB = [[OY + 27.8, 18.3], [OY - 27.8, -18.3]]; // rear water outlet: a pot with its face well behind the head; bolt radius 33.3 from the shared gasket B621-15-173
+  const rearF = [cyl([296, OY, OZ], [OX + .5, OY, OZ], 28), cyl([335.5, OY, OZ], [OX + .5, OY, OZ], 33, 1.6), ...OB.map(([y, z]) => cyl([319, y, z], [OX + .5, y, z], 9, 1.6)), box(300, 317, -12, 322, 338, 7, 2), cyl([299, 300, 64], [318.6, 300, 64], 11), cyl([298, CY, -CZ], [CAS_X + .6, CY, -CZ], 31), ...[-33, 33].map(q => cyl([329, 318, -CZ + q], [329, 347, -CZ + q], 9)), box(300, 317, -CZ - 40, CAS_X - .5, 334, -CZ + 40, 3), cyl([300, 328, -28], [CAS_X + .6, 328, -28], 8.8), cyl([328.5, 328, -124], [CAS_X + .6, 328, -124], 10), cap([333, 329, -116], [320, 330, -98], 6, 6), cyl([300, 300, 92], [317.6, 300, 92], 9.5), cyl([300, 298, -86], [317.6, 298, -86], 9.5)];
   const outerRaw = S.U(6, shellO, side, frontF, rearF, ears), outer = (x, y, z) => { const a = outerRaw(x, y, z); return y > 310 ? a : sm(a, flanges(x, y, z), 5); };
 
   // ---- open tray on top, with everything that stands in it ----
   const floorY = (x, az) => 265 + 27 * ss((az - 52) / 32) + 16 * ss((x - 292) / 14);
-  const tray = (x, y, z) => { const az = abs(z); return rnd(rnd(az - min(101.8, (z > 0 ? wEx(y) : wIn(y)) - 5.5), abs(x - 119) - 190.5, 6), (floorY(x, az) - y) * .8, 6); };
+  const tray = (x, y, z) => { const az = abs(z); return rnd(rnd(az - min(101.8, (z > 0 ? wEx(y) : wIn(y)) - 5.5), max(xtf(y) - x, x - 309.5), 6), (floorY(x, az) - y) * .8, 6); };
   const inside = (x, y, z) => { const c = nearest(x), u = abs(x - c), az = abs(z), a = CY - y, b = CZ - az, s = a * ct + b * st, q = -a * st + b * ct, r = hypot(q, u - VX), rj = sm(r, hypot(q, u + VX), 4);
     let f = rnd(rj - 19.4, abs(s - 33.5) - 14.5, 3);                                                                                   // lifter bosses
     f = sm(f, rnd(r - 16, max(s - 100, V.seat - .8 - s), 2), 5);                                                                       // spring seat pads
@@ -52,7 +56,7 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
     f = sm(f, max(hypot(u, z) - 17, y - 345), 7);                                                                                        // plug tubes
     const t = max(0, min(1, (az - 10) / 48)); return sm(f, hypot(u, az - 10 - 48 * t, (y - 327 + 17 * t) * .95) - 10.5, 9); };           // arms from tube to saddle
   const beds = [box(0, 262, -2.4, 256.5, 337, 2.4, 1.2), bossY(128, 0, 8.4, 262, 345), box(100, 326, -3.2, 156, 345, 3.2, 1.5), box(-80, 262, -7.2, -10, 345, 7.2, 1.5), box(266, 262, -7.2, 316, 345, 7.2, 1.5), ...HEAD_BOLTS.map(([x, z]) => bossY(x, z, 13, 250, SEAT + 1)),
-    ...[-1, 1].map(s => box(-81.6, 300, s * CZ - 27.4, -53.8, 345, s * CZ + 27.4, 2)), cyl([-81, 258, 0], [-50, 258, 0], 23), cyl([286, OY, OZ], [316, OY, OZ], 27.5), cyl([299, CY, -CZ], [316, CY, -CZ], 28.5), cyl([295, 300, 64], [316, 300, 64], 10), ...PLB.slice(0, 2).map(([y, z]) => cyl([-77, y, z], [-55, y, z], 8))];
+    ...[-1, 1].map(s => box(-81.6, 300, s * CZ - 27.4, -53.8, 345, s * CZ + 27.4, 2)), cyl([FF, TY, 0], [-34, TY, 0], 22.5), cyl([289, OY, OZ], [316, OY, OZ], 28), cyl([299, CY, -CZ], [316, CY, -CZ], 28.5), cyl([295, 300, 64], [316, 300, 64], 10), ...PLB.slice(2, 4).map(([y, z]) => cyl([-77, y, z], [-62, y, z], 7.5))];
   const trayIn = S.U(5, inside, beds);
 
   // ---- ports: one passage from the face splits to two throats ----
@@ -64,19 +68,22 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
   const roof = (y, az) => (y - vs(SF)[0]) * ct + (az - vs(SF)[1]) * st;           // distance above the pentroof plane
   // ---- water jacket: a slab of space minus walls round everything that must stay dry ----
   const jacket = (x, y, z) => { const az = abs(z); if (y > 290 || y < 200) return 9; const c = nearest(x), u = abs(x - c); let a = rnd(rnd(abs(x - 126) - 178, az - 66, 6), abs(y - 236) - 20.5, 5);
-    const th = max(hypot(y - 258, z) - 15.6, x + 40, -80 - x), ou = max(hypot(y - OY, z - OZ) - 21.8, 296 - x, x - 330); a = min(sm(a, th, 5), ou); if (a > 9) return a;
+    const th = max(hypot(y - TY, z) - 16.4, x + 38, -80 - x), ou = max(hypot(y - OY, z - OZ) - 22.6, 294 - x, x - 340); a = min(sm(a, th, 5), ou); if (a > 9) return a;
     const s = (CY - y) * ct + (CZ - az) * st, q = -(CY - y) * st + (CZ - az) * ct; let k = min(ports(x, y, z) - 4.8, max(roof(y, az) - 9.8, hypot(u, z) - 45)); k = sm(k, hypot(u, z) - 15.5, 3); k = sm(k, max(hypot(q, u - VX) - 10, s - 125), 3); let bx = 99; for (const m of MAIN_X) bx = min(bx, abs(x - m)); k = sm(k, hypot(bx, az - 42.5) - 9.5, 3);
+    if (x < -30) k = min(k, max(hypot(y - TY, az - 28) - 8, x + 38));                  // the two thermostat bolt holes stay dry
     if (x < 296 && x > -44) k = min(k, -outerRaw(x, y, z) - 6); return sM(a, -k, 3); };
+  // every shape needs its own closed end inside the mesh box: left open at the box, the triangle reduction folds wedges into the end face
   // outside, tray, ports and water jacket are meshed one by one, as separate sand cores would be: thin walls between them stay clean
   const trayC = (x, y, z) => { const t = tray(x, y, z); return t < 12 ? sM(t, -trayIn(x, y, z), 5) : t; };
-  let head = cut(sculpt(L, outer, [-84.13, 204.31, -124.07, CAS_X + 2.3, 347.21, 123.83], 3.3, 'castAl', .2, 40, 3.4), sculpt(L, trayC, [-73.7, 255.3, -104.1, 312.3, 349.7, 103.9], 3.1, 'castAl', .2, 40, 3.4),
-    sculpt(L, jacket, [-54.3, 212.9, -68.3, 332.1, 260.1, 68.1], 3.3, 'castAl', .24, 40, 3.4), sculpt(L, ports, [-31.3, 206.1, -112.3, 288.1, 292.9, 111.7], 3, 'castAl', .2, 40, 3.4));
+  let head = cut(sculpt(L, (x, y, z) => max(outer(x, y, z), 204.6 - y), [-84.13, 202.71, -136.07, OX + 2.3, 347.21, 127.13], 3.3, 'castAl', .2, 40, 3.4), sculpt(L, trayC, [-73.7, 255.3, -104.1, 312.3, 349.7, 103.9], 3.1, 'castAl', .2, 40, 3.4),
+    sculpt(L, jacket, [-54.3, 212.9, -68.3, 335.1, 275.3, 68.1], 3.3, 'castAl', .5, 40, 9), sculpt(L, (x, y, z) => max(ports(x, y, z), abs(z) - 109.5), [-31.3, 206.1, -112.3, 288.1, 292.9, 111.7], 3, 'castAl', .2, 40, 3.4));
 
   // ---- machining ----
   const at = (v, inl, s) => L.frameY(valvePt(v.c, v.side, inl, s), valveUp(inl)), va = (m, inl) => VALVES.map(v => m.transform(at(v, inl, V.bottom))), both = m => [va(m, true), va(m, false)], yL = s => V.bottom - s;
   const keep = U(CAP_X.slice(1).flatMap(x => [-1, 1].map(s => L.box(x - 9.3, 300, s * CZ - 28 + (s < 0 ? 2.2 : 0), x + 9.3, 420, s * CZ + 28 - (s > 0 ? 2.2 : 0)))), [-1, 1].map(s => L.box(-83, 300, s * CZ - 26.9, -53, 420, s * CZ + 26.9)), L.box(298, 300, -CZ - 26.9, 319.9, 420, -CZ + 26.9), L.box(319.9, 300, -130, 345, 420, -20));
-  head = cut(head, M(L.box(-120, 180, -160, 360, HY, 160)), M(L.box(-120, CY, -160, 360, 420, 160)), M(L.box(-120, FY, -160, 360, 420, 160).subtract(keep)), M(L.box(-120, 190, 98, 360, 285, 160)), M(L.box(-120, 190, -160, 360, 300.4, -100)), M(L.box(-120, 180, -160, -81, 420, 160)), M(L.box(317, 180, -160, 360, 311, 160).subtract(L.box(310, 283, -160, 330, 312, -79))), M(L.box(317, 311, 14, 360, 420, 160)), M(L.box(317, 338.6, -26, 330, 420, 15)), M(L.box(CAS_X, 180, -160, 370, 420, 30)),
-    M(L.exX(L.poly([[100, 281], [131, 281], [131, 334], [121, 327], [100, 312]]), -76, -15)), M(L.exX(L.poly([[-100, 290], [-100, 319.5], [-113, 330.5], [-113, 341], [-131, 341], [-131, 290]]), 288, 333)));
+  head = cut(head, M(L.box(-120, 180, -160, 360, HY, 160)), M(L.box(-120, CY, -160, 360, 420, 160)), M(L.box(-120, FY, -160, 360, 420, 160).subtract(keep)), M(L.box(-120, 190, 98, 360, 285, 160)), M(L.box(-46.5, 190, -160, 303, 298, -100)), M(L.box(-120, 180, -160, -81, 420, 160)), M(L.box(317, 180, -160, 360, 311, 160).subtract(U(L.box(310, 283, -160, 338, 312, -79), L.cylX(310, 360, 42, OY, OZ, 64)))), M(L.cylX(OX, 360, 50, OY, OZ)), M(L.box(317, 311, 14, 360, 420, 160)), M(L.box(317, 338.6, -26, 330, 420, 15)), M(L.box(CAS_X, 292, -160, 370, 420, 30)),
+    M(L.box(-60, 300, 124, 75, 420, 160)), M(L.box(-62, 311, -160, -36, 420, -114)), M(L.box(303, 312, -160, 328.6, 341, -122)),
+    M(L.exX(L.circ(43, 0, TY, 72).add(L.rect(-43, 180, 43, TY)).intersect(L.rect(-50, 180, 50, 275.2)), -90, FF)));
   // sloping end walls and flat squish sides trim the pentroof to the volume that gives 9.4:1
   const gable = L.exZ(L.poly([[-40, HY - 9], [40, HY - 9], [40, HY - .5], [0, HY + 39.5], [-40, HY - .5]]), -31, 31);
   const ra = vs(SF), chamber = cast(L.cylY(HY - 5, 232, 39.7, 0, 0, 96).intersect(L.exX(L.poly([[-60, 200], [60, 200], [60, ra[0] - (60 - ra[1]) * st / ct], [0, ra[0] + ra[1] * st / ct], [-60, ra[0] - (60 - ra[1]) * st / ct]]), -50, 50)).intersect(U(gable, [true, false].flatMap(i => [-1, 1].map(q => L.cylY(-14, 4, (i ? RI + 1.4 : RE + 1.95), 0, 0, 56).transform(at({ c: 0, side: q }, i, V.bottom)))))));
@@ -84,21 +91,23 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
   const lobes = C.flatMap(c => [-1, 1].flatMap(s => [-1, 1].map(t => L.cylX(c + t * VX - (t > 0 ? 9.1 : 7.9), c + t * VX + (t < 0 ? 9.1 : 7.9), 25.2, CY, s * CZ)))), gaps = [[-54.2, C[0] - 8.5], ...[0, 1, 2].map(i => [C[i] + 8.5, C[i + 1] - 8.5]), [C[3] + 8.5, 301]];
   head = cut(head, C.map(c => chamber.translate([c, 0, 0])), cast(lobes, gaps.flatMap(([a, b]) => [-1, 1].map(s => L.cylX(a, b, 17.5, CY, s * CZ, 32)))));
   head = cut(head, M(C.map(c => well.translate([c, 0, 0])), both(L.cylY(yL(49.5), yL(-16), 15.06, 0, 0, 56)), both(L.cylY(yL(V.seat), yL(46), 14, 0, 0, 40)), both(L.cylY(yL(103), yL(70), 5.5, 0, 0, 24)), va(L.cylY(-2, 7.5, RI + 1, 0, 0, 56), true), va(L.cylY(-2, 7.5, RE + 1.6, 0, 0, 56), false)),
-    M([-1, 1].map(s => [L.cylX(-90, 266, 13.02, CY, s * CZ, 56), L.cylX(-90, -73, 24, CY, s * CZ, 72), L.cylX(-80, -72.2, 17.4, CY, s * CZ, 56)]), L.cylX(299.8, CAS_X + 5, 23.5, CY, -CZ, 96)),
+    M([-1, 1].map(s => [L.cylX(-90, 266, 13.02, CY, s * CZ, 56), L.cylX(-90, -73, 24, CY, s * CZ, 72), L.cylX(-80, -72.2, 17.4, CY, s * CZ, 56)]), L.cylX(291, CAS_X + 5, 23.5, CY, -CZ, 96)),
     M(HEAD_BOLTS.map(([x, z]) => L.latheY([[200, 6], [SEAT, 6], [SEAT, 11.3], [350, 11.3]], 32).translate([x, 0, z]))));
   const mx = (y, z, x0, x1, r) => L.cylX(x0, x1, r, y, z, 20), mz = (x, y, z0, z1, r) => L.cylZ(z0, z1, r, x, y, 20), my = (x, z, y0, y1, r) => L.cylY(y0, y1, r, x, z, 20);
   const capB = CAP_X.flatMap((x, i) => [-1, 1].flatMap(s => [-1, 1].map(t => [i ? x : -64, s * CZ + t * 18.75])));
   head = cut(head, M(capB.map(([x, z]) => my(x, z, 323, CY + 5, 4.05)), [...BI.map(x => [x, -BZ]), ...BE.map(x => [x, BZ]), ...BV.map(x => [x, 0])].map(([x, z]) => my(x, z, 316, FY + 5, 3.05)), [[-60, 0], [306, 0]].map(([x, z]) => my(x, z, 329, FY + 5, 4.5)), [-33, 33].map(q => my(329, -CZ + q, 316, CY + 5, 4.05))),
-    M([...EXS, ...EXE].map(([x, y]) => mz(x, y, y < 220 ? 80 : 76, 100, 5.05)), [...INT, ...INB].map(([x, y]) => mz(x, y, -102, y < 220 ? -82 : -80, 4.05)), mx(258, 28, -90, -66, 4.05), mx(258, -28, -90, -66, 4.05), L.cylX(-90, -70, 17, 258, 0), PLB.map(([y, z]) => mx(y, z, -90, -58, 3.05)), PLB.slice(0, 2).map(([y, z]) => L.cylX(-90, -75.2, 10.2, y, z, 40)), [-30, 30].map(q => mx(OY, OZ + q, 297, 320, 4.05)), mx(300, 64, 299, 320, 4.05), L.cylX(311, 320, 22, OY, OZ), mx(327.5, -2.5, 305, 330, 4.2), mx(326, -30, 316, CAS_X + 3, 4.2), mx(300, 92, 304, 320, 6), mx(298, -86, 304, 320, 6),
-      mz(52, 322, 96, 116, 5.05), mz(-55, 296, 80, 116, 5.05), mz(313, 297, -116, -80, 5.05), mz(-64, 323, -116, -96, 5.05), mz(-62, 298, -110, -90, 6), mz(303, 276, 80, 100, 5)),
-    cast(L.exZ(L.slot(201, 233, 227, 233, 4.2), -101, -72), L.cylZ(-101, -72, 6.2, 42.5, 249)));
-  // deck water holes: the same outlines the block and the gasket use
-  const tear = L.u2(C.flatMap(c => [1, -1].flatMap(s => [1, -1].map(t => L.h2(L.circ(4.8, c + 24.5 * t, 53.5 * s, 20), L.circ(2.7, c + 12 * t, 56 * s, 14)))))), small = L.u2(MAIN_X.slice(1, 4).flatMap(m => [1, -1].map(s => L.h2(L.circ(1.7, m - 3.2, 27 * s, 10), L.circ(1.7, m + 3.2, 27 * s, 10), L.circ(1.7, m, 18.5 * s, 10)))));
+    M([...EXS, ...EXE].map(([x, y]) => mz(x, y, y < 220 ? 80 : 76, 100, 5.05)), [...INT, ...INB].map(([x, y]) => mz(x, y, -102, y < 220 ? -82 : -80, 4.05)), mx(TY, 28, -90, -42, 4.05), mx(TY, -28, -90, -42, 4.05), L.cylX(-90, -49, 17, TY, 0, 64), PLB.map(([y, z], i) => mx(y, z, -90, i < 2 ? -62 : -65.4, 3.05)), OB.map(([y, z]) => mx(y, z, 323, 350, 4.05)), mx(300, 64, 299, 320, 4.05), L.cylX(326, 350, 23.5, OY, OZ, 64), mx(327.5, -2.5, 305, 330, 4.2), mx(328, -28, 316, CAS_X + 3, 4.2), mx(328, -124, 329, CAS_X + 3, 4.05) /* two level ears beside the sensor bore (rh/2, B-79); the outboard one takes the lock bolt (slotted ear in B-37) */, mx(300, 92, 304, 320, 6), mx(298, -86, 304, 320, 6),
+      HB.map(x => mz(x, 326, 103, 130, 5.05)), mz(317, 326, -130, -101, 5.05), mz(316, 303, -116, -93, 5.05), mz(-49, 326, -116, -95, 5.05), mz(-62, 298, -110, -90, 6), mz(303, 276, 80, 100, 5)),
+    cast(L.cylZ(-40, -15, 4.1, 330, 250, 24)), cast(L.exZ(L.slot(201, 233, 227, 233, 4.2), -101, -72), L.cylZ(-101, -72, 6.2, 42.5, 249)));
+  // deck water holes: round, as in photo rh/6 (9 beside the bores, not one at every gasket opening, and small ones between the chambers), each inside its gasket opening. INFERRED
+  const tear = L.u2([...C.flatMap(c => [[c - 24.5, 53.5], [c - 24.5, -53.5]]), [C[3] + 24.5, -53.5]].map(([x, z]) => L.circ(4.5, x, z, 28))), small = L.u2(MAIN_X.slice(1, 4).flatMap(m => [1, -1].map(s => L.circ(2.6, m, 25.4 * s, 20))));
   const corner = L.u2([1, -1].flatMap(s => [L.h2(L.circ(5, -47, 56 * s, 20), L.circ(4, -35, 62 * s, 16)), L.h2(L.circ(5, 303, 56 * s, 20), L.circ(4, 291, 62 * s, 16))]), L.circ(3.2, 45, -62, 14), L.circ(3.2, 128, -62, 14), L.circ(2.6, 60, 62, 14), L.circ(2.6, 146, 62, 14));
   head = cut(head, cast(L.exY(L.u2(tear, small, corner), 200, 219)));
   // The two outer top places of the intake flange are studs that stay in the head (which places are studs, and the length, are INFERRED). Plain middle, thread at both ends.
   const inStud = fin(U(L.cylY(12, 25, 3.98, 0, 0, 16), L.stud(8, 12.5).rotate([180, 0, 0]).translate([0, 12.5, 0]), L.stud(8, 15).translate([0, 25, 0])), 'zinc');
-  add('cylinder_head', [head, ...[INT[0], INT[4]].map(([x, y]) => ({ geo: inStud, at: L.frameY([x, y, -83], [0, 0, -1]) }))]);
+  // small water nipple in the side of the rear outlet (rh/2, rh/4, B-40). Its hose is not modelled
+  const nipple = fin(L.latheY([[0, 3], [0, 4.2], [21, 4.2], [22, 4.9], [24, 4.9], [25, 4.2], [28, 4], [28, 3]], 24).subtract(L.cylY(-1, 30, 3, 0, 0, 20)).transform(L.frameY([330, 250, -26], [0, 0, -1])), 'steel');
+  add('cylinder_head', [U(head, nipple), ...[INT[0], INT[4]].map(([x, y]) => ({ geo: inStud, at: L.frameY([x, y, -83], [0, 0, -1]) }))]);
 
   // ---- valve seats, guides, clips, seals ----
   // 45 degree contact band 1.1 wide along the face; the relief cones either side of it are ours
@@ -112,15 +121,17 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
   add('valve_stem_seals', all(seal, V.guideTop));
 
   // ---- cam bearing caps ----
-  const hole = x => [-1, 1].map(t => [L.cylY(CY - 5, CY + 40, 4.2, x, t * 18.75, 20), L.cylY(CY + 15.6, CY + 40, 8.6, x, t * 18.75, 28)]), DOWN = L.box(-120, CY - 30, -60, 60, CY, 60);
+  const hole = x => [-1, 1].map(t => [L.cylY(CY - 5, CY + 40, 4.2, x, t * 18.75, 16), L.box(x - (x ? 8.6 : 20), CY + 15.6, t > 0 ? 10 : -40, x + 20, CY + 40, t > 0 ? 40 : -10) /* straight step beside the pad, as in rh/5 */]), DOWN = L.box(-120, CY - 30, -60, 60, CY, 60);
   const capF = (x, y, z) => { const az = abs(z), yy = y - CY; const lug = max(hypot(max(abs(x) - .5, 0), az - 18.75) - 8, yy - 16), arch = rnd(hypot(yy, z) - 22.6, abs(x) - 7.8, 1.2), foot = rnd(rnd(az - 26.8, abs(x) - 8.4, 1.5), yy - 9, 2.5); return sm(sm(arch, lug, 4), foot, 4); };
-  let cc = cut(sculpt(L, capF, [-10.1, CY - 3.2, -28.3, 10.2, CY + 25.1, 28.1], 1.4, 'castAl', .035), M(DOWN, L.cylX(-60, 60, 13.02, CY, 0, 56), hole(0), L.box(-20, CY + 22.2, -20, 20, CY + 40, 20)));
-  // cast-in number bars and arrow (arrow points to the front)
-  const arrow = L.poly([[-6, 4.2], [-2.4, 1.2], [-2.4, 3.2], [5, 3.2], [5, 5.2], [-2.4, 5.2], [-2.4, 7.2]]);
-  const caps = C.map((_, i) => cc.add(cast(L.exY(L.u2(arrow, [...Array(i + 1)].map((_, k) => L.rect(-4, -3.8 - k * 1.6, 4, -3 - k * 1.6))), CY + 22, CY + 22.9))));
+  let cc = cut(sculpt(L, capF, [-10.1, CY - 3.2, -28.3, 10.2, CY + 25.1, 28.1], 1.4, 'castAl', .08), M(DOWN, L.cylX(-60, 60, 13.02, CY, 0, 56), hole(0), L.box(-20, CY + 22.2, -20, 20, CY + 40, 20)));
+  // Cast marks on a flat pad: I or E, the bearing number counted from the front, and an arrow to the front. That the marks exist is in photos head2 and rh/5; their layout is INFERRED
+  const GL = { I: [[.5, 0, .5, 1]], E: [[0, 0, 0, 1], [0, 1, 1, 1], [0, .5, .8, .5], [0, 0, 1, 0]], 1: [[.5, 0, .5, 1], [.5, 1, .15, .75]], 2: [[0, 1, 1, 1], [1, 1, 1, .55], [1, .55, 0, .45], [0, .45, 0, 0], [0, 0, 1, 0]], 3: [[0, 1, 1, 1], [1, 1, 1, 0], [.25, .5, 1, .5], [0, 0, 1, 0]], 4: [[.7, 0, .7, 1], [.7, 1, 0, .35], [0, .35, 1, .35]], 5: [[1, 1, 0, 1], [0, 1, 0, .55], [0, .55, 1, .5], [1, .5, 1, 0], [1, 0, 0, 0]] };
+  const glyph = (g, z) => GL[g].map(([a, b, c, e]) => { const o = [3.6 - b * 7.2, z - a * 3.2], q = [3.6 - e * 7.2, z - c * 3.2]; return L.h2(L.circ(.55, ...o, 8), L.circ(.55, ...q, 8)); }), arrow = L.poly([[-5, -5.2], [.2, -8.6], [.2, -6.3], [5, -6.3], [5, -4.1], [.2, -4.1], [.2, -1.8]]);
+  const mark = (s, n) => M(L.exY(L.u2(arrow, glyph(s < 0 ? 'I' : 'E', 8.2), glyph(n, 3.4)), -.05, .9)), padT = (x, h) => cast(L.exY(L.roundCs(L.rect(x - 7.3, -9.6, x + 7.3, 9.6), 1), CY + 15, CY + h, [0, .5]));
+  cc = cc.add(padT(0, 22.6));
   const fcF = (x, y, z) => { const az = abs(z), yy = y - CY, r = hypot(yy, z); const ring = rnd(r - 26.9, max(-80 - x, x + 72.6), .8), arch = rnd(r - 22.6, max(-76 - x, x + 54.2), 1.5), lug = max(hypot(max(abs(x + 63.5) - 1, 0), az - 18.75) - 8.2, yy - 16), foot = rnd(rnd(az - 26.8, max(-72.6 - x, x + 54.2), 2), yy - 9, 2.5); return min(ring, sm(sm(arch, lug, 4), foot, 4)); };
-  const fc = cut(sculpt(L, fcF, [-81.3, CY - 3.2, -28.3, -52.1, CY + 28.1, 28.1], 1.4, 'castAl', .035), M(DOWN, L.cylX(-90, -50, 13.02, CY, 0, 56), L.cylX(-90, -73, 24, CY, 0, 72), L.cylX(-80, -72.2, 17.4, CY, 0, 56), hole(-64)));
-  add('cam_bearing_caps', [-1, 1].flatMap(s => [{ geo: fc, at: L.tr(0, 0, s * CZ) }, ...C.map((c, i) => ({ geo: caps[i], at: L.tr(c, 0, s * CZ) }))]));
+  const fc = cut(sculpt(L, fcF, [-81.3, CY - 3.2, -28.3, -52.1, CY + 28.1, 28.1], 1.4, 'castAl', .08).add(padT(-64, 23.2)), M(DOWN, L.cylX(-90, -50, 13.02, CY, 0, 56), L.cylX(-90, -73, 24, CY, 0, 72), L.cylX(-80, -72.2, 17.4, CY, 0, 56), hole(-64)));
+  add('cam_bearing_caps', [-1, 1].flatMap(s => [{ geo: fc.add(mark(s, 1).translate([-64, CY + 23.2, 0])), at: L.tr(0, 0, s * CZ) }, ...C.map((c, i) => ({ geo: cc.add(mark(s, i + 2).translate([0, CY + 22.6, 0])), at: L.tr(c, 0, s * CZ) }))]));
   const cb = L.bolt({ d: 8, L: 33, af: 12, finish: 'phosphate' }); add('cam_cap_bolts', capB.map(([x, z]) => ({ geo: cb, at: L.tr(x, CY + 15.6, z) })));
 
   // ---- head bolts and washers ----
@@ -137,20 +148,21 @@ export default function ({ D, V, L, add, CAP_X, HEAD_BOLTS, VALVES, valvePt, val
     add('head_gasket', U(fin(L.exY(o.subtract(holes), y0, y0 + t), 'gasket'), fin(U(C.map(c => L.exY(L.ring2(Rb + 1.6, Rb, c, 0), y0, y0 + t, .2))), 'steel'))); }
 
   // ---- timing seal plate ----
-  { // M6 threaded collars for the upper and middle belt cover bolts [y, z], each on a tab of the plate. INFERRED: the covers need a thread here, no source shows it
-    const COL = [[312, 139.5], [312, -139.5], [246, 103], [246, -103], [211, -100], [211, 88]], TAB = L.u2(COL.map(([y, z]) => L.h2(L.circ(8, z, y, 32), L.circ(8, z - Math.sign(z) * 21, y + (y < 220 ? 12 : 5), 24))));
-    const o = L.roundCs(L.poly([[-137, 341], [-137, 322], [-112, 296], [-92, 262], [-90, 214], [-41, 214], [-41, 262], [41, 262], [41, 214], [90, 214], [92, 262], [112, 296], [137, 322], [137, 341]]), 4).add(L.u2(L.slot(-108, 260, -86, 260, 6), TAB)).subtract(L.u2([-1, 1].map(s => L.circ(30, s * CZ, CY, 72)), L.circ(41, 0, 258, 64), L.rect(-41, 200, 41, 258), PLB.map(([y, z]) => L.circ(3.4, z, y)), L.rect(-140, 341, 140, 360)));
-    const rib = (z0, y0, z1, y1, r = 3) => L.exX(L.slot(z0, y0, z1, y1, r), -83.1, -81.8, [.7, 0]), sheet = L.exX(o, -82.4, -81), lip = L.exX(L.ring2(42.4, 41, 0, 258).intersect(L.rect(-50, 258, 50, 320)).add(L.u2(L.rect(-42.4, 216, -41, 258), L.rect(41, 216, 42.4, 258))), -84.4, -81);
-    const ribs = [[-9, 334, -15, 323], [9, 334, 15, 323], [0, 334, 0, 308], [-76, 250, -70, 262], [76, 250, 70, 262], [-78, 226, -52, 222, 2.5], [78, 226, 52, 222, 2.5], [-108, 312, -94, 296, 2.5], [108, 312, 94, 296, 2.5]].map(a => rib(...a));
-    // fixed anchor for the tensioner spring. INFERRED: B-38 item 8 shows the spring but not where its fixed end hooks on
-    const anchor = L.latheX([[-82, 2.5], [-72, 2.5], [-72, 3.4], [-71.7, 3.7], [-71.2, 3.7], [-71, 3.4]], 28).translate([0, 260, -109]);
+  // Outline, arch, bolts and corner holes from the same camera fits as the head front (head1 and rh/1 agree within 4 mm); rib pattern by eye. INFERRED
+  { const AY = 246, AR = 24.5, BACK = -81, FACE = -82.4, COL = [[299, 138.5], [299, -138.5], [219, 95.5], [219, -95.5]]; // COL: M6 threads for the belt cover bolts [y, z]
+    const uu = (R, q = 0) => L.circ(R, 0, AY, 72).add(L.rect(-R, 200 - q, R, AY)), cam = R => L.u2([-1, 1].map(s => L.circ(R, s * CZ, CY, 72)));
+    const o = L.roundCs(L.poly([[-137, 350], [-137, 304], [-128, 285], [-105, 240], [-105, 211], [105, 211], [105, 240], [128, 285], [137, 304], [137, 350]]), 4).add(L.u2([-1, 1].map(s => L.h2(L.circ(8.6, s * 138.5, 299, 32), L.circ(10, s * 124, 303, 32)))))
+      .subtract(cam(27.4)).add(L.u2(PLB.slice(2).map(([y, z]) => L.circ(8.2, z, y, 32)))).subtract(L.u2(cam(25.2), uu(AR), PLB.map(([y, z]) => L.circ(3.4, z, y)), L.rect(-150, 340.8, 150, 370)));
+    const rib = (z0, y0, z1, y1, w = 2.4) => L.exX(L.slot(z0, y0, z1, y1, w), -83.1, -81.8, [.7, 0]), sheet = L.exX(o, FACE, BACK), only = L.rect(-60, 211, 60, 300);
+    const lip = [L.exX(uu(31.5).subtract(uu(AR)).intersect(only), -83.2, -82, [.7, 0]), L.exX(uu(26).subtract(uu(AR)).intersect(only), -84.4, -82)];      // double lip round the arch
+    const ribs = [[0, 331, 0, 297], [-26, 284.5, 26, 284.5, 1.8], ...[-1, 1].flatMap(s => [[s * 62, 246, s * 43, 226], [s * 78, 237, s * 66, 249], [s * 108, 312, s * 97, 298]])].map(a => rib(...a));
+    const strip = fin(L.exX(uu(AR).subtract(uu(22)).intersect(only), -85, -79.5, .4), 'rubber');                                                              // B61P-10-544, seals the plate to the thermostat neck
     // timing marks, factory figures B-73 and B-75: on each pulley's 120 degree ray just outside the belt, E on the intake side, I on the exhaust side
     const raised = c => L.exX(c, -83, -82.38), mark = s => L.poly([[24.8, 311.8], [24.2, 312.8], [18.5, 309.5], [19.1, 308.5]].map(([z, y]) => [s * z, y])[s < 0 ? 'reverse' : 'slice']()), marks = [raised(mark(-1)), raised(mark(1)),
       raised(L.u2(L.rect(-14.6, 301.3, -13.4, 307.3), ...[301.3, 303.7, 306.1].map(y => L.rect(-14.6, y, -10.6, y + 1.2)))), raised(L.u2(L.rect(12, 301.3, 13.2, 307.3), L.rect(10.8, 301.3, 14.4, 302.3), L.rect(10.8, 306.3, 14.4, 307.3)))];
-    // the two upper bolts sit in pressed cups so their heads clear the pulleys
-    const cups = PLB.slice(0, 2).map(([y, z]) => L.cylX(-82.4, -75.3, 9.9, y, z, 40));
+    const dish = PLB.slice(0, 2).map(([y, z]) => L.latheX([[-84, 0], [-84, 11.8], [FACE, 11.8], [-81.9, 10.6], [-81.9, 0]], 40).translate([0, y, z]));
     const pb = L.bolt({ d: 6, L: 16, af: 10, flange: 14, finish: 'zincYellow' });
-    add('timing_seal_plate', [U(fin(cut(U(sheet, lip, ribs, anchor, cups, COL.map(([y, z]) => L.cylX(-87, -82, 5.4, y, z, 28))), COL.map(([y, z]) => L.cylX(-90, -79, 3.05, y, z, 20)), PLB.slice(0, 2).map(([y, z]) => L.cylX(-90, -76.7, 8.6, y, z, 40)), PLB.map(([y, z]) => L.cylX(-90, -70, 3.4, y, z))), 'blackPaint'), fin(U(marks), 'zinc') /* picked out in bright metal so they can be read, as on the pulleys */), ...PLB.map(([y, z], i) => ({ geo: pb, at: L.frameY([i < 2 ? -76.7 : -82.4, y, z], [-1, 0, 0]) }))]); }
+    add('timing_seal_plate', [U(fin(cut(U(sheet, lip, ribs, COL.map(([y, z]) => L.cylX(-87, -82, 5.4, y, z, 28))), dish, PLB.map(([y, z]) => L.cylX(-90, -70, 3.4, y, z)), COL.map(([y, z]) => L.cylX(-90, -79, 3.05, y, z, 20))), 'blackPaint'), strip, fin(U(marks), 'zinc') /* picked out in bright metal so they can be read, as on the pulleys */), ...PLB.map(([y, z], i) => ({ geo: pb, at: L.frameY([i < 2 ? -81.9 : FACE, y, z], [-1, 0, 0]) }))]); }
 
   // ---- spark plugs ----
   { const y = 241, hx = L.exY(L.hexCs(d('spark_plugs', 'hex')), y + 9, y + 20).intersect(L.latheY([[y + 9, 8.4], [y + 10, 9.4], [y + 19, 9.4], [y + 20, 8.4]], 36)), th = [[y - 18.6, 5.2], [y - 18.4, 6.2]]; for (let k = 0; k < 13; k++) th.push([y - 18 + k * 1.25, 6.95], [y - 17.4 + k * 1.25, 6.3]); th.push([y - 1.8, 6.2], [y, 6.2]);

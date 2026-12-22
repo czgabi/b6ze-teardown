@@ -37,7 +37,13 @@ export function prism(cs, h, b = 0) {
     const n1 = [-e1[1] / l1, e1[0] / l1], n2 = [-e2[1] / l2, e2[0] / l2]; const k = 1 + n1[0] * n2[0] + n1[1] * n2[1]; const s = 1 / max(k, .35);
     return [(n1[0] + n2[0]) * s, (n1[1] + n2[1]) * s]; }); };
   const V = [], F = []; const N = P.reduce((a, p) => a + p.length, 0);
-  const off = P.map(inset), lev = [];
+  const lev = [], raw = P.map(inset), B = max(b0, b1), sgn = q => { let s = 0; for (let i = 0; i < q.length; i++) { const a = q[i], c = q[(i + 1) % q.length]; s += a[0] * c[1] - c[0] * a[1]; } return s / 2; };
+  // the chamfer is made shallower where an edge is too short for it: a folded outline would close slots with a flat face
+  const K = P.map(p => p.map(() => 1)), at = k => P.map((p, i) => p.map((q, j) => [q[0] + raw[i][j][0] * k * K[i][j], q[1] + raw[i][j][1] * k * K[i][j]]));
+  for (let pass = 0; pass < 24; pass++) { let bad = 0; const Q = at(B); P.forEach((p, i) => p.forEach((q, j) => { const l = (j + 1) % p.length; if ((p[l][0] - q[0]) * (Q[i][l][0] - Q[i][j][0]) + (p[l][1] - q[1]) * (Q[i][l][1] - Q[i][j][1]) <= 0) { K[i][j] *= .7; K[i][l] *= .7; bad++; } })); if (!bad) break; }
+  const simple = () => { const Q = at(B); return Math.abs(Q.reduce((s, q) => s + sgn(q), 0) - new CrossSection(Q, 'Positive').area()) < .02 + 1e-5 * Math.abs(cs.area()); };
+  let tries = 0; while (tries < 8 && !simple()) { K.forEach(k => k.forEach((v, j) => { k[j] = v * .6; })); tries++; } if (process.env.PRISM) { const lo = Math.min(...K.flat()); if (lo < 1) console.log('PRISM', tries, lo.toFixed(2), new Error().stack.split('\n').filter(x => x.includes('groups')).slice(0, 1).join('').replace(/.*groups./, '')); }
+  const off = raw.map((r, i) => r.map((q, j) => [q[0] * K[i][j], q[1] * K[i][j]]));
   if (b0) lev.push([0, b0]); lev.push([b0, 0]); lev.push([h - b1, 0]); if (b1) lev.push([h, b1]);
   for (const [z, k] of lev) P.forEach((p, i) => p.forEach((q, j) => V.push(q[0] + off[i][j][0] * k, q[1] + off[i][j][1] * k, z)));
   for (let l = 0; l < lev.length - 1; l++) { let s = 0; for (const p of P) { const n = p.length; for (let j = 0; j < n; j++) { const a = l * N + s + j, b = l * N + s + (j + 1) % n, c = a + N, d = b + N; F.push(a, b, d, a, d, c); } s += n; } }

@@ -49,7 +49,7 @@ export default function ({ D, L, add, parts }) {
   const WALL = 4, TOP = 388, CZ = 65, HA = 43, HY = 352, HB = TOP - HY, HN = 2.2; // hump: half width, where the flank ends, crown height, fullness
   const FLOOR = 358, X1 = 319, CAMY = D.camY, CAMZ = D.camZ;
   const PLUG = raw('plug_hole_x'), BI = raw('intake_side_bolts_x'), BE = raw('exhaust_side_bolts_x'), BV = raw('valley_bolts_x'), BF = raw('front_lip_bolts'), BZ = d('side_bolt_z');
-  const [FX, FZ] = raw('filler_centre'), BRX = d('breather_x'), BRY = 367, CLIP = raw('valley_clip_screws');
+  const [FX, FZ] = raw('filler_centre'), BRX = d('breather_x'), BRY = 367, CLIP = [141, 224.2].map(x => [x - 6.6, raw('valley_clip_screws')[0][1]]); // comb screws: measured at x 134.3 and 218.6 in the photo of a bare cover, placed within 1.1 mm of that so the combs meet the leads
   const HW = 1 / HN;
   // ---- hump cross-section: straight flanks into a superellipse crown, t = distance inside the outer skin
   const hump2 = (y, z, a, b) => { const u = abs(abs(z) - CZ); if (y <= HY) return u - a; const p = u / a, q = (y - HY) / b; if (p < 1e-6 && q < 1e-6) return -min(a, b); const F = (p ** HN + q ** HN) ** HW, k = F ** (1 - HN); return (F - 1) / hypot(k * p ** (HN - 1) / a, k * q ** (HN - 1) / b); };
@@ -103,9 +103,12 @@ const outerBody = ob0;
   let cover = sculpt(L, outer2, [-163.13, Y0 - 1.37, -146.21, 342.3, 410.83, 146.17], 2.7, 'castAl', .11);
   const inner = sculpt(L, (x, y, z) => -core(x, y, z), [-161.37, Y0 - 5.11, -143.73, 317.9, 411.37, 143.61], 2.7, 'castAl', .11);
   // ribs and pads stand a fixed height proud of the roof, the baffle seats end on one plane
-  const rib = L.exY(L.u2(LINES.map(([a, b, c, e]) => L.slot(a, b, c, e, 1.6))), 362, 392), dot = L.exY(L.u2(DOTS.map(([a, b]) => L.circ(4, a, b, 24))), 362, 392);
+  // crossed ribs with round pads (photo cover4): rounded crest, fillet at the root; t = depth below the roof
+  const segD = (x, z, [a, b, c, e]) => { const u = c - a, w = e - b, k = min(1, max(0, ((x - a) * u + (z - b) * w) / (u * u + w * w))); return hypot(x - a - k * u, z - b - k * w); };
+  const ribF = (x, y, z) => { const t = -cavity(x, y, z), g = 2.2 * max(0, 1 - max(t, 0) / 2.2) ** 2; let r = 99, p = 99; for (const l of LINES) r = min(r, segD(x, z, l)); for (const [a, b] of DOTS) p = min(p, hypot(x - a, z - b)); return min(rnd(r - 1.5 - g, max(t - 4, -1.6 - t), 1.2), rnd(p - 4.4 - g, max(t - 5.2, -1.6 - t), 1)); };
+  const ribs = U(sculpt(L, ribF, [-67.1, 350.3, -91.7, 97.3, 387.9, -29.6], 1.25, 'castAl', .06), sculpt(L, ribF, [215.2, 350.3, 31.1, 312.4, 387.9, 95.3], 1.25, 'castAl', .06));
   const seat = L.exY(L.u2(PL.map(([s, x0, x1, z0, z1]) => { const a = min(s * z0, s * z1), b = max(s * z0, s * z1); return L.roundCs(L.rect(x0 + 1.4, a + 1.4, x1 - 1.4, b - 1.4), 1.5).subtract(L.rect(x0 + 4.6, a + 4.6, x1 - 4.6, b - 4.6)); })), BAF, 392);
-  cover = cover.subtract(inner.subtract(fin(U(rib.subtract(inner.translate([0, -4, 0])), dot.subtract(inner.translate([0, -5.5, 0])), seat), 'castAl')));
+  cover = cover.subtract(inner.subtract(U(ribs, fin(seat, 'castAl'))));
   const rims = [...PLUG.map(x => L.latheY([[355, 19.4], [FLOOR + .1, 18.6], [FLOOR + .5, 18], [FLOOR + 1.3, 17.7], [FLOOR + 1.6, 17.3]], 64).translate([x, 0, 0])), ...BV.map(x => L.latheY([[355, 10.6], [FLOOR + .1, 9.9], [FLOOR + .7, 9.2], [FLOOR + 2.3, 8.7], [FLOOR + 2.8, 8.2]], 40).translate([x, 0, 0])), ...CLIP.map(([x, z]) => L.exY(L.roundCs(L.rect(x - 5, z - 4.5, x + 5, z + 9), 1.5), 355, FLOOR + 1.4, [0, .5]))];
   cover = cover.add(fin(U(rims), 'castAl'));
 
@@ -188,22 +191,24 @@ const outerBody = ob0;
 
   // ---- breather: hose from the stub, bright pipe down the front corner and across the lip, hose to the intake pipe ----
   { const hr = d('hose_diameter', 'breather_hose') / 2, pr = d('pipe_diameter', 'breather_hose') / 2; const PY = 360.5, ZS = 152, PX = -166;
-    const h1 = L.spline([[BRX, BRY, 116], [BRX, BRY, 122], [BRX, BRY, 128], [BRX, BRY, 134], [BRX, BRY, 140], [BRX - 8, BRY, 150], [-14, BRY - 1, ZS + 1], [-46, PY + 2, ZS], [-58, PY, ZS], [-66, PY, ZS], [-73, PY, ZS], [-80, PY, ZS]], 7);
-    const pipe = L.bend([[-66, PY, ZS], [PX, PY, ZS], [PX, PY - 1, -58], [PX - 16, PY - 20, -92]], [20, 16], 8);
+    // eng3, camera fitted on the cover bolts: the hose hangs below the lip and meets the pipe near x -100, y 330, z 150 (about +/-12)
+    const h1 = L.spline([[BRX, BRY, 116], [BRX, BRY, 122], [BRX, BRY, 128], [BRX, BRY, 135], [BRX, BRY - 2, 143], [BRX - 3, BRY - 10, 151], [BRX - 12, BRY - 24, 154], [-22, 334, ZS], [-48, 329.5, ZS], [-70, 328.8, ZS], [-88, 330, ZS], [-96, 331.4, ZS], [-106, 333.2, ZS]], 7);
+    const pipe = L.bend([[-92, 330.7, ZS], [PX, 344, ZS], [PX, PY, 108], [PX, PY - 1, -58], [PX - 16, PY - 20, -92]], [20, 30, 16], 8);
     const clamp = (p, dir, r) => { const c = L.latheRing([[-4, r], [-4, r + .8], [4, r + .8], [4, r]], 32).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]); return U(c, L.box(r, -4, -3, r + 7, 4, -1.8), L.box(r, -4, 1.8, r + 7, 4, 3), L.box(r - .4, -4, -3, r + .8, 4, 3).subtract(L.latheY([[-5, r], [5, r]], 32))).transform(L.frameY(p, dir, [0, 1, 0])); };
     const e = pipe[pipe.length - 1], q = pipe[pipe.length - 2], u = L.nrm(e.map((v, i) => v - q[i])), al = (s, y = 0) => e.map((v, i) => v + u[i] * s + (i === 1 ? y : 0));
     const h2 = L.spline([al(-16), al(-2), al(14), al(30, 3), al(46, 8)], 7);
-    add('breather_hose', [fin(L.tube(h1, hr + .6, pr + .2, { n: 20 }), 'rubber'), fin(L.tube(h2, hr + .6, pr, { n: 20 }), 'rubber'), fin(U(clamp([BRX, BRY, 126], [0, 0, 1], hr + .7), clamp([-72, PY, ZS], [-1, 0, 0], hr + .7), clamp(al(-8), u, hr + .7)), 'zinc')]);
+    add('breather_hose', [fin(L.tube(h1, hr + .6, pr + .2, { n: 20 }), 'rubber'), fin(L.tube(h2, hr + .6, pr, { n: 20 }), 'rubber'), fin(U(clamp([BRX, BRY, 126], [0, 0, 1], hr + .7), clamp([-98, 331.8, ZS], L.nrm([-74, 13.3, 0]), hr + .7), clamp(al(-8), u, hr + .7)), 'zinc')]);
     // each clip: a strap round the pipe with a tab under the lip bolt
     const clip = (x, z) => { const y = LIP + .4; const arm = L.exZ(L.rect(PX, y, x + 5.4, y + 1.6).add(L.circ(pr + 1.6, PX, PY - .5)).subtract(L.circ(pr, PX, PY - .5)), z - 5.5, z + 5.5, .3); return arm.subtract(L.cylY(y - 1, y + 3, 3.3, x, z)); };
     const p = L.tube(pipe, pr, pr - 1.2, { n: 20 }); const cl = U(BF.map(([x, z]) => clip(x, z))).subtract(L.sweep(pipe, pr, { n: 20 }));
     add('breather_metal_pipe', U(fin(p, 'zinc'), fin(cl, 'zinc'))); }
 
   // ---- plug lead combs ----
-  { const w = 5.2;
-    // a flat strip under the screw head carries four teeth; the middle pair stands apart to let a socket on
-    const tx = [-23.1, -10.6, 10.6, 23.1], tooth = x => L.exZ(L.roundCs(L.rect(x - w / 2, 2, x + w / 2, 21).add(L.circ(3.3, x, 20, 28)), 1.2), 3.7, 6.3, .3), web = s => L.exZ(L.rect(min(s * 8.2, s * 25.7), 1.4, max(s * 8.2, s * 25.7), 8.5), 3.7, 6.3, .4);
-    const strip = L.exY(L.roundCs(L.rect(-25.7, 1.2, 25.7, 6.3), 1).add(L.h2(L.circ(5.8, 0, 0), L.rect(-6.5, 3, 6.5, 6))), 1.4, 3.4, .3); const kk = fin(U(strip, web(-1), web(1), tx.map(tooth)).subtract(L.cylY(0, 6, 2.7, 0, 0, 16)), 'plastic');
-    const sc = L.bolt({ d: 5, L: 12, af: 8, flange: 11, finish: 'zinc' });
-    add('plug_wire_protectors', CLIP.flatMap(([x, z]) => [{ geo: kk, at: L.tr(x, FLOOR, z) }, { geo: sc, at: L.tr(x, FLOOR + 3.4, z) }])); }
+  // B-38 shows them standing across the valley, five teeth and four slots. The bare covers in the photos have one screw pad per comb, on the exhaust side, and nothing
+  // on the intake side, so each comb gets one screw and a plain foot at the other end (INFERRED). Slot centres match the plug leads.
+  { const slots = [-1.5, -.5, .5, 1.5].map(k => k * 9.93), Y = 376 - FLOOR, SZ = CLIP[0][1];
+    let cb = L.roundCs(L.rect(-21.7, 0, 21.7, 25), 1.2); cb = cb.subtract(L.u2(slots.flatMap(z => [L.circ(3.8, z, Y, 28), L.rect(z - 3.4, Y, z + 3.4, 40)]))); cb = cb.subtract(L.u2([-22.1, 22.1].map(z => L.rect(z - 1.2, 21, z + 1.2, 40))));
+    const foot = (z, y) => L.exY(L.roundCs(L.rect(-10.6, z - 4.6, 0, z + 4.6), 1.5), y, y + 2.4, .3), kk = fin(U(L.exX(cb, -1.3, 1.3) /* no chamfer: it folds over itself at the slot corners and closes the slots */, foot(-SZ, 0), foot(SZ, 1.4)).subtract(U(L.cylY(0, 5, 2.7, -6.6, SZ, 16), L.cylY(3.8, 30, 6.6, -6.6, SZ, 32) /* room for the driver */)), 'plastic');
+    const sc = L.bolt({ d: 5, L: 12, af: 8, flange: 9, finish: 'zinc' });
+    add('plug_wire_protectors', CLIP.flatMap(([x, z]) => [{ geo: kk, at: L.tr(x + 6.6, FLOOR, 0) }, { geo: sc, at: L.tr(x, FLOOR + 3.8, z) }])); }
 }
