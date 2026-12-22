@@ -27,7 +27,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 ## Shared planes and stations
 | What | Value |
 |---|---|
-| Cylinders | `D.cylX` = 0, 85.5, 171, 256.5. Mains `MAIN_X` = -42.75 ... 299.25 |
+| Cylinders | `D.cylX` = 0, 86, 172, 258. Mains `MAIN_X` = -43 ... 301 |
 | Block | front face x=-58, rear x=317, deck y=206.6 (`D.deck`), sump rail y=-14.9 (`D.rail`), body z -76..75 up top, rail flanges to z=+/-100 |
 | Bores | r=39.005, walls end at y=68 (crank clearance), outer wall r 43.5, siamesed; jacket around them y 95..196 |
 | Crankcase clear space | cylinder r=69 about the crank axis for x within the webs; rods need r=88 within 13 mm of each cylinder centre plane; piston skirts come down to y=67 |
@@ -52,7 +52,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Crank nose stack | timing pulley x -109..-83 (core), inner guide plate -110.5..-109, outer plate -112..-110.5, accessory pulley hub -115..-112, retaining plate -116.5..-115, 4 small bolts M6 on r 21.85 at 45 deg etc.; centre bolt head (21 AF) x -122..-109 inside hub hole r 15.75 |
 | Timing covers | sheet about 2.5 thick, faces between x=-114 and x=-81; must clear belt and pulleys (belt x -107..-85). Lower/middle front face x -113.5..-111; upper cover bulges forward to x=-150 over the cam pulleys |
 | Timing seal plate | x -82.4..-81 against the head front face, z +/-137 at the top (y up to 341), clears pulleys at x -83.4 |
-| Head | bottom y=207.6 (`D.headY`), cover flange y=341.5 (`D.flangeY` = `D.headY + D.headH`), x -81..317, flange z +/-112; intake port face plane z=-100, exhaust port face plane z=+98 |
+| Head | bottom y=207.6 (`D.headY`), cover flange y=341.5 (`D.flangeY` = `D.headY + D.headH`), x -81..317, flange z +/-112; intake port face plane z=-100, exhaust port face plane z=+80 |
 | Head bolts | `HEAD_BOLTS` (x,z); washer seat y=272, washer 2.5 thick, bolt M11x1.5x122 star head; hole r 5.55 in the block, bottom y=148 |
 | Cams | axes y=342 (`D.camY`), z=+/-76 (`D.camZ`), journals r 12.976 at `CAP_X`: half width 8.5 at the four cylinder caps, front cap x -80..-54 (its seal bore r 24 x -81..-73). Cap/head split plane y=342. Lobes sweep r 24.4 at cylinder x +/-18.15, half width 7. Cam ends: front x=-84.5, intake rear x=300 with a slot, exhaust rear x=285 |
 | Cam caps | z 27 either side of the cam, top y<=366, bolts M8 at z +/-18.75 from the cam axis, heads top y<=374 |
@@ -64,7 +64,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Intake flange fixings | M8, spacing measured from a port cover that fits the head, height from a squared-up photo: top (-34.4,282.8) (42.5,282.8) (128.25,282.8) (214,282.8) (290.9,282.8); bottom (8.9,214.5) (89.9,214.5) (166.6,214.5) (247.6,214.5). Ports centre y=249, 44 x 24, injector notch above |
 | Exhaust flange studs | M10, measured from a port cover that fits the head: top (-28.75,260.2) (85.25,266.6) (171.25,266.6) (285.25,260.2); centre (128.25,229); bottom (-28.75,214) (44.25,214) (212.25,214) (285.25,214). Ports centre y=235.6, 44 x 22 |
 | Intake manifold | flange z -101..-113 (gasket z -101..-100), plenum axis z=-195, y=330, x -70..285; throttle body x -145..-75 at the front end |
-| Exhaust manifold | gaskets z 98..100, flange z 100..110, runners out to z 197, outlet flange centre (269, 28, 186), tilted 45 degrees and leaning out about 17, heat shield outside from (y 312, z 115) to z 208 at mid height |
+| Exhaust manifold | gaskets from z 80 outward, outlet flange centre x 248, y 41, 105 outside the flange, axis (0.66, -0.67, 0.34), heat shield outside from (y 312, z 115) to z 208 at mid height |
 | Thermostat housing | head front face opening r 17 at y=258, z=0, bolts at z +/-28, y=258; housing from x=-81 forward to about x=-160, neck up towards -Z; stays below y=330 and clear of the belt (inside the arch between the pulleys, |z|<15 at y 330, below the belt span is free) |
 | Rear water outlet | head rear face x=317, hole r 22 at y=250, z=+38, bolts at +/-30 in z |
 | Cam angle sensor | on the intake cam axis; two-piece housing: lower half in the head, upper half = cas_housing_cap (its two M8 bolts at x=329, z=-76 +/-33 belong to the cap part); bore r 23.5, housing x 300..338; sensor flange face x=338, spigot from x=304, body x 338..404 |

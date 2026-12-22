@@ -143,18 +143,18 @@
    "geometry": {
     "dimensions": {
      "hose_diameter": {
-      "value": 19.6,
+      "value": 15,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "outside; read against the air valve barrel in the engine bay photos, no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "outside; ratio of hose to pipe in a factory line drawing (leaf n240)",
+      "error": "+/-3"
      },
      "bore": {
-      "value": 14.5,
+      "value": 8.5,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "follows the air valve stubs as drawn from the photos",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "from the pipe size read on a factory drawing (leaf n237); not measured on a hose",
+      "error": "+/-1.5"
      }
     },
     "position": "From the front end of the manifold flange (X=-37, Y=246) outwards under the throttle body to the outer nipple of the idle valve.",
@@ -243,18 +243,18 @@
    "geometry": {
     "dimensions": {
      "hose_diameter": {
-      "value": 19.6,
+      "value": 15,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "outside; read against the air valve barrel in the engine bay photos, no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "outside; ratio of hose to pipe in a factory line drawing (leaf n240)",
+      "error": "+/-3"
      },
      "bore": {
-      "value": 14.5,
+      "value": 8.5,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "follows the air valve stubs as drawn from the photos",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "from the pipe size read on a factory drawing (leaf n237); not measured on a hose",
+      "error": "+/-1.5"
      }
     },
     "position": "From the inner nipple of the idle valve up between throttle flange and head, then back to the side stub of the air valve.",
@@ -361,18 +361,18 @@
    "geometry": {
     "dimensions": {
      "hose_diameter": {
-      "value": 19.6,
+      "value": 15,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "outside; read against the air valve barrel in the engine bay photos, no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "outside; ratio of hose to pipe in a factory line drawing (leaf n240)",
+      "error": "+/-3"
      },
      "bore": {
-      "value": 14.5,
+      "value": 8.5,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "follows the air valve stubs as drawn from the photos",
-      "error": "unknown, allow 20% or more"
+      "confidence": "INFERRED",
+      "method": "from the pipe size read on a factory drawing (leaf n237); not measured on a hose",
+      "error": "+/-1.5"
      }
     },
     "position": "From the end stub of the air valve forward and down past the intake-side edge of the timing cover, then in to the thermostat case.",
@@ -653,7 +653,7 @@
      }
     },
     "position": "Against the manifold flange, outside the first gasket (B695-13-460A), which lies against the head. INFERRED from the order in which the catalogue figure stacks them.",
-    "description": "Thin plate with four oval ports and an ear round each stud, same outline as the first gasket.",
+    "description": "Thin plate with four oval ports and eleven bolt holes, each in its own round ear; same outline as the first gasket.",
     "finish": "Bright steel",
     "reasoning": "Three factory figures draw two gaskets with no visible difference between them, so the second reuses the outline of the first: INFERRED.",
     "size_basis": "filler"

@@ -98,7 +98,7 @@ export default function ({ D, L, add, timing, MAIN_X, HEAD_BOLTS }) {
 
   // ================= machining =================
   const cs = [];
-  cs.push(box(-80, D.deck, -200, 340, 230, 200), box(-80, -40, -200, 340, D.rail, 200), box(-80, -40, -200, -58, 230, 200), box(317, -40, -200, 340, 230, 200));                      // deck, rail, front, rear
+  cs.push(box(205, 202.5, 81.2, 255, 230, 110) /* the exhaust gasket hangs down here */, box(-80, D.deck, -200, 340, 230, 200), box(-80, -40, -200, 340, D.rail, 200), box(-80, -40, -200, -58, 230, 200), box(317, -40, -200, 340, 230, 200));                      // deck, rail, front, rear
   cs.push(...MOUNTS.flatMap(([x, y]) => [cylZ(-124, MOUNT_Z[1], 13, x, y), cylZ(MOUNT_Z[0], 128, 13, x, y)]), ...AC.map(([x, y]) => cylZ(MOUNT_Z[0], 128, 11, x, y)), cylZ(-124, MOUNT_Z[1], 11, 87, 33), cylZ(-130, STAY_Z, 13, ...STAY), cylZ(93, 110, 13, ...BY), cylZ(88, 110, 10, ...TUBE), cylZ(-110, -88, 15, 168, 120), cylZ(-110, -96, 37, ...FILTER), ...ALT.map(p => cylZ(-110, -86, 14, ...p)), ...ALT.map(p => cylZ(-88, -66.5, 6.05, ...p, 24)));
   cs.push(...bossI.map(([x, y]) => cylZ(-110, -100, 11, x, y)), ...bossE.map(([x, y], i) => cylZ(i < 2 ? 83 : 100, 110, i < 2 ? 13 : 11, x, y)));
   const drill = (geo, r) => geo; // plain names keep the lists readable
