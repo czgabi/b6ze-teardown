@@ -1,0 +1,390 @@
+{
+ "findings": [
+  {
+   "topic": "hla_outer_diameter",
+   "value": 30,
+   "unit": "mm",
+   "applies_to": "Shared Mazda hydraulic bucket lifter, incl. MX-5 1.6 NA (B660-12-101 family)",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.winparts.co.uk/engine-parts-accessories/engine-parts/valves-accessories/rocker-tapper/c1977/rocker-tappet/p663680.html",
+     "says": "INA 420 0176 10, hydraulic, diameter 30 mm, height 24 mm, OE FS12-12-101; listed there for a 626 1.8",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://catalog.elginind.com/engine/part/5edad3f8-04c6-438b-bcea-56166b883688/",
+     "says": "Elgin HL-9002 hydraulic bucket lifter: max OD 1.179 in, length 0.949 in; Mazda 1597 cc 1986-96 among applications, noted 1990-97 with DOHC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://partxl.nl/product/tappet-85005200",
+     "says": "Aftermarket tappet that lists B660-12-101, FS12-12-101 and KL01-12-101B as OE numbers for the same part",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://rimmerbros.com/Item--i-RY1181",
+     "says": "BGA HL6309 sold for MX-5 Mk1 1.6 (NA6C) 1990-98; no dimensions",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://fab9tuning.com/supertech-shim-under-bucket-lifters",
+     "says": "Supertech solid bucket for all 1990-05 Miata: diameter 30 mm, length 26 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "1.179 in = 29.95 mm. The INA page does not list the MX-5; the link is the OE cross-reference plus HL6309, which the INA page names as an equivalent and Rimmer sells for the MX-5 1.6. Replaces the INVENTED hla_diameter value of 30."
+  },
+  {
+   "topic": "hla_height",
+   "value": 24,
+   "unit": "mm",
+   "applies_to": "As above",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.winparts.co.uk/engine-parts-accessories/engine-parts/valves-accessories/rocker-tapper/c1977/rocker-tappet/p663680.html",
+     "says": "Height 24 mm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://catalog.elginind.com/engine/part/5edad3f8-04c6-438b-bcea-56166b883688/",
+     "says": "Length 0.949 in (24.1 mm)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "The 26 mm figure on Supertech/Fab9 pages is a solid lifter, not the stock HLA."
+  },
+  {
+   "topic": "timing_belt_teeth_pitch_width_length",
+   "value": {
+    "teeth": 145,
+    "pitch": 8,
+    "width": 22,
+    "length": 1160
+   },
+   "unit": "mm (teeth: count)",
+   "applies_to": "MX-5 1990-2005, B6-ZE",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/bosch-timing-belt/1-987-949-164",
+     "says": "Bosch 1 987 949 164: 145 teeth, pitch 8 mm, width 22 mm, length 1160 mm; OE B6S7-12-205A/B/C/D; trade number HTDA 1160 8M 22",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+     "says": "ContiTech CT769: 145 teeth, pitch 8 mm, width 22 mm; OE B6S7-12-205 family",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.hks-power.co.jp/en/product_db/engine/db/33994",
+     "says": "HKS lists NA6CE B6-ZE belt size 145YU22, stock B6S7-12-205-A (overseas)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Upgrades belt_pitch from INFERRED. Independent makers, though two are read through one retailer."
+  },
+  {
+   "topic": "timing_belt_tooth_profile",
+   "value": "8M curvilinear (HTD-type family); maker code 'YU'",
+   "unit": null,
+   "applies_to": "B6-ZE belt",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/bosch-timing-belt/1-987-949-164",
+     "says": "Trade number HTDA 1160 8M 22; also 145 MYU 22",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+     "says": "Trade number HTDA 1160 8000M 22; profile not stated",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.hks-power.co.jp/en/product_db/engine/db/33994",
+     "says": "Size code 145YU22; code not explained",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Read from trade codes only. No page gives tooth height, tooth radius or a formal profile name. Model a round 8 mm tooth and label the tooth detail as estimated."
+  },
+  {
+   "topic": "timing_tensioner_roller",
+   "value": {
+    "diameter": 52,
+    "width": 25
+   },
+   "unit": "mm",
+   "applies_to": "B660-12-700A to F, MX-5 1990-2005",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/skf-tensioner-pulley-timing-belt/vkm-74201",
+     "says": "SKF VKM 74201: diameter 52 mm, width 25 mm; OE B660-12-700A to F; MX-5 1990-2005",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mecatechnic.com/en-GB/p/timing-belt-tensioner-for-mazda-mx5-na_MX18016",
+     "says": "Tensioner for all NA engines is B660-12-700F; no dimensions",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Replaces the 49 mm drawing estimate. Search snippets for Febi 17492 also said 52 mm (width 25 or 28.5), but those pages could not be opened."
+  },
+  {
+   "topic": "timing_idler_roller",
+   "value": {
+    "diameter": 52,
+    "overall_width": 31,
+    "belt_face_width": 25
+   },
+   "unit": "mm",
+   "applies_to": "B660-12-730 to 730C, incl. MX-5 1.6 NA6C B6ZE",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/snr-deflection-guide-pulley-timing-belt/ge370-09",
+     "says": "SNR GE370.09: outer diameter 52 mm, width 31 mm; OE B660-12-730, A, B, C; MX-5 1990-2005",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.winparts.co.uk/engine-parts-accessories/timing-and-belts/belt-tensioner-and-pulley/c603/deflection-guide-pulley-timing-belt-adm57614-blue-print/p310368.html",
+     "says": "Blue Print ADM57614: outer diameter 52 mm, width 31 mm, roller contact width 25 mm, metal; lists MX-5 NA 1.6 B6ZE",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Replaces the 49 mm drawing estimate."
+  },
+  {
+   "topic": "cam_and_crank_timing_pulley_teeth",
+   "value": null,
+   "unit": "teeth",
+   "applies_to": "B6ZE",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.hks-power.co.jp/en/product_db/engine/db/34104",
+     "says": "HKS cam pulley for B6-ZE/BP-ZE; tooth count not listed",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "No supplier page states a count. The project's 46/23 inference stands; with the verified 8 mm pitch the pitch diameters are 117.1 mm and 58.6 mm (arithmetic)."
+  },
+  {
+   "topic": "flywheel_ring_gear",
+   "value": {
+    "teeth": 112,
+    "ring_gear_od": 288.7,
+    "ring_gear_id": 259.6
+   },
+   "unit": "mm (teeth: count)",
+   "applies_to": "Replacement flywheel for Mazda 323 / MX-3; NOT stated for MX-5 on the page",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.phoenixfriction.com/p-30133-fw593-flywheel-mazda-323-mx-3.aspx",
+     "says": "FW593: 112 teeth, ring gear OD 11.365 in, ID 10.22 in",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Applicability to the MX-5 1.6 is inferred. Search results for LuK LFW221 (listed 1990-93 Miata 1.6) showed the same 112 teeth and 288.8 mm, and ACT/Xtreme Miata flywheels also showed 112, but every one of those pages refused access. Self-check: OD/(112+2) = 2.53 mm, i.e. the usual 2.54 mm starter-gear module."
+  },
+  {
+   "topic": "flywheel_mounting",
+   "value": {
+    "crank_bolts": 6,
+    "crank_bolt_circle": 65,
+    "pressure_plate_bolt_circle": 225,
+    "pressure_plate_bolts": 6,
+    "crank_face_to_clutch_face": 23.7,
+    "weight_lb": 19
+   },
+   "unit": "mm unless named",
+   "applies_to": "Same 323 / MX-3 flywheel",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.phoenixfriction.com/p-30133-fw593-flywheel-mazda-323-mx-3.aspx",
+     "says": "6 crank bolt holes on 2.56 in; clutch bolts 6 on 8.858 in; offset 0.935 in; cast iron; 19 lb (another field on the page says 22)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Do not assume the clutch bolt circle, offset or weight match the lightened MX-5 flywheel."
+  },
+  {
+   "topic": "starter_dimensions",
+   "value": {
+    "pinion_teeth": 8,
+    "mount_flange_diameter": 74,
+    "total_length": 202,
+    "front_distance": 53,
+    "back_distance": 148,
+    "mount_distances": [
+     85.3,
+     111.6,
+     67.9
+    ]
+   },
+   "unit": "mm",
+   "applies_to": "B61R-18-400 / M3T48181, 0.95 kW, MX-5 1.6 B6",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "says": "Replacement for B61R-18-400: 8 teeth, 0.95 kW, flange 74.00, total length 202.0 mm, distances as given",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "0.95 kW matches the factory rating. The page gives a unit only for total length; the rest are taken as mm. Another listing seen only in search results said 195 mm long, pinion 28 mm."
+  },
+  {
+   "topic": "alternator_pulley_type",
+   "value": "single-groove V-belt pulley",
+   "unit": null,
+   "applies_to": "B61P-18-300 family, 60 A, 1990-93 1.6",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.maniacelectricmotors.com/almami191919.html",
+     "says": "1990-93 Miata 1.6: 60 A, 1-groove pulley; B61P-18-300 to E",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "says": "60 A, 1 groove; MX-5 1.6i B6; replaces B61P-18-300 family",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Model a V-belt, not a multi-rib belt, on the alternator / water pump drive. Pulley diameter not given on either page."
+  },
+  {
+   "topic": "oil_filter_size",
+   "value": {
+    "height": 66,
+    "outer_diameter": 68,
+    "thread": "M20 x 1.5",
+    "seal_id": 55,
+    "seal_od": 63
+   },
+   "unit": "mm",
+   "applies_to": "Aftermarket equivalent of B6Y1-14-302",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/champion-oil-filter/cof100783s",
+     "says": "Champion COF100783S: height 66, OD 68, thread M20 x 1.5, seal 55 to 63 mm; lists B6Y1-14-302 and MX-5 1990-2005",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "The genuine Mazda can may differ slightly in height."
+  },
+  {
+   "topic": "head_gasket_port_openings",
+   "value": {
+    "exhaust_oval": [
+     45,
+     26
+    ],
+    "intake": [
+     46.9,
+     44.8
+    ]
+   },
+   "unit": "mm",
+   "applies_to": "B6ZE manifold gaskets, 1990 Miata page",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.cometic.com/applications/automotive/mazda/miata/1990",
+     "says": "C4165-030 exhaust B6ZE: oval 1.772 x 1.024 in; C4779-060 intake B6ZE: 1.847 x 1.765 in, shape 'stock'",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "These are gasket openings, so the head ports are the same size or slightly smaller. Which axis is horizontal is not stated. One intake opening per cylinder is inferred from the near-square size."
+  },
+  {
+   "topic": "piston_to_valve_interference",
+   "value": "Probably non-interference in stock form; still no measured clearance",
+   "unit": null,
+   "applies_to": "B6 / MX-5 family",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://forum.mx5oc.co.uk/t/cambelt-fail-advice/100802",
+     "says": "A member relays an Autodata email: the belt book lists the MX-5 as interference by default, but research shows a 'freewheeling type engine'. The member's own belt snapped at 70 mph and the car ran after a belt-only repair; car and engine size not given. Thread starter's car is a 1997 1.8",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://yarchive.net/car/timing_belt.html",
+     "says": "Owner of a 1988 323GT 1.6 16V turbo lost cam drive at about 4500 rpm when the crank end broke: no head damage. The table's general Mazda row still says damage is likely",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://forum.mx5oc.co.uk/t/broken-cam-belt-bent-valve/30841",
+     "says": "Members call it non-interference; one relays a garage saying clearance is tight and odds are 50/50; bent valves were claimed by a garage but never confirmed",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Best first-hand case is a sister engine (B6T, different pistons, lower compression), not a B6ZE. No confirmed bent-valve case and no first-hand 1.6 MX-5 belt failure was opened. Keep the 'reported non-interference, not measured' label. Autodata may be the root of some 'interference' listings."
+  },
+  {
+   "topic": "crank_material",
+   "value": "Forged steel claimed for related engines; not confirmed for B6ZE",
+   "unit": null,
+   "applies_to": "B3/B6 SOHC-DOHC family and B6T",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://fordfestiva.com/forums/forum/customized-modifications/custom-engine-drivetrain/12186-trying-to-find-if-there-is-a-difference-in-these-2-cranks",
+     "says": "Two members say B3 and B6 cranks are forged; no document cited",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://enginetechspecs.com/mazda_b6t_technical_data.html",
+     "says": "B6T: forged steel crank; unsourced secondary page",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "A Mazda parts-store blurb seen only in search results said early NA cranks were cast iron. Conflict unresolved."
+  },
+  {
+   "topic": "cam_cover_lettering",
+   "value": "Photo evidence points to RECESSED; conflicts with the user's statement that it is RAISED",
+   "unit": null,
+   "applies_to": "1.6 NA cover, 'DOHC 16-VALVE' and 'mazda'",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:1990_mazda_mx5_1.6_DOHC_4_cylinder_turbo.jpg",
+     "says": "1990 1.6 in sunlight: the breather boss throws its shadow to the right, so light comes from the left. The left inside edge of the first D is dark and its right edge is bright, as in a groove",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+     "says": "1992 NA6CE B6-ZE, 5055 px wide: the filler cap throws its shadow to the left, so the main light comes from the right. The dark band is on the right side of every stroke, as in a groove",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://grandmighty.github.io/grandmighty/wp-json/wp/v2/posts/1946",
+     "says": "Owner of a 1.8 cover writes of sanding off raised letters",
+     "checked": "2026-12-22"
+    }
+   ],
+   "notes": "Own reading of two photos with opposite light directions that agree. Not proof: indoor photo may have several lights, and neither car is a US 1990. Text sources conflict: a Go-Parts guide (search result only) says 1.6 raised / 1.8 recessed; a miata.net page (search result only) says letters are indented, engine unknown. The user has stated raised from experience: put the two photos to them before changing anything."
+  }
+ ],
+ "not_found": [
+  "Measured piston-to-valve clearance or valve drop on a stock B6ZE. Lead, not opened (403): grassrootsmotorsports.com thread 134879 on milling 1.6 pistons; search result mentioned 2 mm",
+  "First-hand snapped-belt report on a 1990-93 MX-5 1.6. miata.net and forum.miata.net refused access (403)",
+  "Stock piston deck position. Lead, not opened (403): miataturbo.net build thread 62722; search result said stock B6 pistons sit 0.010 in above the block",
+  "Included valve angle, cam centre distance, cam-to-deck height (keep the project's drawing estimates of 50 deg and 152 mm)",
+  "Belt tooth height/profile drawing; stated tooth counts of the cam and crank pulleys",
+  "Crank pulley OD (stock 1.6), water pump pulley OD, alternator pulley OD. A 155 mm figure at oocities.org/tonyc07 is a modified supercharger pulley, not stock",
+  "MX-5-specific flywheel sheet: LuK LFW221, ACT 600255/600290, Fidanza 161161 and Xtreme pages all refused access (403/405/429)",
+  "Stock valve spring OD and wire diameter (Supertech aftermarket springs showed 27.5 mm OD / 20.0 mm ID in search results only; pages refused access)",
+  "Piston overall height and stock dish volume. Aftermarket Wiseco/Supertech dish figures appeared only in search results and are for 78.5 mm low-compression pistons",
+  "Mazda document stating crank material"
+ ]
+}

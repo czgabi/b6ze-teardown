@@ -150,7 +150,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Intake manifold | B61P-13-100D | 1 | VERIFIED | INFERRED | measured or factory |
-| Intake manifold gasket | B61P-13-111 | 1 | VERIFIED | INVENTED | filler |
+| Intake manifold gasket | B61P-13-111 | 1 | VERIFIED | INFERRED | measured or factory |
 | Intake manifold support | B61P-13-121 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Throttle body | B61P-13-640B | 1 | VERIFIED | INFERRED | measured or factory |
 | Throttle body gasket | B6S7-13-655 | 1 | VERIFIED | INVENTED | filler |

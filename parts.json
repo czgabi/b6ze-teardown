@@ -23,19 +23,19 @@
    "geometry": {
     "VERIFIED": 0,
     "SINGLE SOURCE": 0,
-    "INFERRED": 51,
-    "INVENTED": 107,
+    "INFERRED": 52,
+    "INVENTED": 106,
     "NOT FOUND": 0
    },
    "dimensions": {
     "VERIFIED": 117,
     "INFERRED": 140,
     "INVENTED": 173,
-    "SINGLE SOURCE": 7
+    "SINGLE SOURCE": 8
    },
    "invented_geometry_basis": {
     "by eye from a figure or photo": 36,
-    "filler": 71
+    "filler": 70
    }
   }
  },
@@ -10676,6 +10676,24 @@
      "image": null,
      "says": "Printable exhaust port cover for the NA 1.6 head; its nine stud holes were measured from the STL, symmetric to within 0.2 mm",
      "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.thingiverse.com/thing:7326616/files",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Printable intake port cover for the NA 1.6 head; its nine holes were measured from the STL (rows 68.3 mm apart)",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/920150931423",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Squared-up photo of a remanufactured 1990-93 1.6 head: row spacing agrees within perspective error and places the rows above the deck",
+     "checked": "2026-12-22"
     }
    ]
   },
@@ -20493,7 +20511,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -20504,13 +20522,57 @@
       "confidence": "INVENTED",
       "method": "filler: plausible size, no measurement",
       "error": "not measured"
+     },
+     "fixing_positions_xy": {
+      "value": [
+       [
+        -34.4,
+        282.8
+       ],
+       [
+        42.5,
+        282.8
+       ],
+       [
+        128.25,
+        282.8
+       ],
+       [
+        214,
+        282.8
+       ],
+       [
+        290.9,
+        282.8
+       ],
+       [
+        8.9,
+        214.5
+       ],
+       [
+        89.9,
+        214.5
+       ],
+       [
+        166.6,
+        214.5
+       ],
+       [
+        247.6,
+        214.5
+       ]
+      ],
+      "unit": "mm",
+      "confidence": "SINGLE SOURCE",
+      "method": "spacing measured from a printable port cover made to fit the 1.6 head (Thingiverse 7326616); height above the crank inferred from a photo",
+      "error": "+/-0.7 on spacing"
      }
     },
     "position": "On the head's intake face.",
     "description": "One-piece gasket with four ports (each with an injector notch), a coolant slot between 3 and 4 and a round hole between 1 and 2.",
     "finish": "Dark composite or steel",
     "reasoning": "Holes read from the head and manifold faces.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -20566,6 +20628,24 @@
      "leaf": null,
      "image": null,
      "says": "Bare 1.6 intake manifold B61P13100D, 24 views",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.thingiverse.com/thing:7326616/files",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Printable intake port cover for the NA 1.6 head; its nine holes were measured from the STL (rows 68.3 mm apart)",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/920150931423",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Squared-up photo of a remanufactured 1990-93 1.6 head: row spacing agrees within perspective error and places the rows above the deck",
      "checked": "2026-12-22"
     }
    ]

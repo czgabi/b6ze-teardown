@@ -57,7 +57,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Plug tubes | in head: outer r 17, inner r 13.5, tops y=341.5, z=0 at each cylinder |
 | Cam pulleys | r 58 at y=342, z=+/-76, x -108.5..-83.5; bolt heads to x=-116 |
 | Cam cover | flange y=342.5 (gasket 1.0 exposed), humps outer z 22..108 each side, top y 388; front arch x -141..-70, z +/-141, top y 407, D bulges to x=-157; bottom edge of the arch y=342.5 where the upper timing cover meets it |
-| Intake flange fixings | (x,y): top (-34,268) (42,268) (128,268) (213,268) (292,268); bottom (11,226) (90,226) (166,226) (245,226). Ports centre y=248.6, 44 x 24, injector notch above |
+| Intake flange fixings | M8, spacing measured from a port cover that fits the head, height from a squared-up photo: top (-34.4,282.8) (42.5,282.8) (128.25,282.8) (214,282.8) (290.9,282.8); bottom (8.9,214.5) (89.9,214.5) (166.6,214.5) (247.6,214.5). Ports centre y=249, 44 x 24, injector notch above |
 | Exhaust flange studs | M10, measured from a port cover that fits the head: top (-28.75,260.2) (85.25,266.6) (171.25,266.6) (285.25,260.2); centre (128.25,229); bottom (-28.75,214) (44.25,214) (212.25,214) (285.25,214). Ports centre y=235.6, 44 x 22 |
 | Intake manifold | flange z -101..-113 (gasket z -101..-100), plenum axis z=-195, y=330, x -70..285; throttle body x -145..-75 at the front end |
 | Exhaust manifold | gaskets z 98..100, flange z 100..110, outlet flange near (262, 45, 175) facing down and rearward, heat shield outside |

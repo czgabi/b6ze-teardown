@@ -4,3 +4,6 @@ research/tmp/
 build/
 .shots/
 *.stl
+
+reference/*
+!reference/README.md
