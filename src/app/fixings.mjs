@@ -31,7 +31,7 @@ export function makeCatalogue(P) {
     return { d, pitch, turns, nut, af, torque: torque(x.id, d) || null, head: x.hi[1] }; };
 }
 // step and phase in which a bolt drawn into part `id` is undone, or null
-export function whenUndone(id, moves) { if (id in WHEN) { const w = WHEN[id]; return w && { step: STEPS.findIndex(s => s.id === w[0]), phase: w[1] }; } return moves.length ? { step: moves[0].step, phase: moves[0].phase } : null; }
+export function whenUndone(id, moves, steps = STEPS) { if (id in WHEN) { const w = WHEN[id]; return w && { step: steps.findIndex(s => s.id === w[0]), phase: w[1] }; } return moves.length ? { step: moves[0].step, phase: moves[0].phase } : null; }
 export const isLoose = id => THREADED.test(id) && !PRESSED.test(id);
 // bolts of these stay in their part for good: they hold a sub-assembly together that the guide never opens
 export const keeps = (id, t) => (id === 'alternator' && t.d === 5) || (id === 'starter_motor' && t.d === 6);

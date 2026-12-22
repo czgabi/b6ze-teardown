@@ -1,13 +1,13 @@
 // The engine on stage: instanced meshes, where every instance is now, and how it is shown (solid, ghost, hidden, tinted).
 import * as THREE from 'three'; import { MeshBVH } from 'three-mesh-bvh'; import { HOW } from './trees.mjs';
-import * as mat from './material.js'; import { makePool } from './pool.js'; import { movesFor } from '../moves.mjs'; import { STEPS } from '../teardown.mjs';
+import * as mat from './material.js'; import { makePool } from './pool.js'; import { movesFor } from '../moves.mjs'; import { STEPS } from '../teardown.mjs'; import { jobLine } from '../jobline.mjs';
 import { clusterUnits, planLayout, boxOf } from '../layout.mjs'; import { schedule, poseUnit, poseMember, stepSeconds, numberUnits, orderFor, clamp } from './schedule.mjs'; import { planExplode } from './explode.mjs'; import { FLOOR } from './studio.js'; import { mul } from '../pose.mjs';
 
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 const v1 = new THREE.Vector3(), m1 = new THREE.Matrix4(), I16 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
 
 export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = false, many = null }) {
-  const problems = [], parts = new Map(), inst = []; let units = [], pool = null, D3 = null, totals = [], direction = 'off', groups = new Map(), th = 0, over = null, apart = 0, explode = 0, plan = null, version = 0, shade = 0, skip = false; 
+  const problems = [], parts = new Map(), inst = [], lines = new Map(); let base = [], units = [], line = null, pool = null, D3 = null, totals = [], direction = 'off', groups = new Map(), th = 0, over = null, apart = 0, explode = 0, plan = null, version = 0, shade = 0, skip = false; 
   const BLOCK = { lo: [D.cylX[0] - 58, -100], hi: [D.cylX[3] + 61, 100] };
 
   function addModule(man) {
@@ -21,7 +21,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
 
   // once all geometry is in: floor places, timing of every move, explode offsets
   function finish() {
-    units = clusterUnits(inst, quantity); plan = planLayout(units, { keep: BLOCK, floorY: FLOOR, steps: STEPS.length });
+    units = base = clusterUnits(inst, quantity); plan = planLayout(units, { keep: BLOCK, floorY: FLOOR, steps: STEPS.length });
     for (const u of units) { u.moves = u.lead.moves; for (const i of u.members) inst[i].unit = u; }
     reschedule();
     for (const x of inst) { const dirKey = x.moves.length ? x.moves.map(m => m.vec.map(v => Math.sign(Math.round(v))).join('')).join('|') : '', key = x.id + '|' + dirKey; x.gkey = key; const g = groups.get(key) || groups.set(key, { key, id: x.id, lo: [1e9, 1e9, 1e9], hi: [-1e9, -1e9, -1e9], moves: x.moves }).get(key); x.home.lo.forEach((v, k) => { g.lo[k] = Math.min(g.lo[k], v); g.hi[k] = Math.max(g.hi[k], x.home.hi[k]); }); }
@@ -31,7 +31,10 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
     const m = (...a) => { const o = pool.mesh(...a); scene.add(o); return o; }; D3 = { solid: m(mat.solid), fade: m(mat.solidFade), shadow: m(mat.solid, { layer: 3 }), contact: m(mat.solid, { layer: 2 }), mark: m(mat.solid, { layer: 1 }), gd: m(mat.ghostDepth, { order: 5 }), gh: m(mat.ghost, { order: 6 }) }; D3.solid.receiveShadow = D3.fade.receiveShadow = true; D3.solid.onBeforeRender = mat.cutting.before; D3.solid.userData.after = mat.cutting.after; D3.shadow.castShadow = true; D3.shadow.customDepthMaterial = mat.depthPlain; lv = Object.fromEntries(Object.keys(D3).map(k => [k, new Int8Array(pool.n)])); eye = new Int8Array(pool.n);
     refreshFlags(); apply(true); return plan;
   }
-  function reschedule() { totals = schedule(units, { orders, dir: direction, inst, P: facts, calm }); }
+  function reschedule() { totals = schedule(units, { orders, dir: direction, inst, P: facts, calm, steps: line?.steps }); }
+  // One job's own timeline (a plan from jobs.mjs), or the whole strip (null). Both show the whole engine at 0: that is where to change from one to the other
+  function lineOf(p) { if (!p) return null; let l = lines.get(p.key); if (!l) { l = jobLine(p, base, { keep: BLOCK, floorY: FLOOR }); for (const u of l.units) u.spans = []; lines.set(p.key, l); if (lines.size > 12) lines.delete(lines.keys().next().value); } return l; }
+  function setLine(l, dir = direction) { if (l === line) return; line = l; direction = dir; units = l ? l.units : base; for (const u of units) for (const i of u.members) inst[i].unit = u; reschedule(); look++; }
 
   let belt = null, turned = 0, lastTurn = '';
   function apply(force) {
@@ -96,7 +99,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   function warm() { const next = inst.find(x => !x.src.bvh); if (next) bvh(next.src); return !!next; }
 
   return { parts, inst, problems, sight, addModule, finish, apply, bounds, pick, warm, grow, get growing() { return growing; }, bvh, setLook, fade, setMarks, setTint, setCut, setEnclosed, setSkip, get shade() { return shade; },
-    seconds: i => stepSeconds(totals[i] || 3), numbered(si, dir) { const o = orderFor(si, orders, dir); return o ? { ...o, map: numberUnits(units.filter(u => u.id === o.id), o.rows, o.circle) } : null; },
+    seconds: i => stepSeconds(totals[i] || 3), lineOf, setLine, get line() { return line; }, get base() { return base; }, /* the order of a step's bolts: a step of the guide, or one of the job on show */ numbered(si, dir, own) { const l = own && line, o = orderFor(si, orders, dir, l?.steps); return o ? { ...o, map: numberUnits((l ? units : base).filter(u => u.id === o.id), o.rows, o.circle) } : null; },
     set direction(d) { if (d !== direction) { direction = d; reschedule(); } }, get direction() { return direction; },
     get plan() { return plan; }, get units() { return units; }, get version() { return version; }, choose, touch() { pool.bend(); shade++; look++; }, set full(v) { full = v; seenCam = ''; }, get pool() { return pool; }, get drawn() { return D3; }, get tris() { return D3.solid.userData.tris + D3.fade.userData.tris; }, get draws() { return Object.values(D3).reduce((a, m) => a + (m.visible ? m.geometry.groups.length : 0), 0); },
     set th(v) { th = v; }, get th() { return th; }, set over(o) { over = o; }, get over() { return over; }, set apart(a) { apart = a; }, get apart() { return apart; }, set explode(e) { explode = e; }, get explode() { return explode; }, set belt(b) { belt = b; }, get belt() { return belt; } };

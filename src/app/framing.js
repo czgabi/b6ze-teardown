@@ -10,7 +10,7 @@ export function makeFraming(stage, steps = []) {
   // step -> [{ a, b, box }] in order of time; pieces that move together, or close to each other, share a stop. end = when the last piece is clear and only the way to the bench is left
   function stops(i) { const key = `${i} ${stage.direction}`; let r = cache.get(key); if (r) return r; let L = []; let end = i;
     for (const u of stage.units) { for (const w of u.windows) if (w.m.step === i) { L.push({ a: w.a, b: w.b, id: u.id, x: u.home[0], box: reach(u, w) }); end = max(end, w.b); } for (const o of [...u.fx, ...(u.flexes || [])]) if (o.a >= i && o.b <= i + 1) end = max(end, o.d ?? o.b); for (const x of u.ins) if (x.fix) for (const s of x.fix.segs) if (s.a >= i && s.b <= i + 1) end = max(end, s.b); }
-    if (ONE.has(steps[i]?.id)) { const one = L.filter(m => Math.abs(m.x) < 50), c = one[0]?.box.getCenter(new THREE.Vector3()); if (one.length) L = one.filter(m => m.box.distanceToPoint(c) < 130); }
+    if (ONE.has((stage.line?.steps || steps)[i]?.id)) { const one = L.filter(m => Math.abs(m.x) < 50), c = one[0]?.box.getCenter(new THREE.Vector3()); if (one.length) L = one.filter(m => m.box.distanceToPoint(c) < 130); }
     L.sort((p, q) => p.a - q.a); const out = [], len = b => b.getSize(e).length();
     // one after the other along a row: the camera walks along with them, some at a time. All at once, or back and forth across the engine: the whole group
     const sec = stage.seconds(i), join = (g, m) => { g.box.union(m.box); g.b = max(g.b, m.b); g.last = m.a; g.n++; };

@@ -8,7 +8,7 @@ export const clamp = (x, a = 0, b = 1) => min(b, max(a, x)), ease = t => t * t *
 
 // ---------- order ----------
 // rows: loosening (off) or tightening (on) numbers per step id, rows sorted by z, each front to rear
-export function orderFor(si, orders, dir) { const s = STEPS[si], mv = s.parts.find(p => p.order); const o = orders?.[s.id]; const rows = (dir === 'on' ? o?.tighten : o?.loosen) || (dir === 'off' ? mv?.order : null); return rows ? { rows, id: o?.part || mv?.id, circle: !!o?.circle } : null; }
+export function orderFor(si, orders, dir, steps = STEPS) { const s = steps[si], mv = s.parts.find(p => p.order); const o = orders?.[s.id]; const rows = (dir === 'on' ? o?.tighten : o?.loosen) || (dir === 'off' ? mv?.order : null); const id = o?.part || mv?.id; return rows && s.parts.some(p => p.id === id) ? { rows, id, circle: !!o?.circle } : null; }
 // puts numbers on units: Map unit -> number
 // a circle is one ring: the list starts at the top bolt and goes clockwise as seen from the gearbox side (+X, where the right hand is -Z)
 export function numberUnits(units, rows, circle) { const out = new Map();
@@ -24,18 +24,18 @@ const GLIDE = .16, SEALED = /(manifold|cover$|housing|oil_pan$|cylinder_head|wat
 const FREE = { intake_camshaft: 9, exhaust_camshaft: 9 }; // mm of the first slow movement; the valve springs lift the cams
 const TWOPASS = /^(head_off|camshafts|crank|flywheel|rods)$/; // "in two or three passes" in the factory text: two are shown
 
-export function schedule(units, { orders, dir = 'off', inst = null, P = null, calm = false } = {}) {
-  const N = STEPS.length, serial = schedule.serial = (schedule.serial || 0) + 1, thread = makeCatalogue(P), total = [], slots = STEPS.map(() => []), fixes = [], fxs = [];
+export function schedule(units, { orders, dir = 'off', inst = null, P = null, calm = false, steps = STEPS } = {}) { // steps: the whole strip, or one job's own (jobline.mjs)
+  const N = steps.length, serial = schedule.serial = (schedule.serial || 0) + 1, thread = makeCatalogue(P), total = [], slots = steps.map(() => []), fixes = [], fxs = [];
   for (const u of units) { u.windows = []; u.fx = []; u.fix = null; u.flexes = null; u.key0 = -1; u.serial = serial; u.calm = calm; u.mat ||= [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]; if (u.rest) turnOf(u); }
   // threads: one record per bolt, its axis in its own frame, the unit and the window it belongs to
   for (const u of units) { const xs = inst ? u.members.map(i => inst[i]) : [u.lead], loose = isLoose(u.id); u.ins = xs;
-    for (const x of xs) { x.fix = null; x.part = null; const t = thread(x); if (!t || (!loose && (x === u.lead && xs.length > 1 || keeps(u.id, t)))) continue; const j = u.moves.findIndex(m => !m.stay), w = loose ? { step: u.moves[max(0, j)].step, phase: u.moves[max(0, j)].phase } : whenUndone(u.id, u.moves); if (!w) continue;
-      const M = x.M, v = u.moves[max(0, j)].vec, c = [0, 1, 2].map(k => (x.lo[k] + x.hi[k]) / 2); let ax = [0, 1, 0]; if (loose) { const d = [0, 1, 2].map(k => M[k * 4] * v[0] + M[k * 4 + 1] * v[1] + M[k * 4 + 2] * v[2]), k = [0, 1, 2].reduce((a, b) => abs(d[b]) > abs(d[a]) ? b : a, 0); ax = [0, 0, 0]; ax[k] = sign(d[k]); }
+    for (const x of xs) { x.fix = null; x.part = null; if (!u.moves.length && !u.touch) continue; const t = thread(x); if (!t || (!loose && (x === u.lead && xs.length > 1 || keeps(u.id, t)))) continue; const j = u.moves.findIndex(m => !m.stay), mv = u.moves[max(0, j)] || u.touch, w = loose ? { step: mv.step, phase: mv.phase } : whenUndone(u.id, u.moves, steps); if (!w) continue;
+      const M = x.M, v = mv.vec, c = [0, 1, 2].map(k => (x.lo[k] + x.hi[k]) / 2); let ax = [0, 1, 0]; if (loose) { const d = [0, 1, 2].map(k => M[k * 4] * v[0] + M[k * 4 + 1] * v[1] + M[k * 4 + 2] * v[2]), k = [0, 1, 2].reduce((a, b) => abs(d[b]) > abs(d[a]) ? b : a, 0); ax = [0, 0, 0]; ax[k] = sign(d[k]); }
       const f = { x, u, ...t, ...w, ax, c, loose, segs: [], at: [0, 1, 2].map(r => M[r] * c[0] + M[4 + r] * c[1] + M[8 + r] * c[2] + M[12 + r]) }; x.fix = f; if (loose && x === u.lead) u.fix = f; fixes.push(f); }
     if (loose && u.fix) for (const x of xs) if (x.fix && x.fix !== u.fix) { x.fix.segs = u.fix.segs; x.fix.turns = u.fix.turns; x.fix.pitch = u.fix.pitch; x.fix.rider = true; } } // a unit is one bolt; more in it (a count that differs from the record) turn along
   fixes.forEach((f, i) => f.no = i + 1); const at = f => f.at;
 
-  STEPS.forEach((s, si) => {
+  steps.forEach((s, si) => {
     const list = units.filter(u => u.moves.some(m => m.step === si)), phases = [...new Set(s.parts.map(p => p.phase))].sort((a, b) => a - b), log = []; let T = dir === 'on' ? 1 : .15; // fitting ends with a moment to read the torque
     // one mechanic works through `todo` in order: every bolt gets its strokes, then runs out by itself. Returns when the last one is out
     const work = (todo, T, { passes = 1, strokes = 1, run = true, back = false } = {}) => {
@@ -46,8 +46,8 @@ export function schedule(units, { orders, dir = 'off', inst = null, P = null, ca
       let r = t + .05; const step = clamp(1.6 / n, .05, .16); // fitting: all bolts are started before the first one is tightened
       for (const f of todo) { const a = dir === 'on' ? r : last.get(f), dur = (f.turns - f.now) / (RATE * (1 - RUNEASE)), b = a + dur; r += step; f.segs.push({ si, a, b, from: f.now, to: f.turns, run: true }); f.now = f.turns; f.out = b; end = max(end, b); }
       return end; };
-    const seq = (us, todo) => { const o = orderFor(si, orders, dir); if (o) { const map = numberUnits(units.filter(u => u.id === o.id), o.rows, o.circle); if (map.size) { const k = f => map.get(f.u) ?? 99; return [...todo].sort((a, b) => dir === 'on' ? k(b) - k(a) : k(a) - k(b)); } } return plainOrder(todo, at); };
-    const put = (u, m, a, b, x = {}) => { const j = u.moves.indexOf(m); u.windows.push({ m, si, a, b, last: j === u.moves.length - 1, ...x }); log.push(b); };
+    const seq = (us, todo) => { const o = orderFor(si, orders, dir, steps); if (o) { const map = numberUnits(units.filter(u => u.id === o.id), o.rows, o.circle); if (map.size) { const k = f => map.get(f.u) ?? 99; return [...todo].sort((a, b) => dir === 'on' ? k(b) - k(a) : k(a) - k(b)); } } return plainOrder(todo, at); };
+    const put = (u, m, a, b, x = {}) => { const j = u.moves.indexOf(m); u.windows.push({ m, si, a, b, last: j === u.moves.length - 1 && !u.hang, ...x }); log.push(b); };
     const ctx = { si, dir, units, fixes, fxs, work, ease, of: id => units.filter(u => u.id === id), unitOf: (id, k = 0) => units.filter(u => u.id === id)[k], fx: (u, o) => { u.fx.push({ si, ...o }); }, flex: (u, o) => { (u.flexes ||= []).push({ si, ...o }); }, part: (x, o) => { (x.part ||= []).push({ si, ...o }); }, delay: new Map() };
     for (const p of phases) {
       const us = list.filter(u => u.moves.some(m => m.step === si && m.phase === p)), move = u => u.moves.find(m => m.step === si && m.phase === p), todo = fixes.filter(f => !f.rider && f.step === si && f.phase === p && (f.u.moves.some(m => m.step === si && m.phase === p) || !f.loose)); let start = T;
@@ -117,6 +117,7 @@ export function placeUnit(u, A, s) {
 const S = { p: [0, 0, 0] };
 // Matrix of the whole unit (u.mat, column-major, applied on top of the home pose). Returns a key that changes only when something in the unit does; 0 = at home.
 export function poseUnit(u, A) {
+  if (u.host) return ride(u, A);
   let n = 0, active = false; for (const [a, b] of u.spans) { if (A <= a) break; if (A < b) { active = true; break; } n++; } if (!active && !n) return u.key0 = 0;
   const key = u.serial * 1e4 + (active ? 5e3 + A : n); if (key === u.key0) return key; u.key0 = key; u.A = A;
   placeUnit(u, A, S); u.back = S.back; const m = u.mat, h = u.home, p = S.p; let a, b, c, d, e, f, g, i, j;
@@ -124,6 +125,9 @@ export function poseUnit(u, A) {
   m[0] = a; m[1] = b; m[2] = c; m[4] = d; m[5] = e; m[6] = f; m[8] = g; m[9] = i; m[10] = j; m[12] = p[0] - a * h[0] - d * h[1] - g * h[2]; m[13] = p[1] - b * h[0] - e * h[1] - i * h[2]; m[14] = p[2] - c * h[0] - f * h[1] - j * h[2];
   for (const o of u.fx) { const v = rampAt(o, A) * (1 - S.back); if (v > 0) blend(m, o.m, v); } return key;
 }
+// bolted to a part that comes off: the same movement, and its own small ones on top
+function ride(u, A) { const h = u.host, k = poseUnit(h, A); let n = 0, own = false; for (const [a, b] of u.spans) { if (A <= a) break; if (A < b) { own = true; break; } n++; } if (!k && !own && !n) return u.key0 = 0; const key = k * 8 + (own ? A / 100 + 1 : n); if (key === u.key0) return key; u.key0 = key; u.A = A; u.back = k ? h.back : 0;
+  const m = u.mat; if (k) for (let i = 0; i < 16; i++) m[i] = h.mat[i]; else for (let i = 0; i < 16; i++) m[i] = i % 5 ? 0 : 1; for (const o of u.fx) { const v = rampAt(o, A) * (1 - u.back); if (v > 0) blend(m, o.m, v); } return key; }
 // m <- m * (I + (B - I) v): bends, squashes and shifts are small, so straight mixing is exact enough
 const Z = new Array(16); function blend(m, B, v) { for (let c = 0; c < 4; c++) for (let r = 0; r < 3; r++) { let s = 0; for (let k = 0; k < 4; k++) { const I = k === c ? 1 : 0; s += m[k * 4 + r] * (I + (B[c * 4 + k] - I) * v); } Z[c * 4 + r] = s; } for (let c = 0; c < 4; c++) for (let r = 0; r < 3; r++) m[c * 4 + r] = Z[c * 4 + r]; }
 // One instance inside its unit: a bolt turning on its thread, one half of a keeper stepping aside. Fills x.loc (applied in the instance's own frame); 0 = nothing to do.

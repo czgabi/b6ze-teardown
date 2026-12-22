@@ -54,7 +54,7 @@ export function makeTools({ scene, stage, facts, host, yours = () => '' }) {
 
   // ---------- soft parts ----------
   const soft = []; let softFor = null;
-  function findSoft() { softFor = stage.units; soft.length = 0; const teeth = stage.inst.filter(x => x.mot?.t === 'belt').sort((p, q) => p.mot.i - q.mot.i).map(x => x.M); for (const u of stage.units) for (const x of u.members.map(i => stage.inst[i])) if (!x.mot && /^(timing_belt|alternator_belt|breather_hose|plug_wires|cam_cover_gasket)$/.test(x.id)) soft.push({ u, x, teeth, v: 0, base: null, off: null }); }
+  function findSoft() { const had = new Map(soft.map(s => [s.x, s])); softFor = stage.units; fitter.use(softFor); soft.length = 0; const teeth = stage.inst.filter(x => x.mot?.t === 'belt').sort((p, q) => p.mot.i - q.mot.i).map(x => x.M); for (const u of stage.units) for (const x of u.members.map(i => stage.inst[i])) if (!x.mot && /^(timing_belt|alternator_belt|breather_hose|plug_wires|cam_cover_gasket)$/.test(x.id)) soft.push(had.has(x) ? Object.assign(had.get(x), { u }) : { u, x, teeth, v: 0, base: null, off: null }); }
   function bend() { let ch = false; for (const s of soft) { const v = lastA > 0 ? flexAt(s.u, lastA) : 0; if (v === s.v) continue; const att = s.x.src.position, P = att.array; if (!s.base) { s.base = P.slice(); s.off = bendOf(s.x.id, s.base, s.teeth); } if (!s.off) { s.v = v; continue; } const B = s.base, O = s.off; for (let i = 0; i < P.length; i++) P[i] = B[i] + O[i] * v; att.needsUpdate = true; s.v = v; ch = true; } return ch; }
 
   let lastA = -1, lastOn = null, was = false, queue = null, wA = -2;
