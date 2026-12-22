@@ -57,7 +57,7 @@ export function makeKey(scene) {
 
 // Soft contact shadow: the engine's lowest surfaces seen from under the floor, turned into darkness and blurred.
 export function makeContact(renderer, room) {
-  const N = 1024, opt = { type: THREE.HalfFloatType, format: THREE.RGFormat, depthBuffer: true }, A = new THREE.WebGLRenderTarget(N, N, opt), B = new THREE.WebGLRenderTarget(N, N, { ...opt, depthBuffer: false }), O = new THREE.WebGLRenderTarget(N, N, { ...opt, depthBuffer: false });
+  const N = 512, opt = { type: THREE.HalfFloatType, format: THREE.RGFormat, depthBuffer: true }, A = new THREE.WebGLRenderTarget(N, N, opt), B = new THREE.WebGLRenderTarget(N, N, { ...opt, depthBuffer: false }), O = new THREE.WebGLRenderTarget(N, N, { ...opt, depthBuffer: false });
   const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1400); cam.layers.set(2);
   const mat = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: { uInst: table }, vertexShader: LOAD + '\nvarying float h; varying float vis; void main() { loadInst(); vec4 w = instanceMatrix * vec4(position, 1.); h = w.y; vis = iFlag.w; gl_Position = projectionMatrix * viewMatrix * w; }', fragmentShader: `varying float h; varying float vis; void main() { if (vis < .5) discard; float k = max(h - ${FLOOR.toFixed(1)}, 0.); gl_FragColor = vec4(exp(-k / 14.), exp(-k / 260.), 0., 1.); }` });
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { t: { value: null }, d: { value: new THREE.Vector4() } }, vertexShader: 'varying vec2 v; void main() { v = uv; gl_Position = vec4(position.xy, 0., 1.); }',
