@@ -494,30 +494,26 @@
   },
   {
    "id": "rev_limit",
-   "value": 7200,
+   "value": 7000,
    "unit": "rpm",
    "tolerance_or_range": null,
-   "conditions": "Described as redline",
+   "conditions": "Redline printed for the tachometer; not the fuel-cut speed",
    "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
    "confidence": "SINGLE SOURCE",
-   "reasoning": "Both pages are Wikipedia, so one source. The factory manual gives no redline or fuel-cut speed. Treat redline and fuel cut as separate and unconfirmed.",
+   "reasoning": "Mazda's own US brochure for this model year states a 7,000 rpm redline. It is sales literature, not service data, and the workshop manual prints neither a redline nor a fuel-cut speed.",
    "sources": [
     {
-     "url": "https://en.wikipedia.org/wiki/Mazda_B_engine",
-     "page": null,
+     "url": "https://archive.org/details/0_20261020_20261020_1637",
+     "page": "specification page",
      "leaf": null,
-     "says": "Says redline 7,200 rpm",
-     "checked": "2026-12-22"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)",
-     "page": null,
-     "leaf": null,
-     "says": "Says redline 7,200 rpm",
+     "says": "7000-rpm redline (1990 Mazda Miata brochure, USA, July 1989)",
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [
+    "Wikipedia gives 7,200 rpm on two pages."
+   ],
+   "decided_in": "research/overrides.json"
   },
   {
    "id": "crank_rotation",
@@ -3681,17 +3677,10 @@
      "leaf": 126,
      "says": "108-118 N m",
      "checked": "2026-12-22"
-    },
-    {
-     "url": "https://archive.org/details/mx-5-service-1990_202607",
-     "page": "file '1.6L four cyl'",
-     "leaf": 20,
-     "says": "Crankshaft/timing sprocket bolt 157-167",
-     "checked": "2026-12-22"
     }
    ],
    "conflicts": [
-    "1991 Mitchell article: 157-167 N m (116-123 ft-lb)."
+    "157-167 N m (116-123 ft-lb) is widely quoted, but it belongs to the later long-nose crank. A Mitchell timing belt article splits it by year: 80-87 ft-lb for 1986-91, 116-123 ft-lb for 1992-95. The crank changed during 1991, so count the slots in the pulley instead of trusting the year: four slots is the short nose shown here. Never use the higher value on it."
    ],
    "checked_twice": true
   },
@@ -26858,9 +26847,9 @@
    "quantity": 1,
    "quantity_basis": "QTY column, Mazda catalogue 1100-1",
    "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft",
-   "material": "Steel or cast iron with rolled fillets; forged or cast not established",
-   "material_confidence": "INFERRED",
-   "material_reasoning": "The manual protects a fillet-roll area, so rolling is factory-stated. Wikipedia calls this crank lightened and calls only the later 1.8 crank forged. Do not label it forged.",
+   "material": "Ductile (spheroidal graphite) cast iron with rolled fillets, not forged",
+   "material_confidence": "SINGLE SOURCE",
+   "material_reasoning": "A Japanese book on the car says the B6-ZE crank is ductile cast iron and explains why. It does not say which crank nose it describes, so this is carried over to the short-nose part. Mazda's 1986 homologation form for the earlier turbo B6 also says cast iron. The workshop manual's warning about the fillet-roll area shows the fillets are rolled.",
    "function": "Turns piston movement into rotation. This early version has the small-diameter nose that drives the timing belt pulley, oil pump and accessories.",
    "failures": [
     {
@@ -27158,6 +27147,24 @@
      "says": "One crankshaft number for the whole 1990 VIN range. Woodruff key number was superseded at VIN 133591 (code 0101). Also lists plate, four small pulley bolts, two guide plates, ball bearing in flywheel, separate ring gear, six flywheel bolts.",
      "checked": "2026-12-22",
      "accessed_via": "page text read in full"
+    },
+    {
+     "for": "material/function",
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "printed p. 47: crankshaft made of ductile cast iron",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "material/function",
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "item 319: crankshaft cast iron, moulded (1986 turbo B6, a different crank)",
+     "checked": "2026-12-22"
     },
     {
      "for": "failure: Short-nose crank keyway wear",
@@ -30374,7 +30381,8 @@
      "says": "Used 1.6 head B61P10100H with cams, pulleys and seal plate fitted; six views",
      "checked": "2026-12-22"
     }
-   ]
+   ],
+   "geometry_note": "CONTESTED. The thickness shown is 1.0 mm, from an aftermarket gasket its seller calls stock thickness. Mazda's 1986 homologation form for the earlier turbo B6 gives 1.2 +/-0.1 mm tightened. No figure for the Miata's own gasket was found."
   },
   {
    "id": "head_bolts",
@@ -33126,7 +33134,7 @@
     "position": "Flange at Y about 341. Runs from X=-157 (front bulges) to +325.",
     "description": "One-piece casting. Two long smooth rounded humps run front to rear, one over each cam, with no ribs or fins on top. Between them is a flat sunken valley with four round plug wells and three bolt bosses. The rear ends of the humps are rounded, each with a small radius edge. At the front a full-width raised arch crosses both humps, taller than them, with half-round ends. Its front face carries two D-shaped bulges over the cam pulleys, flat side down, with a small vertical boss between them. Lettering on the intake hump: DOHC 16-VALVE, in wide square capitals. On the exhaust hump: mazda, in the lower-case 1975-97 wordmark. Both read front to rear with letter tops towards the intake side, so you read them standing on the exhaust side. Whether the lettering is raised or recessed is contested; see the note. The model shows it raised. Black oil cap at the front of the exhaust hump. A straight breather pipe leaves the exhaust side just behind it. The PCV valve sits in a grommet on the intake hump's outer flank, near the front of cylinder 3. Two lugs project at the rear: one beside the valley for the coil bracket, one at the exhaust corner. Two black plastic lead combs screw to the valley. Underside has three pressed baffle plates held by screws.",
     "finish": "Bare cast aluminium, fine satin silver-grey. Dirt collects in the letters and makes them look dark. No paint, no coloured badge.",
-    "reasoning": "Shape, wording and bolt layout are VERIFIED (see shape_confidence). Every dimension is scaled from photos, so the part as a whole is INFERRED. Form, wording and bolt layout agree across at least five independent photo sources, one tagged as a 1990 US car. Dimensions remain scaled. Conflict: a parts-seller guide says the 1.6 has raised letters and the 1.8 recessed; I did not open that page, and the photos contradict it.",
+    "reasoning": "Shape, wording and bolt layout are VERIFIED (see shape_confidence). Every dimension is scaled from photos, so the part as a whole is INFERRED. Form, wording and bolt layout agree across at least five independent photo sources, one tagged as a 1990 US car. Dimensions remain scaled. Conflict: a parts-seller guide says the 1.6 has raised letters and the 1.8 recessed; that page was not opened, and close-up photos suggest the opposite.",
     "size_basis": "measured or factory"
    },
    "sources": [
@@ -33235,7 +33243,7 @@
      "checked": "2026-12-22"
     }
    ],
-   "geometry_note": "CONTESTED. The lettering is modelled as raised: the project owner says it stands proud, pointing to the habit of taping the letters before painting, and a parts seller's guide says raised too. Against that, in close-up listing photos (reference photos 2 and 4) the visible letter walls are on the far side of each stroke, which is how cut-in letters look, and taping works on either. To switch, set model.cover_lettering to \"recessed\" in research/overrides.json and rebuild."
+   "geometry_note": "CONTESTED. The letters are shown raised here. Owners tape them off, paint the cover and peel the tape to leave bare metal, and a parts seller's guide also says the 1.6 has raised letters. Against that, in close-up photos the visible letter walls are on the far side of each stroke, which is how letters cut into the metal look, and taping works on either kind."
   },
   {
    "id": "cam_cover_gasket",

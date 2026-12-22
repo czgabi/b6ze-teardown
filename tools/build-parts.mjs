@@ -41,7 +41,7 @@ for (const [id, set] of Object.entries(ov.dims || {})) { if (!order.some(o => o[
 for (const [id, { replace: [from, to] }] of Object.entries(ov.geometry_text || {})) { const g = pick(G, id); if (!g.description?.includes(from)) throw new Error('text override no longer matches: ' + id); g.description = g.description.replace(from, to); }
 const parts = [], excluded = [];
 for (const [id, group] of order) {
-  const { pn_confidence, pn_source, ...o } = ov.parts[id] || {}, m = pick(M, id), g = pick(G, id);
+  const { pn_confidence, pn_source, ...o } = ov.parts[id] || {}, m = { ...pick(M, id), ...(({ sources, ...x }) => x)(ov.materials?.[id] || {}) }, g = pick(G, id); if (ov.materials?.[id]) m.sources = [...(m.sources || []), ...ov.materials[id].sources];
   const p = P[id] || (pn_source ? { pn_confidence, sources: [pn_source] } : {});
   if (ov.exclude[id]) { excluded.push({ id, reason: ov.exclude[id] }); continue; }
   const rec = {

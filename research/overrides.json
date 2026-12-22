@@ -260,6 +260,24 @@
      "checked": "2026-12-22"
     }
    ]
+  },
+  "rev_limit": {
+   "value": 7000,
+   "confidence": "SINGLE SOURCE",
+   "conditions": "Redline printed for the tachometer; not the fuel-cut speed",
+   "reasoning": "Mazda's own US brochure for this model year states a 7,000 rpm redline. It is sales literature, not service data, and the workshop manual prints neither a redline nor a fuel-cut speed.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/0_20261020_20261020_1637",
+     "page": "specification page",
+     "leaf": null,
+     "says": "7000-rpm redline (1990 Mazda Miata brochure, USA, July 1989)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Wikipedia gives 7,200 rpm on two pages."
+   ]
   }
  },
  "interference_contrary": [
@@ -321,6 +339,9 @@
   "rod_caps": {
    "quantity": 4,
    "quantity_basis": "One per rod; sold only with the rod"
+  },
+  "head_gasket": {
+   "geometry_note": "CONTESTED. The thickness shown is 1.0 mm, from an aftermarket gasket its seller calls stock thickness. Mazda's 1986 homologation form for the earlier turbo B6 gives 1.2 +/-0.1 mm tightened. No figure for the Miata's own gasket was found."
   }
  },
  "dims": {
@@ -1156,6 +1177,53 @@
   "cam_angle_sensor bolt": {
    "conflicts": [
     "F-134 disagrees with itself: it prints 19-27 N m, 1.9-2.6 m-kg and 14-20 ft-lb. The m-kg figure matches 19-25, the ft-lb figure 19-27. G-19, B-20 and B-78 all print 19-25."
+   ]
+  },
+  "crank_pulley_bolt": {
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-74",
+     "leaf": 100,
+     "says": "108-118 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "108-118 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-10",
+     "leaf": 126,
+     "says": "108-118 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "157-167 N m (116-123 ft-lb) is widely quoted, but it belongs to the later long-nose crank. A Mitchell timing belt article splits it by year: 80-87 ft-lb for 1986-91, 116-123 ft-lb for 1992-95. The crank changed during 1991, so count the slots in the pulley instead of trusting the year: four slots is the short nose shown here. Never use the higher value on it."
+   ]
+  }
+ },
+ "materials": {
+  "crankshaft": {
+   "material": "Ductile (spheroidal graphite) cast iron with rolled fillets, not forged",
+   "material_confidence": "SINGLE SOURCE",
+   "material_reasoning": "A Japanese book on the car says the B6-ZE crank is ductile cast iron and explains why. It does not say which crank nose it describes, so this is carried over to the short-nose part. Mazda's 1986 homologation form for the earlier turbo B6 also says cast iron. The workshop manual's warning about the fillet-roll area shows the fillets are rolled.",
+   "sources": [
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "says": "printed p. 47: crankshaft made of ductile cast iron",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "says": "item 319: crankshaft cast iron, moulded (1986 turbo B6, a different crank)",
+     "checked": "2026-12-22"
+    }
    ]
   }
  }

@@ -37,12 +37,16 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Rear seal | housing x 317..327, seal OD 100 ID 83, x 317..327 |
 | Flywheel | x 331..356 (face x=356), ring gear OD 288.7 / ID 259.6, 112 teeth, x 333..343, bolts on r 35; starter axis y=61, z=-139.7 parallel to X (pinion 8 teeth, meshes with the ring; motor 202 long, spigot 74) |
 | Engine end plate | x 317..318.5, open centre r 128 except where it meets the block/sump, starter hole r 34 at the starter axis |
-| Sump | baffle sheet y -16.4..-14.9 (its half tube radius 90 about crank axis), sump flange top y=-16.4, flange z +/-100, x -60..317, floor y=-147 (deep part at the rear x 150..317, shallow front floor y=-95), bellhousing half-flange at x 303..317. Sump bolts from below at z=+/-92, x = -45, 5, 55, 105, 155, 205, 255, 300 |
-| Block side pads | engine mount brackets: flat pads at z=-92 (intake) x -5..70, y 95..165 and z=+90 (exhaust) x 20..95, y 95..165; M10 holes 24 deep at pad corners: intake (x,y) (5,155) (60,155) (32,105); exhaust (30,155) (85,155) (57,105) |
+| Sump | baffle sheet y -16.4..-14.9 (its half tube radius 90 about crank axis), sump flange top y=-16.4, flange z +/-100, x -80..326 (the front takes in the pump body, the rear has a ledge under the seal housing), floor y=-147 (deep part at the rear x 150..317, shallow front floor y=-95), bellhousing half-flange at x 303..317, down to y=-153.5. Sump bolts from below at z=+/-92, x = -45, 5, 55, 105, 155, 205, 255, 300 |
+| Block side pads | engine mount brackets: flat pads at z=-92 (intake) x -5..70, y 95..165 and z=+90 (exhaust) x 20..95, y 95..165; M10 holes 24 deep at pad corners: intake (x,y) (5,155) (60,155) (5,118); exhaust (30,155) (85,155) (30,118) |
 | Oil filter | axis along -Z at x=115, y=62; block face z=-96, joint (hollow stub) M20; can r 34, z -98..-164. Sender boss: x=165, y=118, face z=-88, sender axis along -Z. Block stays inside z>-84 for x 160..317, y 10..100 (starter lives there) |
 | Dipstick | hole in the exhaust-side rail boss at x=292, y=60, z=84 r 4.6; tube rises to about (300, 372, 128) |
 | Water pump | block hole r 39.5 at y=155, z=-4, front face x=-58, 5 bolts M8 on (y,z): (200,-42) (200,36) (120,-46) (112,38) (165,46). Pump body fills x -84..-58 inside |z+4|<44, snout r 30 to x=-114; hub/pulley seat x=-116. Must stay clear of the timing belt (x -107..-85, runs cross z -48..-30 and +33..+48 between y 60 and 230, see `timing.path`) |
 | Pump and accessory belt plane | V groove centre x=-122. Water pump pulley disc r 67.5; alternator pulley r 34 |
+| Starter stay boss | on the block at (x,y) (140,18), face z=-100, hole 10 deep |
+| Intake manifold support | tapped boss on the block at (145,150), face z=-74, M10, 21 deep |
+| Tensioner spring | lower hook through the lever's hole at (-76,202,-89); upper loop round a pin r 2.5 along X at (y 260, z -109), x -82..-71, on an ear of the seal plate. Pin position INFERRED |
+| Fasteners | `bolt()`, `nut()`, `washerY()`, `stud()` in lib.mjs take their head from the one catalogue (`src/model/fasteners.mjs`); same size and length gives the same mesh. `special: true` only for a head the engine really has different |
 | Alternator | axis parallel to X at y=78, z=-176, body r 62, x -100..28 |
 | Accessory (crank) pulley | x -160..-114.5, OD 142; hub plate x -115..-112 seated against outer plate |
 | Crank nose stack | timing pulley x -109..-83 (core), inner guide plate -110.5..-109, outer plate -112..-110.5, accessory pulley hub -115..-112, retaining plate -116.5..-115, 4 small bolts M6 on r 21.85 at 45 deg etc.; centre bolt head (21 AF) x -122..-109 inside hub hole r 15.75 |
