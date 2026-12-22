@@ -4,7 +4,7 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
   const { sin, cos, PI, sqrt } = Math; const cyl = [0, 1, 2, 3], r = D.throw;
 
   // ---------------- crankshaft ----------------
-  { const Rm = D.main / 2, Rp = D.pin / 2, cw = D.d('crankshaft', 'counterweight_radius'); const forged = [], ground = [];
+  { const Rm = D.main / 2, Rp = D.pin / 2, x0 = MAIN_X[0], x4 = MAIN_X[4], Rd = D.d('crankshaft', 'pump_drive_diameter') / 2, fd = D.d('crankshaft', 'pump_drive_flats') / 2, cw = D.d('crankshaft', 'counterweight_radius'); const forged = [], ground = [];
     // Forged web, sculpted: tapered pear plus counterweight sector, soft edges, and the outer shoulder sloping towards the pin as on the reference crank.
     const smin = (p, q, k) => { const h = Math.max(k - Math.abs(p - q), 0) / k; return Math.min(p, q) - h * h * k * .25; }, smax = (p, q, k) => -smin(-p, -q, k), hc = Math.cos(28 * RAD), hs = Math.sin(28 * RAD);
     const web = (x, s, out) => { const f = (X, Y, Z) => { const y = Y * s, z = Math.abs(Z), xo = (X - x) * out; const k = Math.max(0, Math.min(1, y / r)); const pear = Math.hypot(z, y - r * k) - (33 - 3.5 * k); const sector = smax(Math.hypot(z, y) - cw, (y + 6) * hc + (z - 24) * hs, 9);
@@ -16,16 +16,16 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     // ground surfaces with the factory 1.5 mm fillets
     const jour = (x0, x1, R, y) => { const f = 1.5, p = [[x0, R + 4], [x0, R + f]]; for (let k = 1; k <= 5; k++) { const a = k / 5 * PI / 2; p.push([x0 + f - f * cos(a), R + f - f * sin(a)]); } for (let k = 0; k <= 5; k++) { const a = k / 5 * PI / 2; p.push([x1 - f + f * sin(a), R + f - f * cos(a)]); } p.push([x1, R + 4]); return T(latheX(p, 64), 0, y, 0); };
     MAIN_X.slice(1, 4).forEach(x => ground.push(jour(x - 11.5, x + 11.5, Rm, 0)));
-    ground.push(T(latheX([[-54.25, Rm - .8], [-53.45, Rm], [-32.75, Rm], [-31.25, Rm + 1.5], [-31.2, Rm + 4]], 64)));
-    ground.push(latheX([[287.7, Rm + 4], [287.75, Rm + 1.5], [289.25, Rm], [309, Rm], [310.75, Rm + 1.6], [310.75, 40.6], [311.6, 41.5], [330.4, 41.5], [331, 40.9]], 72));
+    ground.push(T(latheX([[-54.4, Rm - .8], [-53.6, Rm], [x0 + 10, Rm], [x0 + 11.5, Rm + 1.5], [x0 + 11.55, Rm + 4]], 64)));
+    ground.push(latheX([[x4 - 11.55, Rm + 4], [x4 - 11.5, Rm + 1.5], [x4 - 10, Rm], [x4 + 9.9, Rm], [x4 + 11.5, Rm + 1.6], [x4 + 11.5, 40.6], [x4 + 12.4, 41.5], [330.4, 41.5], [331, 40.9]], 72));
     cyl.forEach(c => ground.push(jour(D.cylX[c] - 12, D.cylX[c] + 12, Rp, [0, 3].includes(c) ? r : -r)));
-    ground.push(fin(latheX([[-107, 9.9], [-106.2, 10.75], [-85, 10.75], [-85, 13.6], [-84, 14.5], [-72, 14.5], [-72, 16], [-71, 16.5], [-54, 16.5]], 48).subtract(U(box(-72.01, 15, -30, -56, 30, 30), box(-72.01, -30, -30, -56, -15, 30))), 'ground'));
+    ground.push(fin(latheX([[-107, 9.9], [-106.2, 10.75], [-85, 10.75], [-85, 14.1], [-84, 15], [-71.5, 15], [-71.5, Rd - .6], [-70.9, Rd], [-54.3, Rd]], 64).subtract(U(box(-71.6, fd, -30, -57, 30, 30), box(-71.6, -30, -30, -57, -fd, 30))), 'ground'));
     let cr = U(m, ...ground.map(g => fin(g, 'ground')));
     // drillings, flange holes, pilot bore, keyway, web plugs, centre thread
-    const drill = []; cyl.forEach(c => { const y = [0, 3].includes(c) ? r : -r, x = D.cylX[c], sm = x + (c < 2 ? -42.75 : 42.75); drill.push(sweep([[sm, -Math.sign(y) * (Rm - 3), 0], [x, y + Math.sign(y) * (Rp + .5), 0]], 2.6, { n: 10 })); });
+    const drill = []; cyl.forEach(c => { const y = [0, 3].includes(c) ? r : -r, x = D.cylX[c], sm = x + (c < 2 ? -.5 : .5) * D.pitch; drill.push(sweep([[sm, -Math.sign(y) * (Rm - 3), 0], [x, y + Math.sign(y) * (Rp + .5), 0]], 2.6, { n: 10 })); });
     MAIN_X.forEach(x => drill.push(cylZ(-Rm - 1, Rm + 1, 3, x, 0, 12)));
     for (let k = 0; k < 6; k++) { const a = k * 60 * RAD; drill.push(cylX(313, 332, 4.6, 35 * cos(a), 35 * sin(a), 16)); } drill.push(cylX(317, 332, 14.5), cylX(321, 332, 3, 35 * cos(.5), 35 * sin(.5), 12));
-    drill.push(cylX(-108, -72, 7.05, 0, 0, 24), latheX([[-108, 9], [-105.6, 7]], 24)); drill.push(box(-108, 7.8, -2.55, -89, 14, 2.55));
+    drill.push(cylX(-108, -68, 6.05, 0, 0, 24), latheX([[-108, 8], [-105.6, 6]], 24)); drill.push(box(-108, 7.8, -2.55, -89, 14, 2.55));
     cr = cut(cr, fin(U(drill), 'ground'));
     // round plugs that close the oil drillings, seen on one flank of each web
     cyl.forEach(c => { const s = [0, 3].includes(c) ? 1 : -1; for (const o of [-1, 1]) { const px = D.cylX[c] + o * 20.5; const pz = (a, b, R) => cylZ(Math.min(a * s, b * s), Math.max(a * s, b * s), R, px, 30 * s, 24); cr = U(cut(cr, fin(pz(26, 40, 5.2), 'forged')), fin(pz(25.6, 28.8, 5.2), 'bronze')); } });
@@ -136,9 +136,12 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     // washer sits in the hub recess at x = -101.8, bolt threads into the cam
     const cb = U(bolt({ d: 10, L: D.d('cam_pulley_bolts', 'length'), af: D.d('cam_pulley_bolts', 'across_flats'), finish: 'zincYellow', flange: 21 }), washerY(D.d('intake_cam_pulley', 'washer_diameter') - .6, 10.2, 3.4, 'zincYellow').translate([0, -3.4, 0])); const cbA = mul(tr(-105.2, 0, 0), L.rotZ(PI / 2)); add('cam_pulley_bolts', [true, false].map(inl => ({ geo: cb, at: cbA, mot: { t: 'cam', in: inl } })));
     // crank timing pulley
+    const BC = D.d('crank_timing_pulley', 'bolt_circle') / 2, BOSS = { r: 15.4, lug: 18, w: 4.6, x: -112 };
     const ct = D.crankTeeth, cro = D.d('crank_timing_pulley', 'outer_diameter') / 2; let g = U(fin(exX(toothOutline(ct, D.beltPitch, cro, phaseOf(0, ct)), -109, -84.9, .5), 'sintered'), fin(latheX([[-84.95, 32], [-84.8, 33], [-84.4, 33], [-84.1, 32.4]], 72), 'sintered'));
-    g = cut(g, fin(U(cylX(-120, -80, 10.8, 0, 0, 48), cylX(-85.05, -82, 14.6), box(-120, 0, -2.6, -80, 13.4, 2.6)), 'machIron'), fin(U([45, 135, 225, 315].map(a => cylX(-120, -88, 3.05, 21.85 * cos(a * RAD), 21.85 * sin(a * RAD), 12))), 'machIron'), fin(cylX(-86, -83, 1.7, 33.2, 0, 16), 'machIron')) /* timing notch in the rear flange, at the top with cylinder 1 at TDC: B-75 */; add('crank_timing_pulley', { geo: g, mot: { t: 'crank' } });
-    const cbolt = bolt({ d: 14, L: 32, af: 21, head: 9, flange: 30, finish: 'phosphate' }); add('crank_pulley_bolt', { geo: cbolt, at: mul(tr(-109, 0, 0), L.rotZ(PI / 2)), mot: { t: 'crank' } });
+    // centre boss with a wide lug at the key: photo of the pulley from the front. It carries the plates; how far it stands out is INFERRED. The 21 mm bolt seats on it
+    g = U(g, fin(exX(u2(circ(BOSS.r, 0, 0, 72), rect(-BOSS.w, 0, BOSS.w, BOSS.lug)).intersect(circ(BOSS.lug, 0, 0, 72)), BOSS.x, -108, [.5, 0]), 'machIron'));
+    g = cut(g, fin(U(cylX(-120, -80, 10.8, 0, 0, 48), cylX(-85.05, -82, 15.1), box(-120, 0, -2.6, -80, 13.4, 2.6)), 'machIron'), fin(U([52, 132, -56, -133].map(a => cylX(-120, -88, 3.05, BC * cos(a * RAD), BC * sin(a * RAD), 16)), [99, -109].map(a => cylX(-120, -80, 2.2, BC * cos(a * RAD), BC * sin(a * RAD), 16))), 'machIron'), fin(cylX(-86, -83, 1.7, 33.2, 0, 16), 'machIron')) /* timing notch in the rear flange, at the top with cylinder 1 at TDC: B-75 */; add('crank_timing_pulley', { geo: g, mot: { t: 'crank' } });
+    const cbolt = bolt({ d: 12, L: D.d('crank_pulley_bolt', 'length_under_head'), af: D.d('crank_pulley_bolt', 'across_flats'), head: 9, flange: 30.6, special: true, finish: 'phosphate' }); add('crank_pulley_bolt', { geo: cbolt, at: mul(tr(BOSS.x, 0, 0), L.rotZ(PI / 2)), mot: { t: 'crank' } });
     const EYE = [19, 30], SPRING_PIN = [-79, 206, 26]; // lever eye from the tensioner's centre (y, z); fixed pin on the water pump
     // tensioner and idler: smooth steel rollers on sealed bearings
     const roll = (R, hub) => fin(cut(U(ringX([[-13, R - 3.4], [-12.4, R - .6], [-11.8, R], [11.8, R], [12.4, R - .6], [13, R - 3.4], [13, R - 5], [-13, R - 5]], 72), ringX([[-6, hub], [-6, R - 4], [-4, R - 4], [-4, hub]], 48), ringX([[4, hub], [4, R - 4], [6, R - 4], [6, hub]], 48))), 'steel');
