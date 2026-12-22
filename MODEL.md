@@ -53,7 +53,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Timing covers | sheet about 2.5 thick, faces between x=-114 and x=-81; must clear belt and pulleys (belt x -107..-85). Lower/middle front face x -113.5..-111; upper cover bulges forward to x=-150 over the cam pulleys |
 | Timing seal plate | x -82.4..-81 against the head front face, z +/-137 at the top (y up to 341), clears pulleys at x -83.4 |
 | Head | bottom y=207.6 (`D.headY`), cover flange y=341.5 (`D.flangeY` = `D.headY + D.headH`), x -81..317, flange z +/-112; intake port face plane z=-100, exhaust port face plane z=+98 |
-| Head bolts | `HEAD_BOLTS` (x,z); washer seat y=272, washer 2.5 thick, bolt 100 long M10; hole r 5.3 in head, 5.05 in block to y=165 |
+| Head bolts | `HEAD_BOLTS` (x,z); washer seat y=272, washer 2.5 thick, bolt M11x1.5x122 star head; hole r 5.55 in the block, bottom y=148 |
 | Cams | axes y=342 (`D.camY`), z=+/-76 (`D.camZ`), journals r 12.976 at `CAP_X`: half width 8.5 at the four cylinder caps, front cap x -80..-54 (its seal bore r 24 x -81..-73). Cap/head split plane y=342. Lobes sweep r 24.4 at cylinder x +/-18.15, half width 7. Cam ends: front x=-84.5, intake rear x=300 with a slot, exhaust rear x=285 |
 | Cam caps | z 27 either side of the cam, top y<=366, bolts M8 at z +/-18.75 from the cam axis, heads top y<=374 |
 | Valve line | `valvePt(c, side, intake, s)`, s measured from the cam centre: lifter top `V.lifterTop`, bore r 15.03 from s=20 to spring seat face `V.seat`; guide r 5.5 from `V.guideTop` 40 long; valve underside `V.bottom`. Tilt 25 deg |
