@@ -19,5 +19,6 @@ for (const n of names) {
 const lost = P.parts.filter(p => !have.has(p.id)).map(p => p.id); if (lost.length) console.warn(`WARNING ${lost.length} parts have no shape in this build: ${lost.join(' ')}`);
 const safe = s => s.replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--');
 const html = fs.readFileSync(at('src/app/page.html'), 'utf8').replace('/*CSS*/', () => css.replace(/<\/style/gi, '<\\/style')).replace('<!--DATA-->', () => blocks.join('\n')).replace('/*JS*/', () => safe(js));
-fs.writeFileSync(at('index.html'), html);
-console.log(`index.html ${(html.length / 1e6).toFixed(1)} MB (script ${(js.length / 1e3).toFixed(0)} kB; geometry MB: ${sizes.join(', ') || 'none'}) in ${Date.now() - t0} ms`);
+const oi = process.argv.indexOf('--out'), out = oi > 0 ? process.argv[oi + 1] : 'index.html'; fs.writeFileSync(at(out), html);
+if (lost.length && process.argv.includes('--strict')) process.exitCode = 3;
+console.log(`${out} ${(html.length / 1e6).toFixed(1)} MB (script ${(js.length / 1e3).toFixed(0)} kB; geometry MB: ${sizes.join(', ') || 'none'}) in ${Date.now() - t0} ms`);
