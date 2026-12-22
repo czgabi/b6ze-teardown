@@ -66,6 +66,7 @@ Most materials (111 of 158 parts) are inferred from normal practice.
 11. **Cam cover lettering.** Shown raised, on the project owner's word and a parts seller's guide. Close-up photos and a 1989 brochure picture look recessed. One setting switches it: `model.cover_lettering` in research/overrides.json.
 12. **Camshaft position sensor bolt.** F-134 prints 19-27 N m beside 1.9-2.6 m-kg; three other pages print 19-25.
 13. **Standard piston diameter.** B-56 prints 77.954-77.974 mm, which does not fit the printed bore and clearance. Go by measured clearance.
+14. **Letters on the cam pulleys.** Factory figures B-73 and B-75 put I and E two spokes (120 degrees) apart. A photo of a used head seems to show stamped marks on neighbouring spokes, but it is too coarse to read. The model follows the factory.
 
 ## Fasteners
 One shape per size and kind, taken from JIS tables (flange bolts M6-M12: two sources) and used for every bolt of that size. `research/fasteners.json` holds the tables and 83 entries for this engine.
