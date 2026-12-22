@@ -5,13 +5,13 @@
 // Only parts that the guide has already moved by then count: contact with a part that is still in place there is contact the guide accepts.
 // The last move of a step is tested as far as the part has to go to clear its seat (its own length and 25 mm), not to where the guide parks it.
 // Usage: node tools/step-needs.mjs [--print]    writes the block between the marks in src/jobs.mjs, or prints it.   --only step[,step]
-import { fork } from 'node:child_process'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { STEPS } from '../src/teardown.mjs';
+import { crew, work } from './crew.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { STEPS } from '../src/teardown.mjs';
 const a = process.argv.slice(2), wi = a.indexOf('--worker'), here = fileURLToPath(import.meta.url), root = path.dirname(path.dirname(here));
 const S = [.01, .03, .06, .1, .16, .24, .34, .46, .6, .8, 1], SOCKET = 60;
-export async function run(steps) {
+let scene; export async function run(steps) {
   const { loadScene, pose, worldBox, boxesTouch, overlap } = await import('../src/load.mjs'), { movesFor } = await import('../src/moves.mjs'), { D } = await import('../src/model/context.mjs'), { Manifold } = await import('../src/model/lib.mjs'), { makeCatalogue, whenUndone } = await import('../src/app/fixings.mjs');
   const thread = makeCatalogue(JSON.parse(fs.readFileSync(path.join(root, 'parts.json')))), ID = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1], add = (p, q) => p.map((v, k) => v + q[k]), same = (p, q) => Math.hypot(...p.map((v, k) => v - q[k])) < .5;
-  const I = loadScene(), M0 = I.map(x => pose(x, 0)), B0 = I.map((x, i) => worldBox(x, M0[i])), mv = I.map((x, i) => movesFor({ id: x.id, cz: (B0[i].lo[2] + B0[i].hi[2]) / 2, localY: (x.bb.lo[1] + x.bb.hi[1]) / 2, c: x.mot?.c, end: x.mot?.end }, D.tilt));
+  const I = scene ||= loadScene(), M0 = I.map(x => pose(x, 0)), B0 = I.map((x, i) => worldBox(x, M0[i])), mv = I.map((x, i) => movesFor({ id: x.id, cz: (B0[i].lo[2] + B0[i].hi[2]) / 2, localY: (x.bb.lo[1] + x.bb.hi[1]) / 2, c: x.mot?.c, end: x.mot?.end }, D.tilt));
   const sh = (M, v) => { const o = M.slice(); o[12] += v[0]; o[13] += v[1]; o[14] += v[2]; return o; }, sb = (b, v) => ({ lo: add(b.lo, v), hi: add(b.hi, v) });
   const isBefore = (m, s, ph) => m.step < s || (m.step === s && m.phase < ph), offAt = (i, s, ph) => mv[i].reduce((v, m) => isBefore(m, s, ph) ? add(v, m.vec) : v, [0, 0, 0]);
   // the first move of j that takes it away from where i is: that step is the one i has to wait for
@@ -39,9 +39,9 @@ export async function run(steps) {
   for (const k in out) { const c = Object.keys(out[k]).find(n => out[k][n].why === 'carry'); if (c) { const [cs] = c.split(':'), [ks] = k.split(':'), st = STEPS.find(q => q.id === cs), on = new Set(st.parts.filter(p => p.stay).map(p => p.id)); for (const n of Object.keys(out[k])) { const [ns, ni] = n.split(':'); if (n !== c && ns !== ks && !(on.has(ni) && ns !== cs)) delete out[k][n]; } } }
   return out;
 }
-if (wi >= 0) process.send(await run(a[wi + 1].split(',').map(Number)), () => process.exit()); else if (process.argv[1] && path.resolve(process.argv[1]) === here) {
-  const oi = a.indexOf('--only'), pick = oi >= 0 ? a[oi + 1].split(',') : null, want = STEPS.map((_, i) => i).filter(i => !pick || pick.includes(STEPS[i].id)), W = Math.min(3, want.length);
-  const res = await Promise.all(Array.from({ length: W }, (_, w) => new Promise((ok, no) => { const c = fork(here, ['--worker', want.filter((_, i) => i % W === w).join()]); let r; c.on('message', m => r = m); c.on('exit', code => r ? ok(r) : no(new Error('worker failed, code ' + code))); })));
+if (wi >= 0) work(s => run([s])); else if (process.argv[1] && path.resolve(process.argv[1]) === here) {
+  const oi = a.indexOf('--only'), pick = oi >= 0 ? a[oi + 1].split(',') : null, want = STEPS.map((_, i) => i).filter(i => !pick || pick.includes(STEPS[i].id));
+  const res = await crew(here, [], want);
   const all = Object.assign({}, ...res), order = Object.keys(all).sort((p, q) => STEPS.findIndex(s => p.startsWith(s.id + ':')) - STEPS.findIndex(s => q.startsWith(s.id + ':')));
   const rows = order.map(k => { const n = Object.entries(all[k]).sort(); return `  '${k}': '${n.map(([q, { why }]) => `${why} ${q}`).join(', ')}',`; });
   const block = `// <needs> written by tools/step-needs.mjs, do not edit by hand\nexport const NEEDS = {\n${rows.join('\n')}\n};\n// </needs>`;
