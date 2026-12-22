@@ -12,65 +12,67 @@ export default function ({ L, add }) {
   // sheet metal strip seen from the side: polyline (z, y) given a thickness
   const strip = (pts, t, r = 6) => { const p = bend(pts.map(q => [q[0], q[1], 0]), r, 6), a = [], b = []; p.forEach((q, i) => { const o = p[max(0, i - 1)], n = p[min(p.length - 1, i + 1)], l = hypot(n[0] - o[0], n[1] - o[1]), nx = -(n[1] - o[1]) / l * t / 2, ny = (n[0] - o[0]) / l * t / 2; a.push([q[0] + nx, q[1] + ny]); b.push([q[0] - nx, q[1] - ny]); }); const P = [...a, ...b.reverse()]; const c = poly(P); return c.area() > 1 ? c : poly(P.reverse()); };
 
-  // ---------------- alternator (sculpted round its own axis, then placed) ----------------
-  const AY = 78, AZ = -176, aAt = tr(0, AY, AZ), aMot = { t: 'spin', y: AY, z: AZ, k: 68 / 31 }, PIV = [10, -144], EAR = [147, -208];
-  { const N = 80, polar = (n, a0, f) => Array.from({ length: n }, (_, k) => f((a0 + k * 360 / n) * RAD, k));
-    const lug = (yz, r) => { const y = yz[0] - AY, z = yz[1] - AZ, l = hypot(y, z); return h2(circ(r, z, y), circ(r * 1.7, z / l * 46, y / l * 46)); };
-    const bore = circ(57.5, 0, 0, N), tie = [42, 88, 200, 290].map(a => [65 * cos(a * RAD), 65 * sin(a * RAD)]);
-    const face = inner => [[0, 0]]; void face;
-    const slotted = (g, x0, x1, xf0, xf1, n2) => { // axial cooling slots round the rim that wrap onto the end face
-      const rim = polar(n2, 180 / n2, a => exX(roundCs(rect(-2.7, 48, 2.7, 70), 1.2), x0, x1, 0).rotate([a / RAD, 0, 0])), win = polar(12, 15, a => exX(roundCs(poly([[-3.4, 27], [3.4, 27], [6.6, 45], [-6.6, 45]]), 2), xf0, xf1, 0).rotate([a / RAD, 0, 0])); return cut(g, fin(U(rim, win), 'machAl')); };
-    // drive end housing
-    let fr = fin(U(ringX([[-108, 9], [-108, 18], [-106.5, 20.5], [-101, 22], [-99.6, 26], [-98, 48], [-95, 55], [-89, 60], [-84, 62], [-54, 62], [-52, 61.4], [-52, 56.5], [-84, 56.5], [-90, 53], [-93.5, 46], [-94.5, 24], [-90, 21], [-90, 9]], N), exX(lug(PIV, 10.5).subtract(bore), -96, -84.2, 1), tie.map(([y, z]) => cylX(-84, -52, 6.4, y, z))), 'castAl');
-    fr = slotted(fr, -87, -62, -102, -90, 30);
-    fr = cut(fr, fin(exX(h2(circ(12.6, -90 - AZ, 59 - AY), circ(13.6, PIV[1] - AZ, PIV[0] - AY)), -68.6, -51), 'machAl')); // flat relief that clears the pump's pivot arm by 1.5 mm and more
-    fr = cut(fr, fin(U(cylX(-100, -80, 5.1, PIV[0] - AY, PIV[1] - AZ, 20), ringX([[-108.5, 15], [-108.5, 17], [-106, 17], [-106, 15]], 48), tie.map(([y, z]) => U(cylX(-90, -50, 2.6, y, z, 12), cylX(-90, -84, 5.4, y, z, 20)))), 'machAl'));
-    // upper lug and rear housing
-    let rr = fin(U(ringX([[-28, 56.5], [-28, 61.4], [-26, 62], [10, 62], [17, 60], [22, 55], [24.5, 47], [26, 22], [28, 19], [28, 0], [20, 0], [20, 20], [19, 45], [15, 52], [8, 56.5]], N), exX(lug(PIV, 10.5).subtract(bore), -16, -3, 1), cylX(-57.8, -15, 8.6, PIV[0] - AY, PIV[1] - AZ, 32), tie.map(([y, z]) => cylX(-28, 4, 6.4, y, z)), exX(roundCs(rect(-44, 0, -12, 40).translate(0, -44), 5), 10, 27, 1), cylX(12, 27, 7.6, -20, -42)), 'castAl');
-    const rear = slotted(rr, -14, 8, 14, 30, 30);
-    const mid = fin(U(exX(u2(circ(61, 0, 0, N), tie.map(([y, z]) => circ(6.2, z, y))).subtract(circ(50.5, 0, 0, N)), -52, -28, .3)), 'steel'), lam = fin(U(Array.from({ length: 7 }, (_, i) => ringX([[-49.6 + i * 3, 60.5], [-49.6 + i * 3, 65], [-48.6 + i * 3, 65], [-48.6 + i * 3, 60.5]], 64))), 'steel');
-    // the lugs on the rear half hang from the stator band region through a cast saddle
-    const saddle = fin(cut(U(exX(u2(lug(EAR, 11)).subtract(circ(61, 0, 0, N)), -60, -45.6, 1)), cylX(-70, -40, 3.4 + .75, EAR[0] - AY, EAR[1] - AZ, 20)), 'castAl');
-    let body = U(fr, cut(rear, cylX(-70, 0, 5.1, PIV[0] - AY, PIV[1] - AZ, 20)), cut(mid, U(lam)), saddle);
-    body = cut(body, fin(U(tie.map(([y, z]) => cylX(-90, -7, 2.62, y, z, 12))), 'machAl'));
-    // stator windings: a scalloped copper crown on both ends of the iron
-    const crown = u2(circ(55, 0, 0, 72)).subtract(u2(circ(48.8, 0, 0, 64), polar(24, 0, a => circ(1.9, 55.4 * sin(a), 55.4 * cos(a), 12)))); body = U(body, fin(U(exX(crown, -63, -52, 1.2), exX(crown, -28, -17, 1.2)), 'copper'));
-    // rear details: output post, plug, end cap
-    const post = fin(U(latheX([[26.4, 7], [30, 7], [31, 6]], 24), latheX([[31, 3], [44, 3], [45, 2.4]], 16)), 'plastic'), pn = nut({ d: 6, af: 10, finish: 'zinc' }).transform(L.rotZ(-PI / 2)), px = -20, pz = -42; const plug = fin(cut(exX(roundCs(rect(-9, -6, 9, 6), 2), 27, 40, .6), exX(roundCs(rect(-7.4, -4.4, 7.4, 4.4), 1.2), 30, 45)), 'plastic');
-    const tb = bolt({ d: 5, L: 76, af: 8, head: 3.6, finish: 'zinc', thread: false }), piv = bolt({ d: 10, L: 105, af: 14, flange: 21, finish: 'zinc' }), pvn = nut({ d: 10, af: 14, flange: 21, finish: 'zinc' }) /* 99800-10105 and nut 99940-1001; the spacer tube on the rear lug is inferred */;
-    add('alternator', [{ geo: body, at: aAt }, { geo: U(T(post, .6, px, pz), T(pn, 31.6, px, pz)), at: aAt }, { geo: T(plug, 0, -34, -28), at: aAt }, ...tie.map(([y, z]) => ({ geo: tb, at: mul(aAt, at([-84, y, z], [-1, 0, 0], [0, 1, 0])) })), { geo: piv, at: at([-96, ...PIV], [-1, 0, 0], [0, 1, 0]), mot: { t: 'spin', y: PIV[0], z: PIV[1], k: 0, c: 'pivot' } }, { geo: pvn, at: at([-3, ...PIV], [1, 0, 0], [0, 1, 0]), mot: { t: 'spin', y: PIV[0], z: PIV[1], k: 0, c: 'pivotnut' } }]);
-    // rotor: V pulley, nut, shaft, fan, claw poles
-    const V = -122; const pul = ringX([[-113, 8.4], [-113, 19], [-114.6, 21], [-114.6, 32.8], [-115.4, 34], [V + 5.1, 34], [V + 2.5, 25], [V - 2.5, 25], [V - 5.1, 34], [V - 6.6, 34], [V - 7.4, 32.8], [V - 7.4, 23], [V - 6, 21], [V - 4, 17], [V - 4, 8.4]], 64);
-    const claw = (x0, x1, a0) => polar(6, a0, a => exX(poly([[-14, 26], [-12, 48], [12, 48], [14, 26]]).intersect(circ(48, 0, 0, N)), x0, x0 + 9, .6).add(L.Manifold.hull([exX(poly([[-11, 40], [-10, 48], [10, 48], [11, 40]]).intersect(circ(47.5, 0, 0, N)), min(x0 + 4, x0 + 5), max(x0 + 4, x0 + 5)), exX(poly([[-4, 43], [-4, 48], [4, 48], [4, 43]]).intersect(circ(47.5, 0, 0, N)), x1 - .5, x1 + .5)])).rotate([a / RAD, 0, 0]));
-    const claws = U(claw(-68, -20, 0), exX(circ(30), -68, -12)), claws2 = U(claw(-68, -20, 0)).rotate([0, 180, 0]).translate([-80, 0, 0]).rotate([30, 0, 0]);
-    const fan = (x, s) => fin(U(exX(circ(46, 0, 0, 64).subtract(circ(9)), x, x + 1.6), polar(13, 0, a => exX(h2(circ(.8, -2, 26, 12), circ(.8, 6, 34, 12)).add(h2(circ(.8, 6, 34, 12), circ(.8, 9, 45, 12))), s > 0 ? x + .5 : x - 9, s > 0 ? x + 9 : x + 1.1).rotate([a / RAD, 0, 0]))), 'steel');
-    const rot = U(fin(pul, 'blackPaint'), fin(U(latheX([[-137, 7], [-136, 8.3], [-68, 8.3]], 32), latheX([[-14, 8.3], [18, 8.3]], 32)), 'ground'), fin(exX(L.hexCs(22), -132, -126, .8), 'zinc'), fin(U(claws, claws2), 'machIron'), fan(-72, -1), fan(-9.6, 1));
+  // ---------------- alternator (built round its own axis with the upper ear at +Y, then turned and placed) ----------------
+  // HC-Cargo F032111342: total length 156, groove 43 ahead of the rear face of the front ear, ear 13, gap 66, axis to pivot 90, axis to adjuster ear 85 on the other side.
+  // The lean of 17.5 degrees is the one that makes the belt come out inside its catalogue length (outside 911 to 921) with these pulleys.
+  const PIV = [10, -144], LEAN = 17.5 * RAD, dirA = [cos(LEAN), -sin(LEAN)], AY = PIV[0] + 90 * dirA[0], AZ = PIV[1] + 90 * dirA[1], EAR = [PIV[0] + 175 * dirA[0], PIV[1] + 175 * dirA[1]];
+  const V = -122, RC = 75.5, RA = 37, RW = 71.9, GW = 6.9, GD = 10.5; // V groove plane; rim radii of crank, alternator and water pump pulley; groove half width at the rim and depth (front.mjs cuts the same groove)
+  const aAt = mul(tr(0, AY, AZ), L.rotX(-LEAN)), aMot = { t: 'spin', y: AY, z: AZ, k: RC / RA };
+  { const N = 88, polar = (list, f) => list.map(a => f(a)), X1 = -92, X2 = -79, X3 = -13, X4 = -2; // front ear, rear ear
+    const tie = [-42, 52, 143, -131].map(a => [65 * cos(a * RAD), 65 * sin(a * RAD)]), offTie = a => [-42, 52, 143, -131].every(t => abs(((a - t + 540) % 360) - 180) > 9), ring = (n, a0) => Array.from({ length: n }, (_, k) => a0 + k * 360 / n);
+    const fins = (x0, x1, r0, r1, skip) => ring(36, 5).filter(a => offTie(a) && !(skip && skip(a))).map(a => exX(roundCs(rect(-2.5, r0, 2.5, r1), 2.2), x0, x1).rotate([a, 0, 0])); // long slots between the cooling fins
+    // drive end cover: a diamond, the thick ears grow out of the round shell
+    let fr = fin(U(ringX([[-107, 9], [-107, 20], [-105.6, 21.6], [-102.4, 23], [-101.4, 27], [-100, 45], [-97, 53], [-91, 61], [-84, 65], [-80, 66], [-70, 66], [-70, 57.6], [-84, 57.6], [-90, 53], [-94.6, 45], [-96, 26], [-95, 21], [-95, 9]], N)), 'castAl');
+    fr = cut(fr, fin(U(fins(-112, -75, 47, 70), ring(10, 18).map(a => exX(roundCs(poly([[-4, 28.5], [4, 28.5], [7.6, 42], [-7.6, 42]]), 2.4), -106, -90).rotate([a, 0, 0]))), 'machAl'));
+    const ears = roundCs(u2(h2(circ(12.4, 0, -90, 48), circ(50, 0, 0, N)), h2(circ(11.4, 0, 85, 48), circ(48, 0, 0, N))), 4).subtract(circ(57.4, 0, 0, N)), webs = [[-90, 12.4], [85, 11.4]].map(([y, r]) => L.Manifold.hull([exX(circ(r * .45, 0, y * .93, 24), X1, X1 + 3), exX(circ(3.6, 0, y * .56, 20), -101, X1 + 2)]));
+    fr = U(fr, fin(cut(U(exX(ears, X1, X2, 1.2), webs), cylX(-120, -70, 9, 0, -90, 32).intersect(L.box(-120, -110, -20, X1, -70, 20)), cylX(-104, -60, 48)), 'castAl'), fin(U(tie.map(([y, z]) => cylX(-88, -70, 7, y, z, 28))), 'castAl'));
+    fr = cut(fr, fin(U(cylX(-110, -60, 5.25, -90, 0, 24), cylX(-110, -60, 4.03, 85, 0, 20), ringX([[-107.5, 14.6], [-107.5, 16.6], [-105, 16.6], [-105, 14.6]], 48), tie.map(([y, z]) => cylX(-90, -60, 2.65, y, z, 14))), 'machAl'));
+    // laminated stator between the two covers, almost flush
+    let mid = fin(cut(exX(u2(circ(65, 0, 0, N), tie.map(([y, z]) => circ(6.4, z, y, 24))).subtract(circ(51, 0, 0, N)), -70, -50, .3), U(Array.from({ length: 6 }, (_, i) => ringX([[-67.6 + i * 3, 64.2], [-67.6 + i * 3, 74], [-66.8 + i * 3, 74], [-66.8 + i * 3, 64.2]], 64)))), 'phosphate');
+    // rear cover: finned shoulder, flat back with the regulator housing, and the second lower ear on a slanting arm
+    let rr = fin(U(ringX([[-50, 57.6], [-50, 66], [-34, 66], [-26, 64.6], [-20, 60], [-16.5, 53], [-15.6, 44], [-15.6, 0], [-21, 0], [-21, 44], [-23, 52], [-28, 57.6]], N)), 'castAl');
+    rr = cut(rr, fin(U(fins(-46, -8, 46, 70, a => abs(a - 180) < 14), ring(12, 0).map(a => exX(roundCs(poly([[-3.4, 30], [3.4, 30], [5.4, 41], [-5.4, 41]]), 2), -26, -10).rotate([a, 0, 0]))), 'machAl'));
+    const rearEar = U(exX(h2(circ(12.4, 0, -90, 48), circ(13.4, 0, -74, 48)), X3, X4, 1), L.Manifold.hull([exX(h2(circ(11, 0, -78, 40), circ(13, 0, -68, 40)), X3, X4 - 1.5), exX(rect(-17, -63.5, 17, -58), -40, -22)]), L.Manifold.hull([exX(rect(-12, -76, 12, -66), X3 + 1, X4 - 2), exX(rect(-15, -50, 15, -40), -20, -14)]));
+    const back = fin(U(latheX([[-17, 20], [-2, 19], [0, 17.6], [0, 0], [-17, 0]], 56), exX(roundCs(u2(rect(-46, -31, -6, 25), circ(25, -22, 6), rect(12, -36, 44, -8)), 7), -17, 7, [0, 1.6]), exX(roundCs(rect(-40, -22, -12, 16), 4), 6.4, 10.4, .8)), 'castAl');
+    rr = cut(U(rr, fin(cut(rearEar, ringX([[-60, 0], [-60, 57.6], [-28, 57.6], [-21, 44], [-21, 0]], N)), 'castAl'), back, fin(U(tie.map(([y, z]) => cylX(-50, -24, 7, y, z, 28))), 'castAl')), fin(U(cylX(-50, 10, 5.25, -90, 0, 24), exX(roundCs(rect(-35, -17, -17, 11), 2.4), -6, 12)), 'machAl'));
+    const crown = u2(circ(56.4, 0, 0, 72)).subtract(u2(circ(49.4, 0, 0, 64), ring(24, 0).map(a => circ(1.9, 56.8 * sin(a * RAD), 56.8 * cos(a * RAD), 12))));
+    const body = U(cut(U(fr, mid, rr), fin(U(tie.map(([y, z]) => cylX(-86, -30, 2.65, y, z, 14))), 'machAl')), fin(U(exX(crown, -82, -70, 1.2), exX(crown, -50, -30, 1.2)), 'copper'));
+    const PZ = 30, PYL = -21; // B+ post at about 8 o'clock seen from behind
+    const post = fin(U(latheX([[7, 8], [10.6, 8], [11.4, 7]], 28)), 'plastic'), stud = fin(latheX([[11, 2.98], [21, 2.98], [22, 2.3]], 18), 'zinc'), pn = nut({ d: 6, af: 10, finish: 'zinc' }).transform(L.rotZ(-PI / 2));
+    const plug = fin(cut(exX(roundCs(rect(-7.6, -13, 7.6, 13), 2), -6, 8.6, .5), exX(u2(rect(-6, -11.4, 6, -.6), rect(-6, .6, 6, 11.4)), -2, 12)), 'plastic'), pins = fin(U([-6, 6].map(y => L.box(-3, y - 3.2, -.4, 5, y + 3.2, .4))), 'brass');
+    const tb = bolt({ d: 5, L: 44, af: 8, head: 3.6, finish: 'zinc', thread: false }), piv = bolt({ d: 10, L: 105, af: 14, flange: 21, finish: 'zinc' }), pvn = nut({ d: 10, af: 14, flange: 21, finish: 'zinc' }) /* 99800-10105 and nut 99940-1001 */;
+    add('alternator', [{ geo: body, at: aAt }, { geo: U(T(U(post, stud), 0, PYL, PZ), T(pn, 11.4, PYL, PZ)), at: aAt }, { geo: T(U(plug, pins), 0, -3, -26), at: aAt }, ...tie.map(([y, z]) => ({ geo: tb, at: mul(aAt, at([-88, y, z], [-1, 0, 0], [0, 1, 0])) })), { geo: piv, at: at([X1, ...PIV], [-1, 0, 0], [0, 1, 0]), mot: { t: 'spin', y: PIV[0], z: PIV[1], k: 0, c: 'pivot' } }, { geo: pvn, at: at([X4, ...PIV], [1, 0, 0], [0, 1, 0]), mot: { t: 'spin', y: PIV[0], z: PIV[1], k: 0, c: 'pivotnut' } }]);
+    // rotor: V pulley with its nut sunk in the dished face, shaft, fans, claw poles
+    const pul = ringX([[-111.6, 8.4], [-111.6, 19], [-112.6, 22], [-112.6, 35.6], [-113.6, RA], [V + GW, RA], [V + GW - GD * .325, RA - GD], [V - GW + GD * .325, RA - GD], [V - GW, RA], [V - GW - 1.4, RA], [V - GW - 2.1, RA - 1.2], [V - GW - 2.1, 27], [V - GW - 1, 25], [V - 5, 22.6], [V - 5, 8.4]], 72);
+    const claw = (x0, x1, a0) => ring(6, a0).map(a => exX(poly([[-14, 26], [-12, 48], [12, 48], [14, 26]]).intersect(circ(48, 0, 0, N)), x0, x0 + 9, .6).add(L.Manifold.hull([exX(poly([[-11, 40], [-10, 48], [10, 48], [11, 40]]).intersect(circ(47.5, 0, 0, N)), x0 + 4, x0 + 5), exX(poly([[-4, 43], [-4, 48], [4, 48], [4, 43]]).intersect(circ(47.5, 0, 0, N)), x1 - .5, x1 + .5)])).rotate([a, 0, 0]));
+    const c0 = -78, c1 = -42, claws = U(claw(c0, c1, 0), exX(circ(30), c0, c1)), claws2 = U(claw(c0, c1, 0)).rotate([0, 180, 0]).translate([c0 + c1, 0, 0]).rotate([30, 0, 0]);
+    const fan = (x, s) => fin(U(exX(circ(43, 0, 0, 64).subtract(circ(9)), x, x + 1.4), ring(13, 0).map(a => exX(h2(circ(.8, -2, 26, 12), circ(.8, 6, 34, 12)).add(h2(circ(.8, 6, 34, 12), circ(.8, 9, 42, 12))), s > 0 ? x + .5 : x - 9, s > 0 ? x + 9 : x + 1).rotate([a, 0, 0]))), 'steel');
+    const rot = U(fin(pul, 'zincYellow'), fin(U(latheX([[-134, 7], [-133, 8.3], [c0, 8.3]], 32), latheX([[c1, 8.3], [-21.6, 8.3]], 32)), 'ground'), fin(U(exX(L.hexCs(22), -133, V - 6.6, .8), cylX(V - 6.6, V - 5, 12.6)), 'zinc'), fin(U(claws, claws2), 'machIron'), fan(-81, -1), fan(-40, 1));
     add('alternator', { geo: rot, at: aAt, mot: aMot }); }
 
-  // slotted strap with lock bolt and jack bolt; the slot is an arc round the lower pivot
-  { const dy = EAR[0] - PIV[0], dz = EAR[1] - PIV[1], R = hypot(dy, dz), a0 = Math.atan2(dz, dy), on = (r, a) => [PIV[1] + r * sin(a), PIV[0] + r * cos(a)]; // -> (z, y)
+  // G-12 fig. 05U0GX-026 and B-37 item 6: a plate behind the front ear with an arc slot round the pivot and a folded hook at the outer end;
+  // a small block behind the plate takes the lock bolt crosswise and the long jack bolt lengthwise. The later part in photo adj1 is different and is not used.
+  { const R = 175, a0 = -LEAN, on = (r, a) => [PIV[1] + r * sin(a), PIV[0] + r * cos(a)]; // -> (z, y)
     const arc = (r, a, b, w, n = 10) => { const p = Array.from({ length: n + 1 }, (_, i) => circ(w, ...on(r, a + (b - a) * i / n), 20)); return u2(p.slice(1).map((c, i) => h2(p[i], c))); };
-    const A = a0 - 9 * RAD, B = a0 + 9 * RAD, inner = on(R, B); void inner; const x0 = -45.5, x1 = -41.5;
-    const plate = roundCs(u2(arc(R, A, B, 13), h2(circ(13, ...on(R, B)), rect(-128, 168, -124.5, 198))), 3);
-    const rib = plate.subtract(plate.offset(-2.6, 'Round', 2, 24)).intersect(poly([[-129, 150], [-129, 164], [-150, 162], [-190, 148], [-214, 130], [-190, 120]].reverse()));
-    const MB = [-26.5, 38.5], foot = U(exZ(roundCs(u2(h2(circ(15, MB[0], 183), circ(15, MB[1], 183)), rect(x0, 168, MB[0], 198)), 3), -128, -124, .6), MB.map(x => cylZ(-125, -86, 10.5, x, 183, 32))) /* B-37 item 6 and catalogue 1800: face plate on two spacer tubes, long bolts into the block side */, slotC = arc(R, a0 - 7 * RAD, a0 + 7 * RAD, 4.4);
-    const tA = on(R + 16, a0 - 13.5 * RAD), tan = nrm([0, cos(a0 - 90 * RAD), sin(a0 - 90 * RAD)]); // away from the engine
-    const tabC = u2(h2(circ(9, ...on(R + 16, a0 - 11 * RAD)), circ(9, ...on(R, a0 - 9 * RAD)))); const tabM = T(L.toY(prism(roundCs(rect(-9, -9.5, 9, 9.5), 3), 3.5, .4)), 0, 0, 0);
-    const J = [-33, tA[1], tA[0]], jx = [-33 + 0, 0, 0]; void jx;
-    const tab = tabM.transform(frameY(J, tan, [1, 0, 0]));
-    let g = U(exX(plate, x0, x1, .6), exX(tabC, x0, x1, .6), exX(rib, x1 - .5, x1 + 7, .4), foot, tab);
-    g = cut(g, exX(slotC, -60, -30), U(MB.map(x => cylZ(-140, -80, 6.2, x, 183, 24))), cylX(-60, -30, 7, 169, -154)); // lightening hole
-    g = cut(g, L.cylY(-6, 8, 4.2).transform(frameY(J, tan, [1, 0, 0])));
-    // slider block, threaded on the jack bolt and clamped by the lock bolt
-    const bl = [EAR[0], EAR[1]], u = [cos(a0), sin(a0)], blk = prism(roundCs(rect(-8, -9, 8, 24.5), 2), 13.5, .6).transform([0, sin(a0) * -1, cos(a0), 0, 0, cos(a0), sin(a0), 0, 1, 0, 0, 0, x1, bl[0], bl[1], 1]); void u;
-    const lk = bolt({ d: 8, L: 25, af: 12, flange: 17.5, finish: 'zinc' }) /* 90794-0825 */, jk = bolt({ d: 8, L: 62, af: 12, flange: 17.5, finish: 'zinc' }) /* FE38-15-966, size inferred */;
-    const Js = J.map((v, i) => v + tan[i] * 3.5); let sb = cut(blk, cylX(-50, -20, 4.1, ...EAR, 20), U(cylY(-70, 10, 4.05)).transform(frameY(Js, tan, [1, 0, 0])));
-    add('alternator_adjuster', [fin(g, 'blackPaint'), fin(sb, 'zinc'), { geo: lk, at: at([x1 + 13.5, ...EAR], [1, 0, 0], [0, 1, 0]) }, { geo: jk, at: frameY(Js, tan, [1, 0, 0]) }, ...MB.map(x => ({ geo: bolt({ d: 12, L: 60, af: 17, flange: 25, finish: 'zinc' }) /* 99794-1260, qty 2 */, at: at([x, 183, -128], [0, 0, -1]) }))]); }
+    const A = a0 - 9 * RAD, B = a0 + 8 * RAD, x0 = -78.9, x1 = -74.9, MB = [-26.5, 38.5];
+    const plate = roundCs(u2(arc(R, A, B, 13), h2(circ(13, ...on(R, B)), rect(-128, 164, -124.5, 201))), 3), rib = plate.subtract(plate.offset(-2.6, 'Round', 2, 24)).intersect(circ(R - 7, PIV[1], PIV[0], 180)).intersect(rect(-260, 100, -128.5, 260));
+    const foot = U(exZ(roundCs(u2(h2(circ(15, MB[0], 183), circ(15, MB[1], 183)), h2(rect(x0, 164, x0 + 14, 201), circ(15, MB[0], 183))), 3), -128, -124, .6), MB.map(x => cylZ(-125, -86, 10.5, x, 183, 32))) /* two spacer tubes, long bolts into the block side */, slotC = arc(R, a0 - 7 * RAD, a0 + 7 * RAD, 4.4);
+    const RJ = R + 15, tA = on(RJ, a0 - 13.5 * RAD), tan = nrm([0, cos(a0 - 90 * RAD), sin(a0 - 90 * RAD)]), JX = x1 + 6.7; // tan: away from the engine
+    const tabC = u2(h2(circ(9, ...on(RJ, a0 - 11 * RAD)), circ(9, ...on(R, a0 - 9 * RAD)))), J = [JX, tA[1], tA[0]], jf = frameY(J, tan, [1, 0, 0]);
+    const tab = L.toY(prism(roundCs(rect(-9.5, -9.5, 9.5, 9.5), 3), 3.5, .4)).translate([0, 0, 0]).transform(jf), leg = L.Manifold.hull([exX(circ(6, ...on(RJ, a0 - 11 * RAD)), x0, x1), L.box(-JX + x0, 0, -8, -JX + x1, 3.4, 8).transform(jf)]);
+    let g = U(exX(plate, x0, x1, .6), exX(tabC, x0, x1, .6), leg, exX(rib, x1 - .5, x1 + 7, .4), foot, tab, exX(roundCs(h2(circ(6, -118, 199), circ(5, -118, 213)), 1), x0, x0 + 2.4, .3) /* harness tab */);
+    g = cut(g, exX(slotC, x0 - 9, x1 + 9), U(MB.map(x => cylZ(-140, -80, 6.2, x, 183, 24))), cylX(x0 - 9, x1 + 9, 5, 184, -146), cylX(x0 - 9, x1 + 9, 2.6, 211, -118), L.Manifold.hull([cylY(-6, 8, 4.3), cylY(-6, 8, 4.3).translate([12, 0, 0])]).transform(jf)); // open U notch for the jack bolt
+    // slider block: square foot, rounded narrower top
+    const u = [cos(a0), sin(a0)], blk = prism(roundCs(u2(rect(-9, -9, 9, 8), h2(rect(-7.4, 6, 7.4, 8), circ(7.1, 0, 15, 36))), 1.2), 13.4, .6).transform([0, -u[1], u[0], 0, 0, u[0], u[1], 0, 1, 0, 0, 0, x1, EAR[0], EAR[1], 1]);
+    const lk = bolt({ d: 8, L: 25, af: 12, flange: 17.5, finish: 'zinc' }) /* 90794-0825 */, jk = bolt({ d: 8, L: 95, af: 12, flange: 17.5, finish: 'zinc' }) /* FE38-15-966 */;
+    const Js = J.map((v, i) => v + tan[i] * 3.5), sb = cut(blk, cylX(x1 - 9, x1 + 20, 4.2, ...EAR, 20), cylY(-90, 10, 4.05).transform(frameY(Js, tan, [1, 0, 0])));
+    add('alternator_adjuster', [fin(g, 'blackPaint'), fin(sb, 'zinc'), { geo: lk, at: at([x1 + 13.4, ...EAR], [1, 0, 0], [0, 1, 0]) }, { geo: jk, at: frameY(Js, tan, [1, 0, 0]) }, ...MB.map(x => ({ geo: bolt({ d: 12, L: 60, af: 17, flange: 25, finish: 'zinc' }) /* 99794-1260, qty 2 */, at: at([x, 183, -128], [0, 0, -1]) }))]); }
 
   // V belt: crank -> alternator -> water pump, all wrapped on the inside
-  { const P = beltPath([{ z: 0, y: 0, r: 68, dir: 1 }, { z: AZ, y: AY, r: 31, dir: 1 }, { z: -4, y: 155, r: 64.5, dir: 1 }]), pts = [];
-    for (const s of P.seg) if (s.kind === 'arc') { const n = Math.ceil(s.turn / RAD / 4.5); for (let i = 0; i <= n; i++) { const q = P.at(s.s0 + s.len * i / n * .99999); pts.push([-122, q.y, q.z]); } } else for (let i = 1; i < 6; i++) { const q = P.at(s.s0 + s.len * i / 6); pts.push([-122, q.y, q.z]); }
-    const sec = [[-2.5, -4.3], [-2.1, -4.75], [5, -2.7], [5, 2.7], [-2.1, 4.75], [-2.5, 4.3]]; add('alternator_belt', fin(sweep(pts, 1, { closed: true, section: sec.reverse(), up: [1, 0, 0] }), 'rubber')); }
+  { const P = beltPath([{ z: 0, y: 0, r: RC - 3, dir: 1 }, { z: AZ, y: AY, r: RA - 3, dir: 1 }, { z: -2, y: 155.5, r: RW - 3, dir: 1 }]), pts = []; // the path lies 3 mm inside the rims, the belt's back half a millimetre inside
+    if (process.env.BELT) console.log('outside length', (P.length + 5 * PI).toFixed(1));
+    for (const s of P.seg) if (s.kind === 'arc') { const n = Math.ceil(s.turn / RAD / 4.5); for (let i = 0; i <= n; i++) { const q = P.at(s.s0 + s.len * i / n * .99999); pts.push([V, q.y, q.z]); } } else for (let i = 1; i < 6; i++) { const q = P.at(s.s0 + s.len * i / 6); pts.push([V, q.y, q.z]); }
+    const sec = [[-2.5, -5.9], [-1.9, -6.3], [6, -3.8], [6, 3.8], [-1.9, 6.3], [-2.5, 5.9]]; add('alternator_belt', fin(sweep(pts, 1, { closed: true, section: sec.reverse(), up: [1, 0, 0] }), 'rubber')); }
 
   // ---------------- starter ----------------
   { // motor 202 long: 148 ahead of the mounting face at x = 317, 53 behind it inside the bellhousing
@@ -144,11 +146,11 @@ export default function ({ L, add }) {
 
   // ---------------- engine mounts ----------------
   { // After the parts catalogue (3900-1) and B-34/B-37: a flat three-bolt plate with a notched top edge, a hollow arm growing
-    // out of it to a slanted seat, a square rubber block with a stud each end, and a folded steel cup over the block.
+    // out of it to a slanted seat, and a rubber mount with a stud each end.
     // Built for the exhaust side with z = distance from the block pad; the intake side is mirrored.
     // Figs 05U0BX-244 and -252: two bolts in a column at the front, one low at the rear, block beside the sump, stud out and down
-    const T0 = 5, W = 4.5, HX = 37, HZ = 26, tilt = 42 * RAD, n = [0, -sin(tilt), cos(tilt)];
-    const mount = (z0, s) => { const holes = [[146, 36], [146, 3], [236, 3]], c = [191.5, -31, 31]; // seat centre
+    const T0 = 5, W = 4.5, HX = 35, HZ = 26, tilt = 42 * RAD, n = [0, -sin(tilt), cos(tilt)];
+    const mount = (z0, s) => { const holes = [[146, 36], [146, 3], [236, 3]], c = [186, -31, 31]; // seat centre
       const out = roundCs(poly([[133, -9.5], [249, -9.5], [249, 13], [240, 16], [172, 21.5], [160, 42], [155, 49], [133, 49]]), 6);
       const seat = frameY(c, n, [1, 0, 0]), slab = (r, w, h) => exZ(roundCs(rect(...r), 6), w, w + h), pad = (hx, hz, y0, y1, r = 6) => exY(roundCs(rect(-hx, -hz, hx, hz), r), y0, y1).transform(seat);
       const base = [163, -7, 219, 20], grow = k => [base[0] - k, base[1] - k * .6, base[2] + k * .6, base[3] + k * .6];
@@ -157,11 +159,15 @@ export default function ({ L, add }) {
       // stiffening web across the hollow, as in the B-37 view
       const web = U([172, 207.5].map(x => L.Manifold.hull([box(x, -30, 1, x + 3.5, 18, 2), box(x, -44, 12, x + 3.5, -14, 40)]))).intersect(arm);
       let g = U(exZ(out, 0, T0, [.3, .9]), arm, toe); g = U(cut(g, inner), web); g = cut(g, U(holes.map(([x, y]) => U(cylZ(-1, 20, 5.4, x, y, 24), cylZ(T0, T0 + 60, 12.4, x, y, 32)))), cylY(-12, 2, 5.4, 0, 0, 24).transform(seat));
-      const rubber = fin(L.Manifold.hull([exY(roundCs(rect(-35, -24, 35, 24), 5), 2.5, 4), exY(roundCs(rect(-32, -21, 32, 21), 5), 13, 17), exY(roundCs(rect(-35, -24, 35, 24), 5), 26, 27.5)]), 'rubber');
-      const rb = U(rubber, fin(U(exY(roundCs(rect(-34, -23, 34, 23), 3), 0, 2.6, .3), exY(roundCs(rect(-34, -23, 34, 23), 3), 27.4, 30, .3)), 'steel'), fin(U(latheY([[-21, 4], [-20, 4.9], [1, 4.9]], 24), latheY([[29, 4.9], [51, 4.9], [52, 4]], 24)), 'zinc'));
-      const cup = fin(cut(exY(roundCs(rect(-39.5, -28.5, 39.5, 28.5), 7), 12, 32.8, [.2, 1]), exY(roundCs(rect(-37, -26, 37, 26), 5), 5, 30), exY(rect(-24, -36, 24, 36), 5, 20), cylY(20, 40, 5.4, 0, 0, 24)), 'steel');
+      // NA01-39-040 in three photos (mr1 to mr3): a flat steel plate with a stud, a waisted block, and a shallow rubber cup whose thick ends rise like horns
+      // beside the block towards the plate; a second stud stands in line with the first. Sizes scaled on an M10 stud. Which end sits on the bracket is inferred.
+      const H = 49, prof = (y0, y1, a, m, b) => { const P = [], n = 12; for (let i = 0; i <= n; i++) { const t = i / n, w = a + (b - a) * t - (((a + b) / 2) - m) * 4 * t * (1 - t); P.push([w, y0 + (y1 - y0) * t]); } return poly([...P, ...P.map(([x, y]) => [-x, y]).reverse()]); };
+      const horn = roundCs(poly([[-54, 11], [-37, 11], [-37, 36], [-34, 41.4], [34, 41.4], [37, 36], [37, 11], [54, 11], [54, 40], [46, H - .8], [-46, H - .8], [-54, 40]]), 3.2), wall = u2([-1, 1].map(q => L.slot(q * 50.5, 11, q * 50.5, 36, 3))); void wall;
+      const block = U(exZ(prof(2.6, 42, 37, 29.5, 34), -21, 21, 1.4), exZ(horn, -24, 24, 2.6), [-1, 1].map(q => exZ(roundCs(poly([[-40, 38.4], [40, 38.4], [40, 44], [-40, 44]]), 1.5), q > 0 ? 20.4 : -24, q > 0 ? 24 : -20.4, .8)), [-1, 1].map(q => exZ(L.slot(-6, 32, 6, 32, 2.6), q > 0 ? 20 : -22.2, q > 0 ? 22.2 : -20, .7)), [-1, 1].map(q => exY(roundCs(rect(q * 38.6 - 2.8, -3.6, q * 38.6 + 2.8, 3.6), 1), -5.4, 3.4, .6)));
+      const plateR = cut(exY(roundCs(rect(-44, -24, 44, 24), .8), 0, 3, .3), exY(u2([-1, 1].map(q => rect(q * 38.6 - 2.8, -3.6, q * 38.6 + 2.8, 3.6))), -1, 4)), foot = exY(roundCs(rect(-45, -20, 45, 20), 3), H - 1.4, H, [0, .3]);
+      const rubber = fin(block, 'rubber'), st = (y0, y1) => L.stud(10, y1 - y0, 'blackPaint').translate([0, y0, 0]), rb = U(cut(rubber, foot), fin(U(plateR, foot), 'steel')), studs = [st(3, 27.6).transform(L.rotX(PI)).translate([0, 3, 0]), st(H, H + 18)];
       const nt = nut({ d: 10, af: 14, finish: 'zinc' }) /* 8871-34-222, thread size not found */, ws = L.washerY(18.4, 10.4, 2.4, 'zinc') /* 99951-1030 */;
-      let G = fin(g, 'blackPaint'), R = [U(rb.transform(seat)), cup.transform(seat), U(T(ws, 0, 32.8, 0), T(nt, 0, 35.2, 0)).transform(seat), U(ws, T(nt, 0, 2.4, 0)).transform(L.rotX(PI)).translate([0, -5, 0]).transform(seat)];
+      let G = fin(g, 'blackPaint'), R = [U(rb, studs).transform(seat), U(T(ws, 0, H, 0), T(nt, 0, H + 2.4, 0)).transform(seat), U(ws, T(nt, 0, 2.4, 0)).transform(L.rotX(PI)).translate([0, -5, 0]).transform(seat)];
       if (s < 0) { G = G.mirror([0, 0, 1]); R = R.map(m => m.mirror([0, 0, 1])); }
       const sh = tr(0, 0, z0); return { g: { geo: G, at: sh }, r: R.map(geo => ({ geo, at: sh })), b: holes.map(([x, y]) => at([x, y, z0 + s * T0], [0, 0, s])) }; };
     const b15 = bolt({ d: 10, L: 15, af: 14, flange: 21, finish: 'zinc' }) /* 99784-1015 */, b25 = bolt({ d: 10, L: 25, af: 14, flange: 21, finish: 'zinc' }) /* 99784-1025, right side only; in the deepest hole, 21.5 mm */;
