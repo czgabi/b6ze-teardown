@@ -28,7 +28,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
     const off = planExplode([...groups.values()], D.tilt); for (const x of inst) x.ex = off.get(x.gkey);
     // parts that are out of sight while the engine is whole come last, so leaving them out does not break up the runs
     pool = makePool([...inst].sort((a, b) => (a.P.enclosed ? 1 : 0) - (b.P.enclosed ? 1 : 0)));
-    const m = (...a) => { const o = pool.mesh(...a); scene.add(o); return o; }; D3 = { solid: m(mat.solid), shadow: m(mat.solid, { layer: 3 }), contact: m(mat.solid, { layer: 2 }), mark: m(mat.solid, { layer: 1 }), gd: m(mat.ghostDepth, { order: 5 }), gh: m(mat.ghost, { order: 6 }) }; D3.solid.receiveShadow = true; D3.shadow.castShadow = true; D3.shadow.customDepthMaterial = mat.depth; lv = Object.fromEntries(Object.keys(D3).map(k => [k, new Int8Array(pool.n)])); eye = new Int8Array(pool.n);
+    const m = (...a) => { const o = pool.mesh(...a); scene.add(o); return o; }; D3 = { solid: m(mat.solid), fade: m(mat.solidFade), shadow: m(mat.solid, { layer: 3 }), contact: m(mat.solid, { layer: 2 }), mark: m(mat.solid, { layer: 1 }), gd: m(mat.ghostDepth, { order: 5 }), gh: m(mat.ghost, { order: 6 }) }; D3.solid.receiveShadow = D3.fade.receiveShadow = true; D3.solid.onBeforeRender = mat.cutting.before; D3.solid.userData.after = mat.cutting.after; D3.shadow.castShadow = true; D3.shadow.customDepthMaterial = mat.depthPlain; lv = Object.fromEntries(Object.keys(D3).map(k => [k, new Int8Array(pool.n)])); eye = new Int8Array(pool.n);
     refreshFlags(); apply(true); return plan;
   }
   function reschedule() { totals = schedule(units, { orders, dir: direction, inst, P: facts, calm }); }
@@ -49,15 +49,15 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   // --- what is drawn, and how finely ---
   // Each instance takes the coarsest level whose error stays under `fine` pixels at its nearest point; it goes coarser a little later than it goes finer, so nothing flickers.
   // Thin parts (gaskets) keep their full shape: a small error is a large share of their thickness.
-  let lv = null, eye = null, look = 0, seenLook = -1, seenCam = ''; const fr = new THREE.Frustum(), pm = new THREE.Matrix4();
+  let lv = null, eye = null, far = null, look = 0, seenLook = -1, seenCam = ''; const fr = new THREE.Frustum(), pm = new THREE.Matrix4();
   function choose(camera, height, fine = .5) { const e = camera.matrixWorld.elements, p = camera.projectionMatrix, key = look + '|' + height + fine + full + p.elements.join() + e.join(); if (key === seenCam) return; seenCam = key;
-    fr.setFromProjectionMatrix(pm.multiplyMatrices(p, camera.matrixWorldInverse.copy(camera.matrixWorld).invert())); const F = fr.planes, { C, R, depth } = pool, per = 2 / (p.elements[5] * height) * fine, cut = mat.shared.uCutOn.value > .5, pl = mat.shared.uCut.value, last = depth - 1;
+    fr.setFromProjectionMatrix(pm.multiplyMatrices(p, camera.matrixWorldInverse.copy(camera.matrixWorld).invert())); const F = fr.planes, { C, R, depth } = pool, per = 2 / (p.elements[5] * height) * fine, cut = mat.shared.uCutOn.value > .5, pl = mat.shared.uCut.value, last = depth - 1; let fading = false; far ||= new Float32Array(pool.n);
     for (const x of inst) { const i = x.n, P = x.P, a = C[i * 3], b = C[i * 3 + 1], c = C[i * 3 + 2], r = R[i], sh = P.show, on = r > 0 && sh > .003 && !(skip && P.enclosed && !P.mark), gh = r > 0 && sh < .997 && (P.want === 'ghost' || P.ghostOut > .003), gone = cut && !x.off && !(cutKeep && P.moving) && a * pl.x + b * pl.y + c * pl.z - r > pl.w;
-      let inside = true; for (let k = 0; k < 6; k++) { const q = F[k]; if (q.normal.x * a + q.normal.y * b + q.normal.z * c + q.constant < -r) { inside = false; break; } }
-      let l = 0; if (!full && !P.mark && inside && on) { const px = per * Math.max(20, Math.hypot(a - e[12], b - e[13], c - e[14]) - r), L = x.src.levels; while (l + 1 < L.length && L[l + 1].err <= Math.min(x.thin, px * (eye[i] > l ? 1 : .85))) l++; eye[i] = l; }
-      lv.solid[i] = !on ? -1 : inside && !gone ? l : -2; lv.shadow[i] = on ? (gone ? -2 : full ? 0 : last) : -1; lv.contact[i] = on && sh > .5 && !gone ? (full ? 0 : last) : -1; lv.mark[i] = P.mark && (on || gh) && !gone ? 0 : -1;
+      far[i] = Math.hypot(a - e[12], b - e[13], c - e[14]) - r; let inside = true; for (let k = 0; k < 6; k++) { const q = F[k]; if (q.normal.x * a + q.normal.y * b + q.normal.z * c + q.constant < -r) { inside = false; break; } }
+      let l = 0; if (!full && !P.mark && inside && on) { const px = per * Math.max(20, far[i]), L = x.src.levels; while (l + 1 < L.length && L[l + 1].err <= Math.min(x.thin, px * (eye[i] > l ? 1 : .85))) l++; eye[i] = l; }
+      const half = on && sh < 1, seen = !on ? -1 : inside && !gone ? l : -2; fading ||= half; lv.solid[i] = half ? -1 : seen; lv.fade[i] = half ? seen : -1; lv.shadow[i] = on ? (gone ? -2 : full ? 0 : last) : -1; lv.contact[i] = on && sh > .5 && !gone ? (full ? 0 : last) : -1; lv.mark[i] = P.mark && (on || gh) && !gone ? 0 : -1;
       lv.gh[i] = gh ? (inside && !gone ? (full ? 0 : last) : -2) : -1; lv.gd[i] = P.want === 'ghost' && sh < .5 ? lv.gh[i] : -1; }
-    for (const k in D3) pool.fill(D3[k], lv[k]); }
+    D3.shadow.customDepthMaterial = cut || fading ? mat.depth : mat.depthPlain; for (const k in D3) pool.fill(D3[k], lv[k], k === 'solid' || k === 'gd' ? far : null); }
 
   // --- how parts are shown ---
   let cutKeep = true;
@@ -70,7 +70,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   function fade(dt) { let busy = false; for (const P of parts.values()) { const goal = P.want === 'solid' ? 1 : 0; if (P.show === goal) { if (P.ghostOut && P.want !== 'ghost') { P.ghostOut = 0; writeFlags(P); busy = true; } continue; } const d = goal - P.show; P.show = Math.abs(d) < .02 || !dt ? goal : clamp(P.show + Math.sign(d) * dt / .38); writeFlags(P); busy = true; } if (busy) shade++; return busy; }
   function setMarks(sel, hover) { let ch = false; for (const P of parts.values()) { const m = P.id === sel ? 1 : P.id === hover ? .6 : 0; if (m !== P.mark) { P.mark = m; writeFlags(P); ch = true; } } return ch; }
   function setTint(f) { for (const P of parts.values()) { P.tint = f ? f(P.id) : null; writeFlags(P); } }
-  function setCut(on, plane, keep) { if (mat.shared.uCutOn.value !== (on ? 1 : 0) || keep !== cutKeep || (on && plane && !mat.shared.uCut.value.equals(plane))) shade++; mat.shared.uCutOn.value = on ? 1 : 0; if (plane) mat.shared.uCut.value.copy(plane); if (keep !== cutKeep) { cutKeep = keep; refreshFlags(); } D3.solid.material[0] = on ? mat.solidCut : mat.solid; look++; }
+  function setCut(on, plane, keep) { if (mat.shared.uCutOn.value !== (on ? 1 : 0) || keep !== cutKeep || (on && plane && !mat.shared.uCut.value.equals(plane))) shade++; mat.shared.uCutOn.value = on ? 1 : 0; if (plane) mat.shared.uCut.value.copy(plane); if (keep !== cutKeep) { cutKeep = keep; refreshFlags(); } D3.solid.material[0] = on ? mat.solidCut : mat.solid; D3.fade.material[0] = on ? mat.solidFadeCut : mat.solidFade; look++; }
 
   // parts nothing outside can see are not drawn while the engine is whole and opaque (ids come from tools/enclosed.mjs)
   function setEnclosed(ids) { for (const id of ids) if (parts.has(id)) parts.get(id).enclosed = true; }
@@ -95,6 +95,6 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   return { parts, inst, problems, sight, addModule, finish, apply, bounds, pick, warm, bvh, setLook, fade, setMarks, setTint, setCut, setEnclosed, setSkip, get shade() { return shade; },
     seconds: i => stepSeconds(totals[i] || 3), numbered(si, dir) { const o = orderFor(si, orders, dir); return o ? { ...o, map: numberUnits(units.filter(u => u.id === o.id), o.rows, o.circle) } : null; },
     set direction(d) { if (d !== direction) { direction = d; reschedule(); } }, get direction() { return direction; },
-    get plan() { return plan; }, get units() { return units; }, get version() { return version; }, choose, touch() { pool.bend(); shade++; look++; }, set full(v) { full = v; seenCam = ''; }, get pool() { return pool; }, get drawn() { return D3; }, get tris() { return D3.solid.userData.tris; }, get draws() { return Object.values(D3).reduce((a, m) => a + (m.visible ? m.geometry.groups.length : 0), 0); },
+    get plan() { return plan; }, get units() { return units; }, get version() { return version; }, choose, touch() { pool.bend(); shade++; look++; }, set full(v) { full = v; seenCam = ''; }, get pool() { return pool; }, get drawn() { return D3; }, get tris() { return D3.solid.userData.tris + D3.fade.userData.tris; }, get draws() { return Object.values(D3).reduce((a, m) => a + (m.visible ? m.geometry.groups.length : 0), 0); },
     set th(v) { th = v; }, get th() { return th; }, set over(o) { over = o; }, get over() { return over; }, set apart(a) { apart = a; }, get apart() { return apart; }, set explode(e) { explode = e; }, get explode() { return explode; }, set belt(b) { belt = b; }, get belt() { return belt; } };
 }

@@ -21,9 +21,9 @@ export function makePool(list, frees = true) {
   A.setUsage(THREE.DynamicDrawUsage);
 
   // one drawing of some of the instances, sharing the buffers
-  function mesh(material, o = {}) { const g = new THREE.BufferGeometry(); g.setIndex(I); for (const [k, a] of Object.entries(attrs)) g.setAttribute(k, a); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e5); g.groups = []; const m = new THREE.Mesh(g, [material]); m.frustumCulled = false; m.visible = false; if (o.layer) m.layers.set(o.layer); if (o.order) m.renderOrder = o.order; m.userData = { tris: 0, spare: [] }; return m; }
+  function mesh(material, o = {}) { const g = new THREE.BufferGeometry(); g.setIndex(I); for (const [k, a] of Object.entries(attrs)) g.setAttribute(k, a); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e5); g.groups = []; const m = new THREE.Mesh(g, [material]); m.frustumCulled = false; m.visible = false; if (o.layer) m.layers.set(o.layer); if (o.order) m.renderOrder = o.order; m.userData = { tris: 0, spare: [] }; m.onAfterRender = (...a) => m.userData.after?.(...a); return m; }
   // level[i] = which level of instance i to draw, -1 = not at all, -2 = out of the picture (may be drawn if that saves a call)
-  function fill(m, level) { const G = m.geometry.groups, spare = m.userData.spare; while (G.length) spare.push(G.pop()); let g = null, hold = 0, tris = 0;
+  function fill(m, level, far) { const G = m.geometry.groups, spare = m.userData.spare; while (G.length) spare.push(G.pop()); let g = null, hold = 0, tris = 0;
     for (let i = 0; i < n; i++) { let l = level[i]; if (l === -1) { g = null; hold = 0; continue; } if (l === -2) { if (g && (hold += count[g.l][i]) > 24000) g = null; continue; }
       const s = at[l][i], c = count[l][i]; if (g && g.l === l && s >= g.start + g.count && hold <= 24000) g.count = s + c - g.start; else { g = spare.pop() || { start: 0, count: 0, materialIndex: 0, l: 0 }; g.start = s; g.count = c; g.l = l; G.push(g); } hold = 0; }
     for (const g of G) tris += g.count / 3; m.userData.tris = tris; m.visible = G.length > 0; }
