@@ -671,7 +671,7 @@
   "oil_filter_joint": {
    "thread": {
     "value": "M20x1.5",
-    "unit": "mm",
+    "unit": null,
     "confidence": "VERIFIED",
     "method": "follows the filter, printed on several makers' pages",
     "error": null
@@ -680,7 +680,7 @@
   "oil_pressure_sender": {
    "thread": {
     "value": "1/8 BSPT (28 threads per inch)",
-    "unit": "mm",
+    "unit": null,
     "confidence": "SINGLE SOURCE",
     "method": "one maker page for B61P-18-501",
     "error": null
