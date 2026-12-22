@@ -1,5 +1,5 @@
 // The gallery: daylight from a tall window on the left, pale lichen-grey walls, and the shadows on the ground.
-import * as THREE from 'three'; import { LOAD, inst as table } from './material.js';
+import * as THREE from 'three'; import { SIZES } from './light.mjs'; import { LOAD, inst as table } from './material.js';
 export const FLOOR = -380; // ground level, mm in engine coordinates
 const ROOM = 5600, C = new THREE.Vector3(130, 0, 0), WINDOW = new THREE.Vector3(-.80, 0, -.60);
 
@@ -17,6 +17,11 @@ export function makeEnvironment(renderer, bright = .62) {
   put(.1, 9, 3.4, 9.6, 1, -3.5, '#3b4340', .5); put(4.4, 7, .1, 4.2, .5, 9.5, '#39413f', .5); put(3.4, 8, .1, 4.5, 1, -9.6, '#414946', .5); // dark returns
   const g = new THREE.PMREMGenerator(renderer), rt = g.fromScene(s, .012, .1, 60); g.dispose(); s.traverse(o => o.material?.dispose()); box.dispose(); return rt.texture;
 }
+
+// The same map, ready-made (light.mjs). The texture can be used for building shaders before its contents have come; fill() puts them in.
+export function lightTexture() { const images = Array.from({ length: 6 }, () => ({ width: SIZES[0], height: SIZES[0], mipmaps: SIZES.map(w => ({ width: w, height: w, data: null })) })), t = new THREE.CompressedCubeTexture(images, THREE.RGBAFormat, THREE.HalfFloatType);
+  Object.assign(t, { isPMREMTexture: true, isRenderTargetTexture: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, generateMipmaps: false }); t.onUpdate = () => { for (const m of images) for (const l of m.mipmaps) l.data = null; }; // the graphics chip has it now
+  return { t, fill(px) { let o = 0; SIZES.forEach((w, l) => { for (const m of images) m.mipmaps[l].data = px.subarray(o, o += w * w * 4); }); t.needsUpdate = true; } }; }
 
 const WALL = `uniform vec3 uWallA, uWallB; const vec3 WIN = vec3(${WINDOW.x}, 0., ${WINDOW.z});
   vec3 wallCol(vec3 p) { vec3 d = normalize(p); float side = dot(normalize(p.xz + 1e-4), WIN.xz) * .5 + .5; float up = clamp(d.y * 1.1 + .35, 0., 1.);

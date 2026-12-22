@@ -8,7 +8,7 @@
 <script>(function () { var r = document.documentElement, a = new URLSearchParams(location.search).get('theme'), t = a; if (t !== 'light' && t !== 'dark') { a = null; try { t = localStorage.getItem('b6ze-theme'); } catch (e) { t = null; } } if (a) r.dataset.asked = a; if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; r.dataset.theme = t; })();</script>
 <style>/*CSS*/</style>
 </head>
-<body class="loading">
+<body class="loading wait">
 <div id="app">
   <a class="skip" href="#stage" data-skip="view">Skip to the engine</a><a class="skip" href="#card" data-skip="card">Skip to the details</a>
   <header id="nav"><div id="brand"><h1>B6ZE</h1><p>MX-5 1.6, 1990</p></div></header>
@@ -29,6 +29,7 @@
   <div id="say" class="sr" role="status"></div>
   <footer id="dock"></footer>
 </div>
+<!--STILL-->
 <!--DATA-->
 <script>/*JS*/</script>
 </body>
