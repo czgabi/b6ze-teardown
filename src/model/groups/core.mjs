@@ -5,13 +5,14 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
 
   // ---------------- crankshaft ----------------
   { const Rm = D.main / 2, Rp = D.pin / 2, cw = D.d('crankshaft', 'counterweight_radius'); const forged = [], ground = [];
-    const web = (x, up) => { // forged web between main and pin: a pear with a wide counterweight opposite the pin
-      const s = up ? 1 : -1; const nose = [-26, -10, 10, 26]; const out = [];
-      for (let a = 208; a <= 332; a += 6) out.push([cw * cos(a * RAD), cw * sin(a * RAD)]); // counterweight arc
-      const body = u2(h2(circ(29.5, 0, s * r * 1), circ(33, 0, 0)), poly(out.map(([z, y]) => [z, y * s]).concat([[30, -4 * s], [-30, -4 * s]].map(p => p))).hull());
-      return exX(roundCs(body, 7), x - 9.6, x + 9.6, [2.6, 2.6]); };
-    cyl.forEach(c => { const up = [0, 3].includes(c); for (const s of [-1, 1]) forged.push(web(D.cylX[c] + s * 21.6, up)); });
-    const m = fin(U(forged), 'forged');
+    // Forged web, sculpted: tapered pear plus counterweight sector, soft edges, and the outer shoulder sloping towards the pin as on the reference crank.
+    const smin = (p, q, k) => { const h = Math.max(k - Math.abs(p - q), 0) / k; return Math.min(p, q) - h * h * k * .25; }, smax = (p, q, k) => -smin(-p, -q, k), hc = Math.cos(28 * RAD), hs = Math.sin(28 * RAD);
+    const web = (x, s, out) => { const f = (X, Y, Z) => { const y = Y * s, z = Math.abs(Z), xo = (X - x) * out; const k = Math.max(0, Math.min(1, y / r)); const pear = Math.hypot(z, y - r * k) - (33 - 3.5 * k); const sector = smax(Math.hypot(z, y) - cw, (y + 6) * hc + (z - 24) * hs, 9);
+        const side = smin(pear, sector, 14), tip = Math.max(0, -y - 40) * .1; // counterweights thin slightly towards the rim
+        return smax(smax(side, Math.abs(X - x) - 9.6 + tip, 5), (xo + .46 * (y - 43) - 9.6) * .908, 5); };
+      return cast(f, [x - 10.5, Math.min(-cw * s, 73 * s) - 1, -cw - 1, x + 10.5, Math.max(-cw * s, 73 * s) + 1, cw + 1], 2.1, 'forged', .04); };
+    cyl.forEach(c => { const s = [0, 3].includes(c) ? 1 : -1; for (const o of [-1, 1]) forged.push(web(D.cylX[c] + o * 21.6, s, o)); });
+    const m = U(forged);
     // ground surfaces with the factory 1.5 mm fillets
     const jour = (x0, x1, R, y) => { const f = 1.5, p = [[x0, R + 4], [x0, R + f]]; for (let k = 1; k <= 5; k++) { const a = k / 5 * PI / 2; p.push([x0 + f - f * cos(a), R + f - f * sin(a)]); } for (let k = 0; k <= 5; k++) { const a = k / 5 * PI / 2; p.push([x1 - f + f * sin(a), R + f - f * cos(a)]); } p.push([x1, R + 4]); return T(latheX(p, 64), 0, y, 0); };
     MAIN_X.slice(1, 4).forEach(x => ground.push(jour(x - 11.5, x + 11.5, Rm, 0)));
@@ -25,7 +26,10 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     MAIN_X.forEach(x => drill.push(cylZ(-Rm - 1, Rm + 1, 3, x, 0, 12)));
     for (let k = 0; k < 6; k++) { const a = k * 60 * RAD; drill.push(cylX(313, 332, 4.6, 35 * cos(a), 35 * sin(a), 16)); } drill.push(cylX(317, 332, 14.5), cylX(321, 332, 3, 35 * cos(.5), 35 * sin(.5), 12));
     drill.push(cylX(-108, -72, 7.05, 0, 0, 24), latheX([[-108, 9], [-105.6, 7]], 24)); drill.push(box(-108, 7.8, -2.55, -89, 14, 2.55));
-    cr = cut(cr, fin(U(drill), 'ground')); add('crankshaft', { geo: cr, mot: { t: 'crank' } });
+    cr = cut(cr, fin(U(drill), 'ground'));
+    // round plugs that close the oil drillings, seen on one flank of each web
+    cyl.forEach(c => { const s = [0, 3].includes(c) ? 1 : -1; for (const o of [-1, 1]) { const px = D.cylX[c] + o * 20.5; const pz = (a, b, R) => cylZ(Math.min(a * s, b * s), Math.max(a * s, b * s), R, px, 30 * s, 24); cr = U(cut(cr, fin(pz(26, 40, 5.2), 'forged')), fin(pz(25.6, 28.8, 5.2), 'bronze')); } });
+    add('crankshaft', { geo: cr, mot: { t: 'crank' } });
     add('crank_woodruff_key', { geo: fin(rbKey(), 'steel'), mot: { t: 'crank' } });
     function rbKey() { return exZ(poly([[-106.9, 7.85], [-89.1, 7.85], [-89.1, 12.6], [-90, 13.3], [-104.5, 13.3], [-106.9, 11.6]]), -2.5, 2.5, .3); } }
 
@@ -92,7 +96,7 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
   const valveG = (hd, stem, len) => { const R = hd / 2, q = stem / 2, p = [[0, R - .3], [.15, R], [1, R], [1 + 2.6, R - 2.6]]; const y0 = 3.6, r0 = R - 2.6, rf = 11; for (let k = 1; k <= 10; k++) { const t = k / 10; p.push([y0 + 17 * Math.pow(t, 1.35), q + (r0 - q) * Math.pow(1 - t, 2.4)]); } p.push([len - 6.4, q], [len - 6, q - .75], [len - 4.6, q - .75], [len - 4.2, q], [len - .5, q], [len, q - .5]); return latheY(p, 56); };
   const at = (v, inl, s) => frameY(valvePt(v.c, v.side, inl, s), valveUp(inl));
   for (const inl of [true, false]) { const n = inl ? 'intake' : 'exhaust', len = inl ? D.lenIn : D.lenEx, g = fin(valveG(inl ? D.valveIn : D.valveEx, inl ? D.stemIn : D.stemEx, len), inl ? 'steel' : 'grey'); add(n + '_valves', VALVES.map(v => ({ geo: g, at: at(v, inl, V.bottom), mot: { t: 'valve', c: v.c, in: inl } })));
-    const sp = fin(coil(D.springH, D.d('intake_valve_springs', 'outer_diameter'), D.d('intake_valve_springs', 'wire'), inl ? 7.2 : 7), 'phosphate'); add(n + '_valve_springs', VALVES.map(v => ({ geo: sp, at: at(v, inl, V.seat - 1.2), mot: { t: 'spring', c: v.c, in: inl, H: D.springH } }))); }
+    const sp = fin(coil(D.springH, D.d('intake_valve_springs', 'outer_diameter'), D.d('intake_valve_springs', 'wire'), inl ? 7.2 : 7, { n: 12 }), 'phosphate'); add(n + '_valve_springs', VALVES.map(v => ({ geo: sp, at: at(v, inl, V.seat - 1.2), mot: { t: 'spring', c: v.c, in: inl, H: D.springH } }))); }
   const both = f => [true, false].flatMap(inl => VALVES.flatMap(v => f(v, inl)));
   const tip = inl => inl ? V.tipIn : V.tipEx, Rs = D.d('intake_valve_springs', 'outer_diameter') / 2;
   // keepers grip the groove 4.6-6 mm below the tip; retainer sits on the spring

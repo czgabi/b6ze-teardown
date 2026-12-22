@@ -8,6 +8,7 @@ const { abs, max, min, hypot, sqrt, PI, sin, cos } = Math;
 export function sculpt(L, f, [x0, y0, z0, x1, y1, z1], edge, finish, err = .045, maxLen = 40) {
   const { Manifold, Mesh } = L; const src = Manifold.levelSet(p => -f(p[0], p[1], p[2]), { min: [x0, y0, z0], max: [x1, y1, z1] }, edge, 0, -1).simplify(.02); if (src.status() !== 'NoError' || src.isEmpty()) throw new Error('sculpt failed ' + src.status());
   const g = src.getMesh(), np = g.numProp, nV = g.vertProperties.length / np, P = new Float64Array(nV * 3), T = Uint32Array.from(g.triVerts), nT = T.length / 3; for (let i = 0; i < nV; i++) for (let k = 0; k < 3; k++) P[i * 3 + k] = g.vertProperties[i * np + k];
+  for (let i = 0; i < nV; i++) { let x = P[i * 3], y = P[i * 3 + 1], z = P[i * 3 + 2]; const h = .05, d = f(x, y, z), gx = (f(x + h, y, z) - d) / h, gy = (f(x, y + h, z) - d) / h, gz = (f(x, y, z + h) - d) / h, l = gx * gx + gy * gy + gz * gz; if (l > .5 && Math.abs(d) < .4) { P[i * 3] -= gx * d / l; P[i * 3 + 1] -= gy * d / l; P[i * 3 + 2] -= gz * d / l; } }
   const Q = new Float64Array(nV * 11), adj = Array.from({ length: nV }, () => []), dead = new Uint8Array(nT), gone = new Uint8Array(nV), ver = new Uint32Array(nV);
   const nrm = (a, b, c, o) => { const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2], vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2]; o[0] = uy * vz - uz * vy; o[1] = uz * vx - ux * vz; o[2] = ux * vy - uy * vx; const l = Math.hypot(o[0], o[1], o[2]); if (l > 0) { o[0] /= l; o[1] /= l; o[2] /= l; } return l; };
   const at = i => [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]], n = [0, 0, 0];
@@ -20,12 +21,12 @@ export function sculpt(L, f, [x0, y0, z0, x1, y1, z1], edge, finish, err = .045,
   const offer = (u, v) => { const r = best(u, v); if (r && r[0] < lim) push([r[0], u, v, r[1], ver[u], ver[v]]); };
   for (let t = 0; t < nT; t++) for (let k = 0; k < 3; k++) { const a = T[t * 3 + k], b = T[t * 3 + (k + 1) % 3]; if (a < b) offer(a, b); }
   const ringOf = u => { const s = new Set(); for (const t of adj[u]) for (let k = 0; k < 3; k++) if (T[t * 3 + k] !== u) s.add(T[t * 3 + k]); return s; }, m = [0, 0, 0];
-  const keeps = (u, other, p) => { for (const t of adj[u]) { const v = [T[t * 3], T[t * 3 + 1], T[t * 3 + 2]]; if (v.includes(other)) continue; const a = v.map(at); nrm(...a, n); a[v.indexOf(u)] = p; const l = nrm(...a, m); const e = Math.max(Math.hypot(a[0][0] - a[1][0], a[0][1] - a[1][1], a[0][2] - a[1][2]), Math.hypot(a[2][0] - a[1][0], a[2][1] - a[1][1], a[2][2] - a[1][2]), Math.hypot(a[0][0] - a[2][0], a[0][1] - a[2][1], a[0][2] - a[2][2])); if (l < e * e * .02 || n[0] * m[0] + n[1] * m[1] + n[2] * m[2] < .9) return false; } return true; };
+  const keeps = (u, other, p) => { for (const t of adj[u]) { const v = [T[t * 3], T[t * 3 + 1], T[t * 3 + 2]]; if (v.includes(other)) continue; const a = v.map(at); const l0 = nrm(...a, n), q0 = l0 / Math.max(1e-9, (a[0][0] - a[1][0]) ** 2 + (a[0][1] - a[1][1]) ** 2 + (a[0][2] - a[1][2]) ** 2, (a[2][0] - a[1][0]) ** 2 + (a[2][1] - a[1][1]) ** 2 + (a[2][2] - a[1][2]) ** 2, (a[0][0] - a[2][0]) ** 2 + (a[0][1] - a[2][1]) ** 2 + (a[0][2] - a[2][2]) ** 2); a[v.indexOf(u)] = p; const l = nrm(...a, m); const e = Math.max(Math.hypot(a[0][0] - a[1][0], a[0][1] - a[1][1], a[0][2] - a[1][2]), Math.hypot(a[2][0] - a[1][0], a[2][1] - a[1][1], a[2][2] - a[1][2]), Math.hypot(a[0][0] - a[2][0], a[0][1] - a[2][1], a[0][2] - a[2][2])); if (l < e * e * Math.min(.02, q0) || (q0 > .004 && n[0] * m[0] + n[1] * m[1] + n[2] * m[2] < .9)) return false; } return true; };
   while (H.length) { const [, u, v, p, a, b] = pop(); if (gone[u] || gone[v] || ver[u] !== a || ver[v] !== b) continue; const ru = ringOf(u), rv = ringOf(v); let both = 0; for (const x of ru) if (rv.has(x)) both++; if (both !== 2 || !keeps(u, v, p) || !keeps(v, u, p)) continue;
     for (const t of adj[v]) { let k = 0; for (; k < 3; k++) if (T[t * 3 + k] === u) break; if (k < 3) { dead[t] = 1; continue; } for (k = 0; k < 3; k++) if (T[t * 3 + k] === v) T[t * 3 + k] = u; adj[u].push(t); } gone[v] = 1; adj[v] = []; const nb = new Set([...ru, ...rv]); nb.delete(u); nb.delete(v); for (const x of nb) adj[x] = adj[x].filter(t => !dead[t]); adj[u] = adj[u].filter(t => !dead[t]);
     P[u * 3] = p[0]; P[u * 3 + 1] = p[1]; P[u * 3 + 2] = p[2]; for (let k = 0; k < 11; k++) Q[u * 11 + k] += Q[v * 11 + k]; ver[u]++; for (const x of ringOf(u)) offer(u, x); }
   const id = new Int32Array(nV).fill(-1), V = [], F = []; for (let t = 0; t < nT; t++) if (!dead[t]) for (let k = 0; k < 3; k++) { const v = T[t * 3 + k]; if (id[v] < 0) { id[v] = V.length / 3; V.push(P[v * 3], P[v * 3 + 1], P[v * 3 + 2]); } F.push(id[v]); }
-  const o = new Manifold(new Mesh({ numProp: 3, vertProperties: new Float32Array(V), triVerts: new Uint32Array(F) })); if (o.status() !== 'NoError') throw new Error('sculpt: ' + o.status()); const r = L.fin(o, finish); L.sdfOf.set(r.originalID(), f); return r;
+  const o = new Manifold(new Mesh({ numProp: 3, vertProperties: new Float32Array(V), triVerts: new Uint32Array(F) })); if (o.status() !== 'NoError') throw new Error('sculpt: ' + o.status()); if (process.env.SCULPT) console.log("sculpt", nT, "->", o.numTri()); const r = L.fin(o, finish); L.sdfOf.set(r.originalID(), f); return r;
 }
 
 export default function ({ D, L, add, parts }) {
@@ -41,10 +42,10 @@ export default function ({ D, L, add, parts }) {
   const rnd = (a, b, r) => { a += r; b += r; const A = max(a, 0), B = max(b, 0); return sqrt(A * A + B * B) + min(max(a, b), 0) - r; }; // rounded edge between two faces
   const hump = (t, x0, x1, r) => (x, y, z) => { const e = rnd(hump2(y, z, HA - t, HB - t), x - x1, r); return max(e, x0 - x); };
   // ---- front arch: a stadium concentric with the two cam pulleys, with a D bulge over each
-  const R0 = 65, DA = 45, DB = 38, DY = 349;
+  const R0 = 65, DC = 65, DA = 42, DB = 36, DY = 349;
   const arch = (t, x0, x1, r, xb) => (x, y, z) => { const az = abs(z); const s = hypot(max(az - CAMZ, 0), max(y - CAMY, 0)) - (R0 - t); const a = rnd(s, abs(x - (x0 + x1) / 2) - (x1 - x0) / 2, r);
-    if (x > -120 || az > 135) return a; const u = abs(az - CAMZ) / (DA - t), v = max(0, y - DY) / (DB - t), n = 2.5; const F = (u ** n + v ** n) ** (1 / n) || 1e-6, k = F ** (1 - n); const e = (F - 1) / hypot(k * u ** (n - 1) / (DA - t), k * v ** (n - 1) / (DB - t), 1e-6);
-    const b = rnd(e, xb - x, max(3, 13 - t)); const h = max(9 - abs(a - b), 0) / 9; return min(a, b) - h * h * 9 * .25; };
+    if (x > -120 || az > 135) return a; const u = abs(az - DC) / (DA - t), v = max(0, y - DY) / (DB - t), n = 2.7; const F = (u ** n + v ** n) ** (1 / n) || 1e-6, k = F ** (1 - n); const e = (F - 1) / hypot(k * u ** (n - 1) / (DA - t), k * v ** (n - 1) / (DB - t), 1e-6);
+    const b = rnd(e, xb - x, max(3, 11 - t)); const h = max(9 - abs(a - b), 0) / 9; return min(a, b) - h * h * 9 * .25; };
   // only evaluate small features near their own box
   const near = (f, x0, y0, z0, x1, y1, z1, m = 12) => (x, y, z) => { const a = max(x0 - x, x - x1, 0), b = max(y0 - y, y - y1, 0), c = max(z0 - z, z - z1, 0); const q = hypot(a, b, c); return q > m ? q : f(x, y, z); };
   const vcyl = (x, z, r, y0, y1, e = 2) => near(S.cyl([x, y0, z], [x, y1, z], r, e), x - r, y0, z - r, x + r, y1, z + r);
@@ -69,7 +70,7 @@ export default function ({ D, L, add, parts }) {
   // raised rim of the arch's lower edge
   const outer2 = (x, y, z) => outer(x, y, z) - (x < -66 ? 1.3 * ss((FY + 8.5 - y) / 5) : 0);
   const cavity = S.U(4, hump(WALL, -72.5, X1 - WALL, 11), (x, y, z) => max(rnd(rnd(y - (FLOOR - WALL), x - 309, 3), abs(z) - 40, 1), -72.5 - x));
-  const archIn = arch(WALL, -137, -77.5, 10, -153);
+  const archIn = arch(2.8, -138.2, -77.5, 11, -153.5);
   const shell = (x, y, z) => { const a = outer2(x, y, z), b = -min(cavity(x, y, z), archIn(x, y, z)); const h = max(1.5 - abs(a - b), 0) / 1.5; return max(a, b) + h * h * 1.5 * .25; };
   // ---- underside: plug collars, bolt bosses, stiffening ribs, baffle seats
   const BAF = 371.2, PL = [[-1, 101, 294, 43, 87], [1, 9, 210, 43, 87]];
@@ -79,9 +80,10 @@ export default function ({ D, L, add, parts }) {
   const dots = [[-52, -65], [10, -90], [10, -40], [60, -90], [82, -65], [262, 90], [262, 41], [300, 65]].map(([x, z]) => inRib(flat((px, _, pz) => hypot(px - x, pz - z) - 4), 7.5));
   const seats = PL.map(([s, x0, x1, z0, z1]) => { const cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, hx = (x1 - x0) / 2 - 3, hz = (z1 - z0) / 2 - 3; return (x, y, z) => { const a = abs(x - cx) - hx, b = abs(z * s - cz) - hz; const q = hypot(max(a, 0), max(b, 0)) + min(max(a, b), 0); const f = abs(q) - 1.6; if (f > 8 || y < BAF - 8) return max(f, BAF - y); return max(f, BAF - y, cavity(x, y, z) - 2); }; });
   const collars = PLUG.map(x => vcyl(x, 0, 20.5, Y0, 356, 1)), vb = BV.map(x => vcyl(x, 0, 8.6, Y0, 356, 1));
-  const f = S.U(3, shell, collars, vb, seats, ribs, dots);
+  const pillars = BF.map(([x, z]) => { const p = vcyl(x, z, 11.5, Y0, 382, 3); return (px, y, pz) => { const a = p(px, y, pz); return a > 6 ? a : max(a, outerBody(px, y, pz)); }; });
+  const f = S.U(3, shell, collars, vb, seats, ribs, dots, pillars);
   // raised rims on the valley floor
-  let cover = sculpt(L, f, [-163, Y0 - 2, -146, 342, 411, 146], 2.4, 'castAl', .05);
+  let cover = sculpt(L, f, [-163, Y0 - 2, -146, 342, 411, 146], 2.4, 'castAl', .11);
   const rims = [...PLUG.map(x => L.latheY([[355, 19.4], [FLOOR + .1, 18.6], [FLOOR + .5, 18], [FLOOR + 1.3, 17.7], [FLOOR + 1.6, 17.3]], 64).translate([x, 0, 0])), ...BV.map(x => L.latheY([[355, 10.6], [FLOOR + .1, 9.9], [FLOOR + .7, 9.2], [FLOOR + 2.3, 8.7], [FLOOR + 2.8, 8.2]], 40).translate([x, 0, 0])), ...CLIP.map(([x, z]) => L.exY(L.roundCs(L.rect(x - 5, z - 4.5, x + 5, z + 9), 1.5), 355, FLOOR + 1.4, [0, .5]))];
   cover = cover.add(fin(U(rims), 'castAl'));
 
@@ -103,7 +105,7 @@ export default function ({ D, L, add, parts }) {
   const zd = [rp([[802, 218], [1074, 3], [1130, 3], [1130, 92], [858, 304], [780, 304]]), rp([[1074, 0], [1492, 0, 112], [1492, 304, 96], [1146, 304], [1146, 76], [1050, 160], [1000, 100]])];
   const mz = L.u2(m, aA(497, false), aA(1515, true), zd).subtract(L.u2(aCut(497), aCut(1515), rp([[1242, 90, 8], [1379, 90, 34], [1379, 226, 34], [1242, 226, 8]]))).add(L.u2(rp([[832, 2], [1026, 2], [922, 86], [832, 86]]), rp([[912, 304], [1107, 304], [1107, 224], [1012, 224]])));
   const [mx0, mx1] = raw('mazda_text_x'), mh = d('mazda_text_height'), mzz = d('mazda_text_z'), mb = mz.bounds(); const mazda = mz.translate(-mb.min[0], -mb.min[1]).scale([(mx1 - mx0) / (mb.max[0] - mb.min[0]), mh / (mb.max[1] - mb.min[1])]).translate(mx0, mzz - mh / 2);
-  for (const c of [dohc, mazda]) { const b = c.bounds(), z0 = b.min[1] - 3, z1 = b.max[1] + 3; const col = fin(L.exY(c, 366, 396), 'castAl'), skin = sculpt(L, hump(raised ? -relief : relief, -80, X1, 15), [b.min[0] - 4, 364, z0, b.max[0] + 4, 394, z1], 2, raised ? 'machAl' : 'castAl', .012);
+  for (const c of [dohc, mazda]) { const b = c.bounds(), z0 = b.min[1] - 3, z1 = b.max[1] + 3; const col = fin(L.exY(c, raised ? 385.6 : 378, 396), 'castAl'), skin = sculpt(L, hump(raised ? -relief : relief, -80, X1, 15), [b.min[0] - 4, 364, z0, b.max[0] + 4, 394, z1], 2, raised ? 'machAl' : 'castAl', .05);
     cover = raised ? cover.add(col.intersect(skin)) : cover.subtract(col.subtract(skin)); }
 
   // ---- machining ----
@@ -116,15 +118,15 @@ export default function ({ D, L, add, parts }) {
   const fill = L.latheY([[360, 18.7], ...thr, [396, 18.7], [398, 20.7]], 64).translate([FX, 0, FZ]);
   const pcvM = L.frameY(pcvP, pcvU);
   cover = cut(cover, M(bolts.map(([x, z]) => L.cylY(FY - 1, EAR + 3, 3.4, x, z)), BF.map(([x, z]) => L.cylY(FY - 1, LIP + 3, 3.4, x, z)), BV.map(x => L.cylY(FY - 1, FLOOR + 6, 3.4, x, 0)), PLUG.map(x => L.latheY([[FY - 1, 14.5], [FLOOR + 1, 14.5], [FLOOR + 3, 16.5]], 56).translate([x, 0, 0])), fill,
-    L.cylZ(85, 104, 4.4, BRX, BRY), L.cylZ(101, 118, 6, BRX, BRY), L.latheY([[0, 10], [19.7, 10], [21.5, 11.8]], 48).transform(pcvM), L.cylY(FY, 360, 4.2, 327, -28.5), L.cylY(FY, 360, 4.2, 321, 119),
-    [-1, 1].map(s => L.cylX(-79, -71, 28.1, CAMY, s * CAMZ)), L.cylX(309, 325, 28.1, CAMY, -CAMZ), CLIP.map(([x, z]) => L.cylY(355.5, 362, 1.95, x, z, 16)), L.latheY([[0, 14.6], [.8, 15.4], [1, 15.4]], 40).transform(L.frameY(onPcv(20.2), pcvU)).subtract(L.latheY([[-1, 14.4], [3, 14.4]], 40).transform(L.frameY(onPcv(20.2), pcvU)))));
+    bolts.map(([x, z]) => L.cylY(EAR + .4, EAR + 14, 7.7, x, z)), BF.map(([x, z]) => L.cylY(LIP + .4, LIP + 15, 8.3, x, z)), L.cylY(0, 8, 17.5).transform(L.frameY(onPcv(20.2), pcvU)), L.cylZ(85, 104, 4.4, BRX, BRY), L.cylZ(101, 118, 6, BRX, BRY), L.latheY([[0, 10], [19.7, 10], [21.5, 11.8]], 48).transform(pcvM), L.cylY(FY, 360, 4.2, 327, -28.5), L.cylY(FY, 360, 4.2, 321, 119),
+    [-1, 1].map(s => L.cylX(-79, -71, 28.1, CAMY, s * CAMZ)), L.cylX(309, 325, 28.1, CAMY, -CAMZ), CLIP.map(([x, z]) => L.cylY(355.5, 362, 1.95, x, z, 16))));
 
   // ---- gasket and its groove ----
   const rr = (x0, z0, x1, z1, r) => L.roundCs(L.rect(x0, z0, x1, z1), r), GH = 3.2;
   const inZ = L.rect(-200, -111.5, 400, 111.5), ring = L.u2(bolts.map(([x, z]) => L.ring2(8.2, 4.6, x, z))).intersect(L.rect(-73, -111.5, 400, 111.5));
   let main = rr(-78, -110, 315.5, 110, 5).subtract(rr(-73.6, -105.8, 311.4, 105.8, 3)).subtract(L.u2(bolts.map(([x, z]) => L.circ(4.6, x, z)))).add(ring).subtract(L.u2([-1, 1].map(s => L.rect(-82, s * CAMZ - 27.2, -70, s * CAMZ + 27.2)), L.rect(308, -CAMZ - 27.2, 318, -CAMZ + 27.2)));
   const web = L.u2(PLUG.map(x => L.ring2(17, 14.9, x, 0)), BV.map(x => L.ring2(6.6, 4.4, x, 0)));
-  const bul = L.u2([-1, 1].map(s => L.rect(-155.2, s * CAMZ - DA + 1.8, -130, s * CAMZ + DA - 1.8))).add(rr(-139.2, -139.2, -71.8, 139.2, 12)); const aw = 2.3;
+  const bul = L.u2([-1, 1].map(s => L.rect(-155.2, s * DC - DA + 1.8, -130, s * DC + DA - 1.8))).add(rr(-139.2, -139.2, -71.8, 139.2, 12)); const aw = 2.3;
   const front = bul.subtract(bul.offset(-aw, 'Miter', 2)).subtract(L.rect(-100, -110, -60, 110)).add(L.u2([-1, 1].map(s => L.rect(-78, min(s * 104, s * 139), -78 + aw, max(s * 104, s * 139))))).subtract(L.u2(BF.map(([x, z]) => L.circ(4.4, x, z)))).intersect(L.rect(-170, -141, -71, 141));
   const halfRing = (x0, x1, z, ri, ro) => L.exX(L.ring2(ro, ri, z, CAMY).intersect(L.rect(z - 40, FY - 1, z + 40, CAMY + 40)), x0, x1);
   const arcs = [halfRing(-77.5, -73, -CAMZ, 27, 28.1), halfRing(-77.5, -73, CAMZ, 27, 28.1), halfRing(311.4, 315.5, -CAMZ, 27, 28.1)];
@@ -132,7 +134,7 @@ export default function ({ D, L, add, parts }) {
   const groove = U(L.exY(gM.offset(.05, 'Miter', 2), FY - 2, FY + GH), L.exY(web.offset(.05, 'Round', 2, 24), FY - 2, FY + 2), L.exY(front.offset(.05, 'Miter', 2), FY - 2, FY + 2.2));
   cover = cut(cover, fin(groove, 'castAl'));
   const gasket = fin(U(L.exY(gM, FY - 1, FY + GH), L.exY(web, FY - 1, FY + 2), L.exY(front, FY, FY + 2.2), arcs), 'rubber');
-  add('cam_cover', [cover, fin(L.latheRing([[0, 4.4], [0, 6], [30, 6], [31, 6.6], [32.5, 6.6], [34, 5.4], [34, 4.4]], 28).translate([BRX, BRY, 103.6]), 'zincYellow')]);
+  add('cam_cover', [cover, fin(L.latheRing([[0, 4.4], [0, 6], [30, 5.9], [31, 6], [32.5, 6], [34, 5.2], [34, 4.4]], 28).translate([BRX, BRY, 103.6]), 'steel')]);
   add('cam_cover_gasket', gasket);
 
   // ---- bolts ----
@@ -141,10 +143,10 @@ export default function ({ D, L, add, parts }) {
 
   // ---- baffles: pressed plates with embossed drains, each on its own screws ----
   const scr = (x, y, z) => L.latheY([[-1.6, 2.2], [-1, 3.4], [0, 3.6]], 16).translate([x, y, z]);
-  const plate = (cs2, holes, y0, dents) => { let p = L.exY(L.roundCs(cs2, 3).subtract(L.u2(holes)), y0, y0 + 1.2, .3); const dn = dents.map(([x, z, a, b]) => L.exY(L.slot(x, z - b, x, z + b, a), y0 - 1.4, y0 + .6, [1, 0])); return p.add(U(dn)); };
+  const plate = (cs2, holes, y0, dents) => { let p = L.exY(L.roundCs(cs2, 3).subtract(L.u2(holes)), y0, y0 + 1.2, .3); const dn = dents.map(([x, z, a, b]) => L.exY(L.slot(x, z - b, x, z + b, a), y0 - 2.2, y0 + .6, [1.5, 0])); return p.add(U(dn)); };
   const plates = PL.map(([s, x0, x1, z0, z1]) => { const z = s < 0 ? [-z1, -z0] : [z0, z1], sc = [[x0 + 4, z[0] + 4], [x1 - 4, z[0] + 4], [x0 + 4, z[1] - 4], [x1 - 4, z[1] - 4], [(x0 + x1) / 2, z[0] + 4]]; const c = (z[0] + z[1]) / 2;
     const slab = plate(L.rect(x0, z[0], x1, z[1]), [], BAF - 1.2, [[x0 + 24, c + 8, 5, 5], [x0 + 62, c + 8, 5, 5], [x0 + 112, c + 2, 6, 11]]); return U(fin(slab, 'baffle'), fin(U(sc.map(([x, y]) => scr(x, BAF - 1.2, y))), 'zinc')); });
-  const vx0 = 60, vx1 = 196, vy = FLOOR - WALL - 4.4; const vh = [L.circ(21, PLUG[1], 0), L.circ(21, PLUG[2], 0), L.circ(9.4, BV[1], 0)];
+  const vx0 = 60, vx1 = 196, vy = FLOOR - WALL - 4.4; const vh = [L.circ(23, PLUG[1], 0), L.circ(23, PLUG[2], 0), L.circ(11.4, BV[1], 0)];
   const vplate = U(fin(plate(L.rect(vx0, -28, vx1, 28), vh, vy, [[107, 14, 4, 5], [149, 14, 4, 5]]), 'baffle'), fin(U([[vx0 + 5, -23], [vx1 - 5, -23], [vx0 + 5, 23], [vx1 - 5, 23]].map(([x, z]) => [scr(x, vy, z), L.cylY(vy + 1.2, FLOOR - WALL, 3, x, z, 16)])), 'zinc'));
   add('cam_cover_baffles', [...plates, vplate]);
 
@@ -158,9 +160,9 @@ export default function ({ D, L, add, parts }) {
     add('oil_filler_cap', [cap, fin(L.latheRing([[397.3, 18], [397.3, 24], [398.4, 24], [398.4, 24.7], [397.6, 24.7], [397.3, 24.7]], 48).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]).subtract(L.latheY([[396, 17.4], [397.6, 17.4], [397.6, 24.6], [402, 24.6]], 48)).translate([FX, 0, FZ]), 'rubber')]); }
 
   // ---- PCV valve and grommet, built along the boss axis ----
-  { const g = L.latheRing([[4, 6.4], [4, 11], [6, 11.2], [8.5, 10], [21.5, 10], [21.5, 13], [24.5, 13], [25.5, 12], [25.5, 6.4]].map(([a, r]) => [a, r]), 40).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]);
+  { const g = L.latheRing([[4, 6.4], [4, 9.2], [5.5, 10], [20.2, 10], [20.2, 13], [24.5, 13], [25.5, 12], [25.5, 6.4]].map(([a, r]) => [a, r]), 40).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]);
     const v = cut(L.latheY([[3, 5], [4.5, 6.4], [25.5, 6.4], [25.6, 9], [28.5, 9], [28.6, 6.6], [33, 6.6], [35, 4.4], [43.5, 4.4], [44.5, 5.2], [46, 5.2], [48, 3.8]], 40), L.latheY([[2, 3], [30, 3], [31, 2.2], [50, 2.2]], 20)); const at = pcvM;
-    add('pcv_valve', [{ geo: fin(g.subtract(L.latheY([[8.5, 20], [21.5, 20]], 40).subtract(L.latheY([[8, 9.95], [22, 9.95]], 40))), 'rubber'), at }, { geo: fin(v, 'zincYellow'), at }]); }
+    add('pcv_valve', [{ geo: fin(g, 'rubber'), at }, { geo: fin(v, 'zincYellow'), at }]); }
 
   // ---- breather: hose from the stub, bright pipe down the front corner and across the lip, hose to the intake pipe ----
   { const hr = d('hose_diameter', 'breather_hose') / 2, pr = d('pipe_diameter', 'breather_hose') / 2; const PY = 360.5, ZS = 152, PX = -166;
@@ -169,9 +171,9 @@ export default function ({ D, L, add, parts }) {
     const clamp = (p, dir, r) => { const c = L.latheRing([[-4, r], [-4, r + .8], [4, r + .8], [4, r]], 32).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]); return U(c, L.box(r, -4, -3, r + 7, 4, -1.8), L.box(r, -4, 1.8, r + 7, 4, 3), L.box(r - .4, -4, -3, r + .8, 4, 3).subtract(L.latheY([[-5, r], [5, r]], 32))).transform(L.frameY(p, dir, [0, 1, 0])); };
     const e = pipe[pipe.length - 1], q = pipe[pipe.length - 2], u = L.nrm(e.map((v, i) => v - q[i])), al = (s, y = 0) => e.map((v, i) => v + u[i] * s + (i === 1 ? y : 0));
     const h2 = L.spline([al(-16), al(-2), al(14), al(30, 3), al(46, 8)], 7);
-    add('breather_hose', [fin(L.tube(h1, hr + .6, pr, { n: 20 }), 'rubber'), fin(L.tube(h2, hr + .6, pr, { n: 20 }), 'rubber'), fin(U(clamp([BRX, BRY, 126], [0, 0, 1], hr + .6), clamp([-72, PY, ZS], [-1, 0, 0], hr + .6), clamp(al(-8), u, hr + .6)), 'zinc')]);
+    add('breather_hose', [fin(L.tube(h1, hr + .6, pr + .1, { n: 20 }), 'rubber'), fin(L.tube(h2, hr + .6, pr, { n: 20 }), 'rubber'), fin(U(clamp([BRX, BRY, 126], [0, 0, 1], hr + .7), clamp([-72, PY, ZS], [-1, 0, 0], hr + .7), clamp(al(-8), u, hr + .7)), 'zinc')]);
     // each clip: a strap round the pipe with a tab under the lip bolt
-    const clip = (x, z) => { const y = LIP + .4; const arm = L.exZ(L.rect(PX, y, x + 7, y + 1.6).add(L.circ(pr + 1.6, PX, PY - .5)).subtract(L.circ(pr, PX, PY - .5)), z - 6.5, z + 6.5, .3); return arm.subtract(L.cylY(y - 1, y + 3, 3.3, x, z)); };
+    const clip = (x, z) => { const y = LIP + .4; const arm = L.exZ(L.rect(PX, y, x + 5.4, y + 1.6).add(L.circ(pr + 1.6, PX, PY - .5)).subtract(L.circ(pr, PX, PY - .5)), z - 5.5, z + 5.5, .3); return arm.subtract(L.cylY(y - 1, y + 3, 3.3, x, z)); };
     const p = L.tube(pipe, pr, pr - 1.2, { n: 20 }); const cl = U(BF.map(([x, z]) => clip(x, z))).subtract(L.sweep(pipe, pr, { n: 20 }));
     add('breather_metal_pipe', U(fin(p, 'zinc'), fin(cl, 'zinc'))); }
 
@@ -180,7 +182,7 @@ export default function ({ D, L, add, parts }) {
     c = U(c, t, L.exY(L.h2(L.circ(4.6, 0, 0), L.rect(-6, 3, 6, 6)), 1.4, 3.4, .3), L.exY(L.rect(-6, 3, 6, 8), 1.4, 3.4)).subtract(L.cylY(0, 6, 2, 0, 0, 16)); 
     const comb = fin(U(c.subtract(L.box(-5, 3.41, -5, 5, 30, 4.4)), c.intersect(L.box(-99, 3.4, 4.4, 99, 40, 20))), 'plastic');
     // teeth stand behind the screw, against the exhaust hump
-    let k = L.exZ(L.rect(-W / 2, 3, W / 2, 9), 5.2, 8.2, .4); k = U(k, t.map(q => q.translate([0, 0, 6.7])), L.exY(L.h2(L.circ(4.6, 0, 0), L.rect(-6, 4, 6, 8)), 1.4, 3.4, .3), L.exY(L.rect(-6, 5, 6, 8.2), 1.4, 5)).subtract(L.cylY(0, 6, 2, 0, 0, 16)); const kk = fin(k, 'plastic');
-    const sc = L.bolt({ d: 3.9, L: 5.6, af: 7, head: 3, flange: 9, finish: 'zinc' });
+    let k = L.exZ(L.rect(-W / 2, 3.4, W / 2, 9), 3.7, 6.3, .4); k = U(k, t.map(q => q.scale([1, 1, .72]).translate([0, .4, 5])), L.exY(L.h2(L.circ(4.6, 0, 0), L.rect(-5, 2, 5, 5.6)), 1.4, 3.4, .3), L.exY(L.rect(-5, 4, 5, 6), 2, 5)).subtract(L.cylY(0, 6, 2, 0, 0, 16)); const kk = fin(k, 'plastic');
+    const sc = L.bolt({ d: 3.9, L: 5.6, af: 5.5, head: 2.6, flange: 7, finish: 'zinc' });
     add('plug_wire_protectors', CLIP.flatMap(([x, z]) => [{ geo: kk, at: L.tr(x, FLOOR, z) }, { geo: sc, at: L.tr(x, FLOOR + 3.4, z) }])); }
 }
