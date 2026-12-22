@@ -854,11 +854,11 @@
     "error": null
    },
    "outlet_offset_from_flange": {
-    "value": 100,
+    "value": 76,
     "unit": "mm",
     "confidence": "INFERRED",
-    "method": "scaled from B-83, figures 05U0BX-256 and 257: distance of the outlet centre out from the head flange",
-    "error": "+/-15"
+    "method": "side view from B-83, figures 05U0BX-256 and 257; how far out it sits follows from the tubes having to fit under the heat shield. The photo hides the outlet",
+    "error": "+/-20"
    }
   },
   "exhaust_manifold_heat_shield": {
@@ -870,17 +870,17 @@
     "error": null
    },
    "width_x": {
-    "value": 366,
+    "value": 350,
     "unit": "mm",
     "confidence": "INFERRED",
-    "method": "scaled from B-83, figure 05U0BX-257",
+    "method": "scaled from B-83, figure 05U0BX-257, ends corrected from an engine bay photo",
     "error": "+/-15"
    },
    "height": {
-    "value": 272,
+    "value": 300,
     "unit": "mm",
     "confidence": "INFERRED",
-    "method": "scaled from B-83, figure 05U0BX-257",
+    "method": "scaled from B-83, figure 05U0BX-257, top edge corrected from an engine bay photo",
     "error": "+/-15"
    }
   },
@@ -1379,9 +1379,9 @@
    "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-80 (figure 05U0BX-248) and the catalogue figure, leaf n923, about +/-15 mm."
   },
   "exhaust_manifold_heat_shield": {
-   "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. A small embossed do-not-touch hand sits in the middle. Four bolts.",
-   "reasoning": "Place inferred: Read off the factory line drawing by scaling on known sizes, B-83 (figure 05U0BX-257), about +/-15 mm.",
-   "position": "Over the manifold's outer side, from just under the cam cover edge (Y about 287) down to the collector, out to Z about +258."
+   "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. An embossed do-not-touch hand with the word HOT sits in the middle. Four bolts.",
+   "reasoning": "Outline and bolts from the factory drawing B-83 (figure 05U0BX-257), about +/-15 mm. Depth from one engine bay photo with its camera solved, about +/-10 mm; below Y 118 the photo hides it, so that depth is a fit. The car in the photo shows no upper bolts, so it may carry the other of the two shields in the catalogue (380A and 380B).",
+   "position": "Starts at the head just under the cam cover edge (Y about 312, Z about 115) and slopes out like a roof over the pipes, to Z about +205 at mid height and about +230 at the foot."
   },
   "oil_drain_plug": {
    "position": "INTAKE side of the sump, low, about X 259, in a recess just ahead of the rear flange (D-7, D-8).",
@@ -1400,7 +1400,11 @@
    "description": "Lower half of the thermostat housing, with two hose nipples side by side at the bottom (E-8): one from the air valve, one to the water inlet pipe."
   },
   "exhaust_manifold": {
-   "position": "Flange on the head's exhaust face, Y about 236. The runners reach out to Z about +240, then sweep DOWN and REARWARD to an outlet near X 269, Y 28, tilted about 45 degrees."
+   "position": "Flange on the head's exhaust face, Y about 236. The runners reach out to Z about +197, then sweep DOWN and REARWARD to an outlet near X 269, Y 28, Z 186, tilted about 45 degrees."
+  },
+  "exhaust_manifold_studs": {
+   "position": "Four along the top of the ports at X -29, 85, 171 and 285; five along the bottom at X -29, 44, 128, 212 and 285.",
+   "reasoning": "Nine studs are drawn in the factory view. Their spacing was measured from a printable port cover made for this head. The height of the pattern above the crank and the 40 mm stud length are inferred: the two lower nuts behind pipes 1 and 4 have to clear their studs before they can drop out."
   },
   "exhaust_manifold_gasket": {
    "position": "Against the head, under the second gasket."

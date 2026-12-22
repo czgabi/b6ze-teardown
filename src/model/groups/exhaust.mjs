@@ -17,18 +17,19 @@ export default function ({ D, L, add, parts }) {
 
   const M8x20 = bolt({ d: 8, L: 20, af: 12, flange: 17.5, finish: 'zinc' });
   // ---------------- manifold ----------------
-  const O = [269, 28, 200], A = nrm([-.71, .704, 0]), Uv = nrm([.704, .71, 0]), Wv = nrm(crs(A, Uv)).map((v, i, w) => w[2] > 0 ? v : -v); // collector frame: A up the pipe, Uv rearward, Wv outward
+  // Depths follow photo eng3 (a complete 1.6 seen from above): the shield hugs the runners, so the bundle stays within z 197 and the collector leans outward on its way down to clear the end plate.
+  const O = [269, 28, 186], A = nrm([-.71, .704, -.30]), Uv = nrm([.704, .71, 0]), Wv = nrm(crs(A, Uv)).map((v, i, w) => w[2] > 0 ? v : -v); // collector frame: A up the pipe, Uv rearward, Wv outward
   const cP = (s, u = 0, w = 0) => add3(O, [A, s], [Uv, u], [Wv, w]); const RO = 20.5, RI = 18.3, CT = 96, K = 18.6;
-  const ends = [[-K, K], [-K, -K], [K, -K], [K, K]], run = [
-    [[0, 237, 134], [5, 240, 162], [26, 242, 190], [62, 238, 209], [100, 216, 217], [128, 178, 219], [152, 134, 219]],
-    [[85.5, 235, 126], [87, 229, 142], [95, 212, 158], [112, 182, 170], [136, 146, 176], [158, 115, 180]],
-    [[171.5, 234, 126], [173, 227, 142], [180, 209, 158], [186, 180, 170], [190, 152, 177]],
-    [[256.5, 237, 134], [254, 241, 162], [243, 246, 190], [226, 245, 210], [206, 228, 218], [195, 196, 219], [193, 160, 219]]];
+  const ends = [[-K, K], [-K, -K], [K, -K], [K, K]], OV = [[.05, .2], [.52, .86], [.52, .86], [.05, .2]] /* where each tube turns from the port's oval to round: the two inner ones stay oval while they pass behind the outer ones */, run = [
+    [[1.5, 235, 124], [10, 234, 135], [27, 234.4, 139.6], [44, 234.8, 144.2], [59, 229.3, 148.6], [75, 219, 156], [91, 205.5, 162.5], [110, 189, 169], [132, 160, 173], [152, 130, 172.5]],
+    [[85.7, 233.5, 117], [87, 226, 122], [91, 213, 124], [99, 196, 128], [111, 177, 134], [130, 150, 135], [153, 120, 134]],
+    [[171.3, 233.5, 117], [171, 226, 122], [171, 213, 125], [173, 196, 131], [178, 172, 136], [188, 145, 137]],
+    [[255, 235, 124], [246.5, 236, 135], [229, 237, 140.8], [213, 235.3, 144], [199.5, 222, 152], [192, 202, 161.5], [190, 175, 170], [192.5, 150, 172]]];
   const paths = run.map((r, i) => spline([[CX[i], PY, 101], [CX[i], PY, 114], ...r, cP(CT + 22, ...ends[i]), cP(CT + 2, ...ends[i]), cP(CT - 8, ...ends[i])], 4).filter((p, k, a) => !k || hypot(...p.map((v, j) => v - a[k - 1][j])) > .5));
-  const sec = (r0, t0) => t => { const k = st(.03, .17, t), r = r0 - 1.2 * st(.86, .97, t); return [(22 + t0) * (1 - k) + r * k, (11 + t0) * (1 - k) + r * k, 3.4 * (1 - k) + 2 * k]; };
-  const outs = paths.map(p => loft(p, sec(RO, 2.4), 30)), ins = paths.map(p => loft([[p[0][0], p[0][1], 96], ...p, add3(p[p.length - 1], [A, -6])], sec(RI, 0), 22));
+  const sec = (r0, t0, ov) => t => { const k = st(...ov, t), r = r0 - 1.7 * st(.62, .86, t), flat = 1.4 * (st(.1, .2, t) - st(...ov, t)) * (ov[0] > .3); return [(22 + t0) * (1 - k) + r * k, (11 + t0 - flat) * (1 - k) + r * k, 3.4 * (1 - k) + 2 * k]; };
+  const outs = paths.map((p, i) => loft(p, sec(RO, 2.4, OV[i]), 30)), ins = paths.map((p, i) => loft([[p[0][0], p[0][1], 96], ...p, add3(p[p.length - 1], [A, -6])], sec(RI, 0, OV[i]), 22));
   const colPath = [0, 8, 18, 34, 50, 66, 82, CT].map(s => cP(s)), colIn = [-6, 8, 18, 34, 50, 66, 82, CT - 4].map(s => cP(s));
-  const cs = g => t => { const k = st(.1, .8, t); return [(32 + 7.5 * k) - g, (32 + 7.5 * k) - g, 2 + 2.2 * k]; };
+  const cs = g => t => { const k = st(.1, .8, t); return [(32 + 6.5 * k) - g, (32 + 6.5 * k) - g, 2 + 2.2 * k]; };
   const col = loft(colPath, cs(0), 44, Uv), colI = loft(colIn, cs(2.4), 40, Uv);
   // B-83 figure 256: one straight bottom edge with square corners, lobes along the top edge only. The two end lobes carry a spare hole beside the stud.
   const mir = p => p.map(([x, y]) => [256.5 - x, y]), hullP = p => L.CrossSection.hull(p), spare = [[0, 266.6], [256.5, 266.6]];
@@ -43,20 +44,21 @@ export default function ({ D, L, add, parts }) {
     ...ends.map(([u, w]) => bead(loop(28, (c, s) => cP(CT + .5, u + 19.6 * c, w + 19.6 * s)), 2.2, 2)),
     bead(rings(colPath, cs(0), 36, Uv)[7].map(p => add3(p, [A, -.6])), 1.7, 2), bead(loop(32, (c, s) => cP(8.6, 32.4 * c, 32.4 * s)), 2.4, 2));
   // oxygen sensor boss on the rear of the collector
-  const sD = nrm(add3([0, 0, 0], [Uv, 1], [A, -.25], [Wv, .1])), sP = cP(43, 37.4, 2);
+  const sD = nrm(add3([0, 0, 0], [Uv, 1], [A, -.25], [Wv, .1])), sP = cP(43, 36.8, 2);
   const boss = place(latheY([[-6, 13], [6, 13], [7, 12]], 32), sP, sD);
 
   // ---------------- heat shield: a pressed sheet drawn over the tubes ----------------
-  // B-83 figure 257: a band across all four ports, then a tongue leaning rearward down to just above the outlet flange
-  const prof = [[287, 160], [272, 212], [257, 243], [234, 255], [205, 257], [0, 257]];
-  const side = [[-52, 264], [-54, 242], [-49, 227], [-30, 219], [2, 214], [44, 211], [72, 197], [90, 166], [111, 140], [146, 78], [169, 44], [198, 23], [222, 15]], rear = [[280, 65], [268, 88], [248, 126], [238, 164], [245, 198], [268, 219], [304, 230], [311, 243], [312, 264]];
-  const cl = (a, n) => spline(a.map(p => [...p, 0]), n).map(p => [p[0], p[1]]); const eF = cl(side, 6), eR = cl(rear, 6); const outl = [...eF, [236, 18], [250, 32], [265, 47], ...eR, [310, 273], [305, 280], [298, 284.5], [289, 286.5], [225, 287], [128, 287], [32, 287], [-30, 286.5], [-39, 284.5], [-46, 280], [-50.5, 273]];
+  // Outline from B-83 figure 257: a band across all four ports, then a tongue leaning rearward down to just above the outlet flange.
+  // Depth from photo eng3: it starts at the head just under the cam cover lip and slopes out like a roof; both ends of the band curl back to the head.
+  const prof = [[318, 111], [312, 115], [293, 130], [270, 145], [243, 165], [215, 184], [185, 200], [150, 206], [118, 207], [92, 210], [64, 217], [40, 224], [0, 232]];
+  const side = [[-52, 264], [-54, 242], [-49, 227], [-30, 219], [2, 214], [44, 211], [72, 197], [90, 166], [111, 140], [146, 78], [169, 44], [194, 24], [209, 16]], rear = [[274, 73], [260, 94], [242, 126], [233, 164], [240, 198], [257, 216], [278, 222], [290, 232], [293, 250], [293, 266]];
+  const cl = (a, n) => spline(a.map(p => [...p, 0]), n).map(p => [p[0], p[1]]); const eF = cl(side, 6), eR = cl(rear, 6); const outl = [...eF, [222, 20], [236, 34.5], [250, 48.5], [262, 61], ...eR, [292, 288], [289, 299], [283, 307], [274, 311], [212, 312], [204, 310], [198, 306], [170, 306], [164, 310], [156, 312], [86, 312], [78, 310], [72, 306], [34, 306], [28, 310], [20, 312], [-8, 312], [-15, 310], [-22, 304], [-38, 302], [-46, 297], [-50, 289], [-52, 277]] /* the top edge dips under the cover bolt bosses and the lifting eye */;
   const segD = (E, x, y) => { let d = 1e9; for (let i = 0; i < E.length - 1; i++) { const [ax, ay] = E[i], [bx, by] = E[i + 1], ux = bx - ax, uy = by - ay, k = max(0, min(1, ((x - ax) * ux + (y - ay) * uy) / (ux * ux + uy * uy))); d = min(d, hypot(x - ax - ux * k, y - ay - uy * k)); } return d; };
   const slope = prof.map((_, k) => { const a = prof[max(0, k - 1)], b = prof[min(prof.length - 1, k + 1)]; return k === prof.length - 1 ? 0 : (b[1] - a[1]) / (b[0] - a[0]); });
   const hBase = y => { let i = 0; while (i < prof.length - 2 && y < prof[i + 1][0]) i++; const [y0, z0] = prof[i], [y1, z1] = prof[i + 1], w = y1 - y0, t = max(0, min(1, (y - y0) / w)); return z0 * (1 + 2 * t) * (1 - t) ** 2 + slope[i] * w * t * (1 - t) ** 2 + z1 * t * t * (3 - 2 * t) + slope[i + 1] * w * t * t * (t - 1); };
-  const sheetRaw = (x, y) => { const f = 1 - st(0, 20, segD(eF, x, y)), r = 1 - st(0, 18, segD(eR, x, y)), low = 1 - st(236, 276, y); return hBase(y) - (13 * f * f + 11 * r * r) * low; };
-  const SB = [[8, 246, 240, 76], [143, 148, 256, 36], [252, 237, 242, 78], [222, 64, 256, 36]]; // x, y, seat height, length of the clip's legs
-  const sheet = (x, y) => { let z = sheetRaw(x, y); for (const b of SB) z += (b[2] - z) * (1 - st(11, 38, hypot(x - b[0], y - b[1]))); return z; };
+  const sheetRaw = (x, y) => { const f = 1 - st(0, 20, segD(eF, x, y)), r = 1 - st(0, 18, segD(eR, x, y)), low = 1 - st(236, 276, y), end = st(-54, 8, x) * (1 - st(262, 303, x) * st(170, 205, y)), z = hBase(y); return 116 + (z - 116) * end - (11 * f * f + 9 * r * r) * low * end; };
+  const SB = [[8, 246, 164, 49], [143, 148, 206, 34], [240, 237, 167, 46], [222, 64, 217, 30]]; // x, y, seat height, length of the clip's legs
+  const sheet = (x, y) => { let z = sheetRaw(x, y); for (const b of SB) z += (b[2] - z) * (1 - st(15.5, 40, hypot(x - b[0], y - b[1]))); return z; };
   // even grid over a rectangle, two skins at o0 and o1 above the drawn surface, trimmed by an outline
   const drape = (cs, o0, o1, step) => { const b = cs.bounds(), x0 = b.min[0] - 1, y0 = b.min[1] - 1, nx = Math.ceil((b.max[0] + 1 - x0) / step), ny = Math.ceil((b.max[1] + 1 - y0) / step), V = [], F = [], N = (nx + 1) * (ny + 1);
     for (const o of [o0, o1]) for (let j = 0; j <= ny; j++) for (let i = 0; i <= nx; i++) { const x = x0 + i * step, y = y0 + j * step; V.push(x, y, sheet(x, y) + o); }
@@ -67,8 +69,9 @@ export default function ({ D, L, add, parts }) {
     const shell = drape(cs2, 0, 1.2, 2.8), edge = []; for (let i = 0; i < outl.length; i++) { const a = outl[i], b = outl[(i + 1) % outl.length], n = max(1, round(hypot(a[0] - b[0], a[1] - b[1]) / 9)); for (let k = 0; k < n; k++) { const x = a[0] + (b[0] - a[0]) * k / n, y = a[1] + (b[1] - a[1]) * k / n; edge.push([x, y, sheet(x, y) + .6]); } }
     const rim = sweep(edge, 2.3, { n: 8, closed: true });
     // warning mark: a hand in a slanted frame
-    const sq = (h, r) => roundCs(rect(-h, -h, h, h), r), hand = u2(h2(circ(4, -5, -11), circ(4, 6, -11), circ(3, -8, 0), circ(3, 8, 0)), slot(-8.6, 0, -10.5, 12, 2.1), slot(-3.2, 0, -3.8, 16.5, 2.2), slot(2.4, 0, 2.8, 16.5, 2.2), slot(7.8, 0, 9.4, 13, 2.1), slot(8, -8, 15.5, 1, 2.3));
-    const mark = u2(sq(28, 6).subtract(sq(24.4, 3.5)), hand.translate(0, 1.5).scale([1.18, 1.18])).rotate(-11).translate(187, 187).simplify(.03);
+    const bar = (x0, y0, x1, y1, w = 1.1) => h2(circ(w, x0, y0, 12), circ(w, x1, y1, 12)), hand = u2(h2(circ(4, -5, -11), circ(4, 6, -11), circ(3, -8, 0), circ(3, 8, 0)), slot(-8.6, 0, -10.5, 12, 2.1), slot(-3.2, 0, -3.8, 16.5, 2.2), slot(2.4, 0, 2.8, 16.5, 2.2), slot(7.8, 0, 9.4, 13, 2.1), slot(8, -8, 15.5, 1, 2.3)).translate(-1, 9).scale([1, .86]);
+    const strike = [[-16, -7, 16, 21], [-16, 21, 16, -7]], hot = u2(bar(-15, -23, -15, -14), bar(-8, -23, -8, -14), bar(-15, -18.5, -8, -18.5), circ(5.6, 0, -18.5).subtract(circ(3.4, 0, -18.5)), bar(8, -14, 16, -14), bar(12, -23, 12, -14));
+    const mark = u2(roundCs(rect(-27, -31, 27, 31), 5).subtract(roundCs(rect(-24, -28, 24, 28), 3)), hand.subtract(u2(...strike.map(q => bar(...q, 2.6)))), ...strike.map(q => bar(...q, 1.2)), hot).transform([1, 0, 0, -.25, 1, 0, 138, 219, 1]).simplify(.03);
     const em = drape(mark, .9, 3.4, 3.6), sb = bolt({ d: 6, L: 8, af: 10, flange: 14, finish: 'zinc' }); // M6x8, 90796-0608
     add('exhaust_manifold_heat_shield', [fin(U(shell, rim, em), 'aluminised'), ...SB.map(([x, y, z]) => ({ geo: sb, at: frameY([x, y, z + 1.2], [0, 0, 1]) }))]); }
 
@@ -76,19 +79,19 @@ export default function ({ D, L, add, parts }) {
     const clips = SB.map(([x, y, z, h]) => [x, y, z - .55, h]).map(([x, y, z, h]) => U(cut(U(box(x - 13, y - 9, z - 2, x + 13, y + 9, z), ...[-1, 1].map(s => box(x + s * 12 - 1, y - 9, z - h, x + s * 12 + 1, y + 9, z))), cylZ(z - 10, z + 5, 3.4, x, y)), T(nut({ d: 6, af: 10, finish: 'exhaust' }).transform(L.rotX(90 * RAD)), x, y, z - 7)));
     let m = fin(U(...outs, col, ofl, fl, beads, boss, ...clips), 'exhaust');
     const bores = fin(U(...ins, colI, place(cylY(-20, 2, 9.05), sP, sD)), 'exhaust');
-    const mach = fin(U(...FB.map(([x, y]) => cylZ(90, 111, 5.6, x, y)), ...spare.map(([x, y]) => cylZ(90, 111, 4.6, x, y)), box(-60, 190, 90, 320, 290, 100), ...CX.map(x => T(exZ(slot(-11, PY, 11, PY, 11), 98, 106), x)), place(cylY(-20, 30, 9.05), sP, sD), ...OS.map(([x, y]) => cylZ(-20, 8.5, 5.02, x, y).transform(oF)), box(-80, -80, -30, 80, 80, -4).transform(oF)), 'machIron');
-    m = cut(m, bores, mach); const os = stud(10, 44, 'steel'), at = ([x, y]) => frameY([0, 1, 2].map(i => oF[i] * x + oF[4 + i] * y + oF[8 + i] * 8 + oF[12 + i]), A.map(v => -v));
+    const mach = fin(U(...FB.map(([x, y]) => cylZ(90, 111, 5.6, x, y)), ...spare.map(([x, y]) => cylZ(90, 111, 4.6, x, y)), box(-60, 190, 90, 320, 290, 100), ...CX.map(x => T(exZ(slot(-11, PY, 11, PY, 11), 98, 112.5), x)), place(cylY(-20, 30, 9.05), sP, sD), ...OS.map(([x, y]) => cylZ(-20, 8.5, 5.02, x, y).transform(oF)), box(-80, -80, -30, 80, 80, -4).transform(oF)), 'machIron');
+    m = cut(m, bores, mach); { const c = m.decompose().filter(p => p.volume() > 5); m = c.length > 1 ? U(...c) : c[0]; } const os = stud(10, 44, 'steel'), at = ([x, y]) => frameY([0, 1, 2].map(i => oF[i] * x + oF[4 + i] * y + oF[8 + i] * 8 + oF[12 + i]), A.map(v => -v));
     add('exhaust_manifold', [m, ...OS.map(p => ({ geo: os, at: at(p) }))]);
     // two gaskets, one on the other: 13-460A lies against the head and 13-462 against the manifold (catalogue 1310). No figure shows a difference in outline, so both share one.
     const gk = fin(cut(exZ(gasketCs, 0, 1), ...CX.map(x => T(exZ(slot(-11, PY, 11, PY, 11.6), -2, 3), x)), ...FB.map(([x, y]) => cylZ(-2, 3, 5.4, x, y)), ...spare.map(([x, y]) => cylZ(-2, 3, 4.4, x, y))), 'mls'), second = parts.parts.some(p => p.id === 'exhaust_manifold_gasket_second');
     add('exhaust_manifold_gasket', (second ? [98] : [98, 99]).map(z => ({ geo: gk, at: L.tr(0, 0, z) }))); if (second) add('exhaust_manifold_gasket_second', [{ geo: gk, at: L.tr(0, 0, 99) }]);
-    const sd = stud(10, 42, 'steel'), nt = nut({ d: 10, af: 14, finish: 'phosphate' }); // studs B660-10-104A, length INFERRED; nuts B6S7-13-465, M10x1.25 with a 14 mm hexagon
-    add('exhaust_manifold_studs', FB.map(([x, y]) => ({ geo: sd, at: frameY([x, y, 80], [0, 0, 1]) }))); add('exhaust_manifold_nuts', FB.map(([x, y]) => ({ geo: nt, at: frameY([x, y, 110], [0, 0, 1], [0, 1, 0]) }))); }
+    const sd = stud(10, 40, 'steel'), nt = nut({ d: 10, af: 14, finish: 'phosphate' }); // studs B660-10-104A, length INFERRED: the nuts at x 44 and 212 sit behind tubes 1 and 4 and have to clear their studs before they can drop out; nuts B6S7-13-465, M10x1.25 with a 14 mm hexagon
+    add('exhaust_manifold_studs', FB.map(([x, y]) => ({ geo: sd, at: frameY([x, y, 80], [0, 0, 1]) }))); add('exhaust_manifold_nuts', FB.map(([x, y]) => ({ geo: nt, at: frameY([x, y, 110], [0, 0, 1], [0, 1, 0]), ...(x === 44.25 || x === 212.25 ? { mot: { t: 'spin', y: 0, z: 0, k: 0, end: 'rear' } } : {}) }))); }
 
   // ---------------- oxygen sensor ----------------
   { const b = fin(latheY([[-14, 5], [-13, 6.2], [0, 6.2], [0, 9], [7, 9], [7, 11], [8.5, 11], [8.5, 10]], 32), 'steel'), hx = fin(T(L.toY(L.prism(hexCs(22), 9, .8)), 0, 8.5, 0), 'steel');
-    const s = fin(latheY([[17, 8.5], [30, 8.5], [32, 7.2], [50, 7.2], [51, 6.4], [56, 6.4], [57, 7], [60, 6.6], [60.5, 3.4]], 32), 'steel'), tip = add3(sP, [sD, 58]), E = [331, 262, 190];
-    const lead = fin(sweep(spline([tip, add3(sP, [sD, 84]), [350, 164, 212], [353, 212, 206], [341, 244, 198], E], 7), 2.6, { n: 10 }), 'rubber');
+    const s = fin(latheY([[17, 8.5], [30, 8.5], [32, 7.2], [50, 7.2], [51, 6.4], [56, 6.4], [57, 7], [60, 6.6], [60.5, 3.4]], 32), 'steel'), tip = add3(sP, [sD, 58]), E = [331, 262, 172];
+    const lead = fin(sweep(spline([tip, add3(sP, [sD, 84]), [350, 164, 194], [353, 212, 188], [341, 244, 180], E], 7), 2.6, { n: 10 }), 'rubber');
     const plug = place(U(exY(roundCs(rect(-7, -6, 7, 6), 2), -4, 18, .8), exY(roundCs(rect(-9, -8, 9, 8), 2.5), 10, 24, .6), exY(rect(-3, 6, 3, 9.5), 2, 16, .4)), E, nrm([-10, 22, -6]));
     add('oxygen_sensor', [U(place(U(b, hx, s), sP, sD), lead, fin(plug, 'plastic'))]); }
 
