@@ -1,4 +1,4 @@
-// Merges the guide research into parts.json `guide` and enforces research/EVIDENCE_RULES.md in code:
+// Merges the guide research into parts.json `guide` and enforces docs/EVIDENCE_RULES.md in code:
 // a claim that calls itself VERIFIED without a factory page or two independent sites is downgraded; an unsourced one is dropped unless marked.
 import fs from 'node:fs'; import { STEPS } from '../src/teardown.mjs';
 const LEVELS = ['VERIFIED', 'SINGLE SOURCE', 'INFERRED', 'GENERAL KNOWLEDGE', 'CONTESTED'], WHEN = { off: 'off', on: 'on', both: 'both' };
@@ -7,7 +7,7 @@ const site = u => { try { const h = new URL(u).hostname.replace(/^www\./, '').sp
 export function rate(c, src, log) { const isFactory = s => /factory|service bulletin/i.test(s.type || ''), sites = new Set(src.map(s => /archive\.org/.test(s.url) ? s.url : site(s.url)).filter(Boolean)); let r = String(c || '').toUpperCase().replace(/_/g, ' ').trim(); if (!LEVELS.includes(r)) r = src.length ? 'SINGLE SOURCE' : 'INFERRED';
   if (r === 'VERIFIED' && !src.some(isFactory) && sites.size < 2) { log.downgraded++; r = src.length ? 'SINGLE SOURCE' : 'INFERRED'; } return r; }
 export function mergeGuide(torqueNames, factoryUrl) {
-  const man = file('guide_manual.json'), own = file('guide_owner.json'), vid = file('guide_video.json'), prt = file('guide_print.json'), chk = { claims: ['guide_factcheck.json', 'guide_factcheck_manual.json', 'guide_factcheck_web.json'].flatMap(f => file(f)?.claims || []) }, log = { downgraded: 0, dropped: [], unknown_steps: [], corrected: 0 }; const steps = {}; const ids = STEPS.map(s => s.id), at = id => { if (!ids.includes(id)) { log.unknown_steps.push(id); return {}; } return steps[id] ||= { gotchas: [], tools: [], tutorials: [], checks: [], torques: [], missing: [] }; };
+  const man = file('guide_manual.json'), own = file('guide_owner.json'), vid = file('guide_video.json'), prt = file('guide_print.json'), chk = { claims: ['guide_factcheck.json', 'checks/guide_factcheck_manual.json', 'checks/guide_factcheck_web.json'].flatMap(f => file(f)?.claims || []) }, log = { downgraded: 0, dropped: [], unknown_steps: [], corrected: 0 }; const steps = {}; const ids = STEPS.map(s => s.id), at = id => { if (!ids.includes(id)) { log.unknown_steps.push(id); return {}; } return steps[id] ||= { gotchas: [], tools: [], tutorials: [], checks: [], torques: [], missing: [] }; };
   const fac = o => o.page ? [{ url: factoryUrl, title: '1990 Mazda MX-5 Miata Workshop Manual', type: 'factory manual', where: o.page, leaf: o.leaf ?? null, says: o.says || '', checked: o.checked || '2026-12-22' }] : [];
   const claim = (id, c, sources, from) => { const text = (c.text || '').trim(); if (!text) return; const src = (sources || []).filter(s => s && /^https?:/.test(s.url || '')); let confidence = rate(c.confidence ?? (from === 'manual' ? 'VERIFIED' : null), src, log); let reasoning = c.reasoning || null;
     if (!src.length && !['INFERRED', 'GENERAL KNOWLEDGE'].includes(confidence)) { log.dropped.push(id + ': ' + text.slice(0, 80)); return; }
@@ -24,7 +24,7 @@ export function mergeGuide(torqueNames, factoryUrl) {
   for (const [o, n] of [[vid, 'video'], [prt, 'print']]) for (const [id, L] of Object.entries(o?.claims || {})) for (const g of L) claim(id, g, g.sources, n);
   for (const t of vid?.tutorials || []) if (t.opened) for (const id of t.steps || []) at(id).tutorials?.push({ title: t.title, channel: t.channel, url: t.url, length: t.length, language: t.language, engine: t.engine, why: t.why });
   // the same check for tools, facts and tutorials
-  const web = file('guide_factcheck_web.json') || {}, mark = (o, k) => k ? { ...o, ...(k.text_new ? { value: k.text_new } : {}), confidence: k.confidence || o.confidence, checked_twice: k.verdict !== 'unconfirmed', check: k.verdict, check_note: k.note || null } : o;
+  const web = file('checks/guide_factcheck_web.json') || {}, mark = (o, k) => k ? { ...o, ...(k.text_new ? { value: k.text_new } : {}), confidence: k.confidence || o.confidence, checked_twice: k.verdict !== 'unconfirmed', check: k.verdict, check_note: k.note || null } : o;
   for (const [id, s] of Object.entries(steps)) { s.tools = s.tools.map(x => mark(x, (web.tools || []).find(k => k.step === id && k.name === x.name))); for (const v of s.tutorials) { const w = (web.tutorial_warnings || {})[(v.url.match(/v=([\w-]+)/) || [])[1]]; if (w) v.warning = w; } }
   const facts = (prt?.facts || []).map(f => mark(f, (web.facts || []).find(k => k.topic === f.topic)));
   const order = { caution: 0, replace: 1, check: 2, order: 3, torque: 4, tip: 5 }; for (const s of Object.values(steps)) s.gotchas.sort((a, b) => (order[a.kind] ?? 6) - (order[b.kind] ?? 6));

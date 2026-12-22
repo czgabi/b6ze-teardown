@@ -7,7 +7,7 @@ B6T, Euro or JDM cars, say so in `applicability` and do not present it as this v
 
 PRIMARY FACTORY SOURCE: "1990 Mazda MX-5 Workshop Manual", Form 1193-10-89C, printed Japan Mar '89.
  Landing page: https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411
- Text layer: local copy at C:/Users/you/AppData/Local/Temp/claude/s/005226575832/scratchpad/fsm/fsm.txt (OCR; many
+ Text layer: local copy at <scratch>/fsm/fsm.txt (OCR; many
  table cells are missing or wrong: every number used must be read from the PAGE IMAGE).
  Page images: https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n<N>_w1600.jpg (N = leaf index).
  Cite as the landing page URL + printed page number (e.g. "B-37", "TD-3") + leaf N.
@@ -26,7 +26,7 @@ ACCESS RULES
   use another. Space out requests to one host (2 s or more). No forms, no accounts, no purchases, no messages.
 - Do not download CAD/3D models, PDFs or zips. Do not save factory diagrams or photos into the project; you may put a page
   image in the scratchpad temporarily to read it. Never put user names, emails or project details in requests.
-- Write only your own output file(s) under C:/Users/you/Desktop/claude code shit/b6ze-teardown/research/. No git commands.
+- Write only your own output file(s) under ./research/. No git commands.
 - Save partial results as you go, so that a crash loses nothing. JSON must parse (validate it).
 PART IDS: use exactly those in research/part_ids.json. If a listed part does not exist on this variant, say so with evidence.
 If a real part is missing from the list, add it under "extra_parts" with a proposed snake_case id.

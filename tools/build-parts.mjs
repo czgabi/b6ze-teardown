@@ -7,7 +7,7 @@ const ids = R('part_ids.json'), pn = R('part_numbers.json'), mat = R('materials_
 const geo = has('geometry.json') ? R('geometry.json') : { parts: [], extra_parts: [], cad: [], photos: [], axes: null };
 // real sizes of the bolts, nuts, studs and washers that hold each part, for the part cards and the torque table
 const hw = has('fasteners.json') ? R('fasteners.json') : { engine: [], other_hardware: [] }, hardware = id => [...hw.engine, ...(hw.other_hardware || [])].filter(e => e.part_id === id).map(({ part_id, ...e }) => e);
-const chkTorque = new Set((has('guide_factcheck_manual.json') ? R('guide_factcheck_manual.json').torques : []).filter(t => t.verdict === 'confirmed').map(t => t.fastener));
+const chkTorque = new Set((has('checks/guide_factcheck_manual.json') ? R('checks/guide_factcheck_manual.json').torques : []).filter(t => t.verdict === 'confirmed').map(t => t.fastener));
 const ov = has('overrides.json') ? R('overrides.json') : { exclude: {}, parts: {} };
 // second round: one file per group of parts, each with the same sections as overrides.json; what they say goes over it
 for (const f of fs.readdirSync(new URL('../research/', import.meta.url)).filter(f => /^fixes_\w+\.json$/.test(f)).sort()) for (const [k, set] of Object.entries(R(f))) if (k !== '_comment') { const into = ov[k] ||= {}; for (const [id, v] of Object.entries(set)) into[id] = Array.isArray(v) ? [...(into[id] || []), ...v] : v && typeof v === 'object' ? { ...(into[id] || {}), ...v } : v; }
