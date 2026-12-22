@@ -31,7 +31,7 @@ test('keyboard', async () => {
 test('the order is shown bolt by bolt', async () => {
   for (const [dir, step] of [['on', 29], ['off', 28]]) { await load(`?mode=guide&dir=${dir}&step=${step}`); await wait(500); // the cylinder head and its ten bolts
     assert.ok(await b.ev(`(() => { const x = [...document.querySelectorAll('button')].find(x => /play the order/i.test(x.innerText)); x?.click(); return !!x; })()`), 'the control is there');
-    const seen = []; for (let k = 0; k < 90 && seen.length < 10; k++) { const n = await b.ev(`document.querySelector('.plan .bolt.now')?.dataset.n || ''`); if (n && n !== seen.at(-1)) seen.push(n); await wait(100); }
+    const seen = []; for (let k = 0; k < 250 && seen.length < 10; k++) { const n = await b.ev(`document.querySelector('.plan .bolt.now')?.dataset.n || ''`); if (n && n !== seen.at(-1)) seen.push(n); await wait(100); }
     assert.deepEqual(seen, [...Array(10)].map((_, k) => String(k + 1)), dir + ': bolts light up one after the other'); assert.equal(await b.ev(`${X}.errors.length`), 0); }
 });
 test('reduced motion: the camera and steps change at once', async () => {

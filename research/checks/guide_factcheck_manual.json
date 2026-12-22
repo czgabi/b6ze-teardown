@@ -1090,7 +1090,7 @@
   },
   {
    "step": "cam_cover",
-   "text": "Remove the coil, leads and spark plugs, then the cover.",
+   "text": "With the coil, leads and spark plugs off, undo the bolts and lift the cover.",
    "verdict": "confirmed",
    "kind": "disassemble",
    "note": "Order agrees with the numbered drawing or notes on B-12 (leaf 38); INFERRED is the right mark."
