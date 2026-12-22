@@ -12,6 +12,8 @@
 - One file per group in `src/model/groups/`. Read `docs/MODEL.md` first: axes, shared positions, tolerances.
 - Compare with a photo, twice. Say which one in the part's sources.
 - `npm run geometry <group>`, then `npm run overlap`, then `node tools/check-teardown.mjs <step>`.
+- When a shape is settled, bring what was measured on it up to date, in this order: `node tools/step-needs.mjs` (what blocks what), `node tools/job-views.mjs` (cameras of the jobs), `npm run page`, `node tools/enclosed.mjs` (parts nobody can see), `npm run page`, `npm run bake` (light and first picture), `npm run page`. Then the tests.
+- `node tools/job-paths.mjs <job>` shows whether the parts of a single job get out past everything that stays on.
 - No two copies of the same bolt: standard sizes come from `src/model/fasteners.mjs`.
 
 ## The page

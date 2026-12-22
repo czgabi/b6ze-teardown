@@ -69,5 +69,5 @@ export function makeYours(app) {
   function draw(force) { const k = [S().engine, S().page, saved, said].join(); if (k === was && !force) return; was = k; const L = line(); strip.hidden = !L; strip.className = 'minebar ' + (L?.[0] || ''); fill(strip, L && L.slice(1)); }
   let last = null;
   function sync() { const k = S().engine + unsure(); if (k !== last) { last = k; for (const r of roots) { r.querySelectorAll('.mine').forEach(x => x.remove()); mark(r); } } draw(); }
-  return { ...Y, home, get saved() { return saved; }, unsure, ask, show, watch, strip, sync, keep(e) { saved = e; kept = store.put(e); said = e; }, differs: id => S().engine !== BASE && Y.differs(S().engine, id), inStep: s => S().engine === BASE ? [] : Y.inStep(S().engine, s), fault: f => Y.fault(S().engine, f), row: r => read(`row:${r.part}|${r.s || ''}|${r.c || ''}`) };
+  return { ...Y, home, get saved() { return saved; }, unsure, ask, show, watch, mark, strip, sync, keep(e) { saved = e; kept = store.put(e); said = e; }, differs: id => S().engine !== BASE && Y.differs(S().engine, id), inStep: s => S().engine === BASE ? [] : Y.inStep(S().engine, s), fault: f => Y.fault(S().engine, f), row: r => read(`row:${r.part}|${r.s || ''}|${r.c || ''}`) };
 }
