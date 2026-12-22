@@ -62,7 +62,7 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
   { const R = D.pistonD / 2, top = D.ch, bot = top - 55, g1 = top - 6, g2 = g1 - 1.53 - 3.6, g3 = g2 - 1.53 - 2.8; // skirt length set by the 67 mm counterweights
     const prof = [[bot, R - .25], [bot + 1, R], [g3 - 4.03, R], [g3 - 4.03, R - 3.6], [g3, R - 3.6], [g3, R - .15], [g2 - 1.53, R - .15], [g2 - 1.53, R - 3.7], [g2, R - 3.7], [g2, R - .2], [g1 - 1.53, R - .2], [g1 - 1.53, R - 3.7], [g1, R - 3.7], [g1, R - .25], [top - .6, R - .3], [top, R - .9]];
     let p = fin(latheY(prof, 96), 'machAl');
-    const inner = cast(S.D(5, S.I(4, S.cyl([0, bot - 20, 0], [0, top - 8.5, 0], R - 5.2, 9), S.box(-31, bot - 30, -45, 31, 60, 45, 6)), S.cyl([-40, 0, 0], [-12.5, 0, 0], 15, 1), S.cyl([12.5, 0, 0], [40, 0, 0], 15, 1), S.box(-40, 0, -9, -12.5, 30, 9, 1), S.box(12.5, 0, -9, 40, 30, 9, 1)), [-40, bot - 5, -40, 40, top - 6, 40], 2.2, 'castAl');
+    const inner = cast(S.D(5, S.I(4, S.cyl([0, bot - 20, 0], [0, top - 12.5, 0], R - 5.2, 9), S.box(-31, bot - 30, -45, 31, 60, 45, 6)), S.cyl([-40, 0, 0], [-12.5, 0, 0], 15, 1), S.cyl([12.5, 0, 0], [40, 0, 0], 15, 1), S.box(-40, 0, -9, -12.5, 30, 9, 1), S.box(12.5, 0, -9, 40, 30, 9, 1)), [-40, bot - 5, -40, 40, top - 6, 40], 2.2, 'castAl');
     // full round skirt: a shallow flat panel round each pin bore, and the lower edge arched up under it (genuine B6 pistons in photos)
     const arch = roundCs(u2(h2(circ(6, -17, -15), circ(6, 17, -15), circ(6, -23, bot - 14), circ(6, 23, bot - 14))), 1), panel = roundCs(rect(-15.5, -13.6, 15.5, g3 - 5), 2);
     const side = s => U(fin(exX(arch, s > 0 ? 12 : -60, s > 0 ? 60 : -12), 'castAl'), fin(exX(panel, s > 0 ? 35.6 : -60, s > 0 ? 60 : -35.6), 'machAl'));
@@ -94,7 +94,7 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     parts.push(fin(exX(hexCs(24), D.cylX[0] + 34, D.cylX[0] + 50, 1), 'castIron'));
     if (inl) parts.push(fin(latheX([[284, J - .6], [284.6, J], [299.4, J], [300, J - .6]], 56), 'ground'));
     let cam = U(parts); const ho = [cylX(-85, -48, 5.05, 0, 0, 20)]; if (inl) ho.push(box(294, -20, -2.6, 301, 20, 2.6)); ho.push(cylX(-85, end - 12, 2.4, 0, 0, 12)); cam = cut(cam, fin(U(ho), 'machIron'));
-    cam = U(cam, fin(cylX(-88.5, -84, 2.5, 0, 9.2 > 0 ? 8.7 : 0, 12), 'steel')); add(id, { geo: cam, mot: { t: 'cam', in: inl } }); }
+    cam = U(cam, fin(cylX(-88.5, -84, 2.5, 8.7, 0, 12), 'steel')); add(id, { geo: cam, mot: { t: 'cam', in: inl } }); }
 
   // ---------------- valves, springs, lifters ----------------
   // local frame: Y up the stem, origin at the underside of the head
@@ -127,12 +127,15 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     const camPul = (pi, mark) => { const teeth = D.camTeeth, ro = D.d('intake_cam_pulley', 'outer_diameter') / 2, w = 12.4; const rim = toothOutline(teeth, D.beltPitch, ro, phaseOf(pi, teeth)).subtract(circ(48.5, 0, 0, 96)); const disc = [fin(exX(rim, -w, w, .5), 'sintered')];
       // six flat spokes with rounded windows, a tapered pad pressed into each
       const web = circ(49.5, 0, 0, 96).subtract(u2(Array.from({ length: 6 }, (_, k) => { const wdw = roundCs(poly([[25, -5.5], [45.6, -15.5], [48.2, 0], [45.6, 15.5], [25, 5.5]]).intersect(circ(46.4, 0, 0, 96)), 3.4); return wdw.rotate(k * 60 + 30 + 90); }))); disc.push(fin(exX(web, -4.5, 5.5, .8), 'sintered')); disc.push(fin(latheX([[-7, 21.4], [-6.2, 22.4], [10.5, 22.4], [11.5, 21.4]], 64), 'sintered'));
-      let g = U(disc); const pads = Array.from({ length: 6 }, (_, k) => exX(roundCs(poly([[26.5, -2.1], [43, -3.6], [43, 3.6], [26.5, 2.1]]), 1.5).rotate(k * 60 + 90), -5, -3.6)); g = cut(g, fin(U(pads), 'sintered'), fin(U(cylX(-20, 20, 12.05, 0, 0, 40), cylX(-20, -5.8, 23.2 - .7)), 'machIron'), fin(cylX(-20, 20, 2.6, 8.7 * 0, 8.7, 12), 'machIron'));
-      // I and E marks: a pip on the rim face
-      return cut(g, fin(U(box(-w - 1, 50, -.7, -w + .7, 56.5, .7), T(box(-w - 1, 50, -.7, -w + .7, 56.5, .7)).rotate([mark, 0, 0])), 'zinc')); };
-    const pi = camPul(2, 28), pe = camPul(3, -28); const cp = (g, inl) => ({ geo: g, at: tr(-96, 0, 0), mot: { t: 'cam', in: inl } }); add('intake_cam_pulley', cp(pi, true)); add('exhaust_cam_pulley', cp(pe, false));
+      let g = U(disc); const pads = Array.from({ length: 6 }, (_, k) => exX(roundCs(poly([[26.5, -2.1], [40, -3.4], [40, 3.4], [26.5, 2.1]]), 1.5).rotate(k * 60 + 90), -5, -3.6)); g = cut(g, fin(U(pads), 'sintered'), fin(U(cylX(-20, 20, 12.05, 0, 0, 40), cylX(-20, -5.8, 23.2 - .7)), 'machIron'), fin(cylX(-20, 20, 2.6, 8.7, 0, 12), 'machIron'));
+      // I and E marks, factory figures B-73 and B-75: with the dowel up, the pulley's own letter is at the top and the other one 120 degrees round, towards the engine's middle.
+      // A groove in the rim face and a raised letter on the spoke below it, both on the same radius. Letters read from the front with their tops outwards.
+      const bar = (y0, z0, y1, z1) => box(-5.3, y0, z0, -4.4, y1, z1), I = U(bar(42.4, -.5, 47.4, .5), bar(42.4, -1.5, 43.3, 1.5), bar(46.5, -1.5, 47.4, 1.5)), E = U(bar(42.4, -1.6, 47.4, -.6), bar(42.4, -1.6, 43.4, 1.7), bar(44.4, -1.6, 45.4, 1.2), bar(46.4, -1.6, 47.4, 1.7));
+      const at = a => m => m.rotate([a, 0, 0]), slot1 = () => box(-w - 1, 50, -.7, -w + .8, 56.5, .7), inl = mark > 0;
+      return cut(U(g, fin(U(inl ? I : E, at(mark)(inl ? E : I)), 'zinc')), fin(U(slot1(), at(mark)(slot1())), 'zinc')); };
+    const pi = camPul(2, 120), pe = camPul(3, -120); const cp = (g, inl) => ({ geo: g, at: tr(-96, 0, 0), mot: { t: 'cam', in: inl } }); add('intake_cam_pulley', cp(pi, true)); add('exhaust_cam_pulley', cp(pe, false));
     // washer sits in the hub recess at x = -101.8, bolt threads into the cam
-    const cb = U(bolt({ d: 10, L: 48, af: D.d('cam_pulley_bolts', 'across_flats'), finish: 'zincYellow', flange: 22 }), washerY(D.d('intake_cam_pulley', 'washer_diameter') - .6, 10.2, 3.4, 'zincYellow').translate([0, -3.4, 0])); const cbA = mul(tr(-105.2, 0, 0), L.rotZ(PI / 2)); add('cam_pulley_bolts', [true, false].map(inl => ({ geo: cb, at: cbA, mot: { t: 'cam', in: inl } })));
+    const cb = U(bolt({ d: 10, L: D.d('cam_pulley_bolts', 'length'), af: D.d('cam_pulley_bolts', 'across_flats'), finish: 'zincYellow', flange: 21 }), washerY(D.d('intake_cam_pulley', 'washer_diameter') - .6, 10.2, 3.4, 'zincYellow').translate([0, -3.4, 0])); const cbA = mul(tr(-105.2, 0, 0), L.rotZ(PI / 2)); add('cam_pulley_bolts', [true, false].map(inl => ({ geo: cb, at: cbA, mot: { t: 'cam', in: inl } })));
     // crank timing pulley
     const ct = D.crankTeeth, cro = D.d('crank_timing_pulley', 'outer_diameter') / 2; let g = U(fin(exX(toothOutline(ct, D.beltPitch, cro, phaseOf(0, ct)), -109, -84.9, .5), 'sintered'), fin(latheX([[-84.95, 32], [-84.8, 33], [-84.4, 33], [-84.1, 32.4]], 72), 'sintered'));
     g = cut(g, fin(U(cylX(-120, -80, 10.8, 0, 0, 48), cylX(-85.05, -82, 14.6), box(-120, 0, -2.6, -80, 13.4, 2.6)), 'machIron'), fin(U([45, 135, 225, 315].map(a => cylX(-120, -88, 3.05, 21.85 * cos(a * RAD), 21.85 * sin(a * RAD), 12))), 'machIron'), fin(cylX(-110, -108.3, 2, 0, -24.4, 10), 'yellow')); add('crank_timing_pulley', { geo: g, mot: { t: 'crank' } });
@@ -142,7 +145,7 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
     const tp = timing.pulleys[1], ip = timing.pulleys[4], Rt = D.tensD / 2, Ri = D.idlerD / 2; const spin = (p, R) => ({ t: 'spin', y: p.y, z: p.z, k: -timing.pulleys[0].r / R });
     add('tensioner_pulley', [{ geo: roll(Rt, 14.1), at: tr(-96, tp.y, tp.z), mot: spin(tp, tp.r) }, { geo: tensHub() }]); add('idler_pulley', [{ geo: roll(Ri, 14.1), at: tr(-96, ip.y, ip.z), mot: spin(ip, ip.r) }, { geo: fin(cut(latheX([[-101, 13], [-100, 14], [-86.6, 14], [-86.6, 15.5], [-83, 15.5]], 48).translate([0, ip.y, ip.z]), cylX(-120, -60, 5.1, ip.y, ip.z)), 'zinc') }]);
     function tensHub() { const plate = roundCs(u2(h2(circ(17, tp.z, tp.y), circ(9, tp.z - 26, tp.y + 14)), h2(circ(6, tp.z + 4, tp.y + 14), circ(5.5, tp.z - 12, tp.y + 34))), 2); return fin(cut(U(exX(plate, -82.9, -80, .4), cylX(-101, -82, 14, tp.y, tp.z)), exX(slot(tp.z - 4, tp.y, tp.z + 4, tp.y, 5.1), -120, -60), cylX(-90, -78, 2.2, tp.y + 34, tp.z - 12, 14)), 'zinc'); }
-    const lb = bolt({ d: 10, L: 35, head: 6, af: 14, flange: 25, finish: 'zinc' }); const face = mul(tr(-101, 0, 0), L.rotZ(PI / 2)); add('tensioner_lock_bolt', { geo: lb, at: mul(tr(0, tp.y, tp.z), face) }); add('idler_bolt', { geo: lb, at: mul(tr(0, ip.y, ip.z), face) });
+    const lb = bolt({ d: 10, L: 45, af: 14, flange: 21, finish: 'zinc' }); /* 99796-1045: M10x45 by the coding rule, inferred */ const face = mul(tr(-101, 0, 0), L.rotZ(PI / 2)); add('tensioner_lock_bolt', { geo: lb, at: mul(tr(0, tp.y, tp.z), face) }); add('idler_bolt', { geo: lb, at: mul(tr(0, ip.y, ip.z), face) });
     // extension spring: lower hook bent through the hole in the lever's finger, upper loop round the fixed pin on the seal plate (pin position inferred: B-38 item 8 shows no anchor)
     { const a = [-76, tp.y + 34, tp.z - 12], b = [-76, tp.y + 92, tp.z - 32], d = L.nrm(b.map((v, i) => v - a[i])), H = Math.hypot(...b.map((v, i) => v - a[i])), w = .75, S = 8.5, E = H - 7.5, n = 15.75, pts = [];
       const arc = (cx, cy, r, f0, f1, m) => { for (let i = 0; i <= m; i++) { const f = f0 + (f1 - f0) * i / m; pts.push([cx + r * cos(f), cy + r * sin(f), 0]); } }; // local x = world x + 76, local y = along the spring

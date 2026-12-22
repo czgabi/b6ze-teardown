@@ -1,0 +1,2787 @@
+{
+ "checked": "2026-12-22",
+ "note": "Notes for tools/merge-guide.mjs. (1) \"sources\" lists only sources to ADD; the merger appends them to the ones the claim already has. (2) The merger does not read \"positions\", \"facts\" or \"tools\" from this file, so those need a change there. (3) \"confirmed\" means at least one source was re-opened and supports the main point; the note names what was not re-read. \"unconfirmed\" means a desk check only.",
+ "claims": [
+  {
+   "step": "heat_shield",
+   "text": "Take the shield off early and give the manifold and catalyst fixings time to soak in penetrating oil before you try them.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "exhaust",
+   "text": "Expect trouble with rusted fixings. Nuts seize on their studs and bring the stud out with them, and the bolts at the catalyst flange can snap.",
+   "verdict": "unconfirmed",
+   "note": "Harmless and plausible. Two of the videos were not re-opened, and the part of the third that was re-read does not cover the exhaust."
+  },
+  {
+   "step": "exhaust",
+   "text": "In the car, two extra fixings are easy to miss: one that also carries a bracket for the heater pipe, and a lower bracket bolt at the gearbox end.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "exhaust",
+   "text": "Look closely for cracks around the bolt holes once the manifold is off. One 1990 car had a manifold cracked almost all the way round, but it was a turbo manifold, not the factory one.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: manifold cracked almost all the way round. The car had a turbo kit, as the text says."
+  },
+  {
+   "step": "exhaust",
+   "text": "Tighten the manifold nuts evenly from the centre outwards, alternating sides, on a new gasket.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 7 re-read. The torque itself is the factory 38-46 N m (B-83)."
+  },
+  {
+   "step": "exhaust",
+   "text": "One owner tightens the manifold nuts in two passes, 21 then 42 N m. The second figure sits inside the factory range of 38-46 N m.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "exhaust",
+   "text": "A manifold nut can seize and bring its stud out of the head with it. Refit the stud with two nuts locked together, and only nip it up; the manifold nut tightens it later.",
+   "verdict": "drop",
+   "note": "duplicate of exhaust: \"To remove a stud, lock two nuts against each other on it and turn the ...\". Forum-only version of the same two-nut method."
+  },
+  {
+   "step": "exhaust",
+   "text": "Unplug the oxygen sensor and free its wire first. The manifold can then come out with the sensor still in it, and the sensor is easier to undo on the bench.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "exhaust",
+   "text": "To remove a stud, lock two nuts against each other on it and turn the inner nut. Clean and chase the threads in the head before fitting a new stud.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "water_side",
+   "text": "Slit old hoses lengthwise and peel them off instead of pulling. The heater pipes at the bulkhead are thin copper and are easily damaged.",
+   "verdict": "unconfirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Rested on the owners' forum plus one Japanese page. Re-opening that page did not bring up the bulkhead pipe detail, so VERIFIED does not hold."
+  },
+  {
+   "step": "water_side",
+   "text": "The long pipe seals in the inlet elbow with one O-ring. Hold the pipe still and pull the elbow off it, then change the O-ring while it is apart.",
+   "verdict": "unconfirmed",
+   "note": "Fits the factory (new O-ring on the bypass pipe, B-83). The part of the video cited was not in the passages re-read."
+  },
+  {
+   "step": "water_side",
+   "text": "Rubber thermostat bypass hose leaking? Check the steel stub it sits on at the pump inlet. It rusts from the inside and can collapse when you tighten a new clamp.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "water_side",
+   "text": "When refilling, raise the nose of the car by about 30 cm and run the heater so trapped air can escape.",
+   "verdict": "unconfirmed",
+   "note": "Forum plus a page whose refilling detail could not be read again."
+  },
+  {
+   "step": "mount_left",
+   "text": "The bracket between block and rubber mount can break at its bolt holes. The 1.6 and 1.8 brackets are different, so order for the 1.6.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "mount_left",
+   "text": "If the holes will not line up, bolt the bracket to the block first and add the rubber afterwards. This was found with aftermarket mounts.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "mount_left",
+   "text": "In the car, the exhaust manifold may have to come off to reach this mount. This was found with an aftermarket header; the owner expects the same with the stock manifold.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "ignition",
+   "text": "Label the leads before you pull them. Even swapping them one at a time, an owner ended up with a heavy misfire from crossed leads. Press both ends fully home.",
+   "verdict": "drop",
+   "note": "duplicate of ignition: \"Mark each lead with its cylinder number before pulling it. The leads d...\". Same advice, and this one rests on the forum only."
+  },
+  {
+   "step": "ignition",
+   "text": "The coil bracket has a third bolt low down at the back, hidden from above. On many cars someone has already left it out.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 3:05: hidden third bolt, missing on many cars."
+  },
+  {
+   "step": "ignition",
+   "text": "The coil fires cylinders 1 and 4 together and 2 and 3 together. If two cylinders are dead, swap the coil connector and leads between the pairs: if the dead pair moves, the coil is not the cause.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "ignition",
+   "text": "A rev counter that jumps while the engine misfires points to the coil side: loose plug, bad earth or leads. The rev counter takes its signal from the coil pack.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "ignition",
+   "text": "Look inside the coil towers for crusty corrosion when the leads are off.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "ignition",
+   "text": "Mark each lead with its cylinder number before pulling it. The leads do not sit on the coils in 1-2-3-4 order.",
+   "verdict": "unconfirmed",
+   "note": "The part of the videos about lead order was not re-read. Marking the leads is safe advice anyway."
+  },
+  {
+   "step": "ignition",
+   "text": "Sparks jumping at the back of the coil do not always mean a dead coil. In this case worn plugs and leads were the cause; look for cracks in the housing as well.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "ignition",
+   "text": "The third bolt only needs to be slackened to push the coils back off the cam cover. It does not have to come right out.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 3:12: only needs loosening."
+  },
+  {
+   "step": "cas",
+   "text": "Buy the genuine O-ring. Owners report aftermarket rings that leaked or did not seat.",
+   "verdict": "drop",
+   "note": "duplicate of cas: \"Use the genuine Mazda O-ring here. This is a common leak point....\". The kept claim is corrected to show both opinions."
+  },
+  {
+   "step": "cas",
+   "text": "Use the genuine Mazda O-ring here. This is a common leak point.",
+   "verdict": "corrected",
+   "text_new": "Always fit a new O-ring, greased. Which one is disputed: some advise the genuine Mazda ring, while a guide for the 1.8 prefers Viton because it found the stock rings harden and leak again within a couple of years.",
+   "confidence": "CONTESTED",
+   "sources": [
+    {
+     "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+     "title": "Rallyways, CAS O-ring oil leak guide",
+     "type": "other",
+     "where": "guide text (1.8 car)",
+     "says": "Recommends a Viton O-ring; says stock rings harden and leak again in a couple of years",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "G-19",
+     "says": "New O-ring, greased",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The source checked again (Rallyways) contradicts \"genuine only\".",
+   "positions": [
+    {
+     "claim": "Use the genuine Mazda ring.",
+     "sources": [
+      {
+       "url": "https://www.youtube.com/watch?v=IeuJEjNB1g4",
+       "title": "1.6 Miata Cam Angle Sensor O-Ring Replacement + Ignition Timing (Alex Perrucci)",
+       "type": "video transcript",
+       "where": "2:44",
+       "says": "Recommends the Mazda O-ring over other brands.",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Use Viton; stock rings harden and leak again.",
+     "sources": [
+      {
+       "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+       "title": "Rallyways, CAS O-ring oil leak guide",
+       "type": "other",
+       "where": "guide text (1.8 car)",
+       "says": "Recommends a Viton O-ring; says stock rings harden and leak again in a couple of years",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "step": "cas",
+   "text": "Still leaking after a new O-ring? Check the two bolts of the rear camshaft cap just above the sensor. On several 1.6 engines they were loose. Nip them up gently; the threads strip.",
+   "verdict": "corrected",
+   "text_new": "Still leaking after a new O-ring? Check the two bolts of the rear camshaft cap just above the sensor. On several 1.6 engines they were loose. Use a small torque wrench: camshaft cap bolts take 11.3-14.2 N·m, and the threads strip.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-73",
+     "says": "Camshaft cap bolts 11.3-14.2 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "\"Nip them up gently\" is no figure for a bearing cap. The factory torque for camshaft caps is added; the leak story itself still rests on the owners' forum."
+  },
+  {
+   "step": "cas",
+   "text": "Oil from this sensor runs onto the heater hoses below and softens them. Squeeze them near the clips and replace any that feel soft or swollen.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+     "title": "Rallyways, CAS O-ring oil leak guide",
+     "type": "other",
+     "where": "guide text (1.8 car)",
+     "says": "Heater hose under the sensor may rot from the oil",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Rallyways also warns that oil from the sensor can rot the heater hose below it. That guide is for a 1.8 as well."
+  },
+  {
+   "step": "cas",
+   "text": "Scribe a line across the sensor and its housing before slackening the bolt. Lining the marks up again puts the timing close, but still check it with a strobe.",
+   "verdict": "drop",
+   "note": "duplicate of cas: \"Before the sensor comes out, mark its housing against the engine and n...\". The strobe check is in the factory assembly text."
+  },
+  {
+   "step": "cas",
+   "text": "The two drive lugs differ, so the sensor only engages the cam one way. If it will not seat, it is probably half a turn out; do not force it.",
+   "verdict": "drop",
+   "note": "duplicate of cas: \"If it will not slide home, do not force it. The two dogs are offset or...\". "
+  },
+  {
+   "step": "cas",
+   "text": "Check base timing with the engine warm and the TEN and GND terminals bridged in the diagnostic box. Both videos set 10 degrees.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (G-19: warm engine, TEN and GND bridged, 10 ± 1 degrees). "
+  },
+  {
+   "step": "cas",
+   "text": "Before the sensor comes out, mark its housing against the engine and note or photograph the angle of its two drive dogs. They turn easily once it is out.",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=lJ00nfHZfFw",
+     "title": "MASSIVE Miata Maintenance Job! NA Miata Clutch/Flywheel Install",
+     "type": "video",
+     "where": "9:57-10:41",
+     "says": "Mark the position first; avoid turning the drive once it is out",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pMf0bRi63o8",
+     "title": "How to fit a new cam cover gasket and cam angle sensor O-ring to your MX5 / Miata",
+     "type": "video",
+     "where": "8:58",
+     "says": "Marks sensor and housing before removal",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Holds without the forum: Rallyways and two videos say the same, and so does the factory (mark the sensor before loosening)."
+  },
+  {
+   "step": "cas",
+   "text": "If it will not slide home, do not force it. The two dogs are offset or different, so turn the drive half a turn and try again; a small mirror shows the slots in the camshaft.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=pMf0bRi63o8",
+     "title": "How to fit a new cam cover gasket and cam angle sensor O-ring to your MX5 / Miata",
+     "type": "video",
+     "where": "11:04",
+     "says": "One lug is bigger; it cannot go in the wrong way round",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lJ00nfHZfFw",
+     "title": "MASSIVE Miata Maintenance Job! NA Miata Clutch/Flywheel Install",
+     "type": "video",
+     "where": "10:27",
+     "says": "Two tabs, goes in only one way",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+     "title": "Rallyways, CAS O-ring oil leak guide",
+     "type": "other",
+     "where": "guide text (1.8 car)",
+     "says": "Fits only one way",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Three re-opened sources (Rallyways and two videos) say it goes in only one way because the lugs differ. Only one forum thread calls the drive symmetric. The strobe check settles it on any engine."
+  },
+  {
+   "step": "cas",
+   "text": "There is very little room between the sensor and the bulkhead in the car. Move the coil pack out of the way first.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 10:04."
+  },
+  {
+   "step": "cas",
+   "text": "If the sensor is stuck, slacken the two 12 mm bolts on the cap above it as well.",
+   "verdict": "corrected",
+   "text_new": "If the sensor is stuck, slacken the two 12 mm bolts on the cap above it as well. Tighten them again afterwards with a torque wrench: camshaft cap bolts take 11.3-14.2 N·m.",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "That these two bolts are the rear camshaft cap bolts is taken from their place above the sensor and from the owners' claim on this step.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-73",
+     "says": "Camshaft cap bolts 11.3-14.2 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The video never says to retighten them to a figure. These bolts hold a camshaft bearing cap."
+  },
+  {
+   "step": "manifold_stay",
+   "text": "With this bracket off, the oil filter and the lower alternator bolt are much easier to reach. Do those jobs while it is out.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "manifold_stay",
+   "text": "Taking this bracket off gives much better access to the oil pressure sender behind it.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "intake",
+   "text": "The new manifold gasket can be fitted back to front or upside down because the studs are evenly spaced. An owner did this and coolant ran out. Hold it against the head and check every port and the water hole.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "intake",
+   "text": "Drain the coolant before the manifold moves. A coolant passage sits just below the rear ports, and coolant can run into the engine as the joint opens.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "intake",
+   "text": "The small spacers under the fuel rail drop out as soon as the rail lifts. Catch them; they go back in.",
+   "verdict": "drop",
+   "note": "duplicate of fuel_strip: \"Two loose black spacers sit between the rail and the manifold. Lift th...\". It belongs to the step where the rail comes off."
+  },
+  {
+   "step": "intake",
+   "text": "Tighten the manifold from the middle outwards.",
+   "verdict": "drop",
+   "note": "duplicate of intake: \"Tighten the manifold from the centre bolt outwards, alternating, with ...\". "
+  },
+  {
+   "step": "intake",
+   "text": "Tighten the manifold from the centre bolt outwards, alternating, with a new gasket on clean flat faces.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 7 re-read."
+  },
+  {
+   "step": "intake",
+   "text": "The lower fixings are the slow part. Work from below with a 12 mm socket and a long run of extensions; some only accept a spanner.",
+   "verdict": "unconfirmed",
+   "note": "Neither passage was re-read."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "The idle valve screws under the throttle body are very tight and very soft, so the heads chew up easily. Its rubber gasket swells and may not go back in: buy one first.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Have a new throttle body gasket ready. The old one is often stuck fast or falls apart. Lift the remains with a razor blade held flat so the face is not scratched.",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Without the forum there is one source: gasket fell apart, remains hard as rock, came off with a razor blade. Holding the blade flat is ordinary care."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "The 1.6 has two idle devices: the electric valve under the throttle body and a separate air valve fed with coolant. Fault code 34 means the electric valve, so do not order the wrong one.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Look at the rubber gasket under the valve on top of the plenum before it goes back, and tighten its four 8 mm bolts crosswise. The video calls it the idle air control valve; from its place it appears to be the air valve on this page.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "After refitting the cable, leave 1-3 mm of free play.",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-80",
+     "says": "Throttle cable deflection 1-3 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Mitchell p. 7 re-read; the factory gives the same 1-3 mm as cable deflection (B-80)."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Plug the two coolant hoses as you pull them off the throttle body, and label every hose and connector.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Mark the supply and return hoses. An owner swapped them on the rail and the engine would not run properly; three seals also leaked after being damaged in removal.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Two loose black spacers sit between the rail and the manifold. Lift the rail one side at a time and take them out before they fall.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Release fuel pressure and keep a rag ready. Fuel still runs out of the rail when an injector or hose comes off.",
+   "verdict": "unconfirmed",
+   "note": "The factory way to release the pressure is already on this step. The two video passages were not re-read."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Fit new injector seals. After decades they harden, and the result is a fuel smell and a vacuum leak.",
+   "verdict": "unconfirmed",
+   "note": "The factory also calls for new injector O-rings. The passage on hardened seals was not re-read."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Have old injectors flow-tested while they are out. On a 1991 engine with 91,000 miles, two of four dripped.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: 91,000 miles, two of four dripped."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Before the final tightening, turn each injector by hand. All four should rotate freely; one that is not seated will hold the whole rail up.",
+   "verdict": "drop",
+   "note": "duplicate of fuel_strip: \"With the rail bolted down, each injector should still turn by hand. On...\". "
+  },
+  {
+   "step": "fuel_strip",
+   "text": "With the rail bolted down, each injector should still turn by hand. One that will not turn is cocked in its O-ring.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 7 re-read."
+  },
+  {
+   "step": "alternator",
+   "text": "The lower pivot bolt often seizes, and it can snap. Soak it in penetrating oil well before the job, and put a trace of anti-seize on it when refitting.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "alternator",
+   "text": "Slacken the long lower pivot bolt as well as the adjuster. If only the top is loose, the alternator barely moves.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "alternator",
+   "text": "A growl from the belt area is not always the timing belt parts. Take the alternator belt off and run the engine briefly: if the noise stops, suspect the alternator or water pump bearing.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "alternator",
+   "text": "Rule of thumb from the video: the belt is right when you can twist it a quarter turn at mid-span, and no more. Check it again after some running, because new belts stretch.",
+   "verdict": "unconfirmed",
+   "note": "Not re-opened. A rule of thumb only: the factory check on this step (deflection at 98 N) comes first."
+  },
+  {
+   "step": "alternator",
+   "text": "Check belt tension with the engine cold, or at least 30 minutes after it was run.",
+   "verdict": "confirmed",
+   "note": "Mitchell drive belt sheet p. 7 re-read: cold, or off for 30 minutes."
+  },
+  {
+   "step": "alternator",
+   "text": "Crack the water pump pulley bolts loose while the belt is still tight. Once the belt is off, the pulley just spins.",
+   "verdict": "confirmed",
+   "note": "One transcript re-read at 20:55. This is the better step for the tip, because it has to be done before the belt comes off."
+  },
+  {
+   "step": "alternator",
+   "text": "The video uses 21 N m on the adjuster lock bolt and 47 N m on the lower bolt. Both sit inside the factory ranges.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (19-25 and 37-52 N·m). "
+  },
+  {
+   "step": "alternator",
+   "text": "A belt counts as used after about 5 minutes of running. Then use the looser setting: 43-50 kg on a tension gauge instead of 50-60 kg.",
+   "verdict": "confirmed",
+   "note": "Mitchell drive belt sheet p. 8 re-read: 50-60 kg new, 43-50 kg used. Its five-minute footnote is badly printed, but this is the only sensible reading."
+  },
+  {
+   "step": "mount_right",
+   "text": "The bracket between block and rubber mount can break at its bolt holes. The 1.6 and 1.8 brackets are different, so order for the 1.6.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "mount_right",
+   "text": "In the car, support the engine on a jack and take off the passenger-side wheel. The mount is then easy to reach through the arch.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Mazda filters come in two diameters, so one cup wrench may not fit the filter that is on the car. Check it before you drain the oil.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Do not turn the large can of the pressure sender: it can spin on its base. Put a 17 mm crowfoot spanner on the hexagon underneath.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_filter",
+   "text": "The oil gauge can read zero for some seconds after a filter change. If it stays at zero and the top end ticks, stop the engine and check the pressure with a real gauge.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_filter",
+   "text": "The sender has a tapered British pipe thread (BSPT). Check any gauge adaptor matches before screwing it into the block.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_filter",
+   "text": "There are two ways in: from above past the intake, or through the wheel arch. Several owners prefer to take the right front wheel off and reach in there.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_filter",
+   "text": "The large early pressure sender is easiest to reach from above while the filter is off.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "starter",
+   "text": "Disconnect the battery first. The main cable on the starter is live all the time.",
+   "verdict": "drop",
+   "note": "duplicate of starter: \"Disconnect the battery before touching the starter wiring....\". "
+  },
+  {
+   "step": "starter",
+   "text": "Take the lowest mounting bolt out last, so the starter stays supported until then.",
+   "verdict": "confirmed",
+   "note": "Mitchell starter sheet p. 8 re-read. The sheet covers several Mazda models, the Miata among them."
+  },
+  {
+   "step": "starter",
+   "text": "The starter sits under the intake manifold. An owner's route is from below, with the right front wheel and the undertray off. Disconnect the battery earth first.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "starter",
+   "text": "In the car the starter comes out from below and through the wheel arch. Use a 14 mm socket with a universal joint and long extensions, and leave one bolt until last to hold the weight.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "rear_water",
+   "text": "The hoses behind the head are hard to reach with the engine in the car. With the coil pack off, or the engine out, replace them as a matter of course.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "rear_water",
+   "text": "On the 1.6 there are two sensors at the back of the head. Unplug both, and do not forget the coolant hose there before lifting the head.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 4:47-4:56; the German video also shows the hose still attached there."
+  },
+  {
+   "step": "plugs",
+   "text": "Water that sits in a plug well can rust the plug hexagon away. On one car the head had to come off for that reason.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 0:16-0:40."
+  },
+  {
+   "step": "plugs",
+   "text": "Check the O-ring on the dipstick tube. It splits with age and leaks oil.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "plugs",
+   "text": "Oil down the plug wells comes from the cam cover gasket, not from the cylinder. Mop it out before you unscrew the plug, or it runs into the bore.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "plugs",
+   "text": "Look down each plug well before undoing the plug. Oil there points to a leaking cam cover gasket.",
+   "verdict": "drop",
+   "note": "duplicate of plugs: \"Oil down the plug wells comes from the cam cover gasket, not from the ...\". "
+  },
+  {
+   "step": "pump_pulley",
+   "text": "Slacken the three pulley bolts while the belt is still tight; the belt then stops the pulley turning.",
+   "verdict": "drop",
+   "note": "duplicate of alternator: \"Crack the water pump pulley bolts loose while the belt is still tight....\". The kept claim has sources and sits where the belt is removed; the tip for a belt already off stays here."
+  },
+  {
+   "step": "pump_pulley",
+   "text": "If the belt is already off, brace a 10 mm spanner on one bolt while you loosen the next.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 21:04-21:29."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "The four small bolts can snap, and drilling one out is a miserable job. If one feels as if it will not move, stop and use penetrating oil.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Tight small bolts do not prove the pulley is sound. With the alternator belt off, try to rock the pulley by hand; any wobble means the sprocket is loose on the crank.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Losing power and a drooping idle in the months after a belt job are warning signs. On one 1.6 this was a wobbling pulley, and the engine was written off.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Four slots in the pulley mean the short-nose crank. Eight slots mean the later, larger nose.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 3:44-4:01."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "A pulley that wobbles with the engine running is a warning. If only the outer ring moves, the rubber has failed; if the centre moves, suspect the crank nose. Paint marks can fake a wobble.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 8:27-9:08 and 13:46. The presenter puts false alarms at about 99%."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Print sources disagree on whether the hub bolt must also come out for a belt change.",
+   "verdict": "corrected",
+   "text_new": "The centre bolt can stay in for a belt change. The factory order and a 1991 trade manual take off only the outer pulley; a second article, covering 1986-95 engines, removes the centre bolt and hub as well.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-77 to B-75",
+     "says": "Pulley, belt, then crank timing pulley with its lock bolt are separate steps in that order",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Mitchell engine manual p. 12 and belt article p. 6 re-read. The factory order settles it."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Your engine's 4-slot pulley means the short-nose crank. The pulley splits off with its four small bolts, so the belt can be changed without touching the big centre bolt.",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 12",
+     "says": "Removes the pulley bolts and pulley only",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-77",
+     "says": "Pulley held by its own small bolts, 12-17 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Holds without the forum: Japanese owner page plus Mitchell p. 12, and the factory order."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "The pulley is held only by the four small bolts, so it comes off with the centre bolt still tight.",
+   "verdict": "drop",
+   "note": "duplicate of crank_pulley: \"Your engine's 4-slot pulley means the short-nose crank. The pulley spl...\". The car in this video is a 1992, probably with the later nose."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "The outer pulley comes off with its small bolts only. The centre bolt can stay for a belt change.",
+   "verdict": "drop",
+   "note": "duplicate of crank_pulley: \"Your engine's 4-slot pulley means the short-nose crank. The pulley spl...\". "
+  },
+  {
+   "step": "cam_cover",
+   "text": "These bolts need very little torque: 4.9-8.8 N·m. Owners shear them often, once with the wrench set to about 22 N·m.",
+   "verdict": "unconfirmed",
+   "note": "The torque is the factory figure. The sheared-bolt stories are from the forum only."
+  },
+  {
+   "step": "cam_cover",
+   "text": "A bolt can be rusted in, and its head then shears on the way out. Put penetrating oil on all of them well in advance. Lift the coil pack aside first.",
+   "verdict": "unconfirmed",
+   "note": "The part of the Japanese page about rusted bolts could not be read again."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Use the genuine gasket. Cheap ones leaked for several owners; one tried two new cheap gaskets, then the old Mazda one sealed at once.",
+   "verdict": "drop",
+   "note": "duplicate of cam_cover: \"Fit a genuine cover gasket. The restorer in the video finds that other...\". "
+  },
+  {
+   "step": "cam_cover",
+   "text": "Fit a genuine cover gasket. The restorer in the video finds that other makes leak.",
+   "verdict": "unconfirmed",
+   "note": "The passage was not re-read. One other owner knowingly used a non-genuine gasket set."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Put a small dab of sealant in the corners where the end cam caps meet the head: at the front caps and at the sensor cap at the back. Clean the old sealant off first.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (six spots, B-77). Four videos agree with the factory places."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Loosen and tighten the cover bolts a little at a time, crossing from side to side. One video warns that taking bolts right out one by one can crack the cover.",
+   "verdict": "confirmed",
+   "note": "Crosswise tightening re-read at 24:11. The warning about cracking the cover was not in the passages re-read."
+  },
+  {
+   "step": "cam_cover",
+   "text": "These are small bolts. The videos use 44-78 inch-pounds (5-8.8 N m), the same as the factory range. Check that your wrench is not set to foot-pounds.",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-77",
+     "says": "4.9-8.8 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Both videos re-read: 44-78 inch-pounds and 65 inch-pounds. The factory range is the same."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Go round the bolts several times. As the gasket squashes, the bolts you did first go loose again. Check them once more after the first heat cycle, when the engine is cold.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Six very small dabs of sealant are enough. Let them stiffen for about 20 minutes before the cover goes on, and leave everything overnight before starting.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Lift the cover and turn it upside down straight away to keep the oil in it.",
+   "verdict": "unconfirmed",
+   "note": "Only the refitting half (carry it upside down) was re-read, at 21:50."
+  },
+  {
+   "step": "belt_covers",
+   "text": "Look for rub marks where the belt has touched a cover. On the engine in the video the cover was distorted and had worn the belt thin.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "timing_belt",
+   "text": "19 teeth only proves the two cams agree with each other. Both can still be wrong against the crank, so check the crank mark as well.",
+   "verdict": "unconfirmed",
+   "note": "Logic is sound: 19 teeth says nothing about the crank. The source is the forum only."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Without the belt, the valve springs flip the cams off their marks. Hold them with two adjustable wrenches on the hexagons, clamped together, or with a cam locking tool.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=HKHv5_d1a6I",
+     "title": "Party Miatas: The ULTIMATE Timing Belt & Water Pump Tutorial!",
+     "type": "video",
+     "where": "6:41-6:59",
+     "says": "Two crescent wrenches on the cam hexagons, clamped; keep clear of the lobes",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WMLspZzm7Wk",
+     "title": "Miata Timing Belt Replacement",
+     "type": "video",
+     "where": "11:24",
+     "says": "The cam turned by itself as the belt came loose",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "A re-read video shows exactly this: a wrench on each cast hexagon, clamped together."
+  },
+  {
+   "step": "timing_belt",
+   "text": "A cam can jump round by itself as the belt comes off. Lock both cams, or note where the marks were.",
+   "verdict": "drop",
+   "note": "duplicate of timing_belt: \"Without the belt, the valve springs flip the cams off their marks. Hol...\". "
+  },
+  {
+   "step": "timing_belt",
+   "text": "Any drag while turning the engine over by hand after fitting the belt means stop and recheck the marks.",
+   "verdict": "unconfirmed",
+   "note": "Haynes for the 1.8 was not re-opened. The advice is safe for any engine."
+  },
+  {
+   "step": "timing_belt",
+   "text": "If the belt is still too slack after a second try, replace the tensioner spring. Do not lever the tensioner tighter.",
+   "verdict": "unconfirmed",
+   "note": "Haynes for the 1.8 was not re-opened. It fits the factory, which has the belt tension procedure repeated and the spring replaced if it is out of spec, not the tensioner levered."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Quick check: with the marks at the top, count 19 belt teeth between the E mark on the intake pulley and the I mark on the exhaust pulley.",
+   "verdict": "corrected",
+   "text_new": "Quick check with the crank on its timing mark: 19 belt teeth between the I mark at the top of the intake pulley and the E mark at the top of the exhaust pulley. Do not count from the marks that point at the seal plate. This check does not replace lining up the marks.",
+   "confidence": "INFERRED",
+   "reasoning": "Three videos count 19 teeth \"between the marks\" without naming the letters. Mitchell's figure shows I on top of the intake pulley and E on top of the exhaust pulley when the belt timing is right. The camshafts are about 152 mm apart in this project and the belt pitch is 8 mm: 152 / 8 = 19, which is the distance between the two tops. Which marks to count from is therefore our reading.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 14, fig. 6",
+     "says": "I on top of the intake pulley, E on top of the exhaust pulley; the other two marks point inward to the seal plate",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=HKHv5_d1a6I",
+     "title": "Party Miatas: The ULTIMATE Timing Belt & Water Pump Tutorial!",
+     "type": "video",
+     "where": "17:04-17:23",
+     "says": "19 teeth between the marks",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=YUcX1dZoW4U",
+     "title": "Miata Timing Belt Job + Short Nose Crank Wobble Repair With Loctite 660!",
+     "type": "video",
+     "where": "10:42-10:49",
+     "says": "19 between the cams",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vmtqlg5o2yI",
+     "title": "NA Miata Revival - How to Valve Stem Seal Install and Timing Belt Guide",
+     "type": "video",
+     "where": "17:29 and 18:14-18:31",
+     "says": "I straight up on the intake; 19 teeth",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The old text named the wrong pair of marks (intake E and exhaust I). Those point inward at the seal plate and are not 19 teeth apart."
+  },
+  {
+   "step": "timing_belt",
+   "text": "One tooth out still runs, but badly. A 1991 car pulled poorly below about 2,500 rpm and popped in the exhaust until the exhaust cam was moved one tooth.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "timing_belt",
+   "text": "With the crank mark lined up, the intake pulley lines up at the E on the back plate and the exhaust pulley at the I. That looks swapped, but both videos agree on it.",
+   "verdict": "drop",
+   "note": "duplicate of timing_belt: \"The letters look swapped: for belt timing the intake pulley uses its E...\". Factory claim. Both videos and Mitchell p. 14 agree with it."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Count the belt teeth between the two cam pulley marks. There should be 19.",
+   "verdict": "drop",
+   "note": "duplicate of timing_belt: \"Quick check: with the marks at the top, count 19 belt teeth between th...\". Its videos were added to the kept claim."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Turn the engine by hand after fitting the belt and check every mark again before the covers go on.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (two turns clockwise, then check all marks). "
+  },
+  {
+   "step": "timing_belt",
+   "text": "When buying seals for this job, check they are for the short-nose engine. Its front crank seal is smaller than the later one.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://blog.miataracer.com/2014/04/everything-you-never-wanted-to-know.html",
+     "title": "Everything you never wanted to know about Miata oil pumps",
+     "type": "other",
+     "where": "post text",
+     "says": "The short-nose pump has a smaller bore and front seal",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Transcript re-read at 5:55-6:03. A second page on oil pumps also says the early seal is smaller."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Before fitting: crank pulley notch at 12 o'clock against the oil pump mark. Then keep the belt tight on the side away from the tensioner as it goes over the cam pulleys.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 12 re-read; fits the factory (no slack on the idler side)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Copy your paint marks from the old belt to the new one tooth for tooth. After you turn the engine, the belt marks no longer line up: from then on only the pulley marks count.",
+   "verdict": "unconfirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Rested on the forum plus a Japanese page whose passage could not be read again, so VERIFIED does not hold. The mechanics are right: belt and pulleys have different tooth counts, so belt marks drift."
+  },
+  {
+   "step": "timing_belt",
+   "text": "A snapped belt does not normally bend valves on a standard engine. A 1991 car showed 160 psi on every cylinder after a new belt. A heavily skimmed head may change that.",
+   "verdict": "corrected",
+   "text_new": "Owners report that a snapped belt does not normally bend valves on a standard engine; a 1991 car showed 160 psi on every cylinder after a new belt. No factory source for this was found, so do not rely on it. Stop at any resistance when you turn the engine. A heavily skimmed head makes contact more likely.",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "Skimming brings the valves closer to the pistons, so the last sentence follows from geometry.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mazda_B_engine",
+     "title": "Wikipedia, Mazda B engine",
+     "type": "other",
+     "where": "introduction",
+     "says": "Calls the whole B series non-interference; no source cited",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ifixit.com/Answers/View/437784/Timing+belt+broke+while+driving",
+     "title": "iFixit answers, timing belt broke while driving",
+     "type": "forum",
+     "where": "two answers",
+     "says": "Older Miatas are said to be non-interference; engine not specified",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The old text sounded certain. The two pages added repeat the claim without any proof, and the project cannot calculate the clearance."
+  },
+  {
+   "step": "tensioner",
+   "text": "Ignore the forum rule to replace the spring if it is not longer than 59.2 mm: a new one is 58.8 mm by the factory figure. A tired spring gets longer, not shorter.",
+   "verdict": "corrected",
+   "text_new": "Measure the free length of the tensioner spring. The factory figure is 58.8 mm; replace the spring if it is out of spec or stretched. Ignore the forum rule that a spring must be longer than 59.2 mm: a tired spring gets longer, not shorter.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-59",
+     "says": "Tensioner spring free length 58.8 mm; replace if out of spec",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 12",
+     "says": "Inspect the tensioner spring for stretching",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The factory value on B-59 was re-read. Mitchell also says to look for stretching."
+  },
+  {
+   "step": "tensioner",
+   "text": "Tighten the tensioner and idler bolts with a torque wrench. If they come loose, the belt goes with them.",
+   "verdict": "corrected",
+   "text_new": "Tighten the tensioner and idler bolts with a torque wrench, 37-52 N·m. If they come loose, the belt goes with them. The video gives 37-44 lb ft (50-60 N·m), which goes above the factory range; do not use it.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-75, B-76",
+     "says": "Idler and tensioner lock bolts 37-52 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Transcript re-read at 13:57-14:21. The figure in the video is the one for the camshaft pulleys."
+  },
+  {
+   "step": "tensioner",
+   "text": "Push the tensioner back and nip its bolt before fitting the belt. Then slacken it so the spring sets the tension, turn the engine through, and tighten it for good.",
+   "verdict": "corrected",
+   "text_new": "Push the tensioner back and nip its bolt before fitting the belt. Turn the crank clockwise only: two turns, check the marks, then 1 and 5/6 turns to the tension set mark. Only there slacken the bolt so the spring sets the tension, and tighten it to 37-52 N·m. Do not turn the engine with the bolt slack, as one video does.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-76",
+     "says": "Two turns, 1 5/6 turns to the tension set mark, slacken and tighten 37-52 N·m, then 2 1/6 turns and check",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The video (17:23-17:43) cranks the engine with the tensioner loose, where the belt can jump. The factory order replaces it."
+  },
+  {
+   "step": "tensioner",
+   "text": "The spring only takes up slack on its own side. Pull the belt tight between the cams and down the other side by moving the cams slightly before you let the spring work.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "tensioner",
+   "text": "If the belt still has slack after the spring has done its work, a specialist helps the tensioner a little with a pry bar, then locks it. Check the belt deflection afterwards.",
+   "verdict": "drop",
+   "note": "Unsafe: a forum tip for the 1.8 to pry the tensioner. The factory lets the spring alone set the tension and repeats the procedure if the deflection is wrong; Haynes says not to lever it."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Leave the centre bolt alone unless the front seal leaks or the sprocket is loose. If it has been out, owners and the club's technical writer fit a new bolt and a new key.",
+   "verdict": "unconfirmed",
+   "note": "Forum only. It disagrees with the specialist who renews the bolt at every belt job; see the corrected claim on a new bolt."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "The torque depends on the crank. A 4-slot pulley takes 108-118 N·m; the 157-165 N·m figure is for the later 8-slot long nose. Count the slots, not the build date.",
+   "verdict": "corrected",
+   "text_new": "The torque depends on the crank. A 4-slot pulley (short nose) takes 108-118 N·m, which is 80-87 lb ft. The 157-167 N·m figure is for the later 8-slot nose, although a 1991 trade manual prints it for the 1.6 and some videos quote it. Count the slots, not the build date.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-75",
+     "says": "Crank timing pulley lock bolt 108-118 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=tqHuZDkIY0M",
+     "title": "Short Nose vs Long nose vs Big Nose 1.6 Cranks! - FM Live 9-12-24",
+     "type": "video",
+     "where": "7:24-7:33 and 20:17",
+     "says": "Short nose 80-87 lb ft, big nose 116-123 lb ft",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/timing_belts.pdf",
+     "title": "Mitchell: timing belts, Mazda 1.6L & 1.8L 4-cylinder 1986-95",
+     "type": "other",
+     "where": "p. 11",
+     "says": "109-118 N m for 1986-91, 157-167 N m for 1992-95",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 31",
+     "says": "Prints 157-167 N m without splitting by crank",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Factory page, specialist video and Mitchell belt article agree. This one claim replaces three."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "A worn slot has no agreed cure. Loctite is the cheap fix, but several people call it temporary. A garage has repaired one by welding and machining.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://ameblo.jp/kimura-jidousha/entry-12430884031.html",
+     "title": "Kimura Jidosha garage blog, NA6CE B6 engine overhaul (Japanese)",
+     "type": "specialist",
+     "where": "post text",
+     "says": "Keyway welded and machined back to size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://blog.miataracer.com/2014/03/miata-engine-rebuild-complications.html",
+     "title": "Miata Engine Rebuild Complications....",
+     "type": "other",
+     "where": "post text",
+     "says": "Rejects Loctite as a get-you-by repair and changes to the big-nose crank",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=tqHuZDkIY0M",
+     "title": "Short Nose vs Long nose vs Big Nose 1.6 Cranks! - FM Live 9-12-24",
+     "type": "video",
+     "where": "10:39-10:48",
+     "says": "Loctite fix is not necessarily a forever solution",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Holds without the forum: one garage welded and machined the slot, one builder rejected Loctite as a get-you-by fix."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "A stuck sprocket cracks easily. It broke on two early engines during removal. On one of them three-jaw pullers had failed, and a plate bolted to the sprocket face pulled it off.",
+   "verdict": "corrected",
+   "text_new": "A stuck sprocket cracks easily. It broke on two early engines. On one of them three-jaw pullers failed and the bolts of the factory-type puller did not fit the threads; a home-made plate tool moved the sprocket, but it broke while being pried.",
+   "confidence": "VERIFIED",
+   "note": "Page re-opened. The old text left out that the sprocket still broke with the plate tool."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Hold the crank with a proper tool, not gear and footbrake. The clutch and driveline give, so the torque reading is unreliable. Many bolt-on tools do not fit the 4-slot pulley.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-75",
+     "says": "Hold the flywheel with the special tool while tightening",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Tool page re-opened: its tool does not fit the 1989-90 4-slot pulley. The factory holds the flywheel with a special tool."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "The key goes in only one way: its bevelled corner points down into the crank and to the rear. Fitted wrongly it sticks out, and tightening the bolt damages the keyway.",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-25, B-75",
+     "says": "Woodruff key with its tapered side toward the oil pump body",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Factory, specialist and one owner agree on the direction. What happens if it is wrong comes from the specialist."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Loctite 660 on a worn keyway is a gamble. One owner found the pulley had moved after about 1,000 miles. He did it again with metal shims in the gap, and in May 2022 he reported the car was still running.",
+   "verdict": "corrected",
+   "text_new": "Loctite 660 on a worn keyway is a gamble. One owner found the pulley had moved after about 1,000 miles. The repair was done again with pieces of paper clip in the gap, survived a track day, and in May 2022 the car was reported still running. A re-glued slot is not a sound one.",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The last sentence is our judgement; two other sources call the glue repair temporary or not forever.",
+   "note": "Transcript and description re-read. The \"metal shims\" were cut paper clips, and it was the third repair on this engine."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Use the bolt torque for the crank you have. A 1991 trade manual prints 157-167 N m for this bolt, but the same publisher's belt article gives 109-118 N m for 1986-91 engines and the higher figure only from 1992.",
+   "verdict": "drop",
+   "note": "duplicate of crank_sprocket: \"The torque depends on the crank. A 4-slot pulley takes 108-118 N·m; th...\". The warning about the wrong printed figure is kept there."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "If the pulley sticks, use a puller. When refitting, tap it on lightly with a brass hammer: a bruised end makes the pulley run out of line.",
+   "verdict": "confirmed",
+   "note": "Mitchell pp. 9-10 re-read."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Several owners reported crank or pulley failure after a 60,000-mile belt service. Treat this bolt and key as the critical part of that job.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "The specialist advises a new centre bolt whenever the belt is done, especially on a short-nose crank.",
+   "verdict": "corrected",
+   "text_new": "If the centre bolt has been out, fit a new one. A specialist goes further and renews it at every belt job, above all on the short nose; an owners' club source says to leave a sound bolt undisturbed. The factory pages do not say.",
+   "confidence": "CONTESTED",
+   "note": "It contradicted another claim on this step. Both views are now in one text.",
+   "positions": [
+    {
+     "claim": "Renew the bolt at every belt job.",
+     "sources": [
+      {
+       "url": "https://www.youtube.com/watch?v=tqHuZDkIY0M",
+       "title": "Short Nose vs Long nose vs Big Nose 1.6 Cranks! - 4K - FM Live 9-12-24 (Flyin' Miata)",
+       "type": "video transcript",
+       "where": "11:14",
+       "says": "Replacing the stretched bolt is the conservative choice.",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Leave a sound bolt undisturbed; renew it only if it has been out.",
+     "sources": [
+      {
+       "url": "https://forum.mx5oc.co.uk/t/early-short-nose-crank-keyway-problems/93475",
+       "title": "Early short nose crank keyway problems (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#5, #7",
+       "says": "Do not remove unless the seal leaks; always a new bolt",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/how-to-identify-short-and-long-nosed-crankshafts-with-pics-of-pulleys-na-mk1/16759",
+       "title": "How to ...identify short and long nosed crankshafts with pics of pulleys--NA (MK1) (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#2",
+       "says": "New bolt, key, pulley and seal in this repair",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://forum.mx5oc.co.uk/t/mk1-coolant-hoses/98730",
+       "title": "MK1 coolant hoses (MX-5 Owners Club forum)",
+       "type": "forum",
+       "where": "#11",
+       "says": "New key and bolt if you must remove it",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Before refitting, put the new key in the crank slot and try to slide a feeler gauge beside it. One slot that looked fine had 0.229 mm of play, and the machine shop had missed it.",
+   "verdict": "confirmed",
+   "note": "Both pages re-opened: 0.229 mm feeler, and the author believes the machine shop missed it."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Feel the keyway edges. They should be sharp and square, and the key should fit with no rocking. A little movement may be repairable; a badly spread slot needs a crank or an engine.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 19:01-19:50."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Fit the key with its tapered side towards the oil pump.",
+   "verdict": "drop",
+   "note": "duplicate of crank_sprocket: \"The key has a direction: tapered side toward the oil pump body....\". "
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "The short-nose bolt takes 80-87 lb ft, which is 108-118 N m. The later engine takes 116-123 lb ft. Many tutorials quote only the higher figure; do not use it here.",
+   "verdict": "drop",
+   "note": "duplicate of crank_sprocket: \"The torque depends on the crank. A 4-slot pulley takes 108-118 N·m; th...\". "
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "A holding tool on the crank, resting against the alternator, stops it turning while you work on the centre bolt. One owner made his from a bar and two spare bolts in the small pulley holes.",
+   "verdict": "corrected",
+   "text_new": "Hold the flywheel while you work on the centre bolt, as the factory does. Two owners rested a bar from the crank pulley against the alternator instead; one doubted afterwards that it was wise. The full 108-118 N·m then pushes on the alternator.",
+   "confidence": "INFERRED",
+   "reasoning": "The load on the alternator follows from the bolt torque; no source reports damage.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-75",
+     "says": "Hold the flywheel with the special tool",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The old text recommended it. The owner in the first video says it perhaps should not have been done (6:47)."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Draw a paint line across the bolt and the pulley. If it ever stops lining up, something has moved.",
+   "verdict": "confirmed",
+   "note": "Transcript and description re-read; the line is what revealed the failed repair."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Hold each camshaft by its cast hexagon while you undo the pulley bolt. The hexagon size varies, so try your wrench or locking tool first. A locking tool only holds; do not lever with it.",
+   "verdict": "corrected",
+   "text_new": "Hold each camshaft by its cast hexagon while you undo the pulley bolt, and keep the jaws clear of the lobes. Try your wrench or locking tool first, because one tool may not fit both ends of the production run. A locking tool only holds; do not lever with it.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-74",
+     "says": "Hold the camshaft with a wrench on its hexagon",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=HKHv5_d1a6I",
+     "title": "Party Miatas: The ULTIMATE Timing Belt & Water Pump Tutorial!",
+     "type": "video",
+     "where": "6:41-6:59",
+     "says": "Wrench on the hexagon, clear of the lobes",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Combined with the video claim on this step. The tool page says early and late engines need different ends; it does not give hexagon sizes."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Both pulleys are the same part. What differs is how each one sits on its cam: the letter I at the top for the intake, E at the top for the exhaust.",
+   "verdict": "confirmed",
+   "note": "Both transcripts re-read (13:36-13:52 and 15:13)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "The videos use 37-44 lb ft (50-60 N m), which agrees with the factory 49-61 N m.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (49-61 N·m). "
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Put a spanner on the cast hexagon of each cam to hold it. Keep the jaws clear of the lobes.",
+   "verdict": "drop",
+   "note": "duplicate of cam_pulleys: \"Hold each camshaft by its cast hexagon while you undo the pulley bolt....\". "
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Mark each pulley to its cam before taking it off. On the 1.6 the intake cam is the one with the slot for the angle sensor.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 16 re-read; the factory names the intake camshaft too."
+  },
+  {
+   "step": "camshafts",
+   "text": "Old cam seals can be hooked out with the caps on, but do not touch the shaft: a scratch will leak. A small self-tapping screw in the seal gives you something to pull on.",
+   "verdict": "corrected",
+   "text_new": "Old cam seals can be hooked out with the caps on, but do not touch the shaft: a scratch will leak. Be careful with the screw-in-the-seal trick; an owner scratched a crankshaft that way at the rear seal.",
+   "confidence": "SINGLE SOURCE",
+   "note": "The old text recommended the screw, while another claim from the same forum warns against it. Forum only, not re-opened."
+  },
+  {
+   "step": "camshafts",
+   "text": "Do not put sealant on the bearing faces of the caps. It adds clearance to a machined bearing. Only the corners beside the front caps and the sensor housing get it.",
+   "verdict": "corrected",
+   "text_new": "Sealant goes only on the patches the factory shades at the front edge of the head, either side of each front journal, where the front caps sit. Use a small amount. Keep it off the journals and off all other caps.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-73, B-22",
+     "says": "Silicone on the shaded patches either side of each front journal; none on the journal surfaces",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 16",
+     "says": "Small amount of silicone where the head meets the front caps",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The factory page settles the dispute. The old text could be read as no sealant under the front caps at all."
+  },
+  {
+   "step": "camshafts",
+   "text": "Cap bolts are small and thread into aluminium. Do not guess the torque.",
+   "verdict": "unconfirmed",
+   "note": "The passage was not re-read. The factory torque is on this step."
+  },
+  {
+   "step": "camshafts",
+   "text": "Oil the lifters, journals and lobes generously before the cams go in. The first start is a dry start.",
+   "verdict": "confirmed",
+   "note": "Oiling the valve train before the cams go in was re-read at 12:10. The factory asks for oil on journals and lifters too."
+  },
+  {
+   "step": "camshafts",
+   "text": "Do not borrow the cap bolt order from a 1.8 manual. Its numbers differ from the 1.6 factory order.",
+   "verdict": "unconfirmed",
+   "note": "Haynes was not re-opened. The advice is right: use the factory order for the 1.6."
+  },
+  {
+   "step": "camshafts",
+   "text": "With the front caps loose, new cam seals simply drop in. Oil them first.",
+   "verdict": "corrected",
+   "text_new": "Factory method for new cam seals: tighten the caps first, oil the lip, start the seal by hand and tap it in until it is flush with the cap. Two videos slip the seals in with the front caps loose. If you loosen a cap that was already sealed, clean it and seal it again.",
+   "confidence": "CONTESTED",
+   "reasoning": "Resealing after loosening is our conclusion: the factory puts fresh silicone under those caps.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-73",
+     "says": "Caps tightened, then the seal is tapped in flush with the edge of the cap",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The shortcut was shown as the normal way and skipped the sealant and the flush depth.",
+   "positions": [
+    {
+     "claim": "Tighten the caps, then tap the seal in flush.",
+     "sources": [
+      {
+       "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+       "title": "1990 Mazda MX-5 Miata Workshop Manual",
+       "type": "factory manual",
+       "where": "B-73",
+       "says": "Caps tightened, then the seal is tapped in flush with the edge of the cap",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "Slip the seal in with the front cap loose.",
+     "sources": [
+      {
+       "url": "https://www.youtube.com/watch?v=HKHv5_d1a6I",
+       "title": "Party Miatas: The ULTIMATE Timing Belt & Water Pump Tutorial! (TheCarPassionChannel)",
+       "type": "video transcript",
+       "where": "10:29",
+       "says": "Loosens the front caps to fit the seals.",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=vmtqlg5o2yI",
+       "title": "NA Miata Revival - How to Valve Stem Seal Install and Timing Belt Guide (Trey German)",
+       "type": "video transcript",
+       "where": "13:58",
+       "says": "Oils the seal and works it on with the caps loose.",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "step": "camshafts",
+   "text": "Caps are marked I or E, numbered, and carry an arrow that points to the front. Keep each one in its own place.",
+   "verdict": "drop",
+   "note": "duplicate of camshafts: \"The caps are marked I or E with a number 2 to 5 and an arrow; the fron...\". Factory claim; both videos agree."
+  },
+  {
+   "step": "camshafts",
+   "text": "Inspect the journals in the head and the caps. The caps take most of the load and show scratches from neglected oil.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "camshafts",
+   "text": "Put a thin film of silicone sealant on the head where the front caps, the ones that hold the seals, sit.",
+   "verdict": "drop",
+   "note": "duplicate of camshafts: \"Do not put sealant on the bearing faces of the caps. It adds clearance...\". Its wording was also unsafe: a film where the caps sit would put sealant on the journals."
+  },
+  {
+   "step": "camshafts",
+   "text": "Caps are numbered and carry arrows. Refit them in number order with the arrows as they were.",
+   "verdict": "drop",
+   "note": "duplicate of camshafts: \"The caps are marked I or E with a number 2 to 5 and an arrow; the fron...\". It is also from a book for the 1.8."
+  },
+  {
+   "step": "lifters",
+   "text": "An engine flush before the oil change is disputed. A specialist swears by it; others report new noise or blocked oilways afterwards.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "lifters",
+   "text": "Prime each lifter in clean oil until the bubbles stop, but make sure you can still press it down. One that is pumped solid can hold a valve open.",
+   "verdict": "corrected",
+   "text_new": "How a lifter should feel is disputed. Factory test: press the plunger by hand, and replace the lifter if it moves. A rebuilder primes lifters in oil and wants the plunger to go all the way down still, because one that is pumped up too tall can hold a valve open. For the factory check, follow the factory.",
+   "confidence": "CONTESTED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-54",
+     "says": "Press the plunger by hand; if it moves, replace the lifter",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 15",
+     "says": "Same test",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The video says the opposite of the factory test. The old text hid that.",
+   "positions": [
+    {
+     "claim": "If the plunger moves by hand, replace the lifter.",
+     "sources": [
+      {
+       "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+       "title": "1990 Mazda MX-5 Miata Workshop Manual",
+       "type": "factory manual",
+       "where": "B-54",
+       "says": "Press the plunger by hand; if it moves, replace the lifter",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+       "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+       "type": "other",
+       "where": "p. 15",
+       "says": "Same test",
+       "checked": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "claim": "After priming, the plunger should still go all the way down.",
+     "sources": [
+      {
+       "url": "https://www.youtube.com/watch?v=vzkQNL7t9-A",
+       "title": "Miata HLA Lifter Rebuild Tutorial | Leroy Engineering (Leroy Engineering)",
+       "type": "video transcript",
+       "where": "15:52",
+       "says": "A lifter that is too tall props the valve open.",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=vzkQNL7t9-A",
+       "title": "Miata HLA Lifter Rebuild Tutorial | Leroy Engineering (Leroy Engineering)",
+       "type": "video transcript",
+       "where": "17:07",
+       "says": "Must still depress after priming.",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "step": "lifters",
+   "text": "Ticking after a long lay-up often fades after a run once the oil is hot. If it stays, check the oil pressure before blaming the lifters.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "lifters",
+   "text": "Lay the lifters out in order on marked card. Each goes back in the bore it came from.",
+   "verdict": "drop",
+   "note": "duplicate of lifters: \"Lifters can fall out when the head or engine is turned over. Lay them ...\". "
+  },
+  {
+   "step": "lifters",
+   "text": "Reject a lifter with heavy scuffing on its side. Light vertical lines are normal wear.",
+   "verdict": "confirmed",
+   "note": "Rejecting a scuffed lifter was re-read at 2:05-2:13. The remark on light vertical lines was not in the passages re-read."
+  },
+  {
+   "step": "lifters",
+   "text": "Squeeze each lifter between finger and thumb. If the plunger moves, replace it.",
+   "verdict": "drop",
+   "note": "duplicate of lifters: \"Press the plunger by hand. If it moves, replace the lifter....\". Factory claim; Mitchell repeats it."
+  },
+  {
+   "step": "lifters",
+   "text": "Oil each lifter and check that it slides freely in its own bore. A small magnet helps to move it.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 25 re-read."
+  },
+  {
+   "step": "lifters",
+   "text": "Clean or replace? The factory manual says do not repair lifters. A B6 garage takes them apart, cleans out black sludge, refills them under oil and replaces any with too much plunger travel.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=vzkQNL7t9-A",
+     "title": "Miata HLA Lifter Rebuild Tutorial | Leroy Engineering",
+     "type": "video",
+     "where": "1:51-2:05 and 17:42",
+     "says": "Rebuilds the originals as normal practice",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-54",
+     "says": "Do not try to repair a lifter",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Garage page re-opened. A second specialist also rebuilds them; the factory still says do not repair."
+  },
+  {
+   "step": "lifters",
+   "text": "Lifters can fall out when the head or engine is turned over. Lay them out in a numbered egg box.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: lifters nearly lost, egg crate used."
+  },
+  {
+   "step": "lifters",
+   "text": "Lifters can be stripped and cleaned. Make sure light shows through both small oil holes, and handle the tiny ball and spring over a tray.",
+   "verdict": "drop",
+   "note": "duplicate of lifters: \"Clean or replace? The factory manual says do not repair lifters. A B6 ...\". It presents as normal what the factory forbids; the kept claim shows both sides."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Thermostat cover bolts are notorious for shearing. Heat and penetrating oil did not save one owner. If one snaps, the housing only comes off with the belt and cam pulleys out of the way.",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Without the forum one source is left: bolt heads broke on a 1990 car. That the belt and pulleys must come off is forum only."
+  },
+  {
+   "step": "seal_plate",
+   "text": "The housing's thin steel pipes rust through, and there are two pipe sizes. Inspect them now, because reaching the housing later means doing the belt job again.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Compare a parts-store thermostat with the old one. The housing takes a 52 mm unit; a shorter one fits, a taller one does not.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: 52 mm; shorter fits, taller does not."
+  },
+  {
+   "step": "seal_plate",
+   "text": "The thermostat sits in a machined groove with its small bleed valve at the top. Hold it there while you fit the cover: if it drops out, tightening can crack the housing.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "seal_plate",
+   "text": "The spring side of the thermostat faces into the engine.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 17:43."
+  },
+  {
+   "step": "seal_plate",
+   "text": "The specialist uses 14-19 lb ft on the cover, which matches the factory 19-25 N m.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "seal_plate",
+   "text": "A genuine thermostat gasket goes on clean and dry, with its coloured ring toward the thermostat.",
+   "verdict": "drop",
+   "note": "duplicate of seal_plate: \"New thermostat gasket, with the printed green face toward the thermost...\". Factory claim (printed green face)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "The cam pulleys have to come off before this plate can, and the coolant neck behind it only comes off after the plate.",
+   "verdict": "unconfirmed",
+   "note": "The passages were not re-read. It fits the factory order."
+  },
+  {
+   "step": "head_off",
+   "text": "Before lifting, trace every hose, earth strap and connector at the back of the head. In one video several were still attached when the head was already loose.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 25:22-25:46."
+  },
+  {
+   "step": "head_off",
+   "text": "Get a second person. The head with cams and manifold is heavy and awkward.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 15:04."
+  },
+  {
+   "step": "head_off",
+   "text": "Genuine or pattern gasket is disputed. Everyone agrees on one thing: avoid no-name parts, and have the head checked for flatness first.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "head_off",
+   "text": "Oil on the block just below the head may be the head gasket, not the cam cover. The B6 is known for seeping at the front and rear corners on the exhaust side.",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Garage page re-opened. Without the forum that is one source."
+  },
+  {
+   "step": "head_off",
+   "text": "The gasket fits one way up. The dowels and water holes line up only when it is right, and the end with two extra water holes goes to the front.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 15:22-15:54."
+  },
+  {
+   "step": "head_off",
+   "text": "Clean the bolt threads and run a tap through the block holes before refitting. Blow the holes out: dirt or liquid in them falsifies the torque.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 8 re-read. Blowing the holes out comes from the Haynes book, which was not re-opened."
+  },
+  {
+   "step": "head_off",
+   "text": "Tighten from the centre outwards. Mitchell prints the same order for the 1.6 as the factory manual, and Haynes prints it for the 1.8.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-72",
+     "says": "Ten bolts in the numbered order, two or three passes, 76-81 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Mitchell p. 9 fig. 4 re-read against the factory order. The Haynes half was not re-opened."
+  },
+  {
+   "step": "head_off",
+   "text": "One tutorial tightens stock head bolts in three stages: 20, 40, then 56-60 lb ft (76-81 N m). The final figure matches the factory; the factory only asks for two or three steps.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 16:17-16:26."
+  },
+  {
+   "step": "head_off",
+   "text": "First pass 47-54 N m, second pass 76-81 N m, in sequence.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 32 re-read."
+  },
+  {
+   "step": "head_off",
+   "text": "Clean the head bolt threads in the block with a tap before assembly, so the bolts tighten to a true torque.",
+   "verdict": "drop",
+   "note": "duplicate of head_off: \"Clean the bolt threads and run a tap through the block holes before re...\". "
+  },
+  {
+   "step": "head_off",
+   "text": "Before cleaning the block face, turn the crank so all four pistons sit halfway down and stuff the bores with rags.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 8:24."
+  },
+  {
+   "step": "valve_springs",
+   "text": "If you do this with the head on the block, support the valve with rope in the cylinder or with compressed air. Otherwise it drops into the bore and the head has to come off.",
+   "verdict": "unconfirmed",
+   "note": "The passages were not re-read."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Fit the stem seals before the valves and springs. One owner forgot them and had to strip the exhaust side again.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "valve_springs",
+   "text": "While the head is apart, fit new valve stem seals. A complete top-end gasket set includes them.",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Garage page re-opened: new stem seals fitted. Without the forum that is one source."
+  },
+  {
+   "step": "valve_springs",
+   "text": "A smear of sticky grease on the valve stem holds the keepers in the groove while you release the spring.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "valves",
+   "text": "Inspect the exhaust valve faces for pitting. One owner found it on every exhaust valve in two 1.6 heads.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "valves",
+   "text": "Store the valves in order so each goes back to its own seat.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "valves",
+   "text": "After lapping, close the valves, pour liquid into the chamber and look for leaks at the port. Lap again until it holds.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "guides",
+   "text": "Heat the head in water to about 90 C before driving guides, and keep it hot between them so it does not warp.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 23 re-read. It prints 194 F and \"94 C\"; 194 F is 90 C."
+  },
+  {
+   "step": "guides",
+   "text": "Use genuine Mazda stem seals. The specialist advises against cheaper ones, even if they came with the gasket kit.",
+   "verdict": "unconfirmed",
+   "note": "The passages were not re-read; the second video only repeats hearsay about one brand."
+  },
+  {
+   "step": "guides",
+   "text": "Blue smoke on the overrun or after idling points to stem seals. Smoke under power points to piston rings.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "guides",
+   "text": "Press new stem seals on by hand only until they touch the head, with the seal set 18.3-18.5 mm deep on the tool. Oil the lip lightly.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (18.3-18.5 mm, pressed until the tool touches the head). "
+  },
+  {
+   "step": "guides",
+   "text": "Twist the old seal gently as you pull it, without touching the valve stem. Oil the new one and press it down until it clicks.",
+   "verdict": "corrected",
+   "text_new": "Twist the old seal gently as you pull it, without touching the valve stem. Oil the new one before pressing it on. The video presses until it clicks; the factory sets the depth to 18.3-18.5 mm with a tool.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-50",
+     "says": "Seal depth 18.3-18.5 mm on the installer",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Transcript re-read at 7:04-7:29 and 8:52-9:02. A click is no depth check."
+  },
+  {
+   "step": "flywheel",
+   "text": "Replace the small pilot bearing in the flywheel while the clutch is out. One owner's seized without warning and the gearbox had to come off again.",
+   "verdict": "drop",
+   "note": "duplicate of flywheel: \"While the flywheel is off, change the rear crank seal and the pilot be...\". "
+  },
+  {
+   "step": "flywheel",
+   "text": "While the flywheel is off, change the rear crank seal and the pilot bearing. The labour to get back here is far greater than the parts.",
+   "verdict": "unconfirmed",
+   "note": "A new pilot bearing was re-read at 5:23; the passage on the crank seal was not."
+  },
+  {
+   "step": "flywheel",
+   "text": "Remove all old sealant from the bolt threads and use fresh locking sealant. Tighten in a star pattern.",
+   "verdict": "corrected",
+   "text_new": "Remove all old sealant from the bolt threads and the crank holes. Reused bolts get fresh locking sealant; new bolts go in without. Tighten in a star pattern, 96-103 N·m.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-69",
+     "says": "Sealant on reused bolts, none on new ones; 96-103 N·m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "The trade manual leaves out the factory rule that new bolts take no sealant, so it contradicted the factory claim on this step."
+  },
+  {
+   "step": "flywheel",
+   "text": "Look at the gearbox input seal at the same time. Oil thrown by it also soaks the clutch and looks like a rear crank seal leak.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "flywheel",
+   "text": "The video uses 74 lb ft (100 N m) on the flywheel and 14-19 lb ft on the clutch cover. Both agree with the factory ranges.",
+   "verdict": "confirmed",
+   "note": "Flywheel figure re-read at 5:39: 74 lb ft is 100 N m, inside the factory 96-103. The clutch cover figure was not re-read; it fits the factory 18-26 N m."
+  },
+  {
+   "step": "flywheel",
+   "text": "In the car, a helper with a 21 mm socket on the crank bolt stops the engine turning while you torque the flywheel.",
+   "verdict": "corrected",
+   "text_new": "Hold the flywheel itself with a holding tool, as the factory does. One video has a helper hold the crank by its centre bolt instead; do not do that on a short-nose crank.",
+   "confidence": "INFERRED",
+   "reasoning": "The flywheel bolts take 96-103 N·m, close to the 108-118 N·m of the centre bolt. All of that would go through the short nose and its bolt, and when the flywheel bolts are being undone it acts in the direction that loosens the centre bolt.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-69",
+     "says": "Hold the flywheel with the special tool",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Transcript re-read at 5:44. The tip is fine for a tough crank nose but loads the weak spot of this one."
+  },
+  {
+   "step": "sump",
+   "text": "Can the pan come off with the engine in the car? It has been done, with the engine hung from above and the front subframe lowered. The books disagree.",
+   "verdict": "drop",
+   "note": "duplicate of sump: \"On the car the pan will not come out until the front crossmember is lo...\". Mitchell p. 19 does print an in-car procedure."
+  },
+  {
+   "step": "sump",
+   "text": "Do not yank the baffle off with the pan. It sticks to the sealant and can bend the pickup pipe. Cut the sealant first.",
+   "verdict": "confirmed",
+   "note": "Page re-opened. The baffle is bolted to the pickup pipe, which bends if you pull on the pan."
+  },
+  {
+   "step": "sump",
+   "text": "The baffle is glued too. If it bends while being pried off, replace it.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 19 re-read."
+  },
+  {
+   "step": "sump",
+   "text": "Oil at the front or rear of the pan is easily mistaken for a crank seal. The rubber end strips of the pan leak first on most cars, says an NA garage.",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Garage page re-opened. Without the forum that is one source."
+  },
+  {
+   "step": "sump",
+   "text": "On the 1.8 the two longer bolts go at the rear. Check where yours came from as you remove them.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 16:22. For the 1.8."
+  },
+  {
+   "step": "sump",
+   "text": "Tighten from the middle outwards, crossing sides, and count the bolts as you go.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 17:36. For the 1.8; use the factory torque of 7.8-11 N·m."
+  },
+  {
+   "step": "sump",
+   "text": "The two rubber end strips are different sizes. Lay them in place dry first.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "sump",
+   "text": "On the car the pan will not come out until the front crossmember is lowered, leaving about 100 mm between pan and steering rack.",
+   "verdict": "corrected",
+   "text_new": "With the engine in the car the pan comes out only after the engine is supported, the steering shaft is disconnected and the front crossmember is lowered, leaving about 100 mm between pan and steering rack.",
+   "confidence": "SINGLE SOURCE",
+   "note": "Mitchell p. 19 re-read. Without the engine support and the steering shaft the short version is dangerous."
+  },
+  {
+   "step": "pickup",
+   "text": "The baffle is stuck down with sealant and may cling to the pan or the block. Ease it off without bending it.",
+   "verdict": "drop",
+   "note": "duplicate of pickup: \"Do not bend the baffle while prying....\". The bent-baffle rule is also on the oil pan step."
+  },
+  {
+   "step": "pickup",
+   "text": "Do not leave out the small gasket between pickup and pump. An air leak there costs oil pressure.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 4:38-4:55. The factory also lists a new strainer gasket."
+  },
+  {
+   "step": "pickup",
+   "text": "Look into the strainer for strings of old sealant. That is what a rebuilder found in a 1.6.",
+   "verdict": "corrected",
+   "text_new": "Look into the strainer for debris. A rebuilder found some in a 1.6 and thought it might be old pan sealant.",
+   "confidence": "SINGLE SOURCE",
+   "note": "The page only says \"possibly\"."
+  },
+  {
+   "step": "pickup",
+   "text": "Look into the strainer mesh before cleaning it. Metal flakes there tell you the engine has been wearing inside.",
+   "verdict": "confirmed",
+   "note": "Book p. 59 re-read: large metal fragments on the strainer."
+  },
+  {
+   "step": "pickup",
+   "text": "Bolt the baffle and pickup up dry before using any sealant. Tightening the pickup can pull the baffle away from the block and smear the fresh sealant.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "water_pump",
+   "text": "Clean the inlet housing bolts and their threads. With corrosion in the threads they go tight before the housing is clamped, and the joint leaks.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "water_pump",
+   "text": "Replace the pump whenever the belt is off. A pump that leaks later means doing the whole job again.",
+   "verdict": "confirmed",
+   "note": "Holds without the forum: a garage and an owner say the same independently."
+  },
+  {
+   "step": "water_pump",
+   "text": "A dried green trail below the pump means it has been seeping. Slow coolant loss with no puddle fits the same fault.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: dried residue below the pump."
+  },
+  {
+   "step": "water_pump",
+   "text": "Before fitting an aftermarket pump, hold it in place dry. The impeller must turn free, and the pulley must line up with the others.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "water_pump",
+   "text": "Six bolts in all: four round the pump and two on the side where the inlet elbow joins.",
+   "verdict": "unconfirmed",
+   "note": "The passage was not re-read. Count the bolts on your own engine."
+  },
+  {
+   "step": "water_pump",
+   "text": "Before bolting it on, hold the new pump against the old one. The holes for the tensioner, idler and spring pin must match.",
+   "verdict": "unconfirmed",
+   "note": "The passage was not re-read."
+  },
+  {
+   "step": "water_pump",
+   "text": "Gasket or sealant only? The factory uses new gaskets. Some sellers say sealant alone, and one owner had no leak after 9,000 miles that way.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "water_pump",
+   "text": "Hang the gasket on the pump with the two top bolts through it, then offer up both together.",
+   "verdict": "unconfirmed",
+   "note": "The passage was not re-read."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Buy the short-nose pump. Its bore for the crank and its front seal are smaller than on the later pump, because the later pumps are made for the thicker crank nose.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: smaller bore and seal."
+  },
+  {
+   "step": "oil_pump",
+   "text": "The 1.6 pump seals with a paper gasket. Later 1.8 pumps use sealant and an O-ring. Do not mix the two methods.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: paper gasket on the 1.6; sealant and O-ring on the 1.8."
+  },
+  {
+   "step": "oil_pump",
+   "text": "The front seal's lip folds under very easily, and you can hardly see it. Check it all the way round after fitting.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Pull the front seal without scratching the crank or the pump bore. A scratch there will leak.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 10:29."
+  },
+  {
+   "step": "oil_pump",
+   "text": "If you change to a later crank, the oil pump has to change with it.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 9:57-10:12: crank, oil pump, belt gear and pulley change together."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Tap the new front seal in only until it is flush with the pump face. Do not drive it to the bottom.",
+   "verdict": "drop",
+   "note": "duplicate of oil_pump: \"The seal must end up flush with the edge of the pump body....\". Factory claim; Mitchell agrees."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Push the new front seal fully home. A seal that was not quite in caused a repeat leak. The old seal makes a good spacer to press with.",
+   "verdict": "corrected",
+   "text_new": "Press the new front seal in evenly until it is flush with the pump body all the way round, and no deeper. A seal that was left partly out caused a repeat leak. The old seal makes a good spacer to press with.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "B-67",
+     "says": "Flush with the edge of the pump body",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/download/mazda-miata-na-6-service-manuals/1991_engine.pdf",
+     "title": "Mitchell: 1991 Mazda MX-5 Miata, Mazda engines 1.6L 4-cylinder",
+     "type": "other",
+     "where": "p. 9",
+     "says": "Flush; do not bottom",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "\"Fully home\" contradicted the factory, which stops at flush. Mitchell even says not to bottom it."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Fill the pump with oil before fitting, and build pressure on the starter with the plugs out before the first start.",
+   "verdict": "corrected",
+   "text_new": "Do not fit the pump bone dry: a dry pump may not draw oil on the starter. Fill it with oil or pack it with assembly lube or petroleum jelly. Then crank with the plugs out, and fuel and ignition off, until there is oil pressure, before the first start.",
+   "confidence": "GENERAL KNOWLEDGE",
+   "reasoning": "The added source shows the method on another engine and calls it valid for any oil pump. Cranking with the plugs out is common workshop practice without a source here.",
+   "sources": [
+    {
+     "url": "https://www.hpacademy.com/courses/practical-engine-building/practical-engine-building-skills-oil-pump-priming",
+     "title": "HP Academy, Practical Engine Building: oil pump priming (shown on a Subaru FA20)",
+     "type": "other",
+     "where": "lesson text",
+     "says": "A dry pump may fail to build pressure on the starter; pack it with assembly lube, some use petroleum jelly",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "No source for this engine was found, and the factory pages do not mention priming. A general engine-building lesson supports the filling; the cranking part is still general practice."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Clean the relief valve before you condemn the pump. On a 1997 car it was gummed up and gave zero pressure; a weekend in cleaner freed it.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Check that the relief valve plunger slides freely. On this 1.8 it had jammed, and the rotors and housing were scored.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 1:37-2:04 and 5:10."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Pack the pump with petroleum jelly before closing it, so it picks up oil quickly at first start.",
+   "verdict": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.hpacademy.com/courses/practical-engine-building/practical-engine-building-skills-oil-pump-priming",
+     "title": "HP Academy, Practical Engine Building: oil pump priming (shown on a Subaru FA20)",
+     "type": "other",
+     "where": "lesson text",
+     "says": "Some builders pack the pump with petroleum jelly",
+     "checked": "2026-12-22"
+    }
+   ],
+   "note": "Transcript re-read at 6:01-6:17. A general engine-building lesson mentions the same method."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Do not drive a screw into this seal to pull it. An owner scratched the crank that way. Use a proper seal puller.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Never fit the seal dry. Oil the lip and the crank.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (oil the lip of the new seal). "
+  },
+  {
+   "step": "rear_seal",
+   "text": "Support the carrier while you drive the seal out. It bends or breaks easily.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 2:15."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Same rule at the back: flush with the carrier, not bottomed, with a light coat of oil on the lip.",
+   "verdict": "drop",
+   "note": "duplicate of rear_seal: \"The seal must end up flush with the edge of the rear cover, not deeper...\". Factory claim; Mitchell agrees."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Make sure it is this seal. Oil from the cam angle sensor or the head gasket runs down to the same place. Look for oil inside the bellhousing, at the weep hole below.",
+   "verdict": "unconfirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "The garage page only shows that pan and head gasket leaks are mistaken for crank seals. The weep-hole test is forum only, so VERIFIED does not hold."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Oil the seal lip, start it by hand and tap it in evenly until it is flush all round.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step. "
+  },
+  {
+   "step": "rear_seal",
+   "text": "The video quotes 7.8-11 N m for the carrier bolts, the same as the factory manual.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (7.8-11 N·m). "
+  },
+  {
+   "step": "rods",
+   "text": "Match the mark on the side of the cap with the mark on its rod before tapping the cap on.",
+   "verdict": "drop",
+   "note": "duplicate of rods: \"The marks on rod and cap must line up....\". "
+  },
+  {
+   "step": "rods",
+   "text": "Measure the side play of each rod with a feeler gauge after tightening, and turn the crank to feel for drag.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 16:29-17:19. Use the factory side clearance, not the figures in the video."
+  },
+  {
+   "step": "rods",
+   "text": "Look for wear on the bearing shells at every rod. On this neglected 192,000 mile engine they were worn but not badly.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "rods",
+   "text": "Measure rod side play and bearing clearance before removing the caps, so you know what you had.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 26 re-read."
+  },
+  {
+   "step": "rods",
+   "text": "Punch-mark each rod and its cap before undoing them. The main caps already carry numbers, so do not punch those.",
+   "verdict": "confirmed",
+   "note": "Page re-opened. Punch lightly and never on a joint or bearing face."
+  },
+  {
+   "step": "rods",
+   "text": "Weak hot oil pressure or a knock? The big-end shells can be changed from below once the pan is off, one rod at a time.",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "pistons",
+   "text": "Cover the rod bolts with rubber hose or tape before the piston goes through the bore. Bare threads scratch the wall and the crank.",
+   "verdict": "drop",
+   "note": "duplicate of pistons: \"Cover the rod bolts with rubber sleeves so they cannot mark the crankp...\". "
+  },
+  {
+   "step": "pistons",
+   "text": "Tap the piston in gently with the compressor flat on the block. If a ring pops out, stop at once; forcing it will break the ring.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 8:39-9:07."
+  },
+  {
+   "step": "pistons",
+   "text": "The mark on the piston crown faces the front of the engine.",
+   "verdict": "drop",
+   "note": "duplicate of pistons: \"The F mark on the piston faces the front of the engine....\". "
+  },
+  {
+   "step": "pistons",
+   "text": "Slip short pieces of rubber hose over the rod bolts so they cannot scratch the crankpins or bores.",
+   "verdict": "drop",
+   "note": "duplicate of pistons: \"Cover the rod bolts with rubber sleeves so they cannot mark the crankp...\". "
+  },
+  {
+   "step": "piston_strip",
+   "text": "New Mazda top rings may not carry the R mark from the old manual; they can have a dot, a bevel or nothing. If you cannot tell which side is up, ask the supplier. Do not guess.",
+   "verdict": "confirmed",
+   "note": "Page re-opened: R, dot, bevel or nothing."
+  },
+  {
+   "step": "piston_strip",
+   "text": "See whether the oil rings move freely. On this oil-burning engine the compression rings were loose but the oil rings had stuck.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Push each ring square into its own bore with a piston and measure the end gap before fitting it.",
+   "verdict": "drop",
+   "note": "duplicate of piston_strip: \"Push each ring down to the bottom of ring travel with the piston befor...\". The factory also says where in the bore to measure."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Set the two compression ring gaps 30 degrees either side of the pin axis, on the same side, and the oil rail gaps opposite. The piston mark faces the front.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step. Mitchell p. 26 gives the same ring gap positions."
+  },
+  {
+   "step": "piston_strip",
+   "text": "If balance matters, weigh the parts. One builder found 8 g between his four original rods and only about 1 g between new pistons.",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the source could not be or was not re-opened. Nothing in the factory manual contradicts it."
+  },
+  {
+   "step": "crank",
+   "text": "After any crank machining, take out the oil gallery plugs and clean behind them. A garage found a lot of debris there on a B6.",
+   "verdict": "confirmed",
+   "note": "Garage page re-opened."
+  },
+  {
+   "step": "crank",
+   "text": "If the sprocket was loose, have the crank nose checked for run-out as well as the slot. On one NA6 the run-out had to be corrected too.",
+   "verdict": "confirmed",
+   "note": "Garage page re-opened: run-out corrected as well as the slot."
+  },
+  {
+   "step": "crank",
+   "text": "Main caps are numbered and have an arrow that points to the front. Lay them out in order.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (caps by number and arrow). "
+  },
+  {
+   "step": "crank",
+   "text": "The thrust washers go at the fourth main. It is easy to lay the crank in and find you forgot them.",
+   "verdict": "confirmed",
+   "note": "Both transcripts re-read (8:46 and 12:47-13:01)."
+  },
+  {
+   "step": "crank",
+   "text": "The side of the thrust washer with the grooves faces outwards, toward the crank.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (oil grooves facing the crankshaft). "
+  },
+  {
+   "step": "crank",
+   "text": "Bearing shells with an oil hole go in the block, lined up with the oil passage. Fit them dry on the back and oil only the running face.",
+   "verdict": "confirmed",
+   "note": "Transcripts re-read: oil hole and tang lined up, shells dry on the back."
+  },
+  {
+   "step": "crank",
+   "text": "Turn the crank by hand once the caps are tight. It should spin freely with no tight spot.",
+   "verdict": "confirmed",
+   "note": "Transcript re-read at 25:28-25:52. Not while Plastigage is in the bearings."
+  },
+  {
+   "step": "crank",
+   "text": "Check end play with the crank and caps fitted but the rods still off.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 27 re-read."
+  },
+  {
+   "step": "crank",
+   "text": "Grooved shells go in the block, plain shells in the caps.",
+   "verdict": "drop",
+   "note": "duplicate of crank: \"The grooved half of each main bearing goes in the block, not in the ca...\". "
+  },
+  {
+   "step": "crank",
+   "text": "The video tightens the main caps in stages of 20, 35 and 43 lb ft. The last one is 58 N m, inside the factory 54-59 N m.",
+   "verdict": "drop",
+   "note": "duplicate of crank: \"First pass 30-37 N m, final 54-58 N m....\". The video uses three stages; the factory allows two or three."
+  },
+  {
+   "step": "crank",
+   "text": "First pass 30-37 N m, final 54-58 N m.",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 32 re-read. The factory prints 54-59 N m for the final pass."
+  },
+  {
+   "step": "oil_jets",
+   "text": "Count the four jets before the crank goes in. A garage opened a B6 whose earlier rebuilder had left them out.",
+   "verdict": "confirmed",
+   "note": "Garage page re-opened: jets missing."
+  },
+  {
+   "step": "oil_jets",
+   "text": "Blow through every jet and check it is clear before it goes back.",
+   "verdict": "drop",
+   "note": "duplicate of oil_jets: \"Push the check ball in each jet: it must move smoothly. Then blow thro...\". "
+  },
+  {
+   "step": "oil_jets",
+   "text": "Fit the oil jets before the crank goes in. One builder does it first because he doubts there is room for tools afterwards.",
+   "verdict": "confirmed",
+   "note": "Transcripts re-read (20:09-20:32 and 6:48). The factory order is the same."
+  },
+  {
+   "step": "oil_jets",
+   "text": "Two builders quote the same range, 9-13 lb ft or 105-156 inch-pounds, which matches the factory 12-18 N m.",
+   "verdict": "drop",
+   "note": "duplicate of the factory assembly text of this step (12-18 N·m). "
+  }
+ ],
+ "facts": [
+  {
+   "topic": "Crankshaft material (B6-ZE)",
+   "verdict": "confirmed",
+   "note": "Book p. 47 re-read. The nose version of that crank is not stated, as the fact says."
+  },
+  {
+   "topic": "Crankshaft material (later 1.8, for contrast)",
+   "verdict": "confirmed",
+   "note": "Form p. 5 re-read: steel, \"forged\" ticked."
+  },
+  {
+   "topic": "Crankshaft overall length",
+   "verdict": "confirmed",
+   "note": "Caption on p. 47 re-read: 437.5 / 50.0 / 45.0 / 41.8 mm."
+  },
+  {
+   "topic": "Crankshaft oil drillings",
+   "verdict": "confirmed",
+   "note": "Book pp. 46-47 re-read."
+  },
+  {
+   "topic": "Main bearing shell size",
+   "verdict": "confirmed",
+   "note": "Book p. 46 re-read: 2.0 and 17.5 mm. The 1986 form was not re-opened."
+  },
+  {
+   "topic": "Main and thrust bearing lining",
+   "verdict": "confirmed",
+   "note": "Book p. 46 re-read."
+  },
+  {
+   "topic": "Oil pump rotor sizes",
+   "verdict": "confirmed",
+   "note": "Book p. 59 re-read: 72.0 x 10.0 and 57.486 x 10.0 mm."
+  },
+  {
+   "topic": "Sump casting: why it is aluminium",
+   "verdict": "confirmed",
+   "note": "Book p. 59 re-read."
+  },
+  {
+   "topic": "Valve angle",
+   "verdict": "confirmed",
+   "note": "Form p. 5 re-read: 25 and 25 degrees, for the 1.8. Carrying it over to the 1.6 is still an inference."
+  },
+  {
+   "topic": "Valve lift per side",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. The sum is right: 40.9 - 33.0 = 7.9, and 248 degrees of exhaust duration in both."
+  },
+  {
+   "topic": "Cam lobe lift curve (cam degrees from peak)",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. The curve is plausible and matches the lift."
+  },
+  {
+   "topic": "Valve lift against crank angle after opening",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. The lift ends at about 236 and 248 degrees, as the timing says it should."
+  },
+  {
+   "topic": "Piston position at TDC",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Piston pin centre to crown",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Crank centre to deck",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. The sum is right: 41.8 + 132.9 + 31.8 = 206.5."
+  },
+  {
+   "topic": "Head gasket thickness, tightened",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Combustion chamber volumes",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Miata piston crown recess (dish + valve pockets)",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. The sum is right: 399.5 / 8.4 = 47.6; less 37.2 and 5.7 to 6.0 leaves 4.4 to 4.7. The assumed chamber volume is the weak point."
+  },
+  {
+   "topic": "Piston crown form (turbo B6)",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Piston-to-valve clearance",
+   "verdict": "confirmed",
+   "note": "Still open. 7.9 x cos 25 = 7.16 mm is right."
+  },
+  {
+   "topic": "Interference wording in a print manual",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. Rightly called weak evidence."
+  },
+  {
+   "topic": "Block height, and what it measures",
+   "verdict": "confirmed",
+   "note": "Form p. 4 (1.8) and Mitchell p. 35 re-read. The 1986 form was not re-opened."
+  },
+  {
+   "topic": "Cylinder head height",
+   "verdict": "confirmed",
+   "note": "Mitchell p. 36 re-read: 133.81-134.01 mm, the same as the factory range."
+  },
+  {
+   "topic": "Block material",
+   "verdict": "confirmed",
+   "note": "Form pp. 4-5 re-read for the 1.8 half. Still an inference for the 1.6."
+  },
+  {
+   "topic": "Main bearing cap material",
+   "verdict": "confirmed",
+   "note": "Form p. 5 re-read for the 1.8 half."
+  },
+  {
+   "topic": "Connecting rod material",
+   "verdict": "confirmed",
+   "note": "Form p. 4 re-read for the 1.8 half."
+  },
+  {
+   "topic": "Bore spacing",
+   "verdict": "unconfirmed",
+   "note": "The photo and the 437.5 mm length were seen again, but the scaling was not repeated."
+  },
+  {
+   "topic": "Valve spring (turbo B6)",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Port shapes at the manifold faces",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Tachometer redline",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Power and torque from Mazda",
+   "verdict": "confirmed",
+   "note": "Power re-read in Mitchell p. 33. Mitchell misprints the torque as \"10\", so the 100 lb-ft rests on the brochure alone, which was not re-opened."
+  },
+  {
+   "topic": "Cam cover lettering",
+   "verdict": "unconfirmed",
+   "note": "Read from photos by eye; not repeated."
+  },
+  {
+   "topic": "Cam cover screws visible",
+   "verdict": "unconfirmed",
+   "note": "Counted on a photo; not repeated."
+  },
+  {
+   "topic": "Crank timing pulley bolt torque by model year",
+   "verdict": "confirmed",
+   "note": "Belt article p. 11 re-read. The factory page and a specialist video give the same two figures by crank type, which is safer than the split by year."
+  },
+  {
+   "topic": "Timing belt interval",
+   "verdict": "confirmed",
+   "note": "Belt article p. 1 and engine manual p. 12 re-read."
+  },
+  {
+   "topic": "Short-nose crank in NHTSA owner complaints",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  },
+  {
+   "topic": "Mazda bulletin on the crank nose",
+   "verdict": "unconfirmed",
+   "note": "Desk check only: the document was not re-opened. "
+  }
+ ],
+ "tools": [
+  {
+   "step": "exhaust",
+   "name": "14 mm socket",
+   "verdict": "confirmed",
+   "note": "Page re-opened: 14 mm, on a turbo manifold."
+  },
+  {
+   "step": "ignition",
+   "name": "12 mm socket",
+   "verdict": "confirmed",
+   "note": "Japanese owner page re-opened."
+  },
+  {
+   "step": "cas",
+   "name": "12 mm socket",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Without the forum only Rallyways is left, and that is a 1.8."
+  },
+  {
+   "step": "cas",
+   "name": "Small mirror",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only; not re-opened."
+  },
+  {
+   "step": "alternator",
+   "name": "12 mm and 14 mm sockets",
+   "verdict": "confirmed",
+   "note": "12 mm re-read on the Japanese owner page. The 14 mm is forum only and for another model."
+  },
+  {
+   "step": "oil_filter",
+   "name": "19 mm spanner",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only; not re-opened."
+  },
+  {
+   "step": "oil_filter",
+   "name": "Three-jaw or cup filter wrench",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only; not re-opened."
+  },
+  {
+   "step": "oil_filter",
+   "name": "32 mm socket",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only; not re-opened."
+  },
+  {
+   "step": "starter",
+   "name": "12 mm socket (poster not certain)",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only; not re-opened."
+  },
+  {
+   "step": "plugs",
+   "name": "16 mm plug socket",
+   "verdict": "unconfirmed",
+   "note": "Not re-read."
+  },
+  {
+   "step": "pump_pulley",
+   "name": "10 mm socket",
+   "verdict": "confirmed",
+   "note": "Japanese owner page re-opened."
+  },
+  {
+   "step": "crank_pulley",
+   "name": "10 mm socket",
+   "verdict": "confirmed",
+   "confidence": "SINGLE SOURCE",
+   "note": "Without the forum one page is left. The owner of a 1992 car was not sure whether it was 10 or 12 mm. Try the socket first."
+  },
+  {
+   "step": "cam_cover",
+   "name": "10 mm socket",
+   "verdict": "unconfirmed",
+   "note": "Not re-read."
+  },
+  {
+   "step": "cam_cover",
+   "name": "Low-range torque wrench, such as a bicycle one",
+   "verdict": "unconfirmed",
+   "note": "Owners' forum only; not re-opened."
+  },
+  {
+   "step": "belt_covers",
+   "name": "10 mm socket",
+   "verdict": "confirmed",
+   "note": "Japanese owner page re-opened."
+  },
+  {
+   "step": "tensioner",
+   "name": "14 mm socket",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "note": "Holds without the forum: Japanese owner page and a video (HKHv5_d1a6I, 17:31)."
+  },
+  {
+   "step": "crank_sprocket",
+   "name": "21 mm six-point socket",
+   "verdict": "confirmed",
+   "confidence": "VERIFIED",
+   "note": "Page re-opened: the 21 mm size is on https://blog.miataracer.com/2014/03/miata-engine-rebuild-complications.html, not on the January page cited. The Japanese page agrees. A tool seller says 22 mm. \"Six-point\" is general advice, not in the sources."
+  }
+ ],
+ "new_conflicts": [
+  {
+   "topic": "Which cam pulley marks are 19 teeth apart",
+   "positions": [
+    "The old claim: intake E to exhaust I.",
+    "Mitchell fig. 6 and geometry (152 mm / 8 mm = 19): the two marks at the top, intake I and exhaust E."
+   ],
+   "resolution": "Corrected. If the project animates or labels this count, check it there too."
+  },
+  {
+   "topic": "Setting belt tension",
+   "positions": [
+    "Video HKHv5_d1a6I (17:23-17:43): slacken the tensioner, crank the engine, then tighten.",
+    "Factory B-76: bolt tight while turning, slackened only at the tension set mark."
+   ],
+   "resolution": "Follow the factory. The same video turns the crank backwards a little (15:14), which the factory forbids."
+  },
+  {
+   "topic": "Crank bolt torque quoted in that video",
+   "positions": [
+    "116-122 lb ft (20:12), with no word about the crank type.",
+    "Factory: 108-118 N·m = 80-87 lb ft for the short nose."
+   ],
+   "resolution": "The page links this video as a tutorial. It needs a warning beside the link."
+  },
+  {
+   "topic": "Crank bolt figure in the Japanese book (Miki Press, p. 4)",
+   "positions": [
+    "Prints 11.0-12.0 \"Nm\" for the pulley lock bolt.",
+    "Factory: 108-118 N·m, which is 11-12 kgf·m."
+   ],
+   "resolution": "The unit in the book is evidently a misprint for kgf·m. Never quote it."
+  },
+  {
+   "topic": "Tensioner and idler torque",
+   "positions": [
+    "Video WMLspZzm7Wk (13:57-14:21): 37-44 lb ft, 50-60 N·m.",
+    "Factory B-75 and B-76: 37-52 N·m."
+   ],
+   "resolution": "Use the factory figure."
+  },
+  {
+   "topic": "Centre bolt: leave it or renew it",
+   "positions": [
+    "Flyin' Miata video: renew at every belt job.",
+    "Owners' club: leave a sound bolt alone."
+   ],
+   "resolution": "Shown as CONTESTED. The factory pages do not say."
+  },
+  {
+   "topic": "Threadlocker on the crank bolt",
+   "positions": [
+    "Flyin' Miata video (7:09): the factory spec is blue Loctite; the presenter prefers red.",
+    "The 1990 factory pages read for this step do not mention any."
+   ],
+   "resolution": "Open. Do not present Loctite as a 1990 factory instruction."
+  },
+  {
+   "topic": "Lifter plunger after priming",
+   "positions": [
+    "Rebuilder: must still go all the way down.",
+    "Factory B-54 and Mitchell p. 15: if it moves, replace the lifter."
+   ],
+   "resolution": "Shown as CONTESTED; follow the factory."
+  },
+  {
+   "topic": "O-ring of the cam angle sensor",
+   "positions": [
+    "Genuine Mazda only.",
+    "Rallyways: Viton, because stock rings harden again."
+   ],
+   "resolution": "Shown as CONTESTED."
+  },
+  {
+   "topic": "Reusing head bolts",
+   "positions": [
+    "German video vP2Q64ZBxwg (24:14): always single-use stretch bolts.",
+    "The 1990 factory pages read describe oiling the bolts and 76-81 N·m, with no rule about new bolts."
+   ],
+   "resolution": "Open. A torque-only spec without an angle does not look like a stretch bolt, but that is our inference."
+  },
+  {
+   "topic": "Holding the engine for the flywheel bolts",
+   "positions": [
+    "Video lJ00nfHZfFw (5:44): helper on the crank centre bolt.",
+    "Factory B-69: hold the flywheel."
+   ],
+   "resolution": "Follow the factory on a short-nose crank."
+  },
+  {
+   "topic": "Key or sprocket first",
+   "positions": [
+    "Factory B-75 text: pulley, then key.",
+    "Video HKHv5_d1a6I (12:48): key in place, then the gear; Mitchell p. 30 leaves the key in the crank."
+   ],
+   "resolution": "Open. The direction of the key is not in dispute, only the order."
+  },
+  {
+   "topic": "Pulling a stuck sprocket",
+   "positions": [
+    "Factory: use a steering wheel puller.",
+    "Miataracer: its bolts did not fit the threads of the sprocket."
+   ],
+   "resolution": "Both are kept. Try the bolts by hand first."
+  },
+  {
+   "topic": "Driving out valve guides",
+   "positions": [
+    "Factory drawing: tool on the chamber side.",
+    "Factory text and Mitchell p. 23: from the camshaft side, for removal as well as fitting."
+   ],
+   "resolution": "Mitchell supports the text. The factory claim on this step can say so."
+  }
+ ],
+ "not_checked": [
+  "forum.mx5oc.co.uk: not opened, because its robots.txt excludes our crawler. Claims that rest on it alone are \"unconfirmed\".",
+  "Videos not re-opened: MtOYhkHryoI, QvCXDnLskPU, 8GCyxLr-ReQ, WVKWqX4LrTU, cwpgsS52NaY, IeuJEjNB1g4, kEhr-wZSToo, H6c2zRhiVfk, VtEWTTtfliA, PVw9t0p3acc, lXh-noWPZ1o, vLBvaillI8A, t8mzKnWDLRA, P27aemWrLSA, xyoMxVLRGg0. No transcript loaded for WBukbQ-Jk3Q, HRq42A2MkFQ and P5_qk4RrtSE.",
+  "The other videos were read as transcripts and mostly only around the cited times, not watched. Details that only the picture shows were not checked.",
+  "Haynes 61015 (book for the 323 and Protege, 1.8): the archive page opened without the text of the book.",
+  "1986 FISA forms A-5286 and N-5286: the N form is too large for the fetch tool and the A form was not tried. The facts about valve lift, gasket thickness, chamber volume, springs and ports rest on them.",
+  "The 1989 US brochure and the NHTSA files were not re-opened.",
+  "flyinmiata.com (429), classicmotorsports.com (403) and mossmotoring.com (403) refused; mazdaracers.com has an expired certificate. None was worked around.",
+  "No source was found for priming the oil pump of this engine, and no factory statement on interference."
+ ],
+ "tutorial_warnings": {
+  "HKHv5_d1a6I": "Watch for the steps, not the numbers: it gives 116-122 lb ft for the crank bolt, which belongs to the later long-nose crank (80-87 lb ft on this engine), turns the crank backwards, and sets the belt tension differently from the factory."
+ }
+}

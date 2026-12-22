@@ -372,10 +372,10 @@
   },
   "pistons": {
    "valve_relief_travel": {
-    "value": 9,
+    "value": 8.5,
     "unit": "mm",
     "confidence": "INVENTED",
-    "method": "how far a valve may drop with the piston at the top before touching; chosen so that full lift clears, following the sources that call the engine non-interference",
+    "method": "how far a valve may drop with the piston at the top before touching; chosen so that full lift clears, following the sources that call the engine non-interference. Kept to 0.6 mm more than full lift, so that solid metal remains under the pockets",
     "error": null
    },
    "overall_height": {
@@ -794,6 +794,40 @@
     "method": "must cover the 26.1 mm spring and still clear the inside of the 30 mm lifter",
     "error": "+/-0.5"
    }
+  },
+  "cam_pulley_bolts": {
+   "across_flats": {
+    "value": 14,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "a video tutorial says 14 mm head; the standard M10 flange bolt also has 14",
+    "error": null
+   },
+   "length": {
+    "value": 35,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "decoded from the Mazda number 99784-1035",
+    "error": null
+   }
+  },
+  "intake_cam_pulley": {
+   "washer_diameter": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "decoded from the Mazda washer number 99951-1030",
+    "error": null
+   }
+  },
+  "exhaust_cam_pulley": {
+   "washer_diameter": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "decoded from the Mazda washer number 99951-1030",
+    "error": null
+   }
   }
  },
  "dims_drop": {
@@ -1007,6 +1041,13 @@
     "type": "other",
     "where": "Group N form page 4 (PDF page 98), items 327-328",
     "says": "One spring per valve, outside 26.1, wire 3.7, 8 coils, max free length 47.2 mm",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cam_pulley_bolts": [
+   {
+    "url": "https://www.youtube.com/watch?v=vmtqlg5o2yI",
+    "says": "14 mm head on the cam sprocket bolts",
     "checked": "2026-12-22"
    }
   ]

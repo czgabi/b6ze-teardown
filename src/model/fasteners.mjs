@@ -3,10 +3,11 @@
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const root = path.dirname(path.dirname(path.dirname(fileURLToPath(import.meta.url)))), P = JSON.parse(fs.readFileSync(path.join(root, 'parts.json')));
 export const CATALOGUE = P.fastener_catalogue?.standards || [];
-const kindsFor = { bolt: f => f ? ['flange bolt'] : ['hex bolt'], nut: f => f ? ['flange nut'] : ['nut'] };
-const dia = s => +String(s.size).match(/[\d.]+/)[0];
-// d: thread diameter, af: spanner size if the caller knows it (some engine bolts use a non-standard head), flange: truthy for a flange head
-export function standard(type, { d, af, flange }) { const all = CATALOGUE.filter(s => dia(s) === d && kindsFor[type](flange).includes(s.kind) && s.used_1990 !== false && s.s); return all.find(s => af && Math.abs(s.s - af) < .3) || (af ? null : all[0]) || null; }
+const kind = (type, flange) => type === 'bolt' ? flange ? 'flange bolt' : 'hex bolt' : flange ? 'flange nut' : 'nut', dia = s => +String(s.size).match(/[\d.]+/)[0];
+// d: thread diameter, af: spanner size. A caller whose spanner size is not the standard one keeps its own head (the engine has a few such bolts); the log shows which.
+export function standard(type, { d, af, flange }) { const s = CATALOGUE.find(s => s.use_for_engine && dia(s) === d && s.kind === kind(type, flange)); return s && (!af || Math.abs(s.s - af) < .3) ? s : null; }
+// what every call was turned into; the builder saves it, the tests read it
+export const log = []; export const note = (type, a, std) => { log.push({ type, d: a.d, L: a.L || 0, af: a.af, flange: a.flange || 0, head: +(a.k || a.h || a.head || 0), std }); };
 const cache = new Map();
 // same arguments, same solid: the builder then stores one mesh and the page draws it many times
 export const once = (name, args, make) => { const k = name + JSON.stringify(args); if (!cache.has(k)) cache.set(k, make()); return cache.get(k); };

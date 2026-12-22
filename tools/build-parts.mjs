@@ -5,6 +5,8 @@ const R = f => JSON.parse(fs.readFileSync(new URL(`../research/${f}`, import.met
 const has = f => fs.existsSync(new URL(`../research/${f}`, import.meta.url));
 const ids = R('part_ids.json'), pn = R('part_numbers.json'), mat = R('materials_failures.json'), spec = R('specs.json');
 const geo = has('geometry.json') ? R('geometry.json') : { parts: [], extra_parts: [], cad: [], photos: [], axes: null };
+// real sizes of the bolts, nuts, studs and washers that hold each part, for the part cards and the torque table
+const hw = has('fasteners.json') ? R('fasteners.json') : { engine: [], other_hardware: [] }, hardware = id => [...hw.engine, ...(hw.other_hardware || [])].filter(e => e.part_id === id).map(({ part_id, ...e }) => e);
 const chkTorque = new Set((has('guide_factcheck_manual.json') ? R('guide_factcheck_manual.json').torques : []).filter(t => t.verdict === 'confirmed').map(t => t.fastener));
 const ov = has('overrides.json') ? R('overrides.json') : { exclude: {}, parts: {} };
 const by = a => Object.fromEntries((a || []).map(p => [p.id, p]));
@@ -52,6 +54,7 @@ for (const [id, group] of order) {
     supersessions: p.supersessions || [],
     quantity: p.quantity ?? 'not found', quantity_basis: p.quantity_basis || null,
     applicability: p.applicability || null,
+    hardware: hardware(id),
     material: m.material || 'not found', material_confidence: norm(m.material_confidence), material_reasoning: m.material_reasoning || null,
     function: m.function || 'not found',
     failures: m.failures || [],

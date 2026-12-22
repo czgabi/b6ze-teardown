@@ -1,0 +1,4914 @@
+{
+ "coding_rule": {
+  "rule": "Mazda standard hardware numbers 99xxx-DDLL: DD is the thread diameter in mm, LL the length in mm (99796-0620 = M6 x 20). Nuts and washers carry DDxx, where xx is a variant and not a length. Dealers split the same number differently: 99796-1020 is 9979-61-020.",
+  "pitch": "The number does not carry the pitch. Pitch is taken from the factory torque table: M6x1.0, M8x1.25, M10x1.25, M12x1.5.",
+  "limits": [
+   "Numbers such as B6xx-10-xxx are not standard hardware numbers and carry no size.",
+   "A trailing letter is a variant of unknown meaning.",
+   "99753-7811x and 90797-2540 do not decode by this rule.",
+   "One long bolt is printed with five digits: 99800-10105 is read as M10 x 105."
+  ],
+  "confidence": "SINGLE SOURCE",
+  "reasoning": "No Mazda document that states the rule was found. One specialist prints sizes beside Mazda numbers, and every one checked fits the rule. The diameters also agree with the torque classes in the factory manual.",
+  "sources": [
+   {
+    "url": "https://www.ilmotorsport.de/en/genuine-mazda-screw-m12-x-60-no-19-4505",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-61-260 is M12 x 60, thread M12x1.5",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-genuine-mazda-screw-m12-x-75-no-20-4506",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-61-275 is M12 x 75, thread M12x1.5",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-bolt-nr93-5656",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-61-020 is M10x1.25, 20 mm long",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-bracket-bolt-5654",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-41-260 is M12x1.5, 6 cm long; alternator tensioner bracket bolt, MK1 1.6",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-screw-m8-x-25-no-46-5332",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-40-825 is M8x25, thread M8x1.25; used on thermostat housing, rear water cover, water pump and pump inlet",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-bolt-5653",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9079-40-825 is M8x1.25, 2.5 cm long; adjuster block to alternator bracket, 1.6 MK1",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-collar-nut-8mm-div-assemblies-no41-7549",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9994-00-801 is an 8 mm collar nut",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/genuine-mazda-lock-nut-10mm-fine-thread-yellow-1450",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9994-01-000 is a 10 mm lock nut with fine thread, used on the starter motor and steering pump",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-bolt-nr94-5655",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-40-835 is M8x1.25x35",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-bolt-rear-alternator-adjuster-block-5677",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9979-40-845 is M8x1.25x45",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-genuine-screw-m6-x-16-nr-4-4509",
+    "title": "I.L. Motorsport parts page",
+    "type": "specialist",
+    "where": "product page",
+    "says": "9078-60-616 is M6x16",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "title": "1990 Mazda MX-5 Miata Workshop Manual",
+    "type": "factory manual",
+    "where": "page TD-12, leaf 797",
+    "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "standards": [
+  {
+   "size": "M4",
+   "pitch": 0.7,
+   "kind": "flange bolt",
+   "s": 7,
+   "k": 4.2,
+   "dc": 10.5,
+   "c": 0.6,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M5",
+   "pitch": 0.8,
+   "kind": "flange bolt",
+   "s": 8,
+   "k": 5,
+   "dc": 12,
+   "c": 0.7,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "pitch": 1.0,
+   "kind": "flange bolt",
+   "s": 10,
+   "k": 6,
+   "dc": 14,
+   "c": 0.8,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly. c comes from the first source only.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/hex-head-screws/jis-specification~jis-b-1189-type-2/",
+     "title": "McMaster-Carr: JIS B 1189 type 2",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, head height with flange, and flange diameter for M6 to M12",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "pitch": 1.25,
+   "kind": "flange bolt",
+   "s": 12,
+   "k": 8,
+   "dc": 17.5,
+   "c": 1.0,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly. c comes from the first source only.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/hex-head-screws/jis-specification~jis-b-1189-type-2/",
+     "title": "McMaster-Carr: JIS B 1189 type 2",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, head height with flange, and flange diameter for M6 to M12",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "pitch": 1.25,
+   "kind": "flange bolt",
+   "s": 14,
+   "k": 10,
+   "dc": 21,
+   "c": 1.2,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly. c comes from the first source only.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/hex-head-screws/jis-specification~jis-b-1189-type-2/",
+     "title": "McMaster-Carr: JIS B 1189 type 2",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, head height with flange, and flange diameter for M6 to M12",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "pitch": 1.5,
+   "kind": "flange bolt",
+   "s": 17,
+   "k": 11.5,
+   "dc": 25,
+   "c": 1.4,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly. c comes from the first source only.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/hex-head-screws/jis-specification~jis-b-1189-type-2/",
+     "title": "McMaster-Carr: JIS B 1189 type 2",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, head height with flange, and flange diameter for M6 to M12",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "pitch_note": "The JIS table gives 1.75 and 1.25. Mazda uses 1.5 (factory torque table)."
+  },
+  {
+   "size": "M14",
+   "pitch": 1.5,
+   "kind": "flange bolt",
+   "s": 19,
+   "k": 13.5,
+   "dc": 29,
+   "c": 1.6,
+   "standard": "JIS B 1189 class 2 (1977)",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "s, k and dc are maximum values, c is the minimum. k includes the flange. Small-head automotive series. Use this one for the engine: the catalogue draws flange bolts, and this is the JIS flange table of the period. That Mazda followed it in 1990 is INFERRED; no source says so directly.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzEy",
+     "title": "Global Fastener standards table: JIS B 1189 class 2 (1977)",
+     "type": "other",
+     "where": "table",
+     "says": "Flange bolt s, k, dc, c by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M4",
+   "pitch": 0.7,
+   "kind": "hex bolt",
+   "s": 7,
+   "k": 2.8,
+   "standard": "JIS B 1180 (1985) grade A",
+   "series": "ISO-aligned",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "k is nominal.",
+   "sources": [
+    {
+     "url": "https://www.mikipulley.co.jp/en/resources/standards-hex-bolt",
+     "title": "Miki Pulley: hexagon bolts",
+     "type": "parts maker",
+     "where": "JIS B 1180-1985 grade A table",
+     "says": "s and nominal k by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M5",
+   "pitch": 0.8,
+   "kind": "hex bolt",
+   "s": 8,
+   "k": 3.5,
+   "standard": "JIS B 1180 (1985) grade A",
+   "series": "ISO-aligned",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "k is nominal.",
+   "sources": [
+    {
+     "url": "https://www.mikipulley.co.jp/en/resources/standards-hex-bolt",
+     "title": "Miki Pulley: hexagon bolts",
+     "type": "parts maker",
+     "where": "JIS B 1180-1985 grade A table",
+     "says": "s and nominal k by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "pitch": 1.0,
+   "kind": "hex bolt",
+   "s": 10,
+   "k": 4,
+   "standard": "JIS B 1180 (1985) grade A",
+   "series": "ISO-aligned",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "k is nominal.",
+   "sources": [
+    {
+     "url": "https://www.mikipulley.co.jp/en/resources/standards-hex-bolt",
+     "title": "Miki Pulley: hexagon bolts",
+     "type": "parts maker",
+     "where": "JIS B 1180-1985 grade A table",
+     "says": "s and nominal k by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "pitch": 1.25,
+   "kind": "hex bolt",
+   "s": 13,
+   "k": 5.3,
+   "standard": "JIS B 1180 (1985) grade A",
+   "series": "ISO-aligned",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "k is nominal.",
+   "sources": [
+    {
+     "url": "https://www.mikipulley.co.jp/en/resources/standards-hex-bolt",
+     "title": "Miki Pulley: hexagon bolts",
+     "type": "parts maker",
+     "where": "JIS B 1180-1985 grade A table",
+     "says": "s and nominal k by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "pitch": 1.25,
+   "kind": "hex bolt",
+   "s": 16,
+   "k": 6.4,
+   "standard": "JIS B 1180 (1985) grade A",
+   "series": "ISO-aligned",
+   "use_for_engine": false,
+   "confidence": "INFERRED",
+   "note": "k is nominal. Only the minimum s was legible in the table (15.73 and 17.73); the nominal 16 and 18 is read from that.",
+   "sources": [
+    {
+     "url": "https://www.mikipulley.co.jp/en/resources/standards-hex-bolt",
+     "title": "Miki Pulley: hexagon bolts",
+     "type": "parts maker",
+     "where": "JIS B 1180-1985 grade A table",
+     "says": "s and nominal k by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "pitch": 1.5,
+   "kind": "hex bolt",
+   "s": 18,
+   "k": 7.5,
+   "standard": "JIS B 1180 (1985) grade A",
+   "series": "ISO-aligned",
+   "use_for_engine": false,
+   "confidence": "INFERRED",
+   "note": "k is nominal. Only the minimum s was legible in the table (15.73 and 17.73); the nominal 16 and 18 is read from that.",
+   "sources": [
+    {
+     "url": "https://www.mikipulley.co.jp/en/resources/standards-hex-bolt",
+     "title": "Miki Pulley: hexagon bolts",
+     "type": "parts maker",
+     "where": "JIS B 1180-1985 grade A table",
+     "says": "s and nominal k by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "pitch": 1.25,
+   "kind": "hex bolt",
+   "s": 12,
+   "k": 5.5,
+   "standard": "JIS B 1180",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Small-head hex bolt sold as JIS.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/hex-head-screws/jis-specification~jis-b-1180/",
+     "title": "McMaster-Carr: JIS B 1180",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "M8 s 12 k 5.5; M10 s 14 k 7",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "pitch": 1.25,
+   "kind": "hex bolt",
+   "s": 14,
+   "k": 7,
+   "standard": "JIS B 1180",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Small-head hex bolt sold as JIS.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/hex-head-screws/jis-specification~jis-b-1180/",
+     "title": "McMaster-Carr: JIS B 1180",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "M8 s 12 k 5.5; M10 s 14 k 7",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M4",
+   "pitch": 0.7,
+   "kind": "nut",
+   "s": 7,
+   "m": 3.2,
+   "standard": "JIS B 1181",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/jis-(japanese-industrial-standard)-hex-nuts",
+     "title": "McMaster-Carr: JIS B 1181",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "Hex nut width and height by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M5",
+   "pitch": 0.8,
+   "kind": "nut",
+   "s": 8,
+   "m": 4,
+   "standard": "JIS B 1181",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/jis-(japanese-industrial-standard)-hex-nuts",
+     "title": "McMaster-Carr: JIS B 1181",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "Hex nut width and height by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "pitch": 1.0,
+   "kind": "nut",
+   "s": 10,
+   "m": 5,
+   "standard": "JIS B 1181",
+   "series": "both series",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=Mjky",
+     "title": "Global Fastener standards table: JIS B 1181 (1993)",
+     "type": "other",
+     "where": "table",
+     "says": "Hex nut s and m by size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/jis-(japanese-industrial-standard)-hex-nuts",
+     "title": "McMaster-Carr: JIS B 1181",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "Hex nut width and height by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "pitch": 1.25,
+   "kind": "nut",
+   "s": 12,
+   "m": 6.5,
+   "standard": "JIS B 1181",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/jis-(japanese-industrial-standard)-hex-nuts",
+     "title": "McMaster-Carr: JIS B 1181",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "Hex nut width and height by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "pitch": 1.25,
+   "kind": "nut",
+   "s": 14,
+   "m": 8,
+   "standard": "JIS B 1181",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/jis-(japanese-industrial-standard)-hex-nuts",
+     "title": "McMaster-Carr: JIS B 1181",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "Hex nut width and height by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "pitch": 1.5,
+   "kind": "nut",
+   "s": 17,
+   "m": 10,
+   "standard": "JIS B 1181",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/jis-(japanese-industrial-standard)-hex-nuts",
+     "title": "McMaster-Carr: JIS B 1181",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "Hex nut width and height by size",
+     "checked": "2026-12-22"
+    }
+   ],
+   "pitch_note": "Table row is M12x1.25; Mazda uses 1.5."
+  },
+  {
+   "size": "M8",
+   "pitch": 1.25,
+   "kind": "nut",
+   "s": 13,
+   "m": 6.5,
+   "standard": "JIS B 1181",
+   "series": "ISO-aligned / older",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=Mjky",
+     "title": "Global Fastener standards table: JIS B 1181 (1993)",
+     "type": "other",
+     "where": "table",
+     "says": "Hex nut s and m by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "pitch": 1.25,
+   "kind": "nut",
+   "s": 17,
+   "m": 8,
+   "standard": "JIS B 1181",
+   "series": "ISO-aligned / older",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=Mjky",
+     "title": "Global Fastener standards table: JIS B 1181 (1993)",
+     "type": "other",
+     "where": "table",
+     "says": "Hex nut s and m by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "pitch": 1.5,
+   "kind": "nut",
+   "s": 19,
+   "m": 10,
+   "standard": "JIS B 1181",
+   "series": "ISO-aligned / older",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=Mjky",
+     "title": "Global Fastener standards table: JIS B 1181 (1993)",
+     "type": "other",
+     "where": "table",
+     "says": "Hex nut s and m by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M14",
+   "pitch": 1.5,
+   "kind": "nut",
+   "s": 22,
+   "m": 11,
+   "standard": "JIS B 1181",
+   "series": "ISO-aligned / older",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Plain hex nut.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=Mjky",
+     "title": "Global Fastener standards table: JIS B 1181 (1993)",
+     "type": "other",
+     "where": "table",
+     "says": "Hex nut s and m by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M4",
+   "pitch": 0.7,
+   "kind": "flange nut",
+   "s": 7,
+   "m": 4.2,
+   "dc": 10.5,
+   "c": 0.6,
+   "standard": "JIS B 1190",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "m includes the flange.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/jis-(japanese-industrial-standard)-nuts/",
+     "title": "McMaster-Carr: JIS B 1190 flange nuts",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, height with flange, flange diameter and flange thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M5",
+   "pitch": 0.8,
+   "kind": "flange nut",
+   "s": 8,
+   "m": 5,
+   "dc": 11.8,
+   "c": 0.7,
+   "standard": "JIS B 1190",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "m includes the flange.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/jis-(japanese-industrial-standard)-nuts/",
+     "title": "McMaster-Carr: JIS B 1190 flange nuts",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, height with flange, flange diameter and flange thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "pitch": 1.0,
+   "kind": "flange nut",
+   "s": 10,
+   "m": 6,
+   "dc": 14,
+   "c": 0.8,
+   "standard": "JIS B 1190",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "m includes the flange.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/jis-(japanese-industrial-standard)-nuts/",
+     "title": "McMaster-Carr: JIS B 1190 flange nuts",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, height with flange, flange diameter and flange thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "pitch": 1.25,
+   "kind": "flange nut",
+   "s": 12,
+   "m": 8,
+   "dc": 17.5,
+   "c": 1.1,
+   "standard": "JIS B 1190",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "m includes the flange.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/jis-(japanese-industrial-standard)-nuts/",
+     "title": "McMaster-Carr: JIS B 1190 flange nuts",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, height with flange, flange diameter and flange thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "pitch": 1.25,
+   "kind": "flange nut",
+   "s": 14,
+   "m": 10,
+   "dc": 21,
+   "c": 1.2,
+   "standard": "JIS B 1190",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "m includes the flange.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/jis-(japanese-industrial-standard)-nuts/",
+     "title": "McMaster-Carr: JIS B 1190 flange nuts",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, height with flange, flange diameter and flange thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "pitch": 1.5,
+   "kind": "flange nut",
+   "s": 17,
+   "m": 11.5,
+   "dc": 25,
+   "c": 1.4,
+   "standard": "JIS B 1190",
+   "series": "small head",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "m includes the flange.",
+   "sources": [
+    {
+     "url": "https://www.mcmaster.com/products/jis-(japanese-industrial-standard)-nuts/",
+     "title": "McMaster-Carr: JIS B 1190 flange nuts",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "s, height with flange, flange diameter and flange thickness by size",
+     "checked": "2026-12-22"
+    }
+   ],
+   "pitch_note": "Table rows are 1.25 and 1.75; Mazda uses 1.5."
+  },
+  {
+   "size": "M4",
+   "kind": "washer",
+   "id": 4.3,
+   "od": 8,
+   "t": 0.8,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M5",
+   "kind": "washer",
+   "id": 5.3,
+   "od": 10,
+   "t": 1,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "kind": "washer",
+   "id": 6.4,
+   "od": 11.5,
+   "t": 1.6,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "kind": "washer",
+   "id": 8.4,
+   "od": 15.5,
+   "t": 1.6,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "kind": "washer",
+   "id": 10.5,
+   "od": 18,
+   "t": 2,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "kind": "washer",
+   "id": 13,
+   "od": 21,
+   "t": 2.5,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M14",
+   "kind": "washer",
+   "id": 15,
+   "od": 24,
+   "t": 2.5,
+   "standard": "JIS B 1256 small series (1978)",
+   "series": "small",
+   "use_for_engine": false,
+   "confidence": "SINGLE SOURCE",
+   "note": "Nominal values. Period JIS small washer.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=MzI=",
+     "title": "Global Fastener standards table: JIS B 1256 (S) small plain washers (1978)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, outside diameter and thickness by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M4",
+   "kind": "washer",
+   "id": 4.3,
+   "od": 9,
+   "t": 0.8,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M5",
+   "kind": "washer",
+   "id": 5.3,
+   "od": 10,
+   "t": 1,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "kind": "washer",
+   "id": 6.4,
+   "od": 12,
+   "t": 1.6,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "kind": "washer",
+   "id": 8.4,
+   "od": 16,
+   "t": 1.6,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "kind": "washer",
+   "id": 10.5,
+   "od": 20,
+   "t": 2,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "kind": "washer",
+   "id": 13,
+   "od": 24,
+   "t": 2.5,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M14",
+   "kind": "washer",
+   "id": 15,
+   "od": 28,
+   "t": 2.5,
+   "standard": "ISO 7089",
+   "series": "normal",
+   "use_for_engine": true,
+   "confidence": "VERIFIED",
+   "note": "Dimensions of the ISO normal washer. JIS B 1256 (2008) is said to follow ISO 7089, but that table was not opened. Which series Mazda used is unknown.",
+   "sources": [
+    {
+     "url": "https://fasten.it/norms/norm/din_en_iso_7089",
+     "title": "fasten.it: DIN EN ISO 7089",
+     "type": "other",
+     "where": "table",
+     "says": "d, d1 and s by thread size",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mcmaster.com/products/washers/specifications-met~iso-7089",
+     "title": "McMaster-Carr: ISO 7089 washers",
+     "type": "parts maker",
+     "where": "product table",
+     "says": "ID, OD and thickness range by size",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M6",
+   "kind": "washer",
+   "form": "spring lock washer",
+   "id": 6.1,
+   "od": 12.2,
+   "t": 1.5,
+   "standard": "JIS B 1251 No.2 (2018)",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "id is minimum, od is maximum, t is minimum section thickness. Modern edition of the table.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=NTUyOA==",
+     "title": "Global Fastener standards table: JIS B 1251 No.2 spring lock washer (2018)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, maximum outside diameter, section width and thickness",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M8",
+   "kind": "washer",
+   "form": "spring lock washer",
+   "id": 8.2,
+   "od": 15.4,
+   "t": 2,
+   "standard": "JIS B 1251 No.2 (2018)",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "id is minimum, od is maximum, t is minimum section thickness. Modern edition of the table.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=NTUyOA==",
+     "title": "Global Fastener standards table: JIS B 1251 No.2 spring lock washer (2018)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, maximum outside diameter, section width and thickness",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M10",
+   "kind": "washer",
+   "form": "spring lock washer",
+   "id": 10.2,
+   "od": 18.4,
+   "t": 2.5,
+   "standard": "JIS B 1251 No.2 (2018)",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "id is minimum, od is maximum, t is minimum section thickness. Modern edition of the table.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=NTUyOA==",
+     "title": "Global Fastener standards table: JIS B 1251 No.2 spring lock washer (2018)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, maximum outside diameter, section width and thickness",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "size": "M12",
+   "kind": "washer",
+   "form": "spring lock washer",
+   "id": 12.2,
+   "od": 21.5,
+   "t": 3,
+   "standard": "JIS B 1251 No.2 (2018)",
+   "use_for_engine": true,
+   "confidence": "SINGLE SOURCE",
+   "note": "id is minimum, od is maximum, t is minimum section thickness. Modern edition of the table.",
+   "sources": [
+    {
+     "url": "https://www.globalfastener.com/standards/detail.php?sid=NTUyOA==",
+     "title": "Global Fastener standards table: JIS B 1251 No.2 spring lock washer (2018)",
+     "type": "other",
+     "where": "table",
+     "says": "Inside diameter, maximum outside diameter, section width and thickness",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "engine": [
+  {
+   "what": "Screw at the plug-lead protector",
+   "part_id": "cam_cover",
+   "torque_name": null,
+   "mazda_number": "99860-0512B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "screw",
+   "size": "M5",
+   "d": 5,
+   "pitch": null,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. The pitch is not stated anywhere read.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "99860-0512B: Screw at the plug-lead protector",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Oil baffles inside the cam cover",
+   "part_id": "cam_cover",
+   "torque_name": null,
+   "mazda_number": "99765-0408",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "screw",
+   "size": "M4",
+   "d": 4,
+   "pitch": null,
+   "length": 8,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. The pitch is not stated anywhere read.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "99765-0408: Oil baffles inside the cam cover",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Vertical bolt into the rear top of the head; use not clear from the drawing",
+   "part_id": "cylinder_head",
+   "torque_name": null,
+   "mazda_number": "99796-0835B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 35,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "99796-0835B: Vertical bolt into the rear top of the head; use not clear from the drawing",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Engine hangers to cylinder head",
+   "part_id": "engine_hanger_front",
+   "torque_name": "engine_hanger bolts",
+   "mazda_number": "99794-1025",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "99794-1025: Engine hangers to cylinder head",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "One drawn at each of two hangers."
+  },
+  {
+   "what": "Stud in the rear water outlet face of the head",
+   "part_id": "rear_water_outlet_cover",
+   "torque_name": "rear_water_outlet_cover bolts",
+   "mazda_number": "99851-0822A",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "stud",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 22,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "99851-0822A: Stud in the rear water outlet face of the head",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Dipstick tube",
+   "part_id": "dipstick_tube",
+   "torque_name": "dipstick_tube nut",
+   "mazda_number": "99940-0600",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange nut",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "99940-0600: Dipstick tube",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Cam seal plate",
+   "part_id": "cylinder_head",
+   "torque_name": "cam_seal_plate bolts",
+   "mazda_number": "99794-0616",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 16,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-1, leaf n915",
+     "says": "99794-0616: Cam seal plate",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Middle timing cover",
+   "part_id": "timing_cover_middle",
+   "torque_name": "timing_cover_bolts",
+   "mazda_number": "99796-0625B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 25,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-1, leaf n915",
+     "says": "99796-0625B: Middle timing cover",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Lower timing cover, shorter bolt",
+   "part_id": "timing_cover_lower",
+   "torque_name": "timing_cover_bolts",
+   "mazda_number": "99796-0625B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 25,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-1, leaf n915",
+     "says": "99796-0625B: Lower timing cover, shorter bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Lower timing cover, longer bolt",
+   "part_id": "timing_cover_lower",
+   "torque_name": "timing_cover_bolts",
+   "mazda_number": "99794-0635",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 35,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-1, leaf n915",
+     "says": "99794-0635: Lower timing cover, longer bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Baffle inside the oil pan assembly",
+   "part_id": "oil_pan",
+   "torque_name": null,
+   "mazda_number": "99794-0612",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99794-0612: Baffle inside the oil pan assembly",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Oil pan to cylinder block",
+   "part_id": "oil_pan_bolts",
+   "torque_name": "oil_pan_bolts",
+   "mazda_number": "99796-0620",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 20,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99796-0620: Oil pan to cylinder block",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Oil pan nuts",
+   "part_id": "oil_pan_bolts",
+   "torque_name": "oil_pan_bolts",
+   "mazda_number": "99940-0600",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99940-0600: Oil pan nuts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Rear oil seal housing, shorter bolt",
+   "part_id": "rear_main_seal_housing",
+   "torque_name": "rear_main_seal_housing bolts",
+   "mazda_number": "99794-0616",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 16,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99794-0616: Rear oil seal housing, shorter bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "4 bolts in all in the factory manual figure; the split between 16 and 20 mm is not stated."
+  },
+  {
+   "what": "Rear oil seal housing, longer bolt",
+   "part_id": "rear_main_seal_housing",
+   "torque_name": "rear_main_seal_housing bolts",
+   "mazda_number": "99796-0620",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 20,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99796-0620: Rear oil seal housing, longer bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "4 bolts in all in the factory manual figure; the split between 16 and 20 mm is not stated."
+  },
+  {
+   "what": "Engine end plate",
+   "part_id": null,
+   "torque_name": "engine_end_plate bolts",
+   "mazda_number": "99794-0612",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99794-0612: Engine end plate",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Plate on the crank pulley",
+   "part_id": "crank_accessory_pulley",
+   "torque_name": null,
+   "mazda_number": "99838-0416",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "screw",
+   "size": "M4",
+   "d": 4,
+   "pitch": null,
+   "length": 16,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. The pitch is not stated anywhere read.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-1, leaf n917",
+     "says": "99838-0416: Plate on the crank pulley",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "One drawn."
+  },
+  {
+   "what": "Camshaft pulley bolts",
+   "part_id": "cam_pulley_bolts",
+   "torque_name": "cam_pulley_bolts",
+   "mazda_number": "99784-1035",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 35,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1200-1, leaf n920",
+     "says": "99784-1035: Camshaft pulley bolts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity counted in the factory manual figure (see parts.json fasteners)."
+  },
+  {
+   "what": "Washer under the camshaft pulley bolt",
+   "part_id": "cam_pulley_bolts",
+   "torque_name": null,
+   "mazda_number": "99951-1030",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "washer",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. The last two digits (30) may be the outside diameter; not confirmed.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1200-1, leaf n920",
+     "says": "99951-1030: Washer under the camshaft pulley bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "One per bolt."
+  },
+  {
+   "what": "Timing belt tensioner lock bolt",
+   "part_id": "tensioner_lock_bolt",
+   "torque_name": "tensioner_lock_bolt",
+   "mazda_number": "99796-1045",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 45,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1200-1, leaf n920",
+     "says": "99796-1045: Timing belt tensioner lock bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Timing belt idler bolt",
+   "part_id": "idler_bolt",
+   "torque_name": "idler_bolt",
+   "mazda_number": "99796-1045",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 45,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1200-1, leaf n920",
+     "says": "99796-1045: Timing belt idler bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Intake manifold to head, bolts",
+   "part_id": "intake_manifold",
+   "torque_name": "intake_manifold fasteners",
+   "mazda_number": "99794-0830",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 30,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1300, leaf n923",
+     "says": "99794-0830: Intake manifold to head, bolts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Intake manifold to head, nuts",
+   "part_id": "intake_manifold",
+   "torque_name": "intake_manifold fasteners",
+   "mazda_number": "99940-0801",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1300, leaf n923",
+     "says": "99940-0801: Intake manifold to head, nuts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-collar-nut-8mm-div-assemblies-no41-7549",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9994-00-801 is an 8 mm collar nut",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Intake manifold support, top",
+   "part_id": "intake_manifold_support",
+   "torque_name": "intake_manifold_support bolts",
+   "mazda_number": "99794-1050",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 50,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1300, leaf n923",
+     "says": "99794-1050: Intake manifold support, top",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "One drawn."
+  },
+  {
+   "what": "Intake manifold support, bottom",
+   "part_id": "intake_manifold_support",
+   "torque_name": "intake_manifold_support bolts",
+   "mazda_number": "99794-1035B",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 35,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1300, leaf n923",
+     "says": "99794-1035B: Intake manifold support, bottom",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "One drawn."
+  },
+  {
+   "what": "Small bracket 13-665B on the intake side",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99794-0612B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. One digit is damaged in the scan.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1300, leaf n923",
+     "says": "99794-0612B: Small bracket 13-665B on the intake side",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Bracket 13-140 on the intake side",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99794-0816",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 16,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. One digit is damaged in the scan.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1300, leaf n923",
+     "says": "99794-0816: Bracket 13-140 on the intake side",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Exhaust manifold heat shield",
+   "part_id": "exhaust_manifold_heat_shield",
+   "torque_name": "exhaust_manifold_heat_shield bolts",
+   "mazda_number": "90796-0608",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 8,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. The shaft is drawn longer than 8 mm, so treat the length with care.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1310, leaf n924",
+     "says": "90796-0608: Exhaust manifold heat shield",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue.",
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Vapour pipe bracket",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99786-0612B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n925_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1320, leaf n925",
+     "says": "99786-0612B: Vapour pipe bracket",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Fuel pressure regulator",
+   "part_id": "fuel_pressure_regulator",
+   "torque_name": "fuel_pressure_regulator bolts",
+   "mazda_number": "99794-0612",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1325, leaf n927",
+     "says": "99794-0612: Fuel pressure regulator",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity counted in the factory manual figure (see parts.json fasteners)."
+  },
+  {
+   "what": "Throttle body, bolts",
+   "part_id": "throttle_body",
+   "torque_name": "throttle_body fasteners",
+   "mazda_number": "99794-0860",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 60,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1370, leaf n931",
+     "says": "99794-0860: Throttle body, bolts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Throttle body, nuts",
+   "part_id": "throttle_body",
+   "torque_name": "throttle_body fasteners",
+   "mazda_number": "99940-0801",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1370, leaf n931",
+     "says": "99940-0801: Throttle body, nuts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-collar-nut-8mm-div-assemblies-no41-7549",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9994-00-801 is an 8 mm collar nut",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Oil pump, shortest bolt",
+   "part_id": "oil_pump_assembly",
+   "torque_name": "oil_pump_assembly bolts",
+   "mazda_number": "99794-0820",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 20,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1400, leaf n933",
+     "says": "99794-0820: Oil pump, shortest bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Oil pump, middle bolt",
+   "part_id": "oil_pump_assembly",
+   "torque_name": "oil_pump_assembly bolts",
+   "mazda_number": "99794-0830",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 30,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1400, leaf n933",
+     "says": "99794-0830: Oil pump, middle bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Oil pickup strainer",
+   "part_id": "oil_pickup_strainer",
+   "torque_name": "oil_pickup_strainer fasteners",
+   "mazda_number": "99794-0620",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 20,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1400, leaf n933",
+     "says": "99794-0620: Oil pickup strainer",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Thermostat cover to case",
+   "part_id": "thermostat_housing",
+   "torque_name": "thermostat_housing bolts",
+   "mazda_number": "99794-0825",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99794-0825: Thermostat cover to case",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-screw-m8-x-25-no-46-5332",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-40-825 is M8x25, thread M8x1.25; used on thermostat housing, rear water cover, water pump and pump inlet",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity counted in the factory manual figure (see parts.json fasteners)."
+  },
+  {
+   "what": "Thermostat case to head",
+   "part_id": "thermostat_housing",
+   "torque_name": "thermostat_housing bolts",
+   "mazda_number": "99794-0825",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter. The page prints 99794-9825, read as a misprint of 0825; the specialist lists M8x25 for both parts of the housing.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99794-0825: Thermostat case to head",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-screw-m8-x-25-no-46-5332",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-40-825 is M8x25, thread M8x1.25; used on thermostat housing, rear water cover, water pump and pump inlet",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Water pump to block",
+   "part_id": "water_pump",
+   "torque_name": "water_pump bolts",
+   "mazda_number": "99794-0825",
+   "number_confidence": "VERIFIED",
+   "qty": 4,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99794-0825: Water pump to block",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-screw-m8-x-25-no-46-5332",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-40-825 is M8x25, thread M8x1.25; used on thermostat housing, rear water cover, water pump and pump inlet",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity counted in the factory manual figure (see parts.json fasteners)."
+  },
+  {
+   "what": "Water inlet pipe to pump",
+   "part_id": "water_inlet_pipe",
+   "torque_name": "water_inlet_pipe bolts",
+   "mazda_number": "99794-0825",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99794-0825: Water inlet pipe to pump",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-screw-m8-x-25-no-46-5332",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-40-825 is M8x25, thread M8x1.25; used on thermostat housing, rear water cover, water pump and pump inlet",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Rear water outlet cover, bolt",
+   "part_id": "rear_water_outlet_cover",
+   "torque_name": "rear_water_outlet_cover bolts",
+   "mazda_number": "99794-0825",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99794-0825: Rear water outlet cover, bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-screw-m8-x-25-no-46-5332",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-40-825 is M8x25, thread M8x1.25; used on thermostat housing, rear water cover, water pump and pump inlet",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Rear water outlet cover, nut on the stud",
+   "part_id": "rear_water_outlet_cover",
+   "torque_name": "rear_water_outlet_cover bolts",
+   "mazda_number": "99940-0801",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99940-0801: Rear water outlet cover, nut on the stud",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-collar-nut-8mm-div-assemblies-no41-7549",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9994-00-801 is an 8 mm collar nut",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Water pump pulley",
+   "part_id": "water_pump_pulley_bolts",
+   "torque_name": "water_pump_pulley_bolts",
+   "mazda_number": "99794-0612",
+   "number_confidence": "VERIFIED",
+   "qty": 3,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "99794-0612: Water pump pulley",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity counted in the factory manual figure (see parts.json fasteners)."
+  },
+  {
+   "what": "Coolant pipe 15-190",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "90786-0612",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 12,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1500-1, leaf n935",
+     "says": "90786-0612: Coolant pipe 15-190",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue.",
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "A/C idler bracket (optional equipment)",
+   "part_id": null,
+   "torque_name": "A/C idler bolts",
+   "mazda_number": "99796-1040",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 40,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n939_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1580, leaf n939",
+     "says": "99796-1040: A/C idler bracket (optional equipment)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Power steering pump, long bolt (optional equipment)",
+   "part_id": null,
+   "torque_name": "P/S pump bracket bolts",
+   "mazda_number": "99795-0875",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 75,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n939_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1580, leaf n939",
+     "says": "99795-0875: Power steering pump, long bolt (optional equipment)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Power steering pump, nut (optional equipment)",
+   "part_id": null,
+   "torque_name": "P/S pump bracket bolts",
+   "mazda_number": "99940-0800",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n939_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1580, leaf n939",
+     "says": "99940-0800: Power steering pump, nut (optional equipment)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Power steering pump, shorter bolt (optional equipment)",
+   "part_id": null,
+   "torque_name": "P/S pump bracket bolts",
+   "mazda_number": "99796-0845",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 45,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n939_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1580, leaf n939",
+     "says": "99796-0845: Power steering pump, shorter bolt (optional equipment)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "A/C compressor bracket, M8 bolt (optional equipment)",
+   "part_id": null,
+   "torque_name": "A/C compressor bracket bolts",
+   "mazda_number": "99796-0875",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 75,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n940_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1580, leaf n940",
+     "says": "99796-0875: A/C compressor bracket, M8 bolt (optional equipment)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "A/C compressor bracket, M10 bolt (optional equipment)",
+   "part_id": null,
+   "torque_name": "A/C compressor bracket bolts",
+   "mazda_number": "99796-1020",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 20,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n940_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1580, leaf n940",
+     "says": "99796-1020: A/C compressor bracket, M10 bolt (optional equipment)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-bolt-nr93-5656",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-61-020 is M10x1.25, 20 mm long",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Spring washer under the clutch cover bolts",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99971-0800",
+   "number_confidence": "VERIFIED",
+   "qty": 6,
+   "kind": "washer",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. This is a spring washer.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n942_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1600, leaf n942",
+     "says": "99971-0800: Spring washer under the clutch cover bolts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "One per clutch cover bolt; 6 bolts in the factory manual figure."
+  },
+  {
+   "what": "Transmission to engine, 60 mm bolt",
+   "part_id": null,
+   "torque_name": "transmission to engine bolts",
+   "mazda_number": "99796-1260",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": 60,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n942_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1600, leaf n942",
+     "says": "99796-1260: Transmission to engine, 60 mm bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/genuine-mazda-screw-m12-x-60-no-19-4505",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-61-260 is M12 x 60, thread M12x1.5",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Transmission to engine, 65 mm bolt",
+   "part_id": null,
+   "torque_name": "transmission to engine bolts",
+   "mazda_number": "99796-1265",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": 65,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n942_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1600, leaf n942",
+     "says": "99796-1265: Transmission to engine, 65 mm bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Transmission to engine, 80 mm bolt",
+   "part_id": null,
+   "torque_name": "transmission to engine bolts",
+   "mazda_number": "99796-1280",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": 80,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n942_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1600, leaf n942",
+     "says": "99796-1280: Transmission to engine, 80 mm bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Transmission to engine, nut",
+   "part_id": null,
+   "torque_name": "transmission to engine bolts",
+   "mazda_number": "99940-1201",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n942_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1600, leaf n942",
+     "says": "99940-1201: Transmission to engine, nut",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Alternator lower through bolt",
+   "part_id": "alternator",
+   "torque_name": "alternator lower bolt",
+   "mazda_number": "99800-10105",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 105,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. Five digits are printed, read as 10 and 105.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "99800-10105: Alternator lower through bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Nut on the alternator lower bolt",
+   "part_id": "alternator",
+   "torque_name": "alternator lower bolt",
+   "mazda_number": "99940-1001",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange nut",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "99940-1001: Nut on the alternator lower bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Alternator adjuster block to bracket",
+   "part_id": "alternator_adjuster",
+   "torque_name": null,
+   "mazda_number": "90794-0825",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "90794-0825: Alternator adjuster block to bracket",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-bolt-5653",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9079-40-825 is M8x1.25, 2.5 cm long; adjuster block to alternator bracket, 1.6 MK1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue.",
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Alternator bracket",
+   "part_id": null,
+   "torque_name": "alternator_bracket bolts",
+   "mazda_number": "99794-1260",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "flange bolt",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": 60,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter. The torque of 36-54 N·m would suggest M10, but the number and the specialist both give M12.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "99794-1260: Alternator bracket",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-bracket-bolt-5654",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-41-260 is M12x1.5, 6 cm long; alternator tensioner bracket bolt, MK1 1.6",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Two bolt bosses are drawn.",
+   "id_note": "alternator_bracket is in part_ids.json but has no record in parts.json, so part_id is null."
+  },
+  {
+   "what": "Clip at the ignition coil",
+   "part_id": "coil_bracket",
+   "torque_name": null,
+   "mazda_number": "99794-0820B",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 20,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "99794-0820B: Clip at the ignition coil",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Starter motor, long bolt",
+   "part_id": "starter_motor",
+   "torque_name": "starter_motor bolts",
+   "mazda_number": "99796-1055",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 55,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-2, leaf n953",
+     "says": "99796-1055: Starter motor, long bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Starter motor, nut",
+   "part_id": "starter_motor",
+   "torque_name": "starter_motor bolts",
+   "mazda_number": "99940-1000",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange nut",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-2, leaf n953",
+     "says": "99940-1000: Starter motor, nut",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/genuine-mazda-lock-nut-10mm-fine-thread-yellow-1450",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9994-01-000 is a 10 mm lock nut with fine thread, used on the starter motor and steering pump",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Starter bracket, M8 bolt",
+   "part_id": "starter_motor",
+   "torque_name": null,
+   "mazda_number": "90796-0816",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 16,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-2, leaf n953",
+     "says": "90796-0816: Starter bracket, M8 bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue.",
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Starter bracket, M10 bolt",
+   "part_id": "starter_motor",
+   "torque_name": null,
+   "mazda_number": "99794-1020",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 20,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-2, leaf n953",
+     "says": "99794-1020: Starter bracket, M10 bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Right engine mount bracket, longer bolt",
+   "part_id": "engine_mount_bracket_right",
+   "torque_name": "engine_mount_bracket_right bolts",
+   "mazda_number": "99784-1025",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 25,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 3900, leaf n1045",
+     "says": "99784-1025: Right engine mount bracket, longer bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "3 bolts in all in the factory manual figure."
+  },
+  {
+   "what": "Right engine mount bracket, shorter bolt",
+   "part_id": "engine_mount_bracket_right",
+   "torque_name": "engine_mount_bracket_right bolts",
+   "mazda_number": "99784-1015",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 15,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 3900, leaf n1045",
+     "says": "99784-1015: Right engine mount bracket, shorter bolt",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "3 bolts in all in the factory manual figure."
+  },
+  {
+   "what": "Left engine mount bracket",
+   "part_id": "engine_mount_bracket_left",
+   "torque_name": "engine_mount_bracket_left bolts",
+   "mazda_number": "99784-1015",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": 15,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 3900, leaf n1045",
+     "says": "99784-1015: Left engine mount bracket",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Washer under the engine mount nuts",
+   "part_id": null,
+   "torque_name": "engine mount nuts",
+   "mazda_number": "99951-1030",
+   "number_confidence": "VERIFIED",
+   "qty": 4,
+   "kind": "washer",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. Coded 10, yet the nut torque of 57-78 N·m is above the M10 row of the factory table. The nut thread stays unknown.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 3900, leaf n1045",
+     "says": "99951-1030: Washer under the engine mount nuts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Four drawn."
+  },
+  {
+   "what": "Spring washer under the front exhaust pipe nuts",
+   "part_id": "exhaust_manifold",
+   "torque_name": "front exhaust pipe flange nuts",
+   "mazda_number": "99971-1000",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "washer",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter. This is a spring washer.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1046_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 4000, leaf n1046",
+     "says": "99971-1000: Spring washer under the front exhaust pipe nuts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Exhaust pipe bracket, M12x60",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99796-1260",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": 60,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1046_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 4000, leaf n1046",
+     "says": "99796-1260: Exhaust pipe bracket, M12x60",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/genuine-mazda-screw-m12-x-60-no-19-4505",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-61-260 is M12 x 60, thread M12x1.5",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Exhaust pipe bracket, M12x75",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99796-1275",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M12",
+   "d": 12,
+   "pitch": 1.5,
+   "length": 75,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The number is read in the factory catalogue. A specialist prints this size beside the same number, and it fits the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1046_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 4000, leaf n1046",
+     "says": "99796-1275: Exhaust pipe bracket, M12x75",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-genuine-mazda-screw-m12-x-75-no-20-4506",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "9979-61-275 is M12 x 75, thread M12x1.5",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Exhaust pipe bracket, M8x75",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "99796-0875",
+   "number_confidence": "VERIFIED",
+   "qty": null,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": 75,
+   "confidence": "INFERRED",
+   "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1046_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 4000, leaf n1046",
+     "says": "99796-0875: Exhaust pipe bracket, M8x75",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "qty_note": "Quantity is not stated in the catalogue."
+  },
+  {
+   "what": "Cylinder head to block",
+   "part_id": "head_bolts",
+   "torque_name": "head_bolts",
+   "mazda_number": "B660-10-135A",
+   "number_confidence": "VERIFIED",
+   "qty": 10,
+   "kind": "hex bolt",
+   "size": "M11",
+   "d": 11,
+   "pitch": 1.5,
+   "length": 122,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The Mazda number carries no size. The size is that of the Elring 707.640 replacement set, which lists this Mazda number. Two other brands on the same shop (Ajusa 81066300 and Herth+Buss J1283008, listed as equivalents) also state M11 and pitch 1.5, but no length.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "Head bolt B660-10-135A, 10 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/elring-bolt-kit-cylinder-head/707-640",
+     "title": "Elring 707.640 cylinder head bolt kit",
+     "type": "parts maker",
+     "where": "specifications",
+     "says": "M11x1.5x122, male star head, spanner size 12 mm, 10 bolts, for B660-10-135A",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-bolt-kit-cylinder-head/81066300",
+     "title": "Ajusa 81066300 cylinder head bolt kit",
+     "type": "parts maker",
+     "where": "specifications",
+     "says": "M11, pitch 1.5",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/herth-plus-buss-jakoparts-bolt-kit-cylinder-head/j1283008",
+     "title": "Herth+Buss Jakoparts J1283008 cylinder head bolt kit",
+     "type": "parts maker",
+     "where": "specifications",
+     "says": "M11, pitch 1.5, male star head",
+     "checked": "2026-12-22"
+    }
+   ],
+   "s": 12,
+   "head_note": "The replacement bolt has an external star head for a 12 mm tool, not a plain hexagon. Do not use a shared standard head. The head of the original bolt is not confirmed.",
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Exhaust manifold nuts",
+   "part_id": "exhaust_manifold_nuts",
+   "torque_name": "exhaust_manifold_nuts",
+   "mazda_number": "B6S7-13-465",
+   "number_confidence": "VERIFIED",
+   "qty": 9,
+   "kind": "nut",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "The thread and 14 mm hexagon come second-hand from a forum. The equivalent Mazda number is coded 10, which supports the diameter.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1310, leaf n924",
+     "says": "Exhaust nut B6S7-13-465, 9 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://forum.mx5oc.co.uk/t/what-size-is-the-exhaust-manifold-nut/22403",
+     "title": "MX-5 Owners Club: exhaust manifold nut size",
+     "type": "forum",
+     "where": "post 6",
+     "says": "Passes on a Flyin' Miata figure of 10x1.25 thread and 14 mm head; an earlier post had said pitch 1.5",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-lock-nut-1353",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "Lists 9994-61-000 as the equivalent nut, which is coded 10",
+     "checked": "2026-12-22"
+    }
+   ],
+   "s": 14,
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Exhaust manifold studs in the head",
+   "part_id": "exhaust_manifold_studs",
+   "torque_name": null,
+   "mazda_number": "B660-10-104A",
+   "number_confidence": "VERIFIED",
+   "qty": 9,
+   "kind": "stud",
+   "size": "M10",
+   "d": 10,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "Must match the thread of the exhaust manifold nut. No length was found.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "Exhaust stud B660-10-104A, 9 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://forum.mx5oc.co.uk/t/what-size-is-the-exhaust-manifold-nut/22403",
+     "title": "MX-5 Owners Club: exhaust manifold nut size",
+     "type": "forum",
+     "where": "post 6",
+     "says": "Passes on a Flyin' Miata figure of 10x1.25 thread and 14 mm head; an earlier post had said pitch 1.5",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Cam cover",
+   "part_id": "cam_cover_bolts",
+   "torque_name": "cam_cover_bolts",
+   "mazda_number": "B660-10-244",
+   "number_confidence": "VERIFIED",
+   "qty": 11,
+   "kind": "flange bolt",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": 43,
+   "confidence": "INFERRED",
+   "reasoning": "The specialist sells a 43 mm bolt for all NA and NB engines, with alternative number 9982-60-643, which decodes to M6x43. That it replaces B660-10-244 on this engine is not stated.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "Cover bolt B660-10-244, 11 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/bolt-valve-cover-na-nb-43-long-1727",
+     "title": "I.L. Motorsport parts page",
+     "type": "specialist",
+     "where": "product page",
+     "says": "43 mm long, 3 mm unthreaded under the head, fits all NA and NB; also lists 9982-60-643",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Oil drain plug",
+   "part_id": "oil_drain_plug",
+   "torque_name": "oil_drain_plug",
+   "mazda_number": "B6S7-10-404A",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "hex bolt",
+   "size": "M18",
+   "d": 18,
+   "pitch": null,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The thread diameter follows from the 18 mm sealing washer. The pitch and length were not found. An owner's notes page gives M14x1.5 for a Miata drain plug without naming the car; Flyin' Miata says the 14 mm washer is for NB, NC and ND and the NA needs 18 mm, so that figure is not used.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "Drain plug B6S7-10-404A with washer 99564-1800",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://forum.mx5oc.co.uk/t/drain-and-filler-plugs-sizes-and-torques-na-mk1-nb-mk2/30829",
+     "title": "MX-5 Owners Club: drain and filler plugs",
+     "type": "forum",
+     "where": "opening post",
+     "says": "Washer 9956-41-800 measures 18.25 mm inside, 24 mm outside and 1.43 mm thick; sump plug takes a 19 mm spanner",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://flyinmiata.com/products/washer-drain-plug-single-m1",
+     "title": "Flyin' Miata: drain plug crush washer",
+     "type": "specialist",
+     "where": "product page",
+     "says": "Drain plug crush washer, 18 mm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://flyinmiata.com/products/nb-drain-plug-washer",
+     "title": "Flyin' Miata: 14 mm crush washer",
+     "type": "specialist",
+     "where": "product page",
+     "says": "For NB, NC and ND; NA drain plugs need the 18 mm washer",
+     "checked": "2026-12-22"
+    }
+   ],
+   "s": 19,
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Sealing washer of the oil drain plug",
+   "part_id": "oil_drain_washer",
+   "torque_name": null,
+   "mazda_number": "99564-1800",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "washer",
+   "size": "M18",
+   "d": 18,
+   "pitch": null,
+   "length": null,
+   "confidence": "VERIFIED",
+   "reasoning": "The same number is 9956-41-800. Its code and the shop give 18 mm; the detailed dimensions are one owner's measurement.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "Washer 99564-1800 at the drain plug",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://forum.mx5oc.co.uk/t/drain-and-filler-plugs-sizes-and-torques-na-mk1-nb-mk2/30829",
+     "title": "MX-5 Owners Club: drain and filler plugs",
+     "type": "forum",
+     "where": "opening post",
+     "says": "Washer 9956-41-800 measures 18.25 mm inside, 24 mm outside and 1.43 mm thick; sump plug takes a 19 mm spanner",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://flyinmiata.com/products/washer-drain-plug-single-m1",
+     "title": "Flyin' Miata: drain plug crush washer",
+     "type": "specialist",
+     "where": "product page",
+     "says": "Drain plug crush washer, 18 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "id": 18.25,
+   "od": 24,
+   "t": 1.43
+  },
+  {
+   "what": "Clutch cover bolts",
+   "part_id": null,
+   "torque_name": "clutch cover bolts",
+   "mazda_number": "99753-7811B",
+   "number_confidence": "VERIFIED",
+   "qty": 6,
+   "kind": "hex bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number carries no size. Size suggested only by torque class: 18-26 N·m equals the M8 class 8T row; the spring washer under it is coded M8.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n942_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1600, leaf n942",
+     "says": "Clutch cover bolts: 99753-7811B, 6 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page B-70, leaf 96",
+     "says": "Torque 18-26 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Oil pump cover screws",
+   "part_id": "oil_pump_assembly",
+   "torque_name": "oil pump cover screws",
+   "mazda_number": "FE1H-14-124",
+   "number_confidence": "VERIFIED",
+   "qty": 6,
+   "kind": "screw",
+   "size": "M6",
+   "d": 6,
+   "pitch": 1.0,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number carries no size. Size suggested only by torque class: 5.9-8.8 N·m falls across the M6 class 4T and 6T rows. Weak.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1400, leaf n933",
+     "says": "Oil pump cover screws: FE1H-14-124, 6 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page D-11, leaf 127",
+     "says": "Torque 5.9-8.8 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Fuel rail bolts",
+   "part_id": "fuel_rail",
+   "torque_name": "fuel_rail bolts",
+   "mazda_number": "F8B3-13-164",
+   "number_confidence": "VERIFIED",
+   "qty": 2,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number carries no size. Size suggested only by torque class: 19-25 N·m sits in the M8 class 8T row.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1325, leaf n927",
+     "says": "Fuel rail bolts: F8B3-13-164, 2 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page F-95, leaf 238",
+     "says": "Torque 19-25 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Ignition coil bolt",
+   "part_id": "coil_pack",
+   "torque_name": "coil_pack bolts",
+   "mazda_number": "B61P-18-1A5A",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number carries no size. Size suggested only by torque class: 19-25 N·m sits in the M8 class 8T row.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "Ignition coil bolt: B61P-18-1A5A, 1 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page B-12, leaf 38",
+     "says": "Torque 19-25 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page G-21, leaf 304",
+     "says": "Torque 19-25 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Cam angle sensor bolt",
+   "part_id": "cam_angle_sensor",
+   "torque_name": "cam_angle_sensor bolt",
+   "mazda_number": "B366-18-1A5",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "flange bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number carries no size. Size suggested only by torque class: 19-25 N·m sits in the M8 class 8T row.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1199_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 6600, leaf n1199",
+     "says": "Cam angle sensor bolt: B366-18-1A5, 1 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page G-19, leaf 302",
+     "says": "Torque 19-25 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page B-20, leaf 46",
+     "says": "Torque 19-25 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  },
+  {
+   "what": "Alternator adjusting bolt",
+   "part_id": "alternator_adjuster",
+   "torque_name": "alternator_adjuster bolt",
+   "mazda_number": "FE38-15-966",
+   "number_confidence": "VERIFIED",
+   "qty": 1,
+   "kind": "hex bolt",
+   "size": "M8",
+   "d": 8,
+   "pitch": 1.25,
+   "length": null,
+   "confidence": "INFERRED",
+   "reasoning": "The number carries no size. Size suggested only by torque class: 19-25 N·m sits in the M8 class 8T row. Weak, because this is a special adjusting bolt.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1800-1, leaf n952",
+     "says": "Alternator adjusting bolt: FE38-15-966, 1 off",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page G-16, leaf 299",
+     "says": "Torque 19-25 N·m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "type": "factory manual",
+     "where": "page TD-12, leaf 797",
+     "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+     "checked": "2026-12-22"
+    }
+   ],
+   "kind_note": "Head or nut style is assumed (INFERRED); it was not confirmed from the drawing."
+  }
+ ],
+ "not_found": [
+  {
+   "what": "Upper timing cover bolt",
+   "part_id": "timing_cover_upper",
+   "note": "Drawn, but the space for its number is blank on leaves n915 and n916."
+  },
+  {
+   "what": "Third oil pump bolt",
+   "part_id": "oil_pump_assembly",
+   "note": "99794-08?0 on leaf n933: one digit is damaged, so M8x50 or M8x60 cannot be told apart."
+  },
+  {
+   "what": "Air valve bolts",
+   "part_id": "air_valve",
+   "note": "90797-2540 on leaf n931 does not decode by the rule."
+  },
+  {
+   "what": "Throttle body small screws",
+   "part_id": "throttle_body",
+   "note": "Sold only as a kit (leaf n930); no sizes printed."
+  },
+  {
+   "what": "Alternator pulley nut and through bolts",
+   "part_id": "alternator",
+   "note": "No size in the catalogue (leaf n955)."
+  },
+  {
+   "what": "JIS screw head table (JIS B 1111) and captive-washer bolts (JIS B 1188)",
+   "part_id": null,
+   "note": "No open table read. Heads of the M4 and M5 screws stay unknown."
+  },
+  {
+   "what": "A source that says which head series Mazda used in 1990",
+   "part_id": null,
+   "note": "The small-head choice is INFERRED from the 1977 JIS flange table, the flange bolts drawn in the catalogue and the 14 mm hexagon reported for the M10 exhaust nut."
+  },
+  {
+   "what": "Exact quantity of many standard bolts",
+   "part_id": null,
+   "note": "The catalogue quantity tables give no count for most standard hardware. qty is null there."
+  },
+  {
+   "what": "Main bearing caps",
+   "part_id": "main_bearing_cap_bolts",
+   "torque_name": "main_bearing_cap_bolts",
+   "mazda_number": "B630-10-352",
+   "qty": 10,
+   "note": "No thread size or length found. Factory torque 54-59 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "B630-10-352, 10 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Camshaft bearing caps",
+   "part_id": "cam_cap_bolts",
+   "torque_name": "cam_cap_bolts",
+   "mazda_number": "B660-10-126",
+   "qty": 20,
+   "note": "No thread size or length found. Factory torque 11.3-14.2 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "B660-10-126, 20 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Connecting rod nuts",
+   "part_id": "rod_nuts",
+   "torque_name": "rod_nuts",
+   "mazda_number": "B6S7-11-215A",
+   "qty": 8,
+   "note": "No thread size or length found. Factory torque 50-54 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-1, leaf n917",
+     "says": "B6S7-11-215A, 8 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Connecting rod bolts",
+   "part_id": "rod_bolts",
+   "torque_name": null,
+   "mazda_number": null,
+   "qty": 8,
+   "note": "No thread size or length found. No separate number is printed.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-1, leaf n917",
+     "says": "drawn with the connecting rod",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Crankshaft pulley bolt",
+   "part_id": "crank_pulley_bolt",
+   "torque_name": "crank_pulley_bolt",
+   "mazda_number": "B630-11-406C",
+   "qty": 1,
+   "note": "No thread size or length found. Factory torque 108-118 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-1, leaf n917",
+     "says": "B630-11-406C, 1 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Small bolts of the crank accessory pulley, short-nose crank",
+   "part_id": "crank_pulley_small_bolts",
+   "torque_name": "crank_pulley_small_bolts",
+   "mazda_number": "B631-11-405",
+   "qty": 4,
+   "note": "No thread size or length found. Factory torque 12-17 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-1, leaf n917",
+     "says": "B631-11-405, 4 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Flywheel bolts",
+   "part_id": "flywheel_bolts",
+   "torque_name": "flywheel_bolts",
+   "mazda_number": "F201-11-511",
+   "qty": 6,
+   "note": "No thread size or length found. Factory torque 96-103 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n919_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-3, leaf n919",
+     "says": "F201-11-511, 6 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Oil jet valve bolts",
+   "part_id": "oil_jets",
+   "torque_name": "oil_jets",
+   "mazda_number": "SE01-10-730",
+   "qty": 4,
+   "note": "No thread size or length found. Factory torque 12-18 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "SE01-10-730, 4 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Long oil pan bolts",
+   "part_id": "oil_pan_bolts",
+   "torque_name": null,
+   "mazda_number": "B6S7-10-465",
+   "qty": 2,
+   "note": "No thread size or length found.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "B6S7-10-465, 2 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Studs on the intake side of the head",
+   "part_id": "intake_manifold",
+   "torque_name": null,
+   "mazda_number": "FE4J-13-146",
+   "qty": 3,
+   "note": "No thread size or length found.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "FE4J-13-146, 3 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Studs at the exhaust manifold outlet",
+   "part_id": "exhaust_manifold",
+   "torque_name": null,
+   "mazda_number": "2306-13-456",
+   "qty": 3,
+   "note": "No thread size or length found.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1310, leaf n924",
+     "says": "2306-13-456, 3 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Engine mount nuts",
+   "part_id": null,
+   "torque_name": "engine mount nuts",
+   "mazda_number": "8871-34-222",
+   "qty": 4,
+   "note": "No thread size or length found. Factory torque 57-78 N·m does not settle it.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 3900, leaf n1045",
+     "says": "8871-34-222, 4 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "what": "Bolts of the ventilation pipe bracket",
+   "part_id": null,
+   "torque_name": null,
+   "mazda_number": "B61P-13-366",
+   "qty": 2,
+   "note": "No thread size or length found.",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1010-1, leaf n910",
+     "says": "B61P-13-366, 2 off",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "url": "https://www.flyinmiata.com/",
+   "note": "ARP main cap stud page and others; refused with 429 at times. Bolt sizes not read."
+  },
+  {
+   "url": "https://www.monotaro.com/",
+   "note": "JIS fastener tables; 403."
+  },
+  {
+   "url": "https://www.nbk1560.com/",
+   "note": "JIS B 1256 and other extracts; 403 or PDF, not opened."
+  },
+  {
+   "url": "https://webdesk.jsa.or.jp/",
+   "note": "JIS previews (B 1180, B 1190, B 1256) as PDF, not opened."
+  },
+  {
+   "url": "https://www.grassrootsmotorsports.com/articles/understanding-metric-hardware/",
+   "note": "Article on Japanese head sizes; 403."
+  },
+  {
+   "url": "https://forum.mx5oc.co.uk/t/no-13mm-bolts/137746",
+   "note": "Forum, opened: owner finds 12 and 14 mm heads and no 13 mm on the MX-5; another says Japanese makers have used 12 mm heads on 8 mm threads since the 1960s."
+  },
+  {
+   "url": "https://www.pegasusautoracing.com/productdetails.asp?RecID=9126",
+   "note": "ARP 118-6401 rod bolt set for 1.6 and 1.8, opened: the name says M9, but no thread size is stated."
+  },
+  {
+   "url": "https://speeding.fi/",
+   "note": "ARP 218-4701 head stud listing said to state M11x1.5; 403, only seen in a search result."
+  },
+  {
+   "url": "https://nipponpower.com/products/arp-main-stud-kit-90-05-mazda-miata-1-6-b6-1-8-bp-218-5401",
+   "note": "ARP main stud kit. A search result for this kit says M10; the page as fetched showed no size."
+  },
+  {
+   "url": "https://www.supercheapauto.com.au/",
+   "note": "ClutchPro flywheel bolt set SPO8314688, search result says 10 x 1.25 x 20, 6 off; 403."
+  },
+  {
+   "url": "https://www.autodoc.co.uk/",
+   "note": "Head bolt and drain plug listings; 403."
+  },
+  {
+   "url": "https://sites.google.com/site/redcapsmiata/home/miscellaneous/notepad",
+   "note": "Opened: gives M14x1.5 for an oil drain plug, car not named."
+  },
+  {
+   "url": "https://junauto.co.jp/products/rodbolt/index.en.html",
+   "note": "Opened: B6/BP rod bolt set, size given only as \"stock\"."
+  },
+  {
+   "url": "https://miata.net/garage/LongNoseRepair",
+   "note": "Crank bolt repair article; 403."
+  },
+  {
+   "url": "https://www.finditparts.com/",
+   "note": "Miata fastener list; 403."
+  }
+ ],
+ "other_hardware": [
+  {
+   "type": "sealing washer",
+   "mazda_number": "99562-1200",
+   "where": "oil jet plug area, block",
+   "note": "coded 12",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "99562-1200",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "sealing washer",
+   "mazda_number": "99562-1000",
+   "where": "block plug 9WS02-1000",
+   "note": "coded 10",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "99562-1000",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "core plug",
+   "mazda_number": "99306-3000",
+   "where": "cylinder block",
+   "note": "coded 30",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "99306-3000",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "core plug",
+   "mazda_number": "99306-3500",
+   "where": "cylinder block",
+   "note": "coded 35",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "99306-3500",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "dowel",
+   "mazda_number": "99234-1916",
+   "where": "cylinder block",
+   "note": "coded 19 x 16",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1030-1, leaf n913",
+     "says": "99234-1916",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "pin",
+   "mazda_number": "99233-0612",
+   "where": "oil pan and covers",
+   "note": "coded 6 x 12",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99233-0612",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "dowel",
+   "mazda_number": "99334-0908",
+   "where": "rear oil seal housing",
+   "note": "coded 9 x 8",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1040-2, leaf n916",
+     "says": "99334-0908",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "pin",
+   "mazda_number": "99233-0822",
+   "where": "flywheel",
+   "note": "coded 8 x 22",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n919_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1100-3, leaf n919",
+     "says": "99233-0822",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "pin",
+   "mazda_number": "99225-0510",
+   "where": "camshaft",
+   "note": "coded 5 x 10",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1200-1, leaf n920",
+     "says": "99225-0510",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "cotter pin",
+   "mazda_number": "99221-3035",
+   "where": "oil pump relief valve",
+   "note": "code not decoded",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1400, leaf n933",
+     "says": "99221-3035",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "dowel",
+   "mazda_number": "99234-1208",
+   "where": "oil pump",
+   "note": "coded 12 x 8",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 1400, leaf n933",
+     "says": "99234-1208",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  },
+  {
+   "type": "sealing washer",
+   "mazda_number": "99564-1200",
+   "where": "water temperature sensor",
+   "note": "coded 12",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1199_w1600.jpg",
+     "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+     "type": "factory catalogue",
+     "where": "section 6600, leaf n1199",
+     "says": "99564-1200",
+     "checked": "2026-12-22"
+    }
+   ],
+   "size_confidence": "INFERRED"
+  }
+ ]
+}
