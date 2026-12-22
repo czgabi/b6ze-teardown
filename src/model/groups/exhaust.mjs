@@ -15,6 +15,7 @@ export default function ({ D, L, add }) {
   const bead = (ring, r = 2.4, m = 3) => { const P = [], n = ring.length; for (let i = 0; i < n; i++) for (let k = 0; k < m; k++) P.push(ring[i].map((v, j) => v + (ring[(i + 1) % n][j] - v) * k / m)); return sweep(P, t => r + .38 * sin(t * PI * 2 * round(P.length / 4)), { n: 7, closed: true }); };
   const loop = (n, f) => Array.from({ length: n }, (_, k) => f(cos(2 * PI * k / n), sin(2 * PI * k / n)));
 
+  const M8x20 = bolt({ d: 8, L: 20, af: 12, flange: 17.5, finish: 'zinc' });
   // ---------------- manifold ----------------
   const O = [262, 45, 175], A = nrm([-.42, .907, -.03]), Uv = nrm([.907, .42, 0]), Wv = nrm(crs(A, Uv)).map((v, i, w) => w[2] > 0 ? v : -v); // collector frame: A up the pipe, Uv rearward, Wv outward
   const cP = (s, u = 0, w = 0) => add3(O, [A, s], [Uv, u], [Wv, w]); const RO = 20.5, RI = 18.3, CT = 96, K = 18.6;
@@ -64,18 +65,18 @@ export default function ({ D, L, add }) {
     // warning mark: a hand in a slanted frame
     const sq = (h, r) => roundCs(rect(-h, -h, h, h), r), hand = u2(h2(circ(4, -5, -11), circ(4, 6, -11), circ(3, -8, 0), circ(3, 8, 0)), slot(-8.6, 0, -10.5, 12, 2.1), slot(-3.2, 0, -3.8, 16.5, 2.2), slot(2.4, 0, 2.8, 16.5, 2.2), slot(7.8, 0, 9.4, 13, 2.1), slot(8, -8, 15.5, 1, 2.3));
     const mark = u2(sq(28, 6).subtract(sq(24.4, 3.5)), hand.translate(0, 1.5).scale([1.18, 1.18])).rotate(-11).translate(190, 142).simplify(.03);
-    const em = drape(mark, .9, 3.4, 3.6), sb = bolt({ d: 6, L: 12, af: 10, flange: 15, head: 4.5, finish: 'zinc' });
+    const em = drape(mark, .9, 3.4, 3.6), sb = bolt({ d: 6, L: 8, af: 10, flange: 14, finish: 'zinc' }); // M6x8, 90796-0608
     add('exhaust_manifold_heat_shield', [fin(U(shell, rim, em), 'aluminised'), ...SB.map(([x, y, z]) => ({ geo: sb, at: frameY([x, y, z + 1.2], [0, 0, 1]) }))]); }
 
   { // spring clips welded to the tubes carry the shield
-    const clips = SB.map(([x, y, z]) => [x, y, z - .55]).map(([x, y, z]) => U(cut(U(box(x - 13, y - 9, z - 2, x + 13, y + 9, z), ...[-1, 1].map(s => box(x + s * 12 - 1, y - 9, z - 36, x + s * 12 + 1, y + 9, z))), cylZ(z - 10, z + 5, 3.4, x, y)), T(nut({ d: 6, af: 10, h: 5, finish: 'exhaust' }).transform(L.rotX(90 * RAD)), x, y, z - 7)));
+    const clips = SB.map(([x, y, z]) => [x, y, z - .55]).map(([x, y, z]) => U(cut(U(box(x - 13, y - 9, z - 2, x + 13, y + 9, z), ...[-1, 1].map(s => box(x + s * 12 - 1, y - 9, z - 36, x + s * 12 + 1, y + 9, z))), cylZ(z - 10, z + 5, 3.4, x, y)), T(nut({ d: 6, af: 10, finish: 'exhaust' }).transform(L.rotX(90 * RAD)), x, y, z - 7)));
     let m = fin(U(...outs, col, ofl, fl, beads, boss, ...clips), 'exhaust');
     const bores = fin(U(...ins, colI, place(cylY(-20, 2, 9.05), sP, sD)), 'exhaust');
     const mach = fin(U(...FB.map(([x, y]) => cylZ(90, 111, 5.6, x, y)), box(-60, 190, 90, 320, 290, 100), ...CX.map(x => T(exZ(slot(-11, PY, 11, PY, 11), 98, 106), x)), place(cylY(-20, 30, 9.05), sP, sD), ...[-54, 54].map(s => cylZ(-20, 30, 5.02, s, 0).transform(oF)), box(-80, -80, -30, 80, 80, -4).transform(oF)), 'machIron');
     m = cut(m, bores, mach); const os = stud(10, 44, 'steel'), at = s => frameY([0, 1, 2].map(i => oF[i] * s + oF[8 + i] * 10 + oF[12 + i]), A.map(v => -v));
     add('exhaust_manifold', [m, ...[-54, 54].map(s => ({ geo: os, at: at(s) }))]);
     const gk = fin(cut(exZ(plate.offset(-1.2, 'Round', 2, 24).simplify(.05), 0, 1), ...CX.map(x => T(exZ(slot(-11, PY, 11, PY, 11.6), -2, 3), x)), ...FB.map(([x, y]) => cylZ(-2, 3, 5.4, x, y))), 'mls'); add('exhaust_manifold_gasket', [98, 99].map(z => ({ geo: gk, at: L.tr(0, 0, z) })));
-    const sd = stud(10, 46, 'steel'), nt = nut({ d: 10, af: 14, h: 9, finish: 'phosphate' });
+    const sd = stud(10, 42, 'steel'), nt = nut({ d: 10, af: 14, finish: 'phosphate' }); // studs B660-10-104A, length INFERRED; nuts B6S7-13-465, M10x1.25 with a 14 mm hexagon
     add('exhaust_manifold_studs', FB.map(([x, y]) => ({ geo: sd, at: frameY([x, y, 80], [0, 0, 1]) }))); add('exhaust_manifold_nuts', FB.map(([x, y]) => ({ geo: nt, at: frameY([x, y, 110], [0, 0, 1], [0, 1, 0]) }))); }
 
   // ---------------- oxygen sensor ----------------
@@ -91,14 +92,15 @@ export default function ({ D, L, add }) {
       b = cut(b, ...[-17, 17].map(z => cylY(381, 400, 6, TX, z)), exX(rect(-8, 348, 8, 359), 390, 400));
       const core = [...Array(6).keys()].map(i => exX(roundCs(rect(-26, 331, 26, 341), 1), 343 + i * 6.4, 348.6 + i * 6.4, .4)); core.push(box(344, 332, -25, 380, 340.5, 25));
       return U(fin(b, 'plastic'), fin(U(core), 'phosphate'), fin(U(...[-17, 17].map(z => cylY(380, 389, 2.6, TX, z))), 'brass')); })();
-    // short harness joining both coils to one grey plug
-    const w = [17, 89].flatMap(z => { const m = z > 50 ? 3 : -3; return [-3, 3].map((o, i) => { const q = 53 + m + (i ? 1.6 : -1.6); return fin(sweep(spline([[391, 353.5, z + o], [406, 354, z + o], [410, 366, z + o * .8 + (53 - z) * .5], [404, 386, 53 + (q - 53) * 1.25], [396.5, 397.5, q]], 12), 1.4, { n: 10 }), 'rubber'); }); });
-    const gp = fin(place(cut(U(exY(roundCs(rect(-11, -7, 11, 7), 2), -2, 20, .8), exY(roundCs(rect(-13, -9, 13, 9), 2), 9, 14, .5)), exY(rect(-9, -5, 9, 5), 12, 24)), [396, 397, 53], [-.35, 1, 0], [0, 0, 1]), 'grey');
+    // short harness joining both coils to one grey plug, which sits in a sheet clip on the outer end of the bracket
+    const PL = [398, 384, 118.7], w = [17, 89].flatMap(z => [-3, 3].map(o => { const e = [PL[0] + (z > 50 ? -3 : 3) + o * .55, PL[1] + 1, PL[2]], far = z > 50 ? [[409, 361, 98 + o]] : [[411, 361, 38 + o], [411, 363, 78 + o]]; return fin(sweep(spline([[391, 353.5, z + o], [404, 354, z + o], ...far, [e[0] + 3.5, 373, 113 + o * .3], e], 8), 1.4, { n: 10 }), 'rubber'); }));
+    const gp = fin(place(cut(U(exY(roundCs(rect(-11, -7, 11, 7), 2), -2, 20, .8), exY(roundCs(rect(-13, -9, 13, 9), 2), 9, 14, .5)), exY(rect(-9, -5, 9, 5), 12, 24)), PL, [0, 1, 0], [1, 0, 0]), 'grey');
     add('coil_pack', [U(...[17, 89].map(z => T(coilBody, 0, 0, z)), w, gp)]);
     const back = roundCs(u2(rect(-20, 322, 103, 366), h2(circ(12, 64, 300), rect(49, 322, 79, 330))), 5);
-    let br = U(exX(back, 327, 329.5, .5), exY(roundCs(u2(rect(327, -20, 386, 103), rect(333, 80, 386, 126)), 4), 328.5, 331, .5), ...[-20, 123.5].map(z => exZ(roundCs(u2(rect(333, 329, 384, 336), h2(rect(333, 329, 352, 331), rect(333, 364, 338, 366))), 1.2), z, z + 2.5, .4)), cylX(317, 328, 9, 300, 64));
-    br = cut(br, cylX(300, 340, 5.2, 300, 64), ...[17, 89].map(z => exX(roundCs(rect(z - 20, 344, z + 20, 358), 5), 320, 332)), ...[17, 89].map(z => exY(roundCs(rect(352, z - 14, 374, z + 14), 6), 320, 334)));
-    const mb = bolt({ d: 10, L: 12.4, af: 14, flange: 19, head: 7, finish: 'zincYellow' }); add('coil_bracket', [fin(br, 'blackPaint'), { geo: mb, at: frameY([329.5, 300, 64], [1, 0, 0]) }]); }
+    let br = U(exX(back, 327, 329.5, .5), exY(roundCs(u2(rect(327, -20, 386, 103), rect(333, 80, 386, 126)), 4), 328.5, 331, .5), ...[-20, 123.5].map(z => exZ(roundCs(u2(rect(333, 329, 384, 336), h2(rect(333, 329, 352, 331), rect(333, 364, 338, 366))), 1.2), z, z + 2.5, .4)), exZ(h2(circ(11, 342, 384), rect(334, 345, 351, 350)), 123.5, 126, .4), cylX(317, 328, 9, 300, 64), nut({ d: 8, af: 12, finish: 'blackPaint' }).transform(frameY([342, 384, 123.6], [0, 0, -1])));
+    br = cut(br, cylX(300, 340, 4.4, 300, 64), cylZ(123, 130, 4.4, 342, 384), ...[17, 89].map(z => exX(roundCs(rect(z - 20, 344, z + 20, 358), 5), 320, 332)), ...[17, 89].map(z => exY(roundCs(rect(352, z - 14, 374, z + 14), 6), 320, 334)));
+    const clip = fin(cut(U(exZ(roundCs(u2(rect(332, 375, 388, 392.6), rect(385.8, 380, 409, 392.6)), 2), 126, 127.6, .3), box(385.8, 380, 114, 386.9, 392, 127)), cylZ(120, 130, 4.4, 342, 384)), 'zinc');
+    add('coil_bracket', [fin(br, 'blackPaint'), clip, { geo: M8x20, /* clip bolt 99794-0820B */ at: frameY([342, 384, 127.6], [0, 0, 1]) }, { geo: M8x20, /* coil bolt B61P-18-1A5A: M8 by its torque, length INFERRED */ at: frameY([329.5, 300, 64], [1, 0, 0]) }]); }
 
   // ---------------- plug leads ----------------
   { const LANE = { 1: -13.5, 2: 13.5, 3: 5.5, 4: -4.5 };
@@ -110,18 +112,18 @@ export default function ({ D, L, add }) {
 
   // ---------------- cam angle sensor on the intake cam ----------------
   { const X0 = 338, y = D.camY, z = -D.camZ, dir = 75 * RAD, PT = L.rotX(-35 * RAD), ex = [cos(dir) * 41, sin(dir) * 41]; // lock ear, up and outboard, as (z, y)
-    const earCs = r => { const p = []; for (let a = -10; a <= 10; a += 2.5) p.push(circ(r, 41 * cos(dir + a * RAD), 41 * sin(dir + a * RAD), 24)); return u2(p.slice(1).map((c, i) => h2(p[i], c))); }, earSolid = u2([-14, -7, 0, 7, 14].map(a => h2(circ(10, 41 * cos(dir + a * RAD), 41 * sin(dir + a * RAD), 32), circ(13, 18 * cos(dir + a * RAD), 18 * sin(dir + a * RAD), 32))));
-    const f = S.U(4, S.cyl([323, 0, 0], [331, 0, 0], 33, 1.2), S.cyl([328, 0, 0], [371, 0, 0], 29.5, 2.5), ...[20, 170, 220, 270, 320].map(a => S.cap([332, 28 * sin(a * RAD), 28 * cos(a * RAD)], [368, 28 * sin(a * RAD), 28 * cos(a * RAD)], 3.4)), (() => { const f = S.box(338, 22, -14, 366, 37, 14, 2.5); return (x, y, z) => f(x, y * cos(35 * RAD) - z * sin(35 * RAD), y * sin(35 * RAD) + z * cos(35 * RAD)); })());
+    const earCs = r => { const p = []; for (let a = -10; a <= 10; a += 2.5) p.push(circ(r, 41 * cos(dir + a * RAD), 41 * sin(dir + a * RAD), 24)); return u2(p.slice(1).map((c, i) => h2(p[i], c))); }, earSolid = (c => u2(c.slice(1).map((q, i) => h2(c[i], q))))([-14, -9.3, -4.7, 0, 4.7, 9.3, 14].map(a => h2(circ(10, 41 * cos(dir + a * RAD), 41 * sin(dir + a * RAD), 32), circ(13, 18 * cos(dir + a * RAD), 18 * sin(dir + a * RAD), 32))));
+    const f = S.U(4, S.cyl([323, 0, 0], [331, 0, 0], 33, 1.2), S.cyl([328, 0, 0], [371, 0, 0], 29.5, 2.5), ...[20, 170, 220, 270, 320].map(a => S.cap([332, 28 * sin(a * RAD), 28 * cos(a * RAD)], [364.5, 28 * sin(a * RAD), 28 * cos(a * RAD)], 3.4)), (() => { const f = S.box(338, 22, -14, 366, 37, 14, 2.5); return (x, y, z) => f(x, y * cos(35 * RAD) - z * sin(35 * RAD), y * sin(35 * RAD) + z * cos(35 * RAD)); })());
     let b = sculpt(L, f, [320, -36, -42, 374, 42, 36], 1.9, 'castAl', .06); b = cut(b, fin(U(box(318, -50, -50, 323.4, 50, 50), box(371, -50, -50, 380, 50, 50)), 'machAl'));
     b = U(b, fin(cut(U(exX(earSolid, 322, 329, .8), latheX([[288, 21.6], [289.2, 23.4], [310.6, 23.4], [310.6, 21.2], [314.4, 21.2], [314.4, 23.4], [322, 23.4], [322, 33], [324, 33]], 64)), exX(earCs(4.3), 318, 332), cylX(280, 292, 14)), 'machAl'));
     const lid = fin(U(latheX([[371, 28.6], [380, 28.6], [383, 27], [385.4, 22], [386, 8]], 48), ...[60, 180, 300].map(a => cylX(371, 379, 4.5, 26.5 * sin(a * RAD), 26.5 * cos(a * RAD), 16))), 'plastic');
     const plug = fin(cut(exY(roundCs(rect(341, -11, 363, 11), 2.5), 36.5, 56, .8), exY(roundCs(rect(343.4, -8.6, 360.6, 8.6), 1.5), 41, 60)), 'plastic'), pins = fin(U(...[-4, 4].flatMap(a => [-4, 4].map(c => box(351.4 + a, 40, c - .6, 352.6 + a, 51, c + .6)))), 'brass');
-    const at = L.tr(0, y, z), atS = L.tr(16, y, z), lb = bolt({ d: 8, L: 20, af: 12, flange: 17, finish: 'zincYellow' }), key = exX(rect(-2.5, -12, 2.5, 12), 294.4, 305, .4);
-    add('cam_angle_sensor', [{ geo: U(b, lid, plug.transform(PT), pins.transform(PT)), at: atS }, { geo: fin(U(cylX(304.6, 307.9, 13.4), key), 'steel'), mot: { t: 'cam', in: true } }, { geo: lb, at: frameY([X0 + 7, y + ex[1], z + ex[0]], [1, 0, 0]) }]);
+    const at = L.tr(0, y, z), atS = L.tr(16, y, z), key = exX(rect(-2.5, -12, 2.5, 12), 294.4, 305, .4);
+    add('cam_angle_sensor', [{ geo: U(b, lid, plug.transform(PT), pins.transform(PT)), at: atS }, { geo: fin(U(cylX(304.6, 307.9, 13.4), key), 'steel'), mot: { t: 'cam', in: true } }, { geo: M8x20, /* B366-18-1A5: M8 by its torque, length INFERRED */ at: frameY([X0 + 7, y + ex[1], z + ex[0]], [1, 0, 0]) }]);
     add('cam_angle_sensor_oring', [{ geo: fin(sweep(loop(48, (c, s) => [312.5, 22.3 * c, 22.3 * s]), 1.15, { n: 10, closed: true }), 'rubber'), at: atS }]);
     // cap over the top half of the sensor bore
     const cz = [-33, 33], half = c => c.intersect(rect(-60, 0, 60, 60));
     let cap = U(exX(half(circ(27)), 300, 322, [.8, 0]), exX(half(circ(31)), 320.4, X0, .8), exX(half(h2(circ(9.5, ...ex), circ(13, ex[0] * .55, ex[1] * .55))), 321, X0, .8), ...cz.map(q => cylY(0, 13, 9, 329, q)), ...cz.map(q => exX(h2(rect(q * .7 - 3, 0, q * .7 + 3, 17), rect(q - 5, 0, q + 5, 12.5)), 323, 335, 1)));
     cap = cut(fin(cap, 'castAl'), fin(U(cylX(290, 345, 23.5, 0, 0, 96), box(290, -5, 39.7, 350, 60, 60), ...cz.map(q => cylY(-10, 40, 4.05, 329, q)), ...cz.map(q => cylY(13, 60, 9.6, 329, q)), cylX(318, 345, 4.02, ex[1], ex[0])), 'machAl'));
-    const cb = bolt({ d: 8, L: 34, af: 12, finish: 'zincYellow' }); add('cas_housing_cap', [{ geo: cap, at }, ...cz.map(q => ({ geo: cb, at: frameY([329, y + 13, z + q], [0, 1, 0]) }))]); }
+    const cb = bolt({ d: 8, L: 34, af: 12, finish: 'zinc' }); add('cas_housing_cap', [{ geo: cap, at }, ...cz.map(q => ({ geo: cb, at: frameY([329, y + 13, z + q], [0, 1, 0]) }))]); }
 }
