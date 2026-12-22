@@ -6,7 +6,7 @@ import { clusterUnits, planLayout, boxOf } from '../layout.mjs'; import { schedu
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 const v1 = new THREE.Vector3(), m1 = new THREE.Matrix4(), I16 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
 
-export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = false }) {
+export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = false, many = null }) {
   const problems = [], parts = new Map(), inst = []; let units = [], pool = null, D3 = null, totals = [], direction = 'off', groups = new Map(), th = 0, over = null, apart = 0, explode = 0, plan = null, version = 0, shade = 0, skip = false; 
   const BLOCK = { lo: [D.cylX[0] - 58, -100], hi: [D.cylX[3] + 61, 100] };
 
@@ -15,7 +15,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
     for (const [k, m] of Object.entries(man.meshes)) { geo[k] = { m, levels: m.levels, index: new THREE.BufferAttribute(m.index, 1), position: new THREE.BufferAttribute(m.position, 3), bvh: null };
       const cnt = [0, 0, 0, 0, 0, 0]; for (let i = 3; i < m.nf.length; i += 4) cnt[mat.familyIndex(m.nf[i])]++; geo[k].family = cnt.indexOf(Math.max(...cnt)); }
     for (const [id, rows] of Object.entries(man.parts)) { if (parts.has(id)) { console.warn('part built twice, second copy ignored:', id); continue; }
-      const P = { id, inst: [], moving: rows.some(r => r.mot), solid: 1, ghost: 0, show: 1, want: 'solid', tint: null, mark: 0, tone: Math.round(hash(id) * 31) }; parts.set(id, P);
+      const P = { id, inst: [], moving: rows.some(r => r.mot && !(r.mot.t === 'spin' && !r.mot.k)), /* a spin of 0 is only a name tag for a piece */ solid: 1, ghost: 0, show: 1, want: 'solid', tint: null, mark: 0, tone: Math.round(hash(id) * 31) }; parts.set(id, P);
       for (let r of rows) { const s = geo[r.mesh]; let M0; try { M0 = pose(r, 0); } catch (e) { problems.push(`${id}: ${e.message}, shown standing still`); r = { ...r, mot: undefined }; M0 = pose(r, 0); } const b = boxOf(M0, s.m.lo, s.m.hi), x = { id, P, n: 0, row: r, mot: r.mot, lo: s.m.lo, hi: s.m.hi, M: M0, home: b, src: s, world: new THREE.Matrix4(), off: 0, thin: .14 * Math.min(...s.m.hi.map((h, k) => h - s.m.lo[k])), kU: -1, kE: -1, kT: -1 }; x.moves = movesFor({ id, cz: (b.lo[2] + b.hi[2]) / 2, localY: (s.m.lo[1] + s.m.hi[1]) / 2, c: r.mot?.c, end: r.mot?.end }, D.tilt); inst.push(x); P.inst.push(x); } }
   }
 
@@ -27,7 +27,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
     for (const x of inst) { const dirKey = x.moves.length ? x.moves.map(m => m.vec.map(v => Math.sign(Math.round(v))).join('')).join('|') : '', key = x.id + '|' + dirKey; x.gkey = key; const g = groups.get(key) || groups.set(key, { key, id: x.id, lo: [1e9, 1e9, 1e9], hi: [-1e9, -1e9, -1e9], moves: x.moves }).get(key); x.home.lo.forEach((v, k) => { g.lo[k] = Math.min(g.lo[k], v); g.hi[k] = Math.max(g.hi[k], x.home.hi[k]); }); }
     const off = planExplode([...groups.values()], D.tilt); for (const x of inst) x.ex = off.get(x.gkey);
     // parts that are out of sight while the engine is whole come last, so leaving them out does not break up the runs
-    pool = makePool([...inst].sort((a, b) => (a.P.enclosed ? 1 : 0) - (b.P.enclosed ? 1 : 0)));
+    pool = makePool([...inst].sort((a, b) => (a.P.enclosed ? 1 : 0) - (b.P.enclosed ? 1 : 0)), { many });
     const m = (...a) => { const o = pool.mesh(...a); scene.add(o); return o; }; D3 = { solid: m(mat.solid), fade: m(mat.solidFade), shadow: m(mat.solid, { layer: 3 }), contact: m(mat.solid, { layer: 2 }), mark: m(mat.solid, { layer: 1 }), gd: m(mat.ghostDepth, { order: 5 }), gh: m(mat.ghost, { order: 6 }) }; D3.solid.receiveShadow = D3.fade.receiveShadow = true; D3.solid.onBeforeRender = mat.cutting.before; D3.solid.userData.after = mat.cutting.after; D3.shadow.castShadow = true; D3.shadow.customDepthMaterial = mat.depthPlain; lv = Object.fromEntries(Object.keys(D3).map(k => [k, new Int8Array(pool.n)])); eye = new Int8Array(pool.n);
     refreshFlags(); apply(true); return plan;
   }

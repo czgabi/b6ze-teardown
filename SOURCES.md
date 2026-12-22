@@ -1,7 +1,7 @@
 # Sources
 
 Variant: **US-market 1990 Mazda MX-5 Miata, VIN JM1NA351\*L0 100001 onward, B6ZE(RS), 5-speed manual, short-nose crank.**
-Checked 2026-12-22. Every record, URL and check date is in `parts.json`; the full table is in `PARTS_LIST.md`.
+Checked 2026-12-22. Every record, URL and check date is in `parts.json`; the full table is in `docs/PARTS_LIST.md`.
 
 ## Ratings
 - **VERIFIED**: a factory document, or two independent sources
@@ -92,7 +92,7 @@ Sources: the 1990 factory manual, owners' write-ups, 43 opened videos (35 transc
 - No source was found on priming the oil pump of this engine, on whether head bolts may be reused, or proving that a snapped belt leaves the valves unharmed.
 
 ## Other engines, swaps and tuning
-Kept in `more.json`, made by `tools/build-more.mjs` from `research/variants.json`, `interchange.json` and `tuning.json`. Every entry was read once; 401 records were then read a second time by separate readers (`research/check_variants.json`, `check_tuning.json`). Their corrections stand in `research/corrections_r2.mjs`: 16 wrong claims, 47 that said more than the source, 35 corrected values. On the page "Read once" and "Could not be opened again" mark the rest.
+Kept in `more.json`, made by `tools/build-more.mjs` from `research/variants.json`, `interchange.json` and `tuning.json`. Every entry was read once; 401 records were then read a second time by separate readers (`research/checks/check_variants.json`, `checks/check_tuning.json`). Their corrections stand in `research/corrections_r2.mjs`: 16 wrong claims, 47 that said more than the source, 35 corrected values. On the page "Read once" and "Could not be opened again" mark the rest.
 - 9 MX-5 engines from 1989 to 2005, 249 sources. Swaps are judged for the early 1.6 with the short crank nose only.
 - A gain is shown with its speaker. A figure from a seller is never rated VERIFIED.
 - Prices were seen on 2026-12-22.

@@ -1,9 +1,9 @@
-// Requests every cited URL and writes research/link_check.json. Different sites run in parallel; requests to one site stay 2.5 s apart.
+// Requests every cited URL and writes research/checks/link_check.json. Different sites run in parallel; requests to one site stay 2.5 s apart.
 // 403/429 means the site refuses scripts, not that the link is dead. URLs that already returned 200 are skipped unless --all is given.
 // eBay refused automated access during research, so it is listed as unchecked and never requested.
 import fs from 'node:fs';
 const d = JSON.parse(fs.readFileSync(new URL('../parts.json', import.meta.url), 'utf8'));
-const F = new URL('../research/link_check.json', import.meta.url), old = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {};
+const F = new URL('../research/checks/link_check.json', import.meta.url), old = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {};
 const urls = new Set(); const walk = o => { if (o && typeof o === 'object') { for (const k of ['url', 'page_url']) if (/^https?:/.test(o[k] || '')) urls.add(o[k].split('#')[0]); Object.values(o).forEach(walk); } }; walk(d);
 const res = {}, hosts = {}, sleep = ms => new Promise(r => setTimeout(r, ms));
 for (const u of urls) {
