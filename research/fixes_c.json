@@ -917,7 +917,8 @@
   "starter_motor": {
    "geom_confidence": "INFERRED",
    "description": "Direct-drive starter: black yoke with two slotted pole screws, bright pressed end cap with two studs, solenoid on top, a three-eared cast flange and a cone with a window for the pinion.",
-   "reasoning": "Hole distances are printed. How the starter is turned (+/-10 degrees) is inferred from figures 05U0BX-103 and 05U0GX-058; the lowest hole falls on the lower gearbox bolt of the block."
+   "reasoning": "The distances between the three holes are printed. Their place is INFERRED (+/-8 mm): the end plate figure 05U0BX-103 shows two holes above the starter opening and a small one below it, about 30 mm over the gearbox bolt hole of the block's arm. Photos show that arm solid, so the lower ear must sit above it. Height and turn were chosen in the narrow range that clears both the arm and the oil pressure sender. The figure alone would put the starter some 15 mm higher.",
+   "position": "INTAKE side at the rear, body pointing forward. Axis at about Y 66, Z -137; three mounting holes at [Y, Z] 109/-164, 99/-97 and 25/-180."
   },
   "cam_cover_gasket": {
    "geom_confidence": "INFERRED",
