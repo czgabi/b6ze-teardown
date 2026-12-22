@@ -80,6 +80,9 @@ const CAP = `if (uCutOn > .5 && !gl_FrontFacing) { // the inside of a solid seen
     int fam = int(vFlag.z * 255. + .5) / 32; float tone = mod(vFlag.z * 255. + .5, 32.) / 31.; vec3 paint = tinted ? vTint.rgb : uSect[fam] * (.84 + .32 * tone); paint = mix(paint, uSel * 1.7, .35 * vFlag.x);
     outgoingLight = paint * uCapLight; diffuseColor.a = .08 + .4 * tone + .05 * float(fam) * .4; }`;
 
+// Light above 1 is squeezed into 1..2 before the samples of a pixel are averaged, and spread out again in post.js.
+// Otherwise one glint in a corner of a pixel outshines the rest of it, and bright edges turn into stairs.
+export const HOLD = 'float hm = max(gl_FragColor.r, max(gl_FragColor.g, gl_FragColor.b)); if (hm > 1.) gl_FragColor.rgb *= (2. - 1. / hm) / hm;';
 // kind: solid or depth; cut, fade: may be cut, may be half faded in
 function patch(m, kind, { cut = false, fade = false } = {}) { const clip = () => clips && kind === 'solid' && cut && !fade;
   m.onBeforeCompile = s => {
@@ -88,7 +91,7 @@ function patch(m, kind, { cut = false, fade = false } = {}) { const clip = () =>
     let f = s.fragmentShader.replace('#include <common>', '#include <common>\n' + FRAG_PARS).replace('void main() {', 'void main() {\n  loadLook();').replace('#include <clipping_planes_fragment>', (cut && !clip() ? CUTS : '') + (fade ? FADES : ''));
     if (kind === 'solid') f = f.replace('#include <color_fragment>', SURFACE).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = clamp(gRough, .06, 1.);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = metal;')
       .replace('#include <normal_fragment_maps>', 'if (dot(gBump, gBump) > 0.) { vec3 g = gBump - dot(gBump, oN) * oN; normal = normalize(normal - mat3(viewMatrix) * toWorld(g) * faceDirection); }')
-      .replace('#include <opaque_fragment>', (cut ? CAP : '') + '\ngl_FragColor = vec4(outgoingLight, diffuseColor.a);');
+      .replace('#include <opaque_fragment>', (cut ? CAP : '') + '\ngl_FragColor = vec4(outgoingLight, diffuseColor.a); ' + HOLD);
     s.fragmentShader = f;
   };
   m.customProgramCacheKey = () => ['b6', kind, cut && (clip() ? 'clip' : 'cut'), fade && 'fade'].join(); return m;

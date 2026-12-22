@@ -1,5 +1,5 @@
 // The engine at work: gas in the cylinders, and what happens when the timing belt lets go.
-import * as THREE from 'three'; import { mod, FIRE_AT, PIN_AT } from '../kin.mjs'; import { token } from './theme.js';
+import { HOLD } from './material.js'; import * as THREE from 'three'; import { mod, FIRE_AT, PIN_AT } from '../kin.mjs'; import { token } from './theme.js';
 export const STROKES = { intake: 'var(--intake)', compression: 'var(--compression)', power: 'var(--power)', exhaust: 'var(--exhaust)' }; // for the page; the picture reads the same tokens
 export const SPARK = 10; // degrees before top dead centre (factory setting at idle)
 const { sin, cos, exp, min, max, abs, hypot, atan2, PI } = Math;
@@ -47,6 +47,6 @@ export function valveGap(stage, pose, camThetas, cyls = [0, 1, 2, 3]) {
 // The belt's body once it has let go: a flat strip through the simulated points, open at the break. The teeth are placed by stage.js.
 export function makeRibbon(scene, N) {
   const pos = new Float32Array(N * 12), nor = new Float32Array(N * 12), idx = [], g = new THREE.BufferGeometry(); for (let k = 0; k < N - 1; k++) for (const [a, b] of [[0, 1], [1, 3], [3, 2], [2, 0]]) idx.push(k * 4 + a, k * 4 + b, k * 4 + 4 + a, k * 4 + b, k * 4 + 4 + b, k * 4 + 4 + a);
-  g.setIndex(idx); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nor, 3)); const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#23262a', roughness: .82, side: THREE.DoubleSide })); m.frustumCulled = false; m.castShadow = m.receiveShadow = true; m.visible = false; m.customDepthMaterial = new THREE.MeshDepthMaterial({ side: THREE.DoubleSide }); scene.add(m);
+  g.setIndex(idx); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nor, 3)); const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#23262a', roughness: .82, side: THREE.DoubleSide })); m.material.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <opaque_fragment>', '#include <opaque_fragment>\n' + HOLD); }; m.material.customProgramCacheKey = () => 'belt'; m.frustumCulled = false; m.castShadow = m.receiveShadow = true; m.visible = false; m.customDepthMaterial = new THREE.MeshDepthMaterial({ side: THREE.DoubleSide }); scene.add(m);
   return { mesh: m, get visible() { return m.visible; }, set visible(v) { m.visible = v; }, update(snap) { snap.order.forEach((n, k) => { const M = snap.at(n); for (let j = 0; j < 4; j++) { const o = (k * 4 + j) * 3, x = (j & 1 ? 10.8 : -10.8) - 96 + M[12], h = j & 2 ? 1.3 : -.8, f = j & 2 ? 1 : -1; pos[o] = x; pos[o + 1] = M[13] + M[5] * h; pos[o + 2] = M[14] + M[6] * h; nor[o] = 0; nor[o + 1] = M[5] * f; nor[o + 2] = M[6] * f; } }); g.attributes.position.needsUpdate = g.attributes.normal.needsUpdate = true; } };
 }
