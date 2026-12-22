@@ -1,0 +1,9 @@
+// Tiny DOM helpers.
+export function el(tag, props = {}, ...kids) { const svg = /^(svg|g|path|circle|rect|line|text|polyline|defs|pattern)$/.test(tag), n = svg ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) { if (v === undefined || v === null || v === false) continue; if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else if (k === 'class') n.setAttribute('class', v); else if (k === 'style' && typeof v === 'object') for (const s in v) n.style.setProperty(s, v[s]); else if (!svg && k in n && typeof v !== 'string') n[k] = v; else n.setAttribute(k, v === true ? '' : v); }
+  put(n, kids); return n; }
+export function put(n, kids) { for (const k of kids.flat(Infinity)) if (k !== null && k !== undefined && k !== false && k !== '') n.append(k.nodeType ? k : document.createTextNode(k)); return n; }
+export const fill = (n, ...kids) => { n.textContent = ''; return put(n, kids); };
+export const btn = (label, onclick, props = {}) => el('button', { type: 'button', onclick, ...props }, label);
+const I = { play: 'M6 4l14 8-14 8z', pause: 'M6 4h4v16H6zM14 4h4v16h-4z', prev: 'M6 5h2.4v14H6zM20 5v14L9.5 12z', next: 'M15.6 5H18v14h-2.4zM4 5v14l10.5-7z', close: 'M5.5 4.1L12 10.6l6.5-6.5 1.4 1.4L13.4 12l6.5 6.5-1.4 1.4L12 13.4l-6.5 6.5-1.4-1.4L10.6 12 4.1 5.5z', warn: 'M12 2.5L23 21.5H1zM11 9v6h2V9zm0 7.6v2.2h2v-2.2z', eye: 'M12 5c5 0 9 4 10.5 7C21 15 17 19 12 19S3 15 1.5 12C3 9 7 5 12 5zm0 3a4 4 0 100 8 4 4 0 000-8z', tip: 'M12 2a7 7 0 014 12.7V18H8v-3.3A7 7 0 0112 2zM8.5 19.5h7V22h-7z', swap: 'M4 7h12V3l5 5.5L16 14v-4H4zM20 17H8v-4l-5 5 5 5v-3h12z', list: 'M3 5h18v2.4H3zM3 10.8h18v2.4H3zM3 16.6h18V19H3z' };
+export const icon = name => el('svg', { viewBox: '0 0 24 24', class: 'ic', 'aria-hidden': 'true' }, el('path', { d: I[name], 'fill-rule': 'evenodd' }));

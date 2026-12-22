@@ -5,6 +5,7 @@ const R = f => JSON.parse(fs.readFileSync(new URL(`../research/${f}`, import.met
 const has = f => fs.existsSync(new URL(`../research/${f}`, import.meta.url));
 const ids = R('part_ids.json'), pn = R('part_numbers.json'), mat = R('materials_failures.json'), spec = R('specs.json');
 const geo = has('geometry.json') ? R('geometry.json') : { parts: [], extra_parts: [], cad: [], photos: [], axes: null };
+const chkTorque = new Set((has('guide_factcheck_manual.json') ? R('guide_factcheck_manual.json').torques : []).filter(t => t.verdict === 'confirmed').map(t => t.fastener));
 const ov = has('overrides.json') ? R('overrides.json') : { exclude: {}, parts: {} };
 const by = a => Object.fromEntries((a || []).map(p => [p.id, p]));
 const P = by([...pn.parts, ...(pn.extra_parts || [])]);
@@ -73,7 +74,7 @@ const out = {
     confidence_scale: { VERIFIED: 'A factory document, or two independent sources', 'SINGLE SOURCE': 'One source', INFERRED: 'Estimated from photos, drawings or neighbouring parts, with reasoning', INVENTED: 'Plausible filler' },
     counts: { parts: parts.length, part_number: tally('part_number'), geometry: tally('geometry'), dimensions: dimTally(), invented_geometry_basis: parts.filter(p => p.confidence.geometry === 'INVENTED').reduce((c, p) => (c[p.geometry.size_basis] = (c[p.geometry.size_basis] || 0) + 1, c), {}) },
   },
-  axes: geo.axes, specs: spec.specs, torques: [...spec.torques, ...(ov.torques_add || [])], tightening_sequences: spec.tightening_sequences, standard_bolt_table: spec.standard_bolt_table,
+  axes: geo.axes, specs: spec.specs, torques: [...spec.torques, ...(ov.torques_add || [])].map(t => ({ ...t, ...(ov.torques_fix?.[t.fastener] || {}), checked_twice: chkTorque.has(t.fastener) })), tightening_sequences: spec.tightening_sequences, standard_bolt_table: spec.standard_bolt_table,
   disassembly_sequence: spec.disassembly_sequence, oil_flow: spec.oil_flow, coolant_flow: spec.coolant_flow, air_exhaust_flow: spec.air_exhaust_flow,
   interference: spec.interference, fasteners: spec.fasteners, fastener_catalogue: has('fasteners.json') ? R('fasteners.json') : null, cad: geo.cad, reference_photos: geo.photos, guide: mergeGuide([...spec.torques, ...(ov.torques_add || [])].map(t => t.fastener), 'https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411'), model: ov.model, excluded, out_of_scope: ov.out_of_scope, parts,
 };

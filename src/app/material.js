@@ -66,12 +66,14 @@ function patch(m, kind) {
 export const solid = patch(new THREE.MeshStandardMaterial({ side: THREE.FrontSide, shadowSide: THREE.DoubleSide }), 'solid');
 export const solidCut = patch(new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, shadowSide: THREE.DoubleSide }), 'solid');
 export const depth = patch(new THREE.MeshDepthMaterial({ side: THREE.DoubleSide }), 'depth');
-// x-ray: only the edges of the housing stay, like glass seen edge-on
-export const ghost = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: shared,
-  vertexShader: `${VERT_PARS} varying vec3 vN; varying vec3 vV; void main() { ${VERT.replace('normalMatrix * im3', 'im3')} vec4 mv = viewMatrix * vec4(vWPos, 1.); vN = normalMatrix * mat3(instanceMatrix) * normal; vV = -mv.xyz; gl_Position = projectionMatrix * mv; }`,
+// Ghosts: depth goes in first (ghostDepth), so only the nearest ghost surface is ever drawn, over whatever solid lies behind it.
+const GV = `${VERT_PARS} varying vec3 vN; varying vec3 vV; void main() { ${VERT.replace('normalMatrix * im3', 'im3')} vec4 mv = viewMatrix * vec4(vWPos, 1.); vN = normalMatrix * mat3(instanceMatrix) * normal; vV = -mv.xyz; gl_Position = projectionMatrix * mv; }`;
+const GCUT = 'if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;';
+export const ghostDepth = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, colorWrite: false, uniforms: shared, vertexShader: GV, fragmentShader: `${VARS} uniform vec4 uCut; uniform float uCutOn; void main() { ${GCUT} gl_FragColor = vec4(0.); }` });
+export const ghost = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: shared, vertexShader: GV,
   fragmentShader: `${VARS} varying vec3 vN; varying vec3 vV; uniform vec4 uCut; uniform float uCutOn, uGhost; uniform vec3 uGhostCol, uSel;
-    void main() { if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard; float e = 1. - abs(dot(normalize(vN), normalize(vV))); float a = .012 + .34 * pow(e, 3.2);
-      vec3 col = mix(uGhostCol, vTint.rgb, vTint.a > .25 ? .8 : 0.); col = mix(col, uSel, vFlag.x); gl_FragColor = vec4(col, a * (1. - vFlag.w) * uGhost * (1. + 1.2 * vFlag.x)); }` });
+    void main() { ${GCUT} vec3 n = normalize(vN); float f = abs(dot(n, normalize(vV))), e = pow(1. - f, 2.6); float a = .10 + .46 * e;
+      vec3 col = uGhostCol * (.8 + .5 * n.y); if (vTint.a > .25) { col = vTint.rgb * (.6 + .4 * f); a += .12; } col = mix(col, uSel, vFlag.x); gl_FragColor = vec4(col, a * (1. - vFlag.w) * uGhost * (1. + 1.4 * vFlag.x)); }` });
 // flat silhouette for the selection outline
 export const mask = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: shared, depthTest: false, depthWrite: false, vertexShader: `varying vec3 vW; attribute vec4 iFlag; varying vec4 vF; void main() { vec4 w = instanceMatrix * vec4(position, 1.); vW = w.xyz; vF = iFlag; gl_Position = projectionMatrix * viewMatrix * w; }`,
   fragmentShader: `varying vec3 vW; varying vec4 vF; uniform vec4 uCut; uniform float uCutOn; void main() { if (uCutOn > .5 && vF.y > .5 && dot(vW, uCut.xyz) > uCut.w) discard; gl_FragColor = vec4(1.); }` });

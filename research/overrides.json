@@ -274,7 +274,7 @@
    "quantity_note": "The catalogue lists 11 (B660-10-244). Photos show 13 fixings: the other 2 are on the front lip and also hold the metal breather pipe, so they are probably a different bolt (INFERRED)."
   },
   "cam_cover": {
-   "geometry_note": "CONTESTED. The lettering is modelled as raised: the project owner says it stands proud, pointing to the habit of taping the letters before painting, and a parts seller's guide says raised too. Against that, in close-up listing photos (reference photos 2 and 4) the visible letter walls are on the far side of each stroke, which is how cut-in letters look, and taping works on either. To switch, set model.cover_lettering to \"recessed\" in research/overrides.json and rebuild."
+   "geometry_note": "CONTESTED. The letters are shown raised here. Owners tape them off, paint the cover and peel the tape to leave bare metal, and a parts seller's guide also says the 1.6 has raised letters. Against that, in close-up photos the visible letter walls are on the far side of each stroke, which is how letters cut into the metal look, and taping works on either kind."
   },
   "oil_strainer_gasket": {
    "oem_name": "GASKET, OIL STRAINER",
@@ -1127,5 +1127,36 @@
     "Page G-24 prints 5.0-7.2 ft-lb beside 16-23 N m; the units disagree with each other."
    ]
   }
- ]
+ ],
+ "torques_fix": {
+  "timing_cover_bolts": {
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  "alternator_bracket bolts": {
+   "note": "The 19-25 label in the B-78 figure points to the alternator's own upper bolt, not to a bracket bolt."
+  },
+  "A/C compressor bracket bolts": {
+   "note": "One bolt at the front edge (A on the page) takes 19-25 N m, the other four (B) 37-52."
+  },
+  "cam_angle_sensor bolt": {
+   "conflicts": [
+    "F-134 disagrees with itself: it prints 19-27 N m, 1.9-2.6 m-kg and 14-20 ft-lb. The m-kg figure matches 19-25, the ft-lb figure 19-27. G-19, B-20 and B-78 all print 19-25."
+   ]
+  }
+ }
 }

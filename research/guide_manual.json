@@ -2607,9 +2607,15 @@
     {
      "name": "Valve seal and guide installer set",
      "number": "49 L012 0A0",
-     "page": "B-36",
-     "leaf": 62,
-     "confidence": "VERIFIED"
+     "page": "B-48",
+     "leaf": 74,
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-60",
+       "leaf": 86
+      }
+     ]
     }
    ],
    "missing": [
@@ -2836,8 +2842,13 @@
     "text": "Take off the strainer, then ease the baffle off the block with a screwdriver.",
     "page": "B-44",
     "leaf": 70,
-    "confidence": "INFERRED",
-    "reasoning": "B-44 describes only the baffle. That the strainer comes off first is read from the exploded drawing on B-43 and the way it bolts over the baffle."
+    "confidence": "VERIFIED",
+    "also": [
+     {
+      "page": "D-6",
+      "leaf": 122
+     }
+    ]
    },
    "assemble": {
     "text": [
@@ -3684,7 +3695,13 @@
     "text": "Measure the end play before the caps come off. Slacken the ten cap bolts in the numbered order over two or three passes and remove the caps, then measure the oil clearances. The crankshaft comes out next, followed by the main bearings and last the thrust bearings.",
     "page": "B-47",
     "leaf": 73,
-    "confidence": "VERIFIED"
+    "confidence": "VERIFIED",
+    "also": [
+     {
+      "page": "B-45",
+      "leaf": 71
+     }
+    ]
    },
    "assemble": {
     "text": [

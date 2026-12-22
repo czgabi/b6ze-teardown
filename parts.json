@@ -3501,7 +3501,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "main_bearing_cap_bolts",
@@ -3535,7 +3536,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "rod_nuts",
@@ -3562,7 +3564,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil_jets",
@@ -3589,7 +3592,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "cam_cap_bolts",
@@ -3616,7 +3620,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "cam_pulley_bolts",
@@ -3643,7 +3648,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "crank_pulley_bolt",
@@ -3686,7 +3692,8 @@
    ],
    "conflicts": [
     "1991 Mitchell article: 157-167 N m (116-123 ft-lb)."
-   ]
+   ],
+   "checked_twice": true
   },
   {
    "fastener": "crank_pulley_small_bolts",
@@ -3715,7 +3722,8 @@
    ],
    "conflicts": [
     "The same Mitchell table lists crank pulley bolts twice: 12-18 and 12-17."
-   ]
+   ],
+   "checked_twice": true
   },
   {
    "fastener": "tensioner_lock_bolt",
@@ -3742,7 +3750,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "idler_bolt",
@@ -3769,7 +3778,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "timing_cover_bolts",
@@ -3790,13 +3800,14 @@
     },
     {
      "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
-     "page": "B-77",
-     "leaf": 103,
+     "page": "B-76",
+     "leaf": 102,
      "says": "7.8-11 N m",
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "water_pump_pulley_bolts",
@@ -3823,7 +3834,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "cam_cover_bolts",
@@ -3850,7 +3862,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "cam_seal_plate bolts",
@@ -3877,7 +3890,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "thermostat_housing bolts",
@@ -3904,7 +3918,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "water_pump bolts",
@@ -3931,7 +3946,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "water_inlet_pipe bolts",
@@ -3958,7 +3974,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil_pump_assembly bolts",
@@ -3985,7 +4002,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil pump cover screws",
@@ -4005,7 +4023,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "rear_main_seal_housing bolts",
@@ -4025,7 +4044,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil_pickup_strainer fasteners",
@@ -4052,7 +4072,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil_pan_bolts",
@@ -4079,7 +4100,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil pan to transmission bolts",
@@ -4099,7 +4121,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil_drain_plug",
@@ -4119,7 +4142,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "engine_end_plate bolts",
@@ -4139,7 +4163,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "clutch cover bolts",
@@ -4159,7 +4184,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "spark_plugs",
@@ -4186,7 +4212,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "coil_pack bolts",
@@ -4213,7 +4240,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "intake_manifold fasteners",
@@ -4240,7 +4268,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "fuel_rail bolts",
@@ -4260,7 +4289,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "fuel_pressure_regulator bolts",
@@ -4280,7 +4310,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "throttle_body fasteners",
@@ -4300,7 +4331,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "throttle_position_sensor screws",
@@ -4320,7 +4352,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "exhaust_manifold_nuts",
@@ -4347,7 +4380,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "exhaust_manifold_heat_shield bolts",
@@ -4374,7 +4408,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "front exhaust pipe flange nuts",
@@ -4394,7 +4429,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "water bypass pipe nut",
@@ -4421,7 +4457,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oxygen_sensor",
@@ -4441,7 +4478,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "coolant_temp_sensor",
@@ -4461,7 +4499,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "water thermoswitch (fan)",
@@ -4481,7 +4520,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "rear_water_outlet_cover bolts",
@@ -4501,7 +4541,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "oil_pressure_sender",
@@ -4528,7 +4569,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "engine_hanger bolts",
@@ -4548,7 +4590,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "engine_mount_bracket_right bolts",
@@ -4568,7 +4611,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "engine_mount_bracket_left bolts",
@@ -4588,7 +4632,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "engine mount nuts",
@@ -4615,7 +4660,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "alternator lower bolt",
@@ -4642,7 +4688,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "alternator_adjuster bolt",
@@ -4662,7 +4709,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "alternator pulley nut",
@@ -4682,7 +4730,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "starter_motor bolts",
@@ -4702,7 +4751,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "transmission to engine bolts",
@@ -4722,7 +4772,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "dipstick_tube nut",
@@ -4749,7 +4800,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "P/S pump bracket bolts",
@@ -4769,7 +4821,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "A/C idler bolts",
@@ -4789,7 +4842,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "flywheel_bolts",
@@ -4809,7 +4863,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "intake_manifold_support bolts",
@@ -4845,7 +4900,8 @@
    ],
    "conflicts": [
     "1991 Mitchell article: 19-26 N m."
-   ]
+   ],
+   "checked_twice": true
   },
   {
    "fastener": "alternator_bracket bolts",
@@ -4853,7 +4909,7 @@
    "max": 54,
    "unit": "N m",
    "thread": "not shown on page",
-   "note": "The B-78 figure labels one bolt at this bracket 19-25",
+   "note": "The 19-25 label in the B-78 figure points to the alternator's own upper bolt, not to a bracket bolt.",
    "confidence": "VERIFIED",
    "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
    "sources": [
@@ -4872,7 +4928,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "cam_angle_sensor bolt",
@@ -4900,8 +4957,9 @@
     }
    ],
    "conflicts": [
-    "F-134 prints 19-27 N m for the same bolt; its metric and ft-lb figures (1.9-2.6 m-kg) match 19-25."
-   ]
+    "F-134 disagrees with itself: it prints 19-27 N m, 1.9-2.6 m-kg and 14-20 ft-lb. The m-kg figure matches 19-25, the ft-lb figure 19-27. G-19, B-20 and B-78 all print 19-25."
+   ],
+   "checked_twice": true
   },
   {
    "fastener": "A/C compressor bracket bolts",
@@ -4909,7 +4967,7 @@
    "max": 52,
    "unit": "N m",
    "thread": "not shown on page",
-   "note": "Four large bolts 37-52, one small bolt 19-25",
+   "note": "One bolt at the front edge (A on the page) takes 19-25 N m, the other four (B) 37-52.",
    "confidence": "VERIFIED",
    "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
    "sources": [
@@ -4921,7 +4979,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "air_valve fasteners",
@@ -4941,7 +5000,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "idle_air_control_valve fasteners",
@@ -4961,7 +5021,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "injector harness bracket fasteners",
@@ -4981,7 +5042,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "starter_motor nut 1 (G-24)",
@@ -5001,7 +5063,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "conflicts": []
+   "conflicts": [],
+   "checked_twice": true
   },
   {
    "fastener": "starter_motor bolt 3 (G-24)",
@@ -5023,7 +5086,8 @@
    ],
    "conflicts": [
     "Page G-24 prints 5.0-7.2 ft-lb beside 16-23 N m; the units disagree with each other."
-   ]
+   ],
+   "checked_twice": true
   }
  ],
  "tightening_sequences": {
@@ -7079,7 +7143,8 @@
      "page": "B-34",
      "leaf": 60,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -7087,7 +7152,8 @@
      ],
      "page": "B-83",
      "leaf": 109,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "exhaust": {
@@ -7112,9 +7178,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-139 (leaf 282)."
      },
      {
       "text": "Expect trouble with rusted fixings. Nuts seize on their studs and bring the stud out with them, and the bolts at the catalyst flange can snap.",
@@ -7206,9 +7272,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-34 (leaf 60)."
      },
      {
       "text": "Look closely for cracks around the bolt holes once the manifold is off. One 1990 car had a manifold cracked almost all the way round, but it was a turbo manifold, not the factory one.",
@@ -7422,7 +7488,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -7439,7 +7507,8 @@
      "page": "B-34",
      "leaf": 60,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -7464,7 +7533,8 @@
        "page": "B-16",
        "leaf": 42
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "water_side": {
@@ -7528,9 +7598,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-83 (leaf 109)."
      },
      {
       "text": "The long pipe seals in the inlet elbow with one O-ring. Hold the pipe still and pull the elbow off it, then change the O-ring while it is apart.",
@@ -7614,12 +7684,12 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "B-18 calls it an exhaust manifold nut; the drawing on B-82 (leaf 108) shows a bolt there. Rightly marked INFERRED. Same torque either way: 38-46 N m."
      },
      {
-      "text": "The A/C compressor bracket uses two torques: 19-25 N·m for the small bolt, 37-52 N·m for the others.",
+      "text": "The A/C compressor bracket uses two torques: 19-25 N·m for the single bolt at its front edge (A on the page), 37-52 N·m for the other four (B).",
       "kind": "tip",
       "when": "on",
       "confidence": "VERIFIED",
@@ -7638,9 +7708,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "corrected",
+      "check_note": "B-83 marks one bolt A (19-25) and four bolts B (37-52). It never calls A small; B-82 draws the 19-25 bolt as the longer one."
      },
      {
       "text": "When refilling, raise the nose of the car by about 30 cm and run the heater so trapped air can escape.",
@@ -7718,7 +7788,8 @@
      "page": "B-34",
      "leaf": 60,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -7734,7 +7805,8 @@
        "page": "B-82",
        "leaf": 108
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "mount_left": {
@@ -7802,12 +7874,21 @@
         "leaf": 111,
         "says": "",
         "checked": "2026-12-22"
+       },
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Workshop Manual",
+        "type": "factory manual",
+        "where": "B-86",
+        "leaf": 112,
+        "says": "Engine mount nuts 57-78 N m, final tightening",
+        "checked": "2026-12-22"
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "B-85 prints the loose fitting; B-86 (leaf 112) prints 57-78 N m, tightened after the power plant frame is installed."
      },
      {
       "text": "In the car, the exhaust manifold may have to come off to reach this mount. This was found with an aftermarket header; the owner expects the same with the stock manifold.",
@@ -7859,7 +7940,8 @@
      "page": "B-34",
      "leaf": 60,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -7867,7 +7949,8 @@
      ],
      "page": "B-82",
      "leaf": 108,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "ignition": {
@@ -7892,9 +7975,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on G-20 (leaf 303)."
      },
      {
       "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the negative battery cable.",
@@ -7916,9 +7999,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-12 (leaf 38)."
      },
      {
       "text": "Label the leads before you pull them. Even swapping them one at a time, an owner ended up with a heavy misfire from crossed leads. Press both ends fully home.",
@@ -8251,7 +8334,9 @@
       "unit": "Ω",
       "page": "G-21",
       "leaf": 304,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Coil secondary resistance at 20 °C",
@@ -8260,7 +8345,9 @@
       "unit": "kΩ",
       "page": "G-21",
       "leaf": 304,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Coil insulation resistance, 500 V",
@@ -8269,7 +8356,9 @@
       "unit": "MΩ",
       "page": "G-21",
       "leaf": 304,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Lead resistance per 1 m",
@@ -8278,7 +8367,9 @@
       "unit": "kΩ",
       "page": "G-22",
       "leaf": 305,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -8291,7 +8382,8 @@
      "text": "Pull the leads by their boots and unplug the coil connector, then remove the bolts and the coil.",
      "page": "G-21",
      "leaf": 304,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -8300,7 +8392,8 @@
      ],
      "page": "B-81",
      "leaf": 107,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "cas": {
@@ -8325,9 +8418,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on G-19 (leaf 302)."
      },
      {
       "text": "Take great care at the diagnosis connector: a wrong connection causes a malfunction.",
@@ -8349,9 +8442,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on G-19 (leaf 302)."
      },
      {
       "text": "Fit a new O-ring.",
@@ -8373,9 +8466,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-81 (leaf 107)."
      },
      {
       "text": "Buy the genuine O-ring. Owners report aftermarket rings that leaked or did not seat.",
@@ -8638,9 +8731,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Basis checked on G-19 (leaf 302); INFERRED is the right mark."
      },
      {
       "text": "Before the sensor comes out, mark its housing against the engine and note or photograph the angle of its two drive dogs. They turn easily once it is out.",
@@ -8923,7 +9016,9 @@
       "unit": "degrees BTDC",
       "page": "G-19",
       "leaf": 302,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Idle speed",
@@ -8932,7 +9027,9 @@
       "unit": "rpm",
       "page": "G-19",
       "leaf": 302,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -8944,7 +9041,8 @@
      "page": "B-37",
      "leaf": 63,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -8966,7 +9064,8 @@
        "page": "B-8",
        "leaf": 34
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "manifold_stay": {
@@ -9067,7 +9166,8 @@
      "page": "B-37",
      "leaf": 63,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -9075,7 +9175,8 @@
      ],
      "page": "B-80",
      "leaf": 106,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "intake": {
@@ -9100,9 +9201,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-101 (leaf 244)."
      },
      {
       "text": "Hold a rag over the fuel hose as you pull it off, then plug the hoses.",
@@ -9124,9 +9225,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-17 (leaf 43)."
      },
      {
       "text": "The new manifold gasket can be fitted back to front or upside down because the studs are evenly spaced. An owner did this and coolant ran out. Hold it against the head and check every port and the water hole.",
@@ -9225,9 +9326,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-80 (leaf 106)."
      },
      {
       "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
@@ -9249,9 +9350,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-101 (leaf 244)."
      },
      {
       "text": "Tighten the manifold from the middle outwards.",
@@ -9378,7 +9479,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Throttle cable deflection",
@@ -9387,7 +9490,9 @@
       "unit": "mm",
       "page": "B-19",
       "leaf": 45,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -9401,14 +9506,15 @@
      "text": "Release the fuel pressure. On the car, take off the throttle body, air valve, vacuum hoses, throttle cable, fuel hoses, injector plugs, fuel rail with injectors, harness and bracket, then the manifold.",
      "page": "F-95",
      "leaf": 238,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
       "Clean the joint face.",
       "Fit a new gasket and the manifold, and tighten to 19-25 N·m.",
       "Fit the bracket underneath, 36-54 N·m.",
-      "On the car, set the throttle cable free play to 1-3 mm."
+      "On the car, set the throttle cable deflection to 1-3 mm."
      ],
      "page": "B-80",
      "leaf": 106,
@@ -9418,7 +9524,8 @@
        "page": "B-19",
        "leaf": 45
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "throttle_strip": {
@@ -9443,9 +9550,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-94 (leaf 237)."
      },
      {
       "text": "The idle valve screws under the throttle body are very tight and very soft, so the heads chew up easily. Its rubber gasket swells and may not go back in: buy one first.",
@@ -9490,9 +9597,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Basis checked on F-99 (leaf 242); INFERRED is the right mark."
      },
      {
       "text": "Have a new throttle body gasket ready. The old one is often stuck fast or falls apart. Lift the remains with a razor blade held flat so the face is not scratched.",
@@ -9680,7 +9787,9 @@
       "unit": "Ω",
       "page": "F-99",
       "leaf": 242,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Throttle sensor IDL-TL with 0.4 mm feeler",
@@ -9689,7 +9798,9 @@
       "unit": "",
       "page": "F-137",
       "leaf": 280,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Throttle sensor IDL-TL with 0.7 mm feeler",
@@ -9698,7 +9809,9 @@
       "unit": "",
       "page": "F-137",
       "leaf": 280,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Throttle sensor POW-TL, wide open",
@@ -9707,7 +9820,9 @@
       "unit": "",
       "page": "F-137",
       "leaf": 280,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Air valve tightening torque",
@@ -9716,7 +9831,9 @@
       "unit": "N·m",
       "page": "F-99",
       "leaf": 242,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Idle valve tightening torque",
@@ -9725,7 +9842,9 @@
       "unit": "N·m",
       "page": "F-99",
       "leaf": 242,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -9737,11 +9856,12 @@
      "Any instruction about the throttle stop screw."
     ],
     "disassemble": {
-     "text": "Drain some coolant before taking the water hoses off. Unplug the idle valve and throttle sensor, then unbolt the throttle body. The air valve is unbolted separately.",
+     "text": "Drain the engine coolant before taking the water hoses off. Unplug the idle valve and throttle sensor, then unbolt the throttle body. The air valve is unbolted separately.",
      "page": "F-94",
      "leaf": 237,
      "confidence": "INFERRED",
-     "reasoning": "Throttle body from F-94; the separate air valve removal is on F-98."
+     "reasoning": "Throttle body from F-94; the separate air valve removal is on F-98.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -9762,7 +9882,8 @@
        "page": "F-99",
        "leaf": 242
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "fuel_strip": {
@@ -9787,9 +9908,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-101 (leaf 244)."
      },
      {
       "text": "Mark the supply and return hoses. An owner swapped them on the rail and the engine would not run properly; three seals also leaked after being damaged in removal.",
@@ -9896,9 +10017,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-114 (leaf 257)."
      },
      {
       "text": "Fit new injector seals. After decades they harden, and the result is a fuel smell and a vacuum leak.",
@@ -9943,9 +10064,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-101 (leaf 244)."
      },
      {
       "text": "Have old injectors flow-tested while they are out. On a 1991 engine with 91,000 miles, two of four dripped.",
@@ -10073,7 +10194,9 @@
       "unit": "Ω",
       "page": "F-112",
       "leaf": 255,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Injector leak test",
@@ -10082,7 +10205,9 @@
       "unit": "",
       "page": "F-113",
       "leaf": 256,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -10096,7 +10221,8 @@
      "text": "With the fuel pressure released, unplug the injectors and take off the fuel rail with its regulator. Then lift out the grommets, injectors and insulators.",
      "page": "F-113",
      "leaf": 256,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -10113,7 +10239,8 @@
        "page": "F-112",
        "leaf": 255
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "alternator": {
@@ -10138,9 +10265,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-12 (leaf 38)."
      },
      {
       "text": "The lower pivot bolt often seizes, and it can snap. Soak it in penetrating oil well before the job, and put a trace of anti-seize on it when refitting.",
@@ -10355,9 +10482,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on G-16 (leaf 299)."
      },
      {
       "text": "A belt counts as used after about 5 minutes of running. Then use the looser setting: 43-50 kg on a tension gauge instead of 50-60 kg.",
@@ -10482,7 +10609,9 @@
       "unit": "mm",
       "page": "B-6",
       "leaf": 32,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Belt deflection at 98 N, used belt",
@@ -10491,7 +10620,9 @@
       "unit": "mm",
       "page": "B-6",
       "leaf": 32,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Belt tension, new belt",
@@ -10500,7 +10631,9 @@
       "unit": "N",
       "page": "G-16",
       "leaf": 299,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Belt tension, used belt",
@@ -10509,7 +10642,9 @@
       "unit": "N",
       "page": "G-16",
       "leaf": 299,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -10527,7 +10662,8 @@
      "page": "G-16",
      "leaf": 299,
      "confidence": "INFERRED",
-     "reasoning": "G-16 describes slackening for belt adjustment; full removal is read from the drawings on B-37 and B-80."
+     "reasoning": "G-16 describes slackening for belt adjustment; full removal is read from the drawings on B-37 and B-80.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -10548,7 +10684,8 @@
        "page": "B-6",
        "leaf": 32
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "mount_right": {
@@ -10593,12 +10730,21 @@
         "leaf": 111,
         "says": "",
         "checked": "2026-12-22"
+       },
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Workshop Manual",
+        "type": "factory manual",
+        "where": "B-86",
+        "leaf": 112,
+        "says": "Engine mount nuts 57-78 N m, final tightening",
+        "checked": "2026-12-22"
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "B-85 prints the loose fitting; B-86 (leaf 112) prints 57-78 N m, tightened after the power plant frame is installed."
      },
      {
       "text": "In the car, support the engine on a jack and take off the passenger-side wheel. The mount is then easy to reach through the arch.",
@@ -10650,7 +10796,8 @@
      "page": "B-37",
      "leaf": 63,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -10658,7 +10805,8 @@
      ],
      "page": "B-80",
      "leaf": 106,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "oil_filter": {
@@ -10729,9 +10877,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on D-5 (leaf 121)."
      },
      {
       "text": "After filling with oil, run the engine, look for leaks and check the oil level again.",
@@ -10753,9 +10901,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on D-5 (leaf 121)."
      },
      {
       "text": "The oil gauge can read zero for some seconds after a filter change. If it stays at zero and the top end ticks, stop the engine and check the pressure with a real gauge.",
@@ -10954,7 +11102,9 @@
       "unit": "kPa",
       "page": "D-4",
       "leaf": 120,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Oil pressure at 3000 rpm, warm",
@@ -10963,7 +11113,9 @@
       "unit": "kPa",
       "page": "D-4",
       "leaf": 120,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Oil filter capacity",
@@ -10972,7 +11124,9 @@
       "unit": "L",
       "page": "D-5",
       "leaf": 121,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -10988,7 +11142,8 @@
      "page": "B-37",
      "leaf": 63,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -11006,7 +11161,8 @@
        "page": "D-5",
        "leaf": 121
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "starter": {
@@ -11031,9 +11187,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on G-24 (leaf 307)."
      },
      {
       "text": "Disconnect the battery first. The main cable on the starter is live all the time.",
@@ -11195,7 +11351,8 @@
      "text": "Disconnect the negative battery cable, then the wiring and the starter bracket. Raise the front of the car on stands, remove the bolts and take the starter out.",
      "page": "G-24",
      "leaf": 307,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -11206,7 +11363,8 @@
      "page": "B-84",
      "leaf": 110,
      "confidence": "INFERRED",
-     "reasoning": "The first two actions are on B-84; reconnecting is the reverse of the removal on G-24."
+     "reasoning": "The first two actions are on B-84; reconnecting is the reverse of the removal on G-24.",
+     "checked_twice": true
     }
    },
    "rear_water": {
@@ -11231,9 +11389,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-79 (leaf 105)."
      },
      {
       "text": "New washer under the temperature sensor.",
@@ -11255,9 +11413,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on F-136 (leaf 279)."
      },
      {
       "text": "The hoses behind the head are hard to reach with the engine in the car. With the coil pack off, or the engine out, replace them as a matter of course.",
@@ -11334,7 +11492,9 @@
       "unit": "kΩ",
       "page": "F-136",
       "leaf": 279,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Temperature sensor at 20 °C",
@@ -11343,7 +11503,9 @@
       "unit": "kΩ",
       "page": "F-136",
       "leaf": 279,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Temperature sensor at 80 °C",
@@ -11352,7 +11514,9 @@
       "unit": "kΩ",
       "page": "F-136",
       "leaf": 279,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -11365,7 +11529,8 @@
      "page": "B-37",
      "leaf": 63,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -11381,7 +11546,8 @@
        "page": "F-136",
        "leaf": 279
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "plugs": {
@@ -11429,9 +11595,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-79 (leaf 105)."
      },
      {
       "text": "Check the O-ring on the dipstick tube. It splits with age and leaks oil.",
@@ -11476,9 +11642,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on G-20 (leaf 303)."
      },
      {
       "text": "Oil down the plug wells comes from the cam cover gasket, not from the cylinder. Mop it out before you unscrew the plug, or it runs into the bore.",
@@ -11616,7 +11782,9 @@
       "unit": "mm",
       "page": "G-20",
       "leaf": 303,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Compression at 300 rpm",
@@ -11625,7 +11793,9 @@
       "unit": "kPa",
       "page": "B-10",
       "leaf": 36,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -11638,7 +11808,8 @@
      "page": "G-20",
      "leaf": 303,
      "confidence": "INFERRED",
-     "reasoning": "The plugs are on G-20; the dipstick pipe is the reverse of its fitting on B-79."
+     "reasoning": "The plugs are on G-20; the dipstick pipe is the reverse of its fitting on B-79.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -11648,7 +11819,8 @@
      ],
      "page": "B-79",
      "leaf": 105,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "hangers": {
@@ -11665,7 +11837,8 @@
      "page": "B-37",
      "leaf": 63,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -11675,7 +11848,8 @@
      "page": "B-78",
      "leaf": 104,
      "confidence": "INFERRED",
-     "reasoning": "The torque is printed; the sides are read from the drawing."
+     "reasoning": "The torque is printed; the sides are read from the drawing.",
+     "checked_twice": true
     }
    },
    "pump_pulley": {
@@ -11769,7 +11943,8 @@
      "page": "B-12",
      "leaf": 38,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -11779,7 +11954,8 @@
      "page": "B-77",
      "leaf": 103,
      "confidence": "INFERRED",
-     "reasoning": "B-77 covers the pulley; refitting the belts is the reverse of the removal order on B-12."
+     "reasoning": "B-77 covers the pulley; refitting the belts is the reverse of the removal order on B-12.",
+     "checked_twice": true
     }
    },
    "crank_pulley": {
@@ -11804,9 +11980,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-77 (leaf 103)."
      },
      {
       "text": "The four small bolts can snap, and drilling one out is a miserable job. If one feels as if it will not move, stop and use penetrating oil.",
@@ -12171,7 +12347,8 @@
      "text": "Hold the flywheel with the special tool and remove the small bolts. Take off the plate, the pulley, the outer belt guide plate and the inner belt guide plate, in that order.",
      "page": "B-39",
      "leaf": 65,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -12188,7 +12365,8 @@
        "page": "B-15",
        "leaf": 41
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "cam_cover": {
@@ -12213,9 +12391,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-77 (leaf 103)."
      },
      {
       "text": "These bolts need very little torque: 4.9-8.8 N·m. Owners shear them often, once with the wrench set to about 22 N·m.",
@@ -12668,7 +12846,8 @@
      "page": "B-12",
      "leaf": 38,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -12683,7 +12862,8 @@
        "page": "B-15",
        "leaf": 41
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "belt_covers": {
@@ -12736,12 +12916,21 @@
         "leaf": 302,
         "says": "",
         "checked": "2026-12-22"
+       },
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Workshop Manual",
+        "type": "factory manual",
+        "where": "B-8",
+        "leaf": 34,
+        "says": "Names the lower timing belt cover for the timing mark",
+        "checked": "2026-12-22"
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "G-19 says only timing belt cover; B-8 (leaf 34) names the lower cover."
      }
     ],
     "tools": [
@@ -12823,7 +13012,8 @@
      "page": "B-12",
      "leaf": 38,
      "confidence": "INFERRED",
-     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part."
+     "reasoning": "Read from the numbered exploded drawing; the page has no written removal steps for this part.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -12832,7 +13022,8 @@
      ],
      "page": "B-76",
      "leaf": 102,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "timing_belt": {
@@ -12857,9 +13048,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-14 (leaf 40)."
      },
      {
       "text": "The letters look swapped: for belt timing the intake pulley uses its E mark and the exhaust pulley its I mark.",
@@ -12881,12 +13072,12 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-14 (leaf 40)."
      },
      {
-      "text": "Never twist the belt, turn it inside out or bend it tighter than 25 mm, and keep oil and grease off it.",
+      "text": "Never forcefully twist the belt, turn it inside out or bend it into a loop less than 25 mm across, and keep oil and grease off it.",
       "kind": "caution",
       "when": "both",
       "confidence": "VERIFIED",
@@ -12905,9 +13096,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "corrected",
+      "check_note": "B-59: the drawing measures 25 mm across the loop, not as a radius, and the caution is against forceful twisting."
      },
      {
       "text": "Protect the tensioner with a rag while you hold it back.",
@@ -12929,9 +13120,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-39 (leaf 65)."
      },
      {
       "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the battery, and drain the coolant.",
@@ -12953,9 +13144,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-12 (leaf 38)."
      },
      {
       "text": "19 teeth only proves the two cams agree with each other. Both can still be wrong against the crank, so check the crank mark as well.",
@@ -13093,9 +13284,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-59 (leaf 85)."
      },
      {
       "text": "If the belt is still too slack after a second try, replace the tensioner spring. Do not lever the tensioner tighter.",
@@ -13140,9 +13331,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-15 (leaf 41)."
      },
      {
       "text": "Quick check: with the marks at the top, count 19 belt teeth between the E mark on the intake pulley and the I mark on the exhaust pulley.",
@@ -13525,16 +13716,20 @@
       "unit": "mm",
       "page": "B-76",
       "leaf": 102,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
-      "what": "Smallest bend of the belt",
+      "what": "Smallest loop of the belt, measured across",
       "standard": null,
       "limit": "25 min",
       "unit": "mm",
       "page": "B-59",
       "leaf": 85,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": "25 mm min is right (B-59, leaf 85) but it is measured across the loop, not a radius. Not applied by merge-guide: change by hand."
      }
     ],
     "torques": [
@@ -13548,7 +13743,8 @@
      "text": "Turn the crankshaft until the timing marks line up and mark the belt's direction of travel. Slacken the tensioner lock bolt, hold the tensioner back with its spring fully stretched, then take the belt off.",
      "page": "B-13",
      "leaf": 39,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -13577,7 +13773,8 @@
        "page": "B-14",
        "leaf": 40
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "tensioner": {
@@ -13602,9 +13799,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-59 (leaf 85)."
      },
      {
       "text": "Turn each pulley by hand and check that it runs smoothly without noise.",
@@ -13626,9 +13823,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-59 (leaf 85)."
      },
      {
       "text": "Ignore the forum rule to replace the spring if it is not longer than 59.2 mm: a new one is 58.8 mm by the factory figure. A tired spring gets longer, not shorter.",
@@ -13862,7 +14059,9 @@
       "unit": "mm",
       "page": "B-59",
       "leaf": 85,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -13876,7 +14075,8 @@
      "text": "With the belt off, remove the tensioner with its spring, then the idler.",
      "page": "B-38",
      "leaf": 64,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -13886,7 +14086,8 @@
      ],
      "page": "B-75",
      "leaf": 101,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "crank_sprocket": {
@@ -13911,9 +14112,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-75 (leaf 101)."
      },
      {
       "text": "Leave the centre bolt alone unless the front seal leaks or the sprocket is loose. If it has been out, owners and the club's technical writer fit a new bolt and a new key.",
@@ -14467,9 +14668,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-39 (leaf 65)."
      },
      {
       "text": "A holding tool on the crank, resting against the alternator, stops it turning while you work on the centre bolt. One owner made his from a bar and two spare bolts in the small pulley holes.",
@@ -14637,7 +14838,8 @@
      "text": "Hold the flywheel with the special tool and remove the lock bolt. Take off the timing belt pulley, then its Woodruff key.",
      "page": "B-39",
      "leaf": 65,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -14648,7 +14850,8 @@
      ],
      "page": "B-75",
      "leaf": 101,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "cam_pulleys": {
@@ -14673,9 +14876,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-59 (leaf 85)."
      },
      {
       "text": "Hold each camshaft by its cast hexagon while you undo the pulley bolt. The hexagon size varies, so try your wrench or locking tool first. A locking tool only holds; do not lever with it.",
@@ -14790,9 +14993,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Basis checked on B-73 (leaf 99); INFERRED is the right mark."
      },
      {
       "text": "Put a spanner on the cast hexagon of each cam to hold it. Keep the jaws clear of the lobes.",
@@ -14923,7 +15126,8 @@
      "text": "Hold the camshaft with a wrench on its cast hexagon and remove the pulley lock bolt, then the pulley.",
      "page": "B-41",
      "leaf": 67,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -14939,7 +15143,8 @@
        "page": "B-73",
        "leaf": 99
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "camshafts": {
@@ -14964,9 +15169,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-73 (leaf 99)."
      },
      {
       "text": "Measure the camshaft oil clearance with the hydraulic lifters out of the head.",
@@ -14988,9 +15193,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-53 (leaf 79)."
      },
      {
       "text": "Old cam seals can be hooked out with the caps on, but do not touch the shaft: a scratch will leak. A small self-tapping screw in the seal gives you something to pull on.",
@@ -15183,9 +15388,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-60 (leaf 86)."
      },
      {
       "text": "With the front caps loose, new cam seals simply drop in. Oil them first.",
@@ -15238,9 +15443,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-54 (leaf 80)."
      },
      {
       "text": "Caps are marked I or E, numbered, and carry an arrow that points to the front. Keep each one in its own place.",
@@ -15370,9 +15575,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-53 (leaf 79)."
      }
     ],
     "tools": [
@@ -15484,7 +15689,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Lobe height, intake",
@@ -15493,7 +15700,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Lobe height, exhaust",
@@ -15502,7 +15711,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Journal diameter",
@@ -15511,7 +15722,9 @@
       "unit": "mm",
       "page": "B-53",
       "leaf": 79,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Journal out-of-round",
@@ -15520,7 +15733,9 @@
       "unit": "mm",
       "page": "B-53",
       "leaf": 79,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Journal oil clearance",
@@ -15529,7 +15744,9 @@
       "unit": "mm",
       "page": "B-54",
       "leaf": 80,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Camshaft end play",
@@ -15538,7 +15755,9 @@
       "unit": "mm",
       "page": "B-54",
       "leaf": 80,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Oil seal outer diameter (pipe size guide)",
@@ -15547,7 +15766,9 @@
       "unit": "mm",
       "page": "B-73",
       "leaf": 99,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -15561,7 +15782,8 @@
      "text": "Slacken the twenty cap bolts in the numbered order over two or three passes. Lift off the caps, take out the camshafts, then slide the oil seals off them.",
      "page": "B-41",
      "leaf": 67,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -15574,7 +15796,8 @@
      ],
      "page": "B-73",
      "leaf": 99,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "tighten": {
      "rows_view": "Head seen from above, front of engine at left. First row is the intake side, last row the exhaust side; each row runs front to rear.",
@@ -15675,9 +15898,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-54 (leaf 80)."
      },
      {
       "text": "An engine flush before the oil change is disputed. A specialist swears by it; others report new noise or blocked oilways afterwards.",
@@ -15788,9 +16011,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-54 (leaf 80)."
      },
      {
       "text": "Look at the rubbing surfaces for wear or damage.",
@@ -15812,9 +16035,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-54 (leaf 80)."
      },
      {
       "text": "Ticking after a long lay-up often fades after a run once the oil is hot. If it stays, check the oil pressure before blaming the lifters.",
@@ -16144,7 +16367,8 @@
      "text": "Mark each lifter with a felt pen so it can go back in the same bore, then lift them out.",
      "page": "B-41",
      "leaf": 67,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -16154,7 +16378,8 @@
      ],
      "page": "B-72",
      "leaf": 98,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "seal_plate": {
@@ -16179,9 +16404,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on E-13 (leaf 142)."
      },
      {
       "text": "Thermostat cover bolts are notorious for shearing. Heat and penetrating oil did not save one owner. If one snaps, the housing only comes off with the belt and cam pulleys out of the way.",
@@ -16242,9 +16467,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-72 (leaf 98)."
      },
      {
       "text": "New thermostat gasket, with the printed green face toward the thermostat.",
@@ -16266,9 +16491,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on E-8 (leaf 137)."
      },
      {
       "text": "The housing's thin steel pipes rust through, and there are two pipe sizes. Inspect them now, because reaching the housing later means doing the belt job again.",
@@ -16521,7 +16746,9 @@
       "unit": "°C",
       "page": "E-8",
       "leaf": 137,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Thermostat starts to open, sub valve",
@@ -16530,7 +16757,9 @@
       "unit": "°C",
       "page": "E-8",
       "leaf": 137,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Thermostat fully open",
@@ -16539,7 +16768,9 @@
       "unit": "°C",
       "page": "E-8",
       "leaf": 137,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Full lift, main valve",
@@ -16548,7 +16779,9 @@
       "unit": "mm",
       "page": "E-8",
       "leaf": 137,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Full lift, sub valve",
@@ -16557,7 +16790,9 @@
       "unit": "mm",
       "page": "E-8",
       "leaf": 137,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Fan thermoswitch: continuity",
@@ -16566,7 +16801,9 @@
       "unit": "°C",
       "page": "E-13",
       "leaf": 142,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -16579,7 +16816,8 @@
      "text": "Take off the seal plate, then the thermostat housing.",
      "page": "B-40",
      "leaf": 66,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -16588,7 +16826,8 @@
      ],
      "page": "B-72",
      "leaf": 98,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "head_off": {
@@ -16613,9 +16852,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-48 (leaf 74)."
      },
      {
       "text": "Before the head is ground flat, first check valve seat sinking, manifold face damage, and camshaft oil clearance and end play.",
@@ -16637,9 +16876,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-48 (leaf 74)."
      },
      {
       "text": "On the car, release the fuel pressure first and keep sparks and flames away.",
@@ -16661,9 +16900,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-16 (leaf 42)."
      },
      {
       "text": "Before lifting, trace every hose, earth strap and connector at the back of the head. In one video several were still attached when the head was already loose.",
@@ -16731,9 +16970,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-70 (leaf 96)."
      },
      {
       "text": "Genuine or pattern gasket is disputed. Everyone agrees on one thing: avoid no-name parts, and have the head checked for flatness first.",
@@ -16983,9 +17222,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-16 (leaf 42)."
      },
      {
       "text": "Clean the head bolt threads in the block with a tap before assembly, so the bolts tighten to a true torque.",
@@ -17126,7 +17365,9 @@
       "unit": "mm",
       "page": "B-48",
       "leaf": 74,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Head height",
@@ -17135,7 +17376,9 @@
       "unit": "mm",
       "page": "B-48",
       "leaf": 74,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Head grinding allowance",
@@ -17144,7 +17387,9 @@
       "unit": "mm",
       "page": "B-48",
       "leaf": 74,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Manifold face distortion on the head",
@@ -17153,7 +17398,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Block top face distortion, six directions",
@@ -17162,7 +17409,9 @@
       "unit": "mm",
       "page": "B-54",
       "leaf": 80,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Block height",
@@ -17171,7 +17420,9 @@
       "unit": "mm",
       "page": "B-54",
       "leaf": 80,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Block grinding allowance",
@@ -17180,7 +17431,9 @@
       "unit": "mm",
       "page": "B-54",
       "leaf": 80,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Compression at 300 rpm",
@@ -17189,7 +17442,9 @@
       "unit": "kPa",
       "page": "B-10",
       "leaf": 36,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -17204,7 +17459,8 @@
      "text": "With the camshafts out of the way, slacken the ten head bolts in the numbered order over two or three passes, then take the bolts, head and gasket off.",
      "page": "B-41",
      "leaf": 67,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -17225,7 +17481,8 @@
        "page": "B-70",
        "leaf": 96
       }
-     ]
+     ],
+     "checked_twice": true
     },
     "tighten": {
      "rows_view": "Head seen from above, front of engine at left. First row is the intake side, last row the exhaust side; each row runs front to rear.",
@@ -17298,9 +17555,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-71 (leaf 97)."
      },
      {
       "text": "If you do this with the head on the block, support the valve with rope in the cylinder or with compressed air. Otherwise it drops into the bore and the head has to come off.",
@@ -17407,9 +17664,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-36 (leaf 62)."
      },
      {
       "text": "A smear of sticky grease on the valve stem holds the keepers in the groove while you release the spring.",
@@ -17525,7 +17782,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Spring free length, exhaust",
@@ -17534,7 +17793,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Spring out-of-square, intake",
@@ -17543,7 +17804,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Spring out-of-square, exhaust",
@@ -17552,7 +17815,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [],
@@ -17563,7 +17828,8 @@
      "text": "Set the spring compressor against the upper spring seat, press the spring down and take out the keepers. Then remove the upper seat, spring and lower seat.",
      "page": "B-41",
      "leaf": 67,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -17574,7 +17840,8 @@
      ],
      "page": "B-71",
      "leaf": 97,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "valves": {
@@ -17599,9 +17866,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-52 (leaf 78)."
      },
      {
       "text": "Seat contact should run all the way round the valve face; check with Prussian blue.",
@@ -17623,9 +17890,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-51 (leaf 77)."
      },
      {
       "text": "Inspect the exhaust valve faces for pitting. One owner found it on every exhaust valve in two 1.6 heads.",
@@ -17769,7 +18036,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Valve length, exhaust",
@@ -17778,7 +18047,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Margin thickness",
@@ -17787,7 +18058,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Stem diameter, intake",
@@ -17796,7 +18069,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Stem diameter, exhaust",
@@ -17805,7 +18080,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Stem to guide clearance, intake",
@@ -17814,7 +18091,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Stem to guide clearance, exhaust",
@@ -17823,7 +18102,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Valve face angle",
@@ -17832,7 +18113,9 @@
       "unit": "degrees",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Stem protrusion",
@@ -17841,7 +18124,9 @@
       "unit": "mm",
       "page": "B-52",
       "leaf": 78,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Seat contact width",
@@ -17850,7 +18135,9 @@
       "unit": "mm",
       "page": "B-51",
       "leaf": 77,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [],
@@ -17861,7 +18148,8 @@
      "text": "With the springs off, take the valves out of the head.",
      "page": "B-40",
      "leaf": 66,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -17871,7 +18159,8 @@
      "page": "B-71",
      "leaf": 97,
      "confidence": "INFERRED",
-     "reasoning": "B-71 only says to install the valve after the lower spring seat; the check after seat work is put together from B-51 and B-52."
+     "reasoning": "B-71 only says to install the valve after the lower spring seat; the check after seat work is put together from B-51 and B-52.",
+     "checked_twice": true
     }
    },
    "guides": {
@@ -17896,9 +18185,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-71 (leaf 97)."
      },
      {
       "text": "Check the driving direction before you start: the text says from the side opposite the combustion chamber, but the drawing shows the tool on the chamber side.",
@@ -17920,9 +18209,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "B-50: text and drawing disagree, as the claim says. Keep INFERRED."
      },
      {
       "text": "Heat the head in water to about 90 C before driving guides, and keep it hot between them so it does not warp.",
@@ -18044,9 +18333,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-50 (leaf 76)."
      },
      {
       "text": "Twist the old seal gently as you pull it, without touching the valve stem. Oil the new one and press it down until it clicks.",
@@ -18100,9 +18389,15 @@
      {
       "name": "Valve seal and guide installer set",
       "number": "49 L012 0A0",
-      "page": "B-36",
-      "leaf": 62,
+      "page": "B-48",
+      "leaf": 74,
       "confidence": "VERIFIED",
+      "also": [
+       {
+        "page": "B-60",
+        "leaf": 86
+       }
+      ],
       "from": "manual"
      }
     ],
@@ -18152,7 +18447,9 @@
       "unit": "mm",
       "page": "B-50",
       "leaf": 76,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Guide inner diameter",
@@ -18161,7 +18458,9 @@
       "unit": "mm",
       "page": "B-49",
       "leaf": 75,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Seal installer depth",
@@ -18170,7 +18469,9 @@
       "unit": "mm",
       "page": "B-71",
       "leaf": 97,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Seat contact width",
@@ -18179,7 +18480,9 @@
       "unit": "mm",
       "page": "B-51",
       "leaf": 77,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [],
@@ -18192,7 +18495,8 @@
      "page": "B-42",
      "leaf": 68,
      "confidence": "INFERRED",
-     "reasoning": "The page gives the seal removal; that guides stay in unless worn follows from B-50, which says to replace them if necessary."
+     "reasoning": "The page gives the seal removal; that guides stay in unless worn follows from B-50, which says to replace them if necessary.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -18209,7 +18513,8 @@
        "page": "B-71",
        "leaf": 97
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "flywheel": {
@@ -18234,9 +18539,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-69 (leaf 95)."
      },
      {
       "text": "If the old sealant cannot all be removed from a bolt, replace that bolt.",
@@ -18258,9 +18563,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-69 (leaf 95)."
      },
      {
       "text": "Replace the small pilot bearing in the flywheel while the clutch is out. One owner's seized without warning and the gearbox had to come off again.",
@@ -18477,7 +18782,8 @@
      "text": "Hold the flywheel with the special tool, remove the six bolts and take the flywheel off.",
      "page": "B-44",
      "leaf": 70,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -18487,7 +18793,8 @@
      ],
      "page": "B-69",
      "leaf": 95,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "tighten": {
      "pattern": "circle",
@@ -18522,7 +18829,8 @@
      "page": "B-43",
      "leaf": 69,
      "confidence": "INFERRED",
-     "reasoning": "Read from the exploded drawing; the page gives no removal text for it."
+     "reasoning": "Read from the exploded drawing; the page gives no removal text for it.",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -18530,7 +18838,8 @@
      ],
      "page": "B-69",
      "leaf": 95,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "sump": {
@@ -18555,9 +18864,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-44 (leaf 70)."
      },
      {
       "text": "Do not scratch the faces when removing old sealant.",
@@ -18579,9 +18888,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-44 (leaf 70)."
      },
      {
       "text": "The pan must be bolted up within 30 minutes of putting sealant on the baffle.",
@@ -18603,9 +18912,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-68 (leaf 94)."
      },
      {
       "text": "Can the pan come off with the engine in the car? It has been done, with the engine hung from above and the front subframe lowered. The books disagree.",
@@ -18708,9 +19017,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-69 (leaf 95)."
      },
      {
       "text": "The baffle is glued too. If it bends while being pried off, replace it.",
@@ -18924,7 +19233,9 @@
       "unit": "L",
       "page": "D-5",
       "leaf": 121,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Oil filter capacity",
@@ -18933,7 +19244,9 @@
       "unit": "L",
       "page": "D-5",
       "leaf": 121,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Dipstick, L to F",
@@ -18942,7 +19255,9 @@
       "unit": "L",
       "page": "D-5",
       "leaf": 121,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -18957,7 +19272,8 @@
      "text": "Remove the pan bolts. Pry only at the two points shown on the page, using a screwdriver or similar tool, then lower the pan.",
      "page": "B-44",
      "leaf": 70,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -18979,7 +19295,8 @@
        "page": "D-8",
        "leaf": 124
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "pickup": {
@@ -19004,9 +19321,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-44 (leaf 70)."
      },
      {
       "text": "From the moment the baffle gets its sealant you have 30 minutes to secure the oil pan.",
@@ -19028,9 +19345,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-68 (leaf 94)."
      },
      {
       "text": "The baffle is stuck down with sealant and may cling to the pan or the block. Ease it off without bending it.",
@@ -19083,9 +19400,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-68 (leaf 94)."
      },
      {
       "text": "Do not leave out the small gasket between pickup and pump. An air leak there costs oil pressure.",
@@ -19219,8 +19536,15 @@
      "text": "Take off the strainer, then ease the baffle off the block with a screwdriver.",
      "page": "B-44",
      "leaf": 70,
-     "confidence": "INFERRED",
-     "reasoning": "B-44 describes only the baffle. That the strainer comes off first is read from the exploded drawing on B-43 and the way it bolts over the baffle."
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "D-6",
+       "leaf": 122
+      }
+     ],
+     "checked_twice": true,
+     "reasoning": null
     },
     "assemble": {
      "text": [
@@ -19230,7 +19554,8 @@
      ],
      "page": "B-68",
      "leaf": 94,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "water_pump": {
@@ -19255,9 +19580,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on E-9 (leaf 138)."
      },
      {
       "text": "Clean the inlet housing bolts and their threads. With corrosion in the threads they go tight before the housing is clamped, and the joint leaks.",
@@ -19310,9 +19635,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on E-9 (leaf 138)."
      },
      {
       "text": "Replace the pump whenever the belt is off. A pump that leaks later means doing the whole job again.",
@@ -19373,9 +19698,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on E-9 (leaf 138)."
      },
      {
       "text": "A dried green trail below the pump means it has been seeping. Slow coolant loss with no puddle fits the same fault.",
@@ -19611,7 +19936,8 @@
      "text": "Unbolt the pump from the front of the block and discard its gasket.",
      "page": "E-9",
      "leaf": 138,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -19620,7 +19946,8 @@
      ],
      "page": "B-68",
      "leaf": 94,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "oil_pump": {
@@ -19645,9 +19972,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-68 (leaf 94)."
      },
      {
       "text": "The seal must end up flush with the edge of the pump body.",
@@ -19669,9 +19996,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on D-13 (leaf 129)."
      },
      {
       "text": "Buy the short-nose pump. Its bore for the crank and its front seal are smaller than on the later pump, because the later pumps are made for the thicker crank nose.",
@@ -19839,9 +20166,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-67 (leaf 93)."
      },
      {
       "text": "Push the new front seal fully home. A seal that was not quite in caused a repeat leak. The old seal makes a good spacer to press with.",
@@ -20006,7 +20333,9 @@
       "unit": "mm",
       "page": "B-67",
       "leaf": 93,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Oil pressure at 1000 rpm, warm",
@@ -20015,7 +20344,9 @@
       "unit": "kPa",
       "page": "D-4",
       "leaf": 120,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Oil pressure at 3000 rpm, warm",
@@ -20024,7 +20355,9 @@
       "unit": "kPa",
       "page": "D-4",
       "leaf": 120,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -20038,7 +20371,8 @@
      "text": "Remove the pump from the front of the block. To change the front seal, lever it out with a screwdriver, with a rag protecting the pump body.",
      "page": "B-44",
      "leaf": 70,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -20055,7 +20389,8 @@
        "page": "B-68",
        "leaf": 94
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "oil_pump_strip": {
@@ -20080,9 +20415,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on D-12 (leaf 128)."
      },
      {
       "text": "The oil seal is marked for replacement.",
@@ -20104,9 +20439,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on D-11 (leaf 127)."
      },
      {
       "text": "Look for a distorted cover or body, and for wear on the plunger.",
@@ -20125,12 +20460,21 @@
         "leaf": 128,
         "says": "",
         "checked": "2026-12-22"
+       },
+       {
+        "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+        "title": "1990 Mazda MX-5 Workshop Manual",
+        "type": "factory manual",
+        "where": "D-11",
+        "leaf": 127,
+        "says": "Inspection: distortion or damage of pump body or cover, plunger wear",
+        "checked": "2026-12-22"
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on D-11 (leaf 127), not D-12."
      },
      {
       "text": "Clean the relief valve before you condemn the pump. On a 1997 car it was gummed up and gave zero pressure; a weekend in cleaner freed it.",
@@ -20239,7 +20583,9 @@
       "unit": "mm",
       "page": "D-12",
       "leaf": 128,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Outer rotor to body clearance",
@@ -20248,7 +20594,9 @@
       "unit": "mm",
       "page": "D-12",
       "leaf": 128,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Rotor side clearance",
@@ -20257,7 +20605,9 @@
       "unit": "mm",
       "page": "D-12",
       "leaf": 128,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Relief spring free length",
@@ -20266,7 +20616,9 @@
       "unit": "mm",
       "page": "D-12",
       "leaf": 128,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -20281,7 +20633,8 @@
      "text": "Take out the front seal, then the cover, outer rotor and inner rotor. The pressure relief valve comes apart after its retaining pin is pulled: spring seat, spring, plunger.",
      "page": "D-11",
      "leaf": 127,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -20298,7 +20651,8 @@
        "page": "D-13",
        "leaf": 129
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "rear_seal": {
@@ -20323,9 +20677,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "B-67 prints flush with the edge of the rear cover. The words not deeper are the guide's own explanation."
      },
      {
       "text": "Do not drive a screw into this seal to pull it. An owner scratched the crank that way. Use a proper seal puller.",
@@ -20439,9 +20793,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-67 (leaf 93)."
      },
      {
       "text": "Make sure it is this seal. Oil from the cam angle sensor or the head gasket runs down to the same place. Look for oil inside the bellhousing, at the weep hole below.",
@@ -20610,7 +20964,9 @@
       "unit": "mm",
       "page": "B-67",
       "leaf": 93,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -20624,7 +20980,8 @@
      "text": "Lever the seal out of the rear cover with a screwdriver, with a rag protecting the cover.",
      "page": "B-44",
      "leaf": 70,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -20635,7 +20992,8 @@
      ],
      "page": "B-67",
      "leaf": 93,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "rods": {
@@ -20660,9 +21018,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-66 (leaf 92)."
      },
      {
       "text": "If side clearance is over the limit, replace the rod together with its cap.",
@@ -20684,9 +21042,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-65 (leaf 91)."
      },
      {
       "text": "If oil clearance is over the limit, grind the crankshaft and fit undersize bearings.",
@@ -20708,9 +21066,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-65 (leaf 91)."
      },
      {
       "text": "Match the mark on the side of the cap with the mark on its rod before tapping the cap on.",
@@ -20832,9 +21190,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-36 (leaf 62)."
      },
      {
       "text": "Punch-mark each rod and its cap before undoing them. The main caps already carry numbers, so do not punch those.",
@@ -20975,7 +21333,9 @@
       "unit": "mm",
       "page": "B-65",
       "leaf": 91,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Rod side clearance",
@@ -20984,7 +21344,9 @@
       "unit": "mm",
       "page": "B-65",
       "leaf": 91,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -20998,7 +21360,8 @@
      "text": "Measure the side clearance of each rod before its cap comes off, then remove the nuts and cap and measure the oil clearance before the rod is pushed out.",
      "page": "B-46",
      "leaf": 72,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -21016,7 +21379,8 @@
        "page": "B-65",
        "leaf": 91
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "pistons": {
@@ -21041,9 +21405,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-46 (leaf 72)."
      },
      {
       "text": "Cover the rod bolts with rubber sleeves so they cannot mark the crankpins.",
@@ -21065,9 +21429,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-65 (leaf 91)."
      },
      {
       "text": "The F mark on the piston faces the front of the engine.",
@@ -21089,9 +21453,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-65 (leaf 91)."
      },
      {
       "text": "If one bore must be opened up, bore all four to the same oversize, chosen from the oversize piston.",
@@ -21113,9 +21477,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-55 (leaf 81)."
      },
      {
       "text": "Cover the rod bolts with rubber hose or tape before the piston goes through the bore. Bare threads scratch the wall and the crank.",
@@ -21230,9 +21594,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-55 (leaf 81)."
      },
      {
       "text": "Slip short pieces of rubber hose over the rod bolts so they cannot scratch the crankpins or bores.",
@@ -21375,7 +21739,9 @@
       "unit": "mm",
       "page": "B-55",
       "leaf": 81,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Bore, 0.25 oversize",
@@ -21384,7 +21750,9 @@
       "unit": "mm",
       "page": "B-55",
       "leaf": 81,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Bore, 0.50 oversize",
@@ -21393,7 +21761,9 @@
       "unit": "mm",
       "page": "B-55",
       "leaf": 81,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Bore taper",
@@ -21402,7 +21772,9 @@
       "unit": "mm",
       "page": "B-55",
       "leaf": 81,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Bore out-of-round",
@@ -21411,7 +21783,9 @@
       "unit": "mm",
       "page": "B-55",
       "leaf": 81,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Piston to bore clearance",
@@ -21420,7 +21794,9 @@
       "unit": "mm",
       "page": "B-56",
       "leaf": 82,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Piston diameter, standard (16.5 mm below the oil ring land, 90 degrees to the pin)",
@@ -21429,7 +21805,9 @@
       "unit": "mm",
       "page": "B-56",
       "leaf": 82,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Piston diameter, 0.25 oversize",
@@ -21438,7 +21816,9 @@
       "unit": "mm",
       "page": "B-56",
       "leaf": 82,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Piston diameter, 0.50 oversize",
@@ -21447,7 +21827,9 @@
       "unit": "mm",
       "page": "B-56",
       "leaf": 82,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [],
@@ -21458,7 +21840,8 @@
      "text": "Clean off the Plastigage, then push each piston and rod out through the top of the bore with a hammer handle.",
      "page": "B-46",
      "leaf": 72,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -21469,7 +21852,8 @@
      ],
      "page": "B-65",
      "leaf": 91,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     }
    },
    "piston_strip": {
@@ -21494,9 +21878,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-46 (leaf 72)."
      },
      {
       "text": "If the pin will not go in easily, replace the connecting rod.",
@@ -21518,9 +21902,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-61 (leaf 87)."
      },
      {
       "text": "If the big end does not drop under its own weight, replace the piston, the pin, or both.",
@@ -21542,9 +21926,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-62 (leaf 88)."
      },
      {
       "text": "New Mazda top rings may not carry the R mark from the old manual; they can have a dot, a bevel or nothing. If you cannot tell which side is up, ask the supplier. Do not guess.",
@@ -21589,9 +21973,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-56 (leaf 82)."
      },
      {
       "text": "Push each ring down to the bottom of ring travel with the piston before measuring its gap.",
@@ -21613,9 +21997,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-56 (leaf 82)."
      },
      {
       "text": "See whether the oil rings move freely. On this oil-burning engine the compression rings were loose but the oil rings had stuck.",
@@ -21791,7 +22175,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Ring end gap, second",
@@ -21800,7 +22186,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Ring end gap, oil rail",
@@ -21809,7 +22197,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Ring to land clearance, top and second (new ring)",
@@ -21818,7 +22208,9 @@
       "unit": "mm",
       "page": "B-56",
       "leaf": 82,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Pin bore in piston",
@@ -21827,7 +22219,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Piston pin diameter",
@@ -21836,7 +22230,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Pin to piston clearance",
@@ -21845,7 +22241,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Rod bush inner diameter",
@@ -21854,7 +22252,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Pin to rod bush clearance",
@@ -21863,7 +22263,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Rod bend per 50 mm",
@@ -21872,7 +22274,9 @@
       "unit": "mm",
       "page": "B-57",
       "leaf": 83,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [],
@@ -21881,7 +22285,8 @@
      "text": "Take the rings off with a ring expander. Mark which way round the rod sits, remove the pin clips and drive the piston pin out with the special tool.",
      "page": "B-46",
      "leaf": 72,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -21904,7 +22309,8 @@
        "page": "B-63",
        "leaf": 89
       }
-     ]
+     ],
+     "checked_twice": true
     }
    },
    "crank": {
@@ -21929,9 +22335,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-63 (leaf 89)."
      },
      {
       "text": "If the journals are ground, leave the rolled fillet (1.5 mm radius) at the ends alone.",
@@ -21953,9 +22359,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-58 (leaf 84)."
      },
      {
       "text": "After any crank machining, take out the oil gallery plugs and clean behind them. A garage found a lot of debris there on a B6.",
@@ -22000,9 +22406,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-60 (leaf 86)."
      },
      {
       "text": "Undersize bearings are listed at 0.25, 0.50 and 0.75 mm for ground journals.",
@@ -22024,9 +22430,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-58 (leaf 84)."
      },
      {
       "text": "If the sprocket was loose, have the crank nose checked for run-out as well as the slot. On one NA6 the run-out had to be corrected too.",
@@ -22318,9 +22724,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "confirmed",
+      "check_note": "Printed on B-63 (leaf 89)."
      }
     ],
     "tools": [
@@ -22442,7 +22848,9 @@
       "unit": "mm",
       "page": "B-64",
       "leaf": 90,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Crankshaft end play",
@@ -22451,7 +22859,9 @@
       "unit": "mm",
       "page": "B-64",
       "leaf": 90,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Thrust bearing width, standard",
@@ -22460,7 +22870,9 @@
       "unit": "mm",
       "page": "B-64",
       "leaf": 90,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Thrust bearing width, 0.25 oversize",
@@ -22469,7 +22881,9 @@
       "unit": "mm",
       "page": "B-64",
       "leaf": 90,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Thrust bearing width, 0.50 oversize",
@@ -22478,7 +22892,9 @@
       "unit": "mm",
       "page": "B-64",
       "leaf": 90,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Thrust bearing width, 0.75 oversize",
@@ -22487,7 +22903,9 @@
       "unit": "mm",
       "page": "B-64",
       "leaf": 90,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Crankshaft runout at centre journal",
@@ -22496,7 +22914,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Main journal diameter",
@@ -22505,7 +22925,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Crankpin diameter",
@@ -22514,7 +22936,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Journal out-of-round, mains and crankpins",
@@ -22523,7 +22947,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Main journal, 0.25 undersize",
@@ -22532,7 +22958,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Main journal, 0.50 undersize",
@@ -22541,7 +22969,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Main journal, 0.75 undersize",
@@ -22550,7 +22980,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Crankpin, 0.25 undersize",
@@ -22559,7 +22991,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Crankpin, 0.50 undersize",
@@ -22568,7 +23002,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      },
      {
       "what": "Crankpin, 0.75 undersize",
@@ -22577,7 +23013,9 @@
       "unit": "mm",
       "page": "B-58",
       "leaf": 84,
-      "confidence": "VERIFIED"
+      "confidence": "VERIFIED",
+      "checked_twice": true,
+      "check_note": null
      }
     ],
     "torques": [
@@ -22592,7 +23030,14 @@
      "text": "Measure the end play before the caps come off. Slacken the ten cap bolts in the numbered order over two or three passes and remove the caps, then measure the oil clearances. The crankshaft comes out next, followed by the main bearings and last the thrust bearings.",
      "page": "B-47",
      "leaf": 73,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "also": [
+      {
+       "page": "B-45",
+       "leaf": 71
+      }
+     ],
+     "checked_twice": true
     },
     "assemble": {
      "text": [
@@ -22612,7 +23057,8 @@
        "page": "B-63",
        "leaf": 89
       }
-     ]
+     ],
+     "checked_twice": true
     },
     "tighten": {
      "rows_view": "Main caps drawn from below with the front of the engine at left, so the intake side is at the bottom of the drawing. Rows here are re-sorted: first row intake side, last row exhaust side, each front to rear.",
@@ -22666,7 +23112,7 @@
    "oil_jets": {
     "gotchas": [
      {
-      "text": "Blow air through each jet and check that the ball moves freely.",
+      "text": "Push the check ball in each jet: it must move smoothly. Then blow through the jet: air must pass.",
       "kind": "check",
       "when": "both",
       "confidence": "VERIFIED",
@@ -22685,9 +23131,9 @@
        }
       ],
       "from": "manual",
-      "checked_twice": false,
-      "check": "not checked",
-      "check_note": null
+      "checked_twice": true,
+      "check": "corrected",
+      "check_note": "B-55 prints two separate checks: push the ball and check that it moves smoothly; blow air through and check that air passes."
      },
      {
       "text": "Count the four jets before the crank goes in. A garage opened a B6 whose earlier rebuilder had left them out.",
@@ -22831,11 +23277,12 @@
      "text": "Unscrew the four oil jets from inside the block.",
      "page": "B-45",
      "leaf": 71,
-     "confidence": "VERIFIED"
+     "confidence": "VERIFIED",
+     "checked_twice": true
     },
     "assemble": {
      "text": [
-      "Blow through each jet: air must pass and the check ball must move smoothly.",
+      "Push the check ball in each jet: it must move smoothly. Then blow through the jet: air must pass.",
       "Fit the jets with a washer on each side and tighten to 12-18 N·m."
      ],
      "page": "B-63",
@@ -22850,7 +23297,8 @@
        "page": "B-61",
        "leaf": 87
       }
-     ]
+     ],
+     "checked_twice": true
     }
    }
   },
@@ -25854,7 +26302,7 @@
    "downgraded": 55,
    "dropped": [],
    "unknown_steps": [],
-   "corrected": 0
+   "corrected": 7
   }
  },
  "model": {
