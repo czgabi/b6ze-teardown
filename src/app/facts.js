@@ -1,13 +1,13 @@
 // Reads parts.json for the page: records, ratings, torques, the per-step guide. Nothing here invents a value.
 import { STEPS } from '../teardown.mjs'; import { guideFor } from '../guide.mjs';
 export const RATINGS = {
-  VERIFIED: { word: 'Verified', c: '#0f5c4d', sym: 'V', means: 'A factory document, or two independent sources.' },
-  'SINGLE SOURCE': { word: 'Single source', c: '#3f7fc4', sym: 'S', means: 'One source says so. Nothing contradicts it, nothing confirms it.' },
-  INFERRED: { word: 'Inferred', c: '#d39a1e', sym: 'I', means: 'Worked out from photos, drawings or neighbouring parts. The reasoning is given.' },
-  'GENERAL KNOWLEDGE': { word: 'General knowledge', c: '#6a7075', sym: 'G', means: 'Ordinary workshop knowledge. No source was found that says it about this engine.' },
-  CONTESTED: { word: 'Contested', c: '#c2541b', sym: 'C', means: 'Sources disagree. Both sides are given.' },
-  INVENTED: { word: 'Invented', c: '#8e2a6b', sym: 'X', means: 'Plausible filler so that the model is complete. Do not use it as a measurement.' },
-  'NOT FOUND': { word: 'Not found', c: '#c9ceca', sym: '?', means: 'Looked for, and no source gives it.' },
+  VERIFIED: { word: 'Verified', sym: 'V', means: 'A factory document, or two independent sources.' },
+  'SINGLE SOURCE': { word: 'Single source', sym: 'S', means: 'One source says so. Nothing contradicts it, nothing confirms it.' },
+  INFERRED: { word: 'Inferred', sym: 'I', means: 'Worked out from photos, drawings or neighbouring parts. The reasoning is given.' },
+  'GENERAL KNOWLEDGE': { word: 'General knowledge', sym: 'G', means: 'Ordinary workshop knowledge. No source was found that says it about this engine.' },
+  CONTESTED: { word: 'Contested', sym: 'C', means: 'Sources disagree. Both sides are given.' },
+  INVENTED: { word: 'Invented', sym: 'X', means: 'Plausible filler so that the model is complete. Do not use it as a measurement.' },
+  'NOT FOUND': { word: 'Not found', sym: '?', means: 'Looked for, and no source gives it.' },
 };
 export const GROUPS = { bottom_end: 'Block, crank and pistons', head: 'Cylinder head and valves', timing: 'Timing drive', lubrication: 'Lubrication', cooling: 'Cooling', induction_fuel: 'Intake and fuel', exhaust: 'Exhaust', electrical_accessory: 'Ignition, electrics, mounts' };
 export const MANUAL = 'https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411';

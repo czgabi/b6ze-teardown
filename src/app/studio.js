@@ -4,9 +4,9 @@ export const FLOOR = -380; // ground level, mm in engine coordinates
 const ROOM = 5600, C = new THREE.Vector3(130, 0, 0), WINDOW = new THREE.Vector3(-.80, 0, -.60);
 
 // What the metal sees: big soft sources with clean edges, a few dark planes for contrast.
-export function makeEnvironment(renderer) {
+export function makeEnvironment(renderer, bright = .62) {
   const s = new THREE.Scene(), box = new THREE.BoxGeometry(1, 1, 1), put = (w, h, d, x, y, z, col, k, ry = 0) => { const m = new THREE.Mesh(box, new THREE.MeshBasicMaterial({ color: new THREE.Color(col).multiplyScalar(k), side: THREE.DoubleSide })); m.scale.set(w, h, d); m.position.set(x, y, z); m.rotation.y = ry; s.add(m); return m; };
-  const room = put(20, 12, 20, 0, 2, 0, '#c9cec9', .62); room.material.side = THREE.BackSide;
+  const room = put(20, 12, 20, 0, 2, 0, '#c9cec9', bright); room.material.side = THREE.BackSide;
   put(20, .1, 20, 0, -3.9, 0, '#d9cdbb', .52);                       // floor, warm bounce
   put(20, .1, 20, 0, 7.9, 0, '#dfe4e2', .55);                        // ceiling
   const a = Math.atan2(-WINDOW.x, -WINDOW.z), wx = WINDOW.x * 8.6, wz = WINDOW.z * 8.6; // window with glazing bars
@@ -37,14 +37,14 @@ export function makeRoom(scene) {
         #include <opaque_fragment>`); }; m.customProgramCacheKey = () => 'ground';
   const floor = new THREE.Mesh(new THREE.CircleGeometry(ROOM * .985, 64).rotateX(-Math.PI / 2), m); floor.position.set(C.x, FLOOR, C.z); floor.receiveShadow = true; scene.add(floor);
   const area = b => { const m = 130; return { x: (b.lo[0] + b.hi[0]) / 2, z: (b.lo[1] + b.hi[1]) / 2, w: b.hi[0] - b.lo[0] + 2 * m, d: b.hi[1] - b.lo[1] + 2 * m }; };
-  return { u, area, floor, dome };
+  return { u, area, floor, dome, set(s) { wall.uWallA.value.setRGB(...s.wallA); wall.uWallB.value.setRGB(...s.wallB); m.color.set(s.floor); } };
 }
 
 export function makeKey(scene) {
   const L = new THREE.DirectionalLight('#fff3e2', 2.5); L.castShadow = true; L.shadow.mapSize.set(4096, 4096); L.shadow.bias = -.0004; L.shadow.normalBias = .7; L.shadow.radius = 3; L.shadow.camera.layers.set(3); scene.add(L, L.target);
   const dir = new THREE.Vector3(-1.0, 1.28, -.42).normalize(), a = new THREE.Vector3().crossVectors(dir, new THREE.Vector3(0, 1, 0)).normalize(), b = new THREE.Vector3().crossVectors(a, dir), p = new THREE.Vector3(); let last = '';
   const fill = new THREE.DirectionalLight('#dfe9f5', .35); fill.position.set(.6, .5, 1); scene.add(fill); // sky fill from the visitor's side
-  return { light: L, dir,
+  let soft = null; return { light: L, dir, set(s) { soft = s.fill; L.intensity = s.key; fill.color.set(soft[0]); fill.position.set(...soft[3]); }, ghosts(on) { if (soft) fill.intensity = soft[on ? 2 : 1]; }, // the second light throws no shadow, so it is turned down when one can see through the walls
     fit(centre, radius) { const r = Math.ceil(radius / 60) * 60, k = [...centre.toArray().map(v => Math.round(v / 20)), r].join(); if (k !== last) { last = k; const c = L.shadow.camera; c.left = c.bottom = -r; c.right = c.top = r; c.near = 100; c.far = 2 * r + 2600; c.updateProjectionMatrix(); L.target.position.set(...centre.toArray().map(v => Math.round(v / 20) * 20)); this.r = r; L.shadow.normalBias = .35 + r / 1400; } this.jitter(0, 0); },
     jitter(u, v) { const s = .085, D = (this.r || 500) + 1500; p.copy(dir).addScaledVector(a, u * s).addScaledVector(b, v * s).normalize(); L.position.copy(L.target.position).addScaledVector(p, D); L.target.updateMatrixWorld(); L.updateMatrixWorld(); } };
 }

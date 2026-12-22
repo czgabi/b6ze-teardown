@@ -37,4 +37,4 @@ export function makeFlows({ D, box, K }) {
     stops: [['Exhaust ports', [X[0], 236, 70], 'Two valves per cylinder.', V], ['Exhaust manifold', [ex[0], 215, 150], 'Joins the four ports.', V], ['Oxygen sensor', ox, 'Screwed into the manifold.', V], ['Front pipe and catalyst', [470, -80, 130], 'Off the engine, not modelled.', V]] };
   return { oil, coolant, air, exhaust };
 }
-export const FLOW_COLOURS = { oil: '#cf7a00', cold: '#2f6db5', warm: '#8a5a9a', hot: '#c0392b', air: '#6fa3d8', fuel: '#b7a21c', exhaust: '#7a6a5c' };
+export const FLOW_COLOURS = Object.fromEntries(['oil', 'cold', 'warm', 'hot', 'air', 'fuel', 'exhaust'].map(k => [k, `var(--flow-${k})`]));

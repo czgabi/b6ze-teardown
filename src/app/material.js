@@ -15,7 +15,7 @@ export const shared = {
   uInst: inst,
   uCol: { value: NAMES.map(n => lin(LOOK[n][0])) }, uSurf: { value: NAMES.map(n => new THREE.Vector4(...LOOK[n].slice(1))) },
   uCut: { value: new THREE.Vector4(0, 0, 1, 0) }, uCutOn: { value: 0 }, uSect: { value: FAMILY.map(f => lin(SECTION[f])) },
-  uCapLight: { value: new THREE.Vector3(1, 1, 1) }, uSel: { value: lin('#a3202b') }, uPx: { value: 1 }, uGhost: { value: 1 }, uGhostCol: { value: lin('#31465c') }, uDetail: { value: 1 },
+  uCapLight: { value: new THREE.Vector3(1, 1, 1) }, uSel: { value: lin('#a3202b') }, uPx: { value: 1 }, uTint: { value: .2 }, uGhost: { value: 1 }, uGhostCol: { value: lin('#31465c') }, uGhostA: { value: new THREE.Vector2(.10, .46) }, uDetail: { value: 1 },
 };
 // The engine reads place, tint and flags from the table; ordinary instanced meshes (the tools) carry them as attributes.
 export const LOAD = `#ifdef USE_INSTANCING
@@ -44,7 +44,7 @@ const FRAG_LOAD = `${VARS} uniform highp sampler2D uInst; uniform vec3 uCol[${N}
   vec3 toWorld(vec3 g) { return vWho.x < -.5 ? g : vec3(dot(texelFetch(uInst, cell(0), 0).xyz, g), dot(texelFetch(uInst, cell(1), 0).xyz, g), dot(texelFetch(uInst, cell(2), 0).xyz, g)); }`;
 const DISCARD = `if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;
   if (vFlag.w < .996 && vFlag.w <= fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) * .99 + .004) discard;`;
-const FRAG_PARS = `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn; uniform vec3 uSect[${FAMILY.length}]; uniform vec3 uCapLight; uniform vec3 uSel; uniform float uDetail;
+const FRAG_PARS = `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn; uniform vec3 uSect[${FAMILY.length}]; uniform vec3 uCapLight; uniform vec3 uSel; uniform float uDetail, uTint;
   float h31(vec3 p) { p = fract(p * vec3(.1031, .1030, .0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); }
   // value noise with its gradient (value in w)
   vec4 vnoise(vec3 x) { vec3 i = floor(x), f = x - i, u = f * f * (3. - 2. * f), du = 6. * f * (1. - f);
@@ -69,7 +69,7 @@ const SURFACE = `
     if (${FIN('exhaust')}) { float h = clamp(vnoise(vObj * .016 + 3.).w * 1.15 + vnoise(vObj * .06).w * .25 - .2, 0., 1.); base *= mix(vec3(.90, .88, .87), mix(vec3(1.08, 1.09, 1.11), vec3(.94, .98, 1.03), smoothstep(.55, .95, h)), smoothstep(.2, .6, h)); gRough += (h - .5) * .14; } // heat-dulled steel tube: patches a little browner or greyer than the finish colour
   } else { // confidence colours: matt, so the colour reads the same everywhere
     base = vTint.rgb; metal = 0.; gRough = .62; if (vTint.a < .75) base *= mod(gl_FragCoord.x + gl_FragCoord.y, 9.) < 3.2 ? .55 : 1.; }
-  base = mix(base, uSel, .30 * vFlag.x); diffuseColor.rgb = base;`;
+  base = mix(base, uSel * clamp(dot(base, vec3(.3, .6, .1)) * 1.6 + .02, 0., 1.), uTint * step(.9, vFlag.x)); diffuseColor.rgb = base;`;
 const CAP = `if (uCutOn > .5 && !gl_FrontFacing) { // the inside of a solid seen through the cut: paint it as the flat cut face
     int fam = int(vFlag.z * 255. + .5) / 32; float tone = mod(vFlag.z * 255. + .5, 32.) / 31.; vec3 paint = tinted ? vTint.rgb : uSect[fam] * (.84 + .32 * tone); paint = mix(paint, uSel * 1.7, .35 * vFlag.x);
     outgoingLight = paint * uCapLight; diffuseColor.a = .08 + .4 * tone + .05 * float(fam) * .4; }`;
@@ -94,9 +94,15 @@ const GV = `${VERT_PARS} varying vec3 vN; varying vec3 vV; void main() { loadIns
 const GCUT = 'if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;';
 export const ghostDepth = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, colorWrite: false, uniforms: shared, vertexShader: GV, fragmentShader: `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn; void main() { loadLook(); ${GCUT} gl_FragColor = vec4(0.); }` });
 export const ghost = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: shared, vertexShader: GV,
-  fragmentShader: `${FRAG_LOAD} varying vec3 vN; varying vec3 vV; uniform vec4 uCut; uniform float uCutOn, uGhost; uniform vec3 uGhostCol, uSel;
-    void main() { loadLook(); ${GCUT} vec3 n = normalize(vN); float f = abs(dot(n, normalize(vV))), e = pow(1. - f, 2.6); float a = .10 + .46 * e;
+  fragmentShader: `${FRAG_LOAD} varying vec3 vN; varying vec3 vV; uniform vec4 uCut; uniform float uCutOn, uGhost; uniform vec2 uGhostA; uniform vec3 uGhostCol, uSel;
+    void main() { loadLook(); ${GCUT} vec3 n = normalize(vN); float f = abs(dot(n, normalize(vV))), e = pow(1. - f, 2.6); float a = uGhostA.x + uGhostA.y * e;
       vec3 col = uGhostCol * (.8 + .5 * n.y); if (vTint.a > .25) { col = vTint.rgb * (.6 + .4 * f); a += .12; } col = mix(col, uSel, vFlag.x); gl_FragColor = vec4(col, a * (1. - vFlag.w) * uGhost * (1. + 1.4 * vFlag.x)); }` });
 // flat silhouette for the selection outline
 export const mask = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: shared, depthTest: false, depthWrite: false, vertexShader: `${LOAD} varying vec3 vW; varying vec4 vF; void main() { loadInst(); vec4 w = instanceMatrix * vec4(position, 1.); vW = w.xyz; vF = iFlag; gl_Position = projectionMatrix * viewMatrix * w; }`,
-  fragmentShader: `varying vec3 vW; varying vec4 vF; uniform vec4 uCut; uniform float uCutOn; void main() { if (uCutOn > .5 && vF.y > .5 && dot(vW, uCut.xyz) > uCut.w) discard; gl_FragColor = vec4(1.); }` });
+  fragmentShader: `varying vec3 vW; varying vec4 vF; uniform vec4 uCut; uniform float uCutOn; void main() { if (uCutOn > .5 && vF.y > .5 && dot(vW, uCut.xyz) > uCut.w) discard; gl_FragColor = vec4(vF.x); }` });
+
+// The stage in light and in dark mode (research/ui_design.md, 3.4). Metals keep their colours; only what surrounds them changes.
+export const STAGE = {
+  light: { wallA: [.62, .665, .625], wallB: [.275, .315, .295], floor: '#d0d1c9', room: .62, env: .95, key: 2.5, fill: ['#dfe9f5', .35, .35, [.6, .5, 1]], ghost: '#31465c', ghostA: [.10, .46], tint: .2, casing: '#ffffff' },
+  dark: { wallA: [.088, .102, .096], wallB: [.026, .033, .030], floor: '#3f4643', room: .42, env: .82, key: 2.3, fill: ['#cfe0f2', .7, .25, [1, .7, -1]], ghost: '#9fb6c6', ghostA: [.035, .50], tint: .3, casing: '#0d110f' } };
+export function themeMaterials(t, sel) { const s = STAGE[t]; shared.uSel.value.copy(lin(sel)); shared.uGhostCol.value.copy(lin(s.ghost)); shared.uGhostA.value.set(...s.ghostA); shared.uTint.value = s.tint; }

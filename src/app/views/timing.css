@@ -1,62 +1,62 @@
 .v-timing { position: relative; }
 .v-timing .in { padding: 18px 20px 48px; max-width: 1500px; }
-.v-timing .lead2 { color: var(--soft); margin-top: 4px; }
+.v-timing .lead2 { color: var(--ink-2); margin-top: 4px; }
 .v-timing p { max-width: 72ch; }
 .v-timing section { margin-top: 26px; min-width: 0; }
 .v-timing section > * + *, .v-timing details > * + * { margin-top: 8px; }
-.v-timing .live { position: sticky; top: 0; z-index: 2; background: var(--wall); margin: 10px -20px 0; padding: 8px 20px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; }
+.v-timing .live { position: sticky; top: 0; z-index: 2; background: var(--ground); margin: 10px -20px 0; padding: 8px 20px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; }
 .v-timing .ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-.v-timing .set { background: #fff; display: flex !important; }
+.v-timing .set { background: var(--surface); display: flex !important; }
 .v-timing .live dl { display: flex; flex-wrap: wrap; gap: 4px 16px; }
-.v-timing .live dt { font-size: 13px; line-height: 1.2; color: var(--soft); white-space: nowrap; }
+.v-timing .live dt { font-size: 13px; line-height: 1.2; color: var(--ink-2); white-space: nowrap; }
 .v-timing .live dd { min-width: 62px; line-height: 1.3; white-space: nowrap; }
 .v-timing .live dl > :nth-child(2) dd { min-width: 100px; }
 .v-timing .plot { touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; min-width: 0; overflow: hidden; }
 .v-timing .s-polar .plot { cursor: grab; }
 .v-timing .plot svg { display: block; }
 .v-timing svg text { font: 500 12.5px Archivo, "Segoe UI", sans-serif; fill: var(--ink); font-variant-numeric: tabular-nums; }
-.v-timing svg .soft { fill: var(--soft); }
+.v-timing svg .soft { fill: var(--ink-2); }
 .v-timing svg .name { font-weight: 660; font-size: 13px; }
-.v-timing svg .on { fill: #fff; font-weight: 600; font-size: 12px; }
+.v-timing svg .on { fill: var(--on-stroke); font-weight: 600; font-size: 12px; }
 .v-timing svg .slim { font-stretch: 78%; }
-.v-timing svg .halo { paint-order: stroke; stroke: var(--wall); stroke-width: 4px; stroke-linejoin: round; }
-.v-timing .grid { stroke: #d3d9d3; }
-.v-timing .base { stroke: #8b948e; }
+.v-timing svg .halo { paint-order: stroke; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; }
+.v-timing .grid { stroke: var(--line); }
+.v-timing .base { stroke: var(--edge); }
 .v-timing .tick { stroke: var(--ink); }
-.v-timing .both { fill: #14213a; opacity: .09; }
+.v-timing .both { fill: var(--ink); opacity: .09; }
 .v-timing .curve { fill: none; stroke-width: 2.2; stroke-linejoin: round; }
 .v-timing .ink { stroke: var(--ink); }
 .v-timing .thin { stroke-width: 1.4; }
 .v-timing .was { stroke-dasharray: 3 4; stroke-width: 1.6; }
-.v-timing .pt { fill: var(--wall); stroke-width: 1.4; }
+.v-timing .pt { fill: var(--ground); stroke-width: 1.4; }
 .v-timing .near { fill: none; stroke-width: 2.4; }
-.v-timing .hit { fill: #a3202b; opacity: .14; }
-.v-timing .cur line { stroke: var(--red); stroke-width: 1.6; }
-.v-timing .cur path { fill: var(--red); }
-.v-timing .dot { fill: var(--red); stroke: var(--wall); stroke-width: 1.6; }
-.v-timing .ring { fill: #fff; stroke: #98a29c; }
+.v-timing .hit { fill: var(--accent); opacity: .14; }
+.v-timing .cur line { stroke: var(--accent); stroke-width: 1.6; }
+.v-timing .cur path { fill: var(--accent); }
+.v-timing .dot { fill: var(--accent); stroke: var(--ground); stroke-width: 1.6; }
+.v-timing .ring { fill: var(--surface); stroke: var(--edge); }
 .v-timing .arc { fill: none; stroke-width: 11; }
-.v-timing .hand line { stroke: var(--red); stroke-width: 2; }
-.v-timing .hand circle { fill: var(--red); }
-.v-timing .wire { stroke: #8b948e; stroke-width: 2; }
-.v-timing .bolt { stroke: #b58a00; stroke-width: 4; }
-.v-timing .plug circle { fill: #fff; stroke: #8b948e; stroke-width: 1.6; }
-.v-timing .plug.fires circle { fill: #b8421c; stroke: #b8421c; }
-.v-timing .plug.fires text { fill: #fff; }
-.v-timing .plug.spare circle { stroke: #b8421c; stroke-width: 3; stroke-dasharray: 4 3; }
+.v-timing .hand line { stroke: var(--accent); stroke-width: 2; }
+.v-timing .hand circle { fill: var(--accent); }
+.v-timing .wire { stroke: var(--edge); stroke-width: 2; }
+.v-timing .bolt { stroke: var(--flow-fuel); stroke-width: 4; }
+.v-timing .plug circle { fill: var(--surface); stroke: var(--edge); stroke-width: 1.6; }
+.v-timing .plug.fires circle { fill: var(--warn-mark); stroke: var(--warn-mark); }
+.v-timing .plug.fires text { fill: var(--surface); }
+.v-timing .plug.spare circle { stroke: var(--warn-mark); stroke-width: 3; stroke-dasharray: 4 3; }
 .v-timing td small { margin-top: 1px; }
 .v-timing .teeth { overflow-x: auto; }
 .v-timing .teeth table { width: auto; }
-.v-timing .teeth caption { text-align: left; font-size: 13px; color: var(--soft); padding-bottom: 2px; }
+.v-timing .teeth caption { text-align: left; font-size: 13px; color: var(--ink-2); padding-bottom: 2px; }
 .v-timing .teeth th { padding: 2px 2px; text-align: center; line-height: 1.15; }
 .v-timing .teeth th small { line-height: 1.15; }
 .v-timing .teeth th:first-child { text-align: left; padding-right: 6px; }
 .v-timing .teeth td { padding: 2px 1px; border: 0; }
-.v-timing .teeth button { min-width: 34px; height: 30px; padding: 0 4px; background: #fff; border: 1px solid #aeb7b1; border-radius: 3px; font-size: 14px; }
-.v-timing .teeth button:hover { background: var(--tint); }
-.v-timing .teeth [aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.v-timing .teeth button { min-width: 34px; height: 30px; padding: 0 4px; background: var(--surface); border: 1px solid var(--edge); border-radius: 3px; font-size: 14px; }
+.v-timing .teeth button:hover { background: var(--hover); }
+.v-timing .teeth [aria-pressed=true] { background: var(--solid); border-color: var(--ink); color: var(--on-solid); }
 .v-timing .nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 16px; }
-.v-timing .nums dt { font-size: 13px; color: var(--soft); }
+.v-timing .nums dt { font-size: 13px; color: var(--ink-2); }
 .v-timing .nums dd { font-weight: 600; }
 .v-timing .srcs { padding-left: 18px; }
 .v-timing .srcs li + li { margin-top: 5px; }
