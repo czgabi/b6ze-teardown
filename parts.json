@@ -29,7 +29,7 @@
    },
    "dimensions": {
     "VERIFIED": 117,
-    "INFERRED": 139,
+    "INFERRED": 140,
     "INVENTED": 173,
     "SINGLE SOURCE": 6
    },
@@ -6789,6 +6789,10 @@
    "checked": "2026-12-22"
   }
  ],
+ "model": {
+  "_comment": "Switches read by the geometry build.",
+  "cover_lettering": "raised"
+ },
  "excluded": [
   {
    "id": "cas_drive_or_plug",
@@ -7141,25 +7145,25 @@
       "error": null
      },
      "width_z": {
-      "value": 150,
+      "value": 104,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "method": "by eye from reference photo 8 (underside of a bare block)",
+      "error": "+/-10"
      },
      "thickness_x": {
-      "value": 22,
+      "value": 17.8,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "method": "space between the crank webs",
+      "error": null
      },
      "bolt_spacing_z": {
-      "value": 125,
+      "value": 76,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "method": "by eye from reference photo 8 (underside of a bare block)",
+      "error": "+/-6"
      }
     },
     "position": "Centred at X = -43, 43, 128, 214, 299; joint face on the crank axis, caps hang below.",
@@ -9044,11 +9048,18 @@
       "error": null
      },
      "overall_height": {
-      "value": 62,
+      "value": 55,
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "longest skirt that clears the 67 mm counterweights at bottom dead centre",
+      "error": "+/-3"
+     },
+     "valve_relief_travel": {
+      "value": 9,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "method": "how far a valve may drop with the piston at the top before touching; chosen so that full lift clears, following the sources that call the engine non-interference",
+      "error": null
      }
     },
     "position": "Cylinder centres X = 0, 85.5, 171, 256.5. Crown close to the deck at top dead centre.",
@@ -10407,18 +10418,18 @@
       "error": "+/-5"
      },
      "cam_spacing": {
-      "value": 145.5,
+      "value": 152,
       "unit": "mm",
       "confidence": "INFERRED",
-      "method": "reman head top photo 142; FSM top views 149; pulley photo with 46 teeth at 8 mm pitch 145.7. specs.json says 152",
-      "error": "+/-5"
+      "method": "factory front view B-76, chosen because it lets a 145-tooth belt close",
+      "error": "142-154; photo measurement gave 145.5"
      },
      "cam_centre_above_crank": {
-      "value": 333,
+      "value": 342,
       "unit": "mm",
       "confidence": "INFERRED",
-      "method": "331-339 scaled from the factory front view; 326-332 from the valvetrain length check",
-      "error": "+/-7"
+      "method": "factory front view B-76, chosen because it lets a 145-tooth belt close and leaves room for the hydraulic lifter",
+      "error": "+/-7; photo measurement gave 333"
      },
      "cover_flange_above_crank": {
       "value": 341,
@@ -12328,18 +12339,18 @@
       "error": null
      },
      "outer_diameter": {
-      "value": 27,
+      "value": 24,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "method": "fits inside the 30 mm lifter",
+      "error": null
      },
      "wire": {
-      "value": 3.6,
+      "value": 3.4,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "method": "filler",
+      "error": null
      },
      "installed_load": {
       "value": "217-246 N",
@@ -12451,18 +12462,18 @@
       "error": null
      },
      "outer_diameter": {
-      "value": 27,
+      "value": 24,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "method": "fits inside the 30 mm lifter",
+      "error": null
      },
      "wire": {
-      "value": 3.6,
+      "value": 3.4,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "method": "filler",
+      "error": null
      },
      "installed_load": {
       "value": "174-196 N",
@@ -13471,12 +13482,12 @@
       "method": "sized by eye from oblique photos",
       "error": "+/-10 or more"
      },
-     "lettering_depth": {
-      "value": 1.5,
+     "lettering_relief": {
+      "value": 1.2,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "method": "filler",
+      "error": null
      }
     },
     "position": "Flange at Y about 341. Runs from X=-157 (front bulges) to +325.",
@@ -13591,7 +13602,7 @@
      "checked": "2026-12-22"
     }
    ],
-   "geometry_note": "Lettering is modelled as recessed (INFERRED). Read as recessed in several listing photos, but a parts seller's guide says raised and two Commons photos do not settle it."
+   "geometry_note": "CONTESTED. The lettering is modelled as raised: the project owner says it stands proud, pointing to the habit of taping the letters before painting, and a parts seller's guide says raised too. Against that, in close-up listing photos (reference photos 2 and 4) the visible letter walls are on the far side of each stroke, which is how cut-in letters look, and taping works on either. To switch, set model.cover_lettering to \"recessed\" in research/overrides.json and rebuild."
   },
   {
    "id": "cam_cover_gasket",
@@ -18365,11 +18376,11 @@
       "error": "unknown, allow 20% or more"
      },
      "arc_radius": {
-      "value": 75,
+      "value": 90,
       "unit": "mm",
       "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "method": "clears the connecting rods' sweep",
+      "error": null
      }
     },
     "position": "Between block and pan, wrapped under the crank.",

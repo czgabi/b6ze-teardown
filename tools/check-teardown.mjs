@@ -1,0 +1,16 @@
+// Can every part leave the way the teardown says? Moves each part along its path in small steps and
+// tests it against everything still in place. Usage: node tools/check-teardown.mjs [step_id ...]
+import { fork } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { STEPS } from '../src/teardown.mjs';
+const a = process.argv.slice(2), wi = a.indexOf('--worker'); const TOL = .15, S = [.01, .03, .06, .1, .16, .24, .34, .46, .6, .8, 1];
+export async function run(steps) { const { loadScene, pose, worldBox, boxesTouch, overlap } = await import('../src/load.mjs'); const { movesFor } = await import('../src/moves.mjs'); const { D } = await import('../src/model/context.mjs');
+  const I = loadScene(), M0 = I.map(x => pose(x, 0)), B0 = I.map((x, i) => worldBox(x, M0[i])); const mv = I.map((x, i) => movesFor({ id: x.id, cz: (B0[i].lo[2] + B0[i].hi[2]) / 2, localY: (x.bb.lo[1] + x.bb.hi[1]) / 2, c: x.mot?.c }, D.tilt)); const sh = (M, v) => { const o = M.slice(); o[12] += v[0]; o[13] += v[1]; o[14] += v[2]; return o; }, sb = (b, v) => ({ lo: b.lo.map((x, k) => x + v[k]), hi: b.hi.map((x, k) => x + v[k]) }); const seen = {}; let n = 0;
+  for (const s of steps) { const phases = [...new Set(STEPS[s].parts.map(p => p.phase))].sort((x, y) => x - y);
+    for (const ph of phases) { // offsets before this phase; parts whose last move is over are gone
+      const off = I.map(() => [0, 0, 0]), gone = I.map(() => false), now = I.map(() => null);
+      mv.forEach((L, i) => L.forEach((m, k) => { const before = m.step < s || (m.step === s && m.phase < ph); if (before) { m.vec.forEach((v, j) => off[i][j] += v); if (k === L.length - 1) gone[i] = true; } if (m.step === s && m.phase === ph) now[i] = m; }));
+      const movers = I.map((_, i) => i).filter(i => now[i] && !now[i].flex), rest = I.map((_, i) => i).filter(i => !now[i] && !gone[i]);
+      for (const f of S) for (const i of movers) { const v = now[i].vec.map((x, j) => off[i][j] + x * f), bi = sb(B0[i], v), Mi = sh(M0[i], v); for (const j of rest) { const k = I[i].id + ' hits ' + I[j].id; if (seen[k]?.v > 200) continue; if (!boxesTouch(bi, sb(B0[j], off[j]), .05)) continue; n++; const o = overlap(I[i], Mi, I[j], sh(M0[j], off[j])); if (o.v > 1 && o.d > TOL && !(seen[k]?.v >= o.v)) seen[k] = { ...o, f, step: STEPS[s].id }; } } } }
+  return { n, seen }; }
+if (wi >= 0) process.send(await run(a[wi + 1].split(',').map(Number)), () => process.exit()); else {
+  const want = STEPS.map((_, i) => i).filter(i => !a.length || a.includes(STEPS[i].id)), W = Math.min(5, want.length); const res = await Promise.all(Array.from({ length: W }, (_, w) => new Promise((ok, no) => { const c = fork(fileURLToPath(import.meta.url), ['--worker', want.filter((_, i) => i % W === w).join()]); let r; c.on('message', m => r = m); c.on('exit', () => r ? ok(r) : no(new Error('worker failed'))); })));
+  const seen = Object.assign({}, ...res.map(r => r.seen)), L = Object.entries(seen).sort((p, q) => q[1].v - p[1].v); console.log(`${res.reduce((s, r) => s + r.n, 0)} checks over ${want.length} steps. Collisions deeper than ${TOL} mm on the way out:`); for (const [k, o] of L) console.log(`  [${o.step}] ${k}: ${o.v.toFixed(0)} mm3, depth ${o.d.toFixed(2)}, at ${Math.round(o.f * 100)}% of the move, near ${o.at.map(x => x.toFixed(0))}`); if (!L.length) console.log('  none'); }

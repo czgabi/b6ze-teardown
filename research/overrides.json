@@ -7,45 +7,288 @@
   "alternator_bracket": "Same part as alternator_adjuster. The manual (B-37, item 6) calls the slotted upper strap 'alternator bracket'; the catalogue lists only that strap, 18-361. The lower pivot is a bolt through the engine casting."
  },
  "out_of_scope": {
-  "clutch_disc": "Clutch, not engine", "clutch_cover": "Clutch, not engine",
-  "ac_compressor_bracket": "Optional equipment (A/C cars)", "ac_belt_idler": "Optional equipment (A/C cars)", "ps_pump_bracket": "Optional equipment (power steering cars)",
-  "airflow_meter": "In the air cleaner, off the engine", "timing_belt_guide_plate_inner": "Already covered by timing_belt_guide_plate"
+  "clutch_disc": "Clutch, not engine",
+  "clutch_cover": "Clutch, not engine",
+  "ac_compressor_bracket": "Optional equipment (A/C cars)",
+  "ac_belt_idler": "Optional equipment (A/C cars)",
+  "ps_pump_bracket": "Optional equipment (power steering cars)",
+  "airflow_meter": "In the air cleaner, off the engine",
+  "timing_belt_guide_plate_inner": "Already covered by timing_belt_guide_plate"
  },
  "alias": {
-  "timing_seal_plate": ["cam_seal_plate", "timing_belt_seal_plate"], "timing_belt_outer_plate": ["timing_belt_guide_plate_outer"], "crank_pulley_plate": ["crank_pulley_front_plate"],
-  "plug_wire_protectors": ["plug_wire_clips"], "oil_pan_gasket_a": ["oil_pan_end_gaskets"], "oil_pan_gasket_b": ["oil_pan_end_gaskets"], "throttle_dashpot": ["dashpot"]
+  "timing_seal_plate": [
+   "cam_seal_plate",
+   "timing_belt_seal_plate"
+  ],
+  "timing_belt_outer_plate": [
+   "timing_belt_guide_plate_outer"
+  ],
+  "crank_pulley_plate": [
+   "crank_pulley_front_plate"
+  ],
+  "plug_wire_protectors": [
+   "plug_wire_clips"
+  ],
+  "oil_pan_gasket_a": [
+   "oil_pan_end_gaskets"
+  ],
+  "oil_pan_gasket_b": [
+   "oil_pan_end_gaskets"
+  ],
+  "throttle_dashpot": [
+   "dashpot"
+  ]
  },
  "groups": {
-  "crank_pulley_plate": "timing", "timing_belt_outer_plate": "timing", "timing_seal_plate": "timing", "piston_pin_clips": "bottom_end", "flywheel_ring_gear": "bottom_end", "engine_end_plate": "bottom_end", "rod_caps": "bottom_end",
-  "oil_jet_valves": "bottom_end", "oil_jet_gaskets": "bottom_end", "oil_filter_joint": "lubrication", "oil_pan_gasket_a": "lubrication", "oil_pan_gasket_b": "lubrication", "oil_pump_gasket": "lubrication", "oil_pump_cover": "lubrication", "oil_pump_cover_screws": "lubrication", "oil_strainer_gasket": "lubrication",
-  "cam_cover_baffles": "head", "valve_guide_clips": "head", "breather_metal_pipe": "head", "plug_wire_protectors": "electrical_accessory", "cas_housing_cap": "electrical_accessory",
-  "thermostat_case": "cooling", "water_bypass_pipe": "cooling", "water_thermoswitch": "cooling", "thermostat_housing_oring": "cooling",
-  "fuel_rail_insulators": "induction_fuel", "fuel_rail_bolts": "induction_fuel", "throttle_dashpot": "induction_fuel", "starter_brackets": "electrical_accessory", "engine_mount_rubbers": "electrical_accessory"
+  "crank_pulley_plate": "timing",
+  "timing_belt_outer_plate": "timing",
+  "timing_seal_plate": "timing",
+  "piston_pin_clips": "bottom_end",
+  "flywheel_ring_gear": "bottom_end",
+  "engine_end_plate": "bottom_end",
+  "rod_caps": "bottom_end",
+  "oil_jet_valves": "bottom_end",
+  "oil_jet_gaskets": "bottom_end",
+  "oil_filter_joint": "lubrication",
+  "oil_pan_gasket_a": "lubrication",
+  "oil_pan_gasket_b": "lubrication",
+  "oil_pump_gasket": "lubrication",
+  "oil_pump_cover": "lubrication",
+  "oil_pump_cover_screws": "lubrication",
+  "oil_strainer_gasket": "lubrication",
+  "cam_cover_baffles": "head",
+  "valve_guide_clips": "head",
+  "breather_metal_pipe": "head",
+  "plug_wire_protectors": "electrical_accessory",
+  "cas_housing_cap": "electrical_accessory",
+  "thermostat_case": "cooling",
+  "water_bypass_pipe": "cooling",
+  "water_thermoswitch": "cooling",
+  "thermostat_housing_oring": "cooling",
+  "fuel_rail_insulators": "induction_fuel",
+  "fuel_rail_bolts": "induction_fuel",
+  "throttle_dashpot": "induction_fuel",
+  "starter_brackets": "electrical_accessory",
+  "engine_mount_rubbers": "electrical_accessory"
  },
- "add": ["rod_caps", "oil_strainer_gasket", "breather_metal_pipe", "cas_housing_cap", "water_thermoswitch", "thermostat_housing_oring", "throttle_dashpot"],
+ "add": [
+  "rod_caps",
+  "oil_strainer_gasket",
+  "breather_metal_pipe",
+  "cas_housing_cap",
+  "water_thermoswitch",
+  "thermostat_housing_oring",
+  "throttle_dashpot"
+ ],
  "specs": {
-  "bore_spacing": { "value": 85.5, "tolerance_or_range": "+/-1.5", "confidence": "INFERRED",
+  "bore_spacing": {
+   "value": 85.5,
+   "tolerance_or_range": "+/-1.5",
+   "confidence": "INFERRED",
    "reasoning": "Two independent photo measurements: head gasket scaled on its 80 mm bore (85.2-85.8) and head underside scaled on the 31.0 mm intake valve (85.6). Preferred over 87 +/-1.5 read from a factory perspective drawing.",
-   "conflicts": ["87 +/-1.5 mm from manual drawing B-54."] },
-  "cam_spacing": { "value": 152, "tolerance_or_range": "142-154", "confidence": "INFERRED",
+   "conflicts": [
+    "87 +/-1.5 mm from manual drawing B-54."
+   ]
+  },
+  "cam_spacing": {
+   "value": 152,
+   "tolerance_or_range": "142-154",
+   "confidence": "INFERRED",
    "reasoning": "Factory front views B-13 and B-76, measured three times using the 46-tooth pulley (115.8 mm over the teeth) as the scale: 152, 153.3 and 153.7. Also the value that closes a 145-tooth belt, although the tensioner position absorbs some error.",
-   "conflicts": ["Photo estimates are lower: 142, 145.7 and 149 mm."] },
-  "block_height": { "conflicts": ["Not crank-to-deck: that would need a 46.8 mm compression height against about 31.9 on real pistons. Factory rear view B-67 scales to 221 mm from deck to sump rail. The Mitchell manual and 5xracing both call the number 'deck height'."] },
-  "power": { "conflicts": ["Wikipedia (Mazda B engine) gives 115 hp (85 kW) for US/European 1990-93 cars."] },
-  "hla_diameter": { "confidence": "INVENTED", "reasoning": "Placeholder: no page that could be opened states it. Seen only in search-result text, which does not count as evidence." }
+   "conflicts": [
+    "Photo estimates are lower: 142, 145.7 and 149 mm."
+   ]
+  },
+  "block_height": {
+   "conflicts": [
+    "Not crank-to-deck: that would need a 46.8 mm compression height against about 31.9 on real pistons. Factory rear view B-67 scales to 221 mm from deck to sump rail. The Mitchell manual and 5xracing both call the number 'deck height'."
+   ]
+  },
+  "power": {
+   "conflicts": [
+    "Wikipedia (Mazda B engine) gives 115 hp (85 kW) for US/European 1990-93 cars."
+   ]
+  },
+  "hla_diameter": {
+   "confidence": "INVENTED",
+   "reasoning": "Placeholder: no page that could be opened states it. Seen only in search-result text, which does not count as evidence."
+  }
  },
  "interference_contrary": [
-  { "url": "https://projectjdm.org/wiki/specs/mazda-mx5-miata-na", "says": "Calls both the 1.6 and the 1.8 interference engines, with valve damage if the belt fails", "checked": "2026-12-22" }
+  {
+   "url": "https://projectjdm.org/wiki/specs/mazda-mx5-miata-na",
+   "says": "Calls both the 1.6 and the 1.8 interference engines, with valve damage if the belt fails",
+   "checked": "2026-12-22"
+  }
  ],
  "parts": {
-  "cam_cover_bolts": { "quantity_note": "The catalogue lists 11 (B660-10-244). Photos show 13 fixings: the other 2 are on the front lip and also hold the metal breather pipe, so they are probably a different bolt (INFERRED)." },
-  "cam_cover": { "geometry_note": "Lettering is modelled as recessed (INFERRED). Read as recessed in several listing photos, but a parts seller's guide says raised and two Commons photos do not settle it." },
-  "oil_strainer_gasket": { "oem_name": "GASKET, OIL STRAINER", "oem_number": "0810-14-171A", "quantity": 1, "quantity_basis": "QTY column, Mazda catalogue 1400", "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000", "pn_confidence": "VERIFIED",
-   "pn_source": { "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411", "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933", "says": "0810-14-171A, ASBESTOS, quantity 1", "checked": "2026-12-22" } },
-  "breather_metal_pipe": { "oem_name": "(pipe within the vent hose assembly)", "oem_number": "B61P-13-74XA", "quantity": 1, "quantity_basis": "Part of hose assembly B61P-13-740A", "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000", "pn_confidence": "VERIFIED",
-   "pn_source": { "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411", "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912", "says": "Pipe B61P-13-74XA listed within assembly B61P-13-740A", "checked": "2026-12-22" } },
-  "water_thermoswitch": { "oem_name": "SENSOR, WATER TEMP.", "oem_number": "N350-18-840", "quantity": 1, "quantity_basis": "QTY column, Mazda catalogue 6600-2", "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000", "pn_confidence": "INFERRED",
-   "pn_source": { "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411", "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-2, leaf n1200", "says": "N350-18-840 (Denso) is listed; that the front one is the fan switch is inferred from its O-ring being named 'WATER THERMO SW.'", "checked": "2026-12-22" } },
-  "rod_caps": { "quantity": 4, "quantity_basis": "One per rod; sold only with the rod" }
+  "cam_cover_bolts": {
+   "quantity_note": "The catalogue lists 11 (B660-10-244). Photos show 13 fixings: the other 2 are on the front lip and also hold the metal breather pipe, so they are probably a different bolt (INFERRED)."
+  },
+  "cam_cover": {
+   "geometry_note": "CONTESTED. The lettering is modelled as raised: the project owner says it stands proud, pointing to the habit of taping the letters before painting, and a parts seller's guide says raised too. Against that, in close-up listing photos (reference photos 2 and 4) the visible letter walls are on the far side of each stroke, which is how cut-in letters look, and taping works on either. To switch, set model.cover_lettering to \"recessed\" in research/overrides.json and rebuild."
+  },
+  "oil_strainer_gasket": {
+   "oem_name": "GASKET, OIL STRAINER",
+   "oem_number": "0810-14-171A",
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000",
+   "pn_confidence": "VERIFIED",
+   "pn_source": {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+    "says": "0810-14-171A, ASBESTOS, quantity 1",
+    "checked": "2026-12-22"
+   }
+  },
+  "breather_metal_pipe": {
+   "oem_name": "(pipe within the vent hose assembly)",
+   "oem_number": "B61P-13-74XA",
+   "quantity": 1,
+   "quantity_basis": "Part of hose assembly B61P-13-740A",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000",
+   "pn_confidence": "VERIFIED",
+   "pn_source": {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912",
+    "says": "Pipe B61P-13-74XA listed within assembly B61P-13-740A",
+    "checked": "2026-12-22"
+   }
+  },
+  "water_thermoswitch": {
+   "oem_name": "SENSOR, WATER TEMP.",
+   "oem_number": "N350-18-840",
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 6600-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000",
+   "pn_confidence": "INFERRED",
+   "pn_source": {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-2, leaf n1200",
+    "says": "N350-18-840 (Denso) is listed; that the front one is the fan switch is inferred from its O-ring being named 'WATER THERMO SW.'",
+    "checked": "2026-12-22"
+   }
+  },
+  "rod_caps": {
+   "quantity": 4,
+   "quantity_basis": "One per rod; sold only with the rod"
+  }
+ },
+ "dims": {
+  "cylinder_head": {
+   "cam_spacing": {
+    "value": 152,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory front view B-76, chosen because it lets a 145-tooth belt close",
+    "error": "142-154; photo measurement gave 145.5"
+   },
+   "cam_centre_above_crank": {
+    "value": 342,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "factory front view B-76, chosen because it lets a 145-tooth belt close and leaves room for the hydraulic lifter",
+    "error": "+/-7; photo measurement gave 333"
+   }
+  },
+  "cam_cover": {
+   "lettering_relief": {
+    "value": 1.2,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "filler",
+    "error": null
+   }
+  },
+  "pistons": {
+   "valve_relief_travel": {
+    "value": 9,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "how far a valve may drop with the piston at the top before touching; chosen so that full lift clears, following the sources that call the engine non-interference",
+    "error": null
+   },
+   "overall_height": {
+    "value": 55,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "longest skirt that clears the 67 mm counterweights at bottom dead centre",
+    "error": "+/-3"
+   }
+  },
+  "intake_valve_springs": {
+   "outer_diameter": {
+    "value": 24,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "fits inside the 30 mm lifter",
+    "error": null
+   },
+   "wire": {
+    "value": 3.4,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "filler",
+    "error": null
+   }
+  },
+  "exhaust_valve_springs": {
+   "outer_diameter": {
+    "value": 24,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "fits inside the 30 mm lifter",
+    "error": null
+   },
+   "wire": {
+    "value": 3.4,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "filler",
+    "error": null
+   }
+  },
+  "main_bearing_caps": {
+   "width_z": {
+    "value": 104,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "by eye from reference photo 8 (underside of a bare block)",
+    "error": "+/-10"
+   },
+   "bolt_spacing_z": {
+    "value": 76,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "by eye from reference photo 8 (underside of a bare block)",
+    "error": "+/-6"
+   },
+   "thickness_x": {
+    "value": 17.8,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "space between the crank webs",
+    "error": null
+   }
+  },
+  "oil_pan_baffle": {
+   "arc_radius": {
+    "value": 90,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "clears the connecting rods' sweep",
+    "error": null
+   }
+  }
+ },
+ "dims_drop": {
+  "cam_cover": [
+   "lettering_depth"
+  ]
+ },
+ "model": {
+  "_comment": "Switches read by the geometry build.",
+  "cover_lettering": "raised"
  }
 }

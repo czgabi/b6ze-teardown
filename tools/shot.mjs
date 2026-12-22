@@ -1,0 +1,5 @@
+// Screenshot of the progress viewer without a window. Needs `node tools/serve.mjs` running.
+// node tools/shot.mjs out.png "m=bottom&view=front&only=crankshaft&th=90&cut=+z:0&zoom=.6" [WxH]
+import { spawnSync } from 'node:child_process'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+const [out, qs = '', wh = '1100x800'] = process.argv.slice(2), base = process.env.SHOT_BASE || 'http://localhost:5178/'; const exe = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe'].find(f => fs.existsSync(f)); const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'b6shot-'));
+const r = spawnSync(exe, ['--headless=new', '--no-first-run', '--disable-extensions', '--hide-scrollbars', '--enable-unsafe-swiftshader', `--user-data-dir=${prof}`, `--window-size=${wh.replace('x', ',')}`, '--virtual-time-budget=9000', `--screenshot=${path.resolve(out)}`, base + '?ui=0&' + qs], { encoding: 'utf8', timeout: 90000 }); fs.rmSync(prof, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); console.log(fs.existsSync(out) ? 'saved ' + out : 'failed ' + (r.stderr || r.error)); 

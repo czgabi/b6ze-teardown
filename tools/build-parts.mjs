@@ -34,6 +34,8 @@ const geomRating = g => { const r = norm(g.geom_confidence); if (r !== 'INFERRED
 // What the best size on a part rests on, so that INVENTED can be read honestly.
 const sizeBasis = g => { const D = Object.values(g.dimensions || {}).filter(Boolean); if (!g.dimensions) return 'none'; if (geomRating(g) !== 'INVENTED') return 'measured or factory';
   return D.some(d => /by eye/.test(d.method || '')) ? 'by eye from a figure or photo' : 'filler'; };
+// Dimensions changed after Phase 1, each with its reason.
+for (const [id, set] of Object.entries(ov.dims || {})) { const g = pick(G, id); if (!g.dimensions) throw new Error('dims override for unknown shape ' + id); Object.assign(g.dimensions, set); for (const k of ov.dims_drop?.[id] || []) delete g.dimensions[k]; }
 const parts = [], excluded = [];
 for (const [id, group] of order) {
   const { pn_confidence, pn_source, ...o } = ov.parts[id] || {}, m = pick(M, id), g = pick(G, id);
@@ -71,7 +73,7 @@ const out = {
   },
   axes: geo.axes, specs: spec.specs, torques: spec.torques, tightening_sequences: spec.tightening_sequences, standard_bolt_table: spec.standard_bolt_table,
   disassembly_sequence: spec.disassembly_sequence, oil_flow: spec.oil_flow, coolant_flow: spec.coolant_flow, air_exhaust_flow: spec.air_exhaust_flow,
-  interference: spec.interference, fasteners: spec.fasteners, cad: geo.cad, reference_photos: geo.photos, excluded, out_of_scope: ov.out_of_scope, parts,
+  interference: spec.interference, fasteners: spec.fasteners, cad: geo.cad, reference_photos: geo.photos, model: ov.model, excluded, out_of_scope: ov.out_of_scope, parts,
 };
 fs.writeFileSync(new URL('../parts.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
 console.log(JSON.stringify(out.meta.counts, null, 1), 'excluded:', excluded.map(e => e.id).join(', '));
