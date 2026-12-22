@@ -55,7 +55,7 @@ Most materials are inferred from normal practice.
 - Engine mounts, water inlet and bypass pipes, dipstick, exhaust manifold and heat shield outline, intake manifold bracket, starter: B-79 to B-83. Drain plug and sump: D-7, D-8. Thermostat hoses: E-8.
 - Head, rear water outlet and thermostat port: photos of a bare head from a seller, year not stated, with the camera position solved from known points.
 - How far the heat shield and exhaust pipes stand out from the head, and the breather hose: one photo of a complete 1.6 in a car, camera solved on 12 cover bolts, average error 5 pixels in 1,024, so about 10 mm. No drawing shows this side-on.
-- Removal directions of the timing covers, seal plate and water pump pulley: chosen so that the parts clear each other. The manual does not state them.
+- Removal directions of the timing covers, seal plate and water pump pulley, and the way the two lower exhaust nuts drop out behind the pipes: chosen so that the parts clear each other. The manual does not state them.
 
 ## Conflicts
 1. **Snapped belt.** Reported non-interference by Wikipedia and in owner answers; unmarked in Mitchell's table and absent from an AERA/Gates list, both of which say they are incomplete. projectjdm.org calls it an interference engine. No factory statement and no measured piston-to-valve clearance was found.
@@ -77,6 +77,8 @@ Most materials are inferred from normal practice.
 15. **Sump bolt spacing.** Drawings B-80 and B-82 agree on the spacing used in the model. One figure on D-8 fits it; another on the same page fits wider spacing better.
 16. **Middle timing cover.** One catalogue figure shows ribs, B-38 shows a smooth front. The model has the smooth front; the ribs are probably inside.
 17. **Throttle position sensor.** Drawn square in the manual; the model has a round one. Photos seen so far do not settle it.
+18. **Heat shield.** The catalogue lists two: B61P-13-380A up to VIN 130310, B61P-13-380B with an extra bracket (13-468) from there. No source says which one it shows. The model takes its outline and four bolts from B-83 (figure 257) and its depth from a photo of a car whose shield shows no upper bolts, so it may mix the two. Below the hand mark the photo hides the shield, and its depth there is a fit.
+19. **Water hoses on the timing belt job.** B-12 lists one item but draws two hoses at the thermostat housing. The job planner takes both off.
 
 ## Fasteners
 One shape per size and kind, taken from JIS tables (flange bolts M6-M12: two sources) and used for every bolt of that size. `research/fasteners.json` holds the tables and 83 entries for this engine.

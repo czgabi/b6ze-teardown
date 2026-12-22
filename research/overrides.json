@@ -1380,7 +1380,7 @@
   },
   "exhaust_manifold_heat_shield": {
    "description": "One pressed shell in the shape of a T: a band over all four ports and a tongue that leans rearward over the collector. Rolled edge. An embossed do-not-touch hand with the word HOT sits in the middle. Four bolts.",
-   "reasoning": "Outline and bolts from the factory drawing B-83 (figure 05U0BX-257), about +/-15 mm. Depth from one engine bay photo with its camera solved, about +/-10 mm; below Y 118 the photo hides it, so that depth is a fit. The car in the photo shows no upper bolts, so it may carry the other of the two shields in the catalogue (380A and 380B).",
+   "reasoning": "Outline and bolts from the factory drawing B-83 (figure 05U0BX-257), about +/-15 mm. Depth from one engine bay photo with its camera solved, about +/-10 mm; below Y 118 the photo hides it, so that depth is a fit. The car in the photo shows no upper bolts, so it may carry the other of the two shields: the catalogue changes from 380A to 380B at VIN 130310, and which one each source shows is not known.",
    "position": "Starts at the head just under the cam cover edge (Y about 312, Z about 115) and slopes out like a roof over the pipes, to Z about +205 at mid height and about +230 at the foot."
   },
   "oil_drain_plug": {
