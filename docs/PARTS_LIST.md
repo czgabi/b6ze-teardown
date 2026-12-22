@@ -63,9 +63,9 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 | Valve stem seals | B660-10-155 | 16 | VERIFIED | INFERRED | measured or factory |
 | Valve seats | not found | 16 | NOT FOUND | INFERRED | measured or factory |
 | Cam cover | B61P-10-210C | 1 | VERIFIED | INFERRED | measured or factory |
-| Cam cover gasket | B61P-10-235 | 1 | VERIFIED | INVENTED | filler |
+| Cam cover gasket | B61P-10-235 | 1 | VERIFIED | INFERRED | measured or factory |
 | Cam cover bolts | B660-10-244 | 11 | VERIFIED | INFERRED | measured or factory |
-| Oil filler cap | 0453-10-250A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Oil filler cap | 0453-10-250A | 1 | VERIFIED | INFERRED | measured or factory |
 | PCV valve | BP05-13-890 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Breather hose | B61P-13-740A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Cam cover baffles | B61P-10-22X | 2 | VERIFIED | INVENTED | filler |
@@ -89,16 +89,16 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 | Idler bolt | 99796-1045 | 1 | VERIFIED | INFERRED | measured or factory |
 | Crank centre bolt | B630-11-406C | 1 | VERIFIED | INFERRED | measured or factory |
 | Crank pulley | B6S7-11-401A | 1 | VERIFIED | INFERRED | measured or factory |
-| Crank pulley bolts, small | B631-11-405 | 4 | VERIFIED | INVENTED | by eye from a figure or photo |
-| Timing belt guide plate | B541-11-404 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
-| Upper timing belt cover | B61P-10-510 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
-| Middle timing belt cover | B660-10-521B | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Crank pulley bolts, small | B631-11-405 | 4 | VERIFIED | INFERRED | measured or factory |
+| Timing belt guide plate | B541-11-404 | 1 | VERIFIED | INFERRED | measured or factory |
+| Upper timing belt cover | B61P-10-510 | 1 | VERIFIED | INVENTED | filler |
+| Middle timing belt cover | B660-10-521B | 1 | VERIFIED | INVENTED | filler |
 | Lower timing belt cover | B660-10-501D | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Timing belt cover gaskets | B61P-10-512 | 5 | VERIFIED | INVENTED | filler |
-| Timing belt cover bolts | 99796-0625B | not found | VERIFIED | INVENTED | by eye from a figure or photo |
+| Timing belt cover bolts | 99796-0625B | not found | VERIFIED | INVENTED | filler |
 | Front main seal | B630-10-602 | 1 | VERIFIED | INFERRED | measured or factory |
-| Crank pulley plate | B630-11-408B | 1 | VERIFIED | INVENTED | filler |
-| Timing belt outer plate | B631-11-414 | 1 | VERIFIED | INVENTED | filler |
+| Crank pulley plate | B630-11-408B | 1 | VERIFIED | INFERRED | measured or factory |
+| Timing belt outer plate | B631-11-414 | 1 | VERIFIED | INFERRED | measured or factory |
 | Timing belt backing plate | B61P-10-540B | 1 | VERIFIED | INVENTED | filler |
 
 ## Lubrication (21)
@@ -132,18 +132,18 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Water pump | 8AB8-15-010 | 1 | VERIFIED | INFERRED | measured or factory |
-| Water pump gasket | B621-15-116A | 1 | VERIFIED | INVENTED | filler |
+| Water pump gasket | B621-15-116A | 1 | VERIFIED | INFERRED | measured or factory |
 | Water pump pulley | B366-15-131A | 1 | VERIFIED | INFERRED | measured or factory |
 | Water pump pulley bolts | 99794-0612 | not found | VERIFIED | INFERRED | measured or factory |
-| Thermostat | 8AN1-15-171 | 1 | VERIFIED | INVENTED | filler |
+| Thermostat | 8AN1-15-171 | 1 | VERIFIED | INFERRED | measured or factory |
 | Thermostat housing | B61P-15-172 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
-| Thermostat gasket | B621-15-173 | 1 | VERIFIED | INVENTED | filler |
-| Coolant inlet pipe | B61P-15-160 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Thermostat gasket | B621-15-173 | 1 | VERIFIED | INFERRED | measured or factory |
+| Coolant inlet pipe | B61P-15-160 | 1 | VERIFIED | INFERRED | measured or factory |
 | Rear coolant outlet | B61P-15-179A | 1 | VERIFIED | INFERRED | measured or factory |
-| Coolant temperature sensor | 8574-18-840 | 1 | INFERRED | INVENTED | filler |
+| Coolant temperature sensor | 8574-18-840 | 1 | INFERRED | INFERRED | measured or factory |
 | Thermostat case | B61P-15-176B | 1 | INFERRED | INVENTED | filler |
-| Coolant bypass pipe | B61P-15-290B | 1 | VERIFIED | INVENTED | filler |
-| Radiator fan switch | N350-18-840 | 1 | INFERRED | INVENTED | filler |
+| Coolant bypass pipe | B61P-15-290B | 1 | VERIFIED | INFERRED | measured or factory |
+| Radiator fan switch | N350-18-840 | 1 | INFERRED | INFERRED | measured or factory |
 | Thermostat housing O-ring | not found | not found | NOT FOUND | INVENTED | filler |
 | Coolant bypass hose, thermostat to pump inlet | B61P-15-261A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
@@ -195,9 +195,9 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 | Spark plugs | BP03-18-110 | 4 | VERIFIED | INVENTED | filler |
 | Cam angle sensor | B61P-18-230 | 1 | VERIFIED | INFERRED | measured or factory |
 | Cam angle sensor O-ring | 99541-03801 | 1 | VERIFIED | INFERRED | measured or factory |
-| Alternator | B61P-18-300D | 1 | VERIFIED | INVENTED | filler |
+| Alternator | B61P-18-300D | 1 | VERIFIED | INFERRED | measured or factory |
 | Alternator adjuster strap | B61P-18-360A | 1 | VERIFIED | INVENTED | filler |
-| Alternator belt | B6S7-18-381B | 1 | VERIFIED | INVENTED | filler |
+| Alternator belt | B6S7-18-381B | 1 | VERIFIED | INFERRED | measured or factory |
 | Starter motor | B61R-18-400A | 1 | VERIFIED | INFERRED | measured or factory |
 | Front lifting eye | B660-10-561 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Rear lifting eye | B61P-10-565 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
@@ -205,5 +205,5 @@ Generated from parts.json by `npm run list`. 166 parts. Bearings and rings are s
 | Right engine mount bracket | NA01-39-020 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Plug lead holders | B660-10-241 | 2 | VERIFIED | INVENTED | filler |
 | Starter brackets | B61P-18-410 | 2 | VERIFIED | INVENTED | filler |
-| Engine mount rubbers | NA01-39-040 | 2 | VERIFIED | INVENTED | filler |
+| Engine mount rubbers | NA01-39-040 | 2 | VERIFIED | INFERRED | measured or factory |
 | Cam angle sensor housing cap | not found | not found | NOT FOUND | INFERRED | measured or factory |

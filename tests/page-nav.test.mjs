@@ -2,7 +2,8 @@
 import { test, before, after } from 'node:test'; import assert from 'node:assert/strict'; import { open } from '../tools/browser.mjs';
 const page = new URL('../index.html', import.meta.url).href, X = 'window.__exhibit', A = 'window.app', wait = ms => new Promise(r => setTimeout(r, ms)); let b;
 before(async () => { b = await open(page, { width: 1440, height: 900, gpu: true }); await b.until(`${X}?.ready`); }); after(() => b?.close());
-const load = async q => { b.errors.length = 0; await b.ev('window.__old = 1'); await b.cdp('Page.navigate', { url: page + q }); await b.until(`!window.__old && ${X}?.ready`, 40000); return st(); }, st = () => b.ev(`${X}.getState()`), clean = async tag => { assert.deepEqual(await b.ev(`${X}.errors`), [], tag); assert.deepEqual(b.errors, [], tag); };
+let nth = 0; // a number of its own in every address, so that each one is a real reload
+const load = async q => { { const [s, h] = q.split("#"); q = `${s ? s + "&" : "?"}n=${++nth}${h === undefined ? "" : "#" + h}`; } b.errors.length = 0; await b.ev('window.__old = 1'); await b.cdp('Page.navigate', { url: page + q }); await b.until(`!window.__old && ${X}?.ready`, 40000); return st(); }, st = () => b.ev(`${X}.getState()`), clean = async tag => { assert.deepEqual(await b.ev(`${X}.errors`), [], tag); assert.deepEqual(b.errors, [], tag); };
 
 test('what to do stands near the top of every step card, both ways; nothing loud is folded without a count', async () => { await load('?mode=guide');
   const r = await b.ev(`(async () => { const bad = []; for (const d of ['off', 'on']) { ${X}.setDirection(d); for (let i = 0; i < 45; i++) { ${X}.setStep(i, d === 'on' ? 1 : 0); await new Promise(r => setTimeout(r, 15)); const w = document.querySelector('#card .what'), y = Math.round(w.getBoundingClientRect().top); if (y > 480) bad.push([d, i + 1, y]); } } return bad; })()`); assert.equal(JSON.stringify(r), '[]');
