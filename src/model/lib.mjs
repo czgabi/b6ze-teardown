@@ -1,5 +1,5 @@
 // Solid modelling helpers on top of manifold-3d. Engine axes: X rearward, Y up, Z exhaust side. Millimetres.
-import Module from 'manifold-3d';
+import Module from 'manifold-3d'; import { standard, once } from './fasteners.mjs';
 export const wasm = await Module(); wasm.setup();
 export const { Manifold, CrossSection, Mesh } = wasm;
 const { PI, sin, cos, sqrt, hypot, abs, min, max } = Math; export const RAD = PI / 180;
@@ -129,16 +129,19 @@ export const S = {
 // ---- fasteners. Built along +Y: seat at y = 0, head above, shank below. ----
 export const pitchOf = d => d <= 4.5 ? .7 : d <= 5.5 ? .8 : d <= 7 ? 1 : d <= 12.5 ? 1.25 : 1.5; // JIS pitches common on this engine
 const threadProfile = (y0, y1, d) => { const P = pitchOf(d), n = Math.max(1, Math.round((y1 - y0) / P)), h = (y1 - y0) / n, o = []; for (let i = 0; i < n; i++) o.push([y0 + i * h, d / 2 - .02], [y0 + (i + .5) * h, d / 2 - P * .54]); return o; };
-export function bolt({ d, L, af, head = d * .65, flange = 0, washer = 0, finish = 'phosphate', headFinish, thread = true, pointed = true, twelve = false }) {
+// Standard heads come from the shared catalogue; pass special: true for a head the engine really has different.
+export function bolt(a) { const s = a.special ? null : standard('bolt', a), b = s ? { ...a, af: s.s, head: s.k - (a.flange && s.c ? s.c : 0), ...(a.flange && s.dc ? { flange: s.dc } : {}) } : a; return once('bolt', b, () => makeBolt(b)); }
+export function nut(a) { const s = a.special ? null : standard('nut', a), b = s ? { ...a, af: s.s, h: s.m || s.k || a.h, ...(a.flange && s.dc ? { flange: s.dc } : {}) } : a; return once('nut', b, () => makeNut(b)); }
+function makeBolt({ d, L, af, head = d * .65, flange = 0, washer = 0, finish = 'phosphate', headFinish, thread = true, pointed = true, twelve = false }) {
   const parts = []; let hexC = hexCs(af); if (twelve) hexC = hexC.add(hexC.rotate(30));
   const fh = flange ? max(1.2, d * .18) : 0; const hx = prism(hexC, head + fh, 0).intersect(lathe([[0, af * .62], [head + fh - af * .07, af * .62], [head + fh, af * .49]], 36)); parts.push(toY(hx));
   if (flange) parts.push(latheY([[0, flange / 2 - .3], [.3, flange / 2], [fh * .7, flange / 2], [fh * 1.6, af / 2]], 32));
   if (washer) parts.push(latheY([[0, washer / 2], [1.4, washer / 2]], 32));
   const c = pitchOf(d) * .9, prof = [[-L, d / 2 - c]]; const top = -min(L * .35, d * 1.2); if (thread) prof.push(...threadProfile(-L + c, top, d)); prof.push([top, d / 2 - .02], [0.01, d / 2 - .02]);
   parts.push(latheY(prof, 12)); return fin(U(parts), finish); }
-export function nut({ d, af, h = d * .85, flange = 0, finish = 'phosphate' }) { const m = toY(prism(hexCs(af), h, 0).intersect(lathe([[0, af * .56], [af * .035, af * .6], [h - af * .06, af * .62], [h, af * .49]], 36))); return fin(cut(flange ? U(m, latheY([[0, flange / 2], [1.4, flange / 2], [2.2, af / 2]], 32)) : m, cylY(-1, h + 1, d / 2 + .03, 0, 0, 20)), finish); }
-export const washerY = (od, id, t, finish = 'steel') => fin(latheRing([[0, id / 2], [0, od / 2 - .25], [.25, od / 2], [t - .25, od / 2], [t, od / 2 - .25], [t, id / 2]], 40).transform(ZY), finish);
-export const stud = (d, L, finish = 'steel') => { const c = pitchOf(d) * .9, prof = [...threadProfile(0, L - c, d), [L - c, d / 2 - .02], [L, d / 2 - c]]; return fin(latheY(prof, 16), finish); };
+function makeNut({ d, af, h = d * .85, flange = 0, finish = 'phosphate' }) { const m = toY(prism(hexCs(af), h, 0).intersect(lathe([[0, af * .56], [af * .035, af * .6], [h - af * .06, af * .62], [h, af * .49]], 36))); return fin(cut(flange ? U(m, latheY([[0, flange / 2], [1.4, flange / 2], [2.2, af / 2]], 32)) : m, cylY(-1, h + 1, d / 2 + .03, 0, 0, 20)), finish); }
+export const washerY = (od, id, t, finish = 'steel') => once('washer', [od, id, t, finish], () => fin(latheRing([[0, id / 2], [0, od / 2 - .25], [.25, od / 2], [t - .25, od / 2], [t, od / 2 - .25], [t, id / 2]], 40).transform(ZY), finish));
+export const stud = (d, L, finish = 'steel') => once('stud', [d, L, finish], () => { const c = pitchOf(d) * .9, prof = [...threadProfile(0, L - c, d), [L - c, d / 2 - .02], [L, d / 2 - c]]; return fin(latheY(prof, 16), finish); });
 
 // ---- toothed pulley outline, round teeth ----
 export function toothOutline(teeth, pitch, ro, phase = 0) { let c = circ(ro, 0, 0, teeth * 4); const g = []; const R = teeth * pitch / (2 * PI); for (let i = 0; i < teeth; i++) { const a = (i + phase) * 2 * PI / teeth; g.push(circ(pitch * .315, (R - .9) * sin(a), (R - .9) * cos(a), 12)); } return c.subtract(u2(g)); }

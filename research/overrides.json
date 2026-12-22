@@ -755,6 +755,24 @@
     "method": "Miki Press book on the NA (sample pages), printed p. 59",
     "error": null
    }
+  },
+  "spring_retainers_upper": {
+   "outer_diameter": {
+    "value": 26.4,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "must cover the 26.1 mm spring and still clear the inside of the 30 mm lifter",
+    "error": "+/-0.5"
+   }
+  },
+  "spring_seats_lower": {
+   "outer_diameter": {
+    "value": 26.4,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "must cover the 26.1 mm spring and still clear the inside of the 30 mm lifter",
+    "error": "+/-0.5"
+   }
   }
  },
  "dims_drop": {

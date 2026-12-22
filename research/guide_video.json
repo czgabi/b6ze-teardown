@@ -220,7 +220,7 @@
    ],
    "opened": true,
    "transcript_read": true,
-   "why": "Best single overview of the whole teardown: a 192,000 mile 1.6 stripped to the block on a stand, with wear pointed out. The narrator says it has the later crank.",
+   "why": "Best single overview of the whole teardown: a 192,000 mile 1.6 stripped to the block on a stand, with wear pointed out. He wants the crank from it, which suggests the later type.",
    "checked": "2026-12-22"
   },
   {
@@ -437,8 +437,7 @@
    "language": "en",
    "engine": "NA, unclear",
    "steps": [
-    "exhaust",
-    "guides"
+    "exhaust"
    ],
    "opened": true,
    "transcript_read": true,
@@ -1125,7 +1124,7 @@
     "text": "There is very little room between the sensor and the bulkhead in the car. Move the coil pack out of the way first.",
     "kind": "tip",
     "when": "off",
-    "confidence": "VERIFIED",
+    "confidence": "SINGLE SOURCE",
     "applies": "all NA",
     "sources": [
      {
@@ -1164,7 +1163,7 @@
     ]
    },
    {
-    "text": "The two drive lugs differ, so the sensor only engages the cam one way. If it will not seat, turn the shaft half a turn; do not force it.",
+    "text": "The two drive lugs differ, so the sensor only engages the cam one way. If it will not seat, it is probably half a turn out; do not force it.",
     "kind": "check",
     "when": "on",
     "confidence": "VERIFIED",
@@ -1885,9 +1884,9 @@
   ],
   "cam_cover": [
    {
-    "text": "Loosen the cover bolts a little at a time in a criss-cross pattern. Do not take one right out while the others are tight; the cover can crack.",
+    "text": "Loosen and tighten the cover bolts a little at a time, crossing from side to side. One video warns that taking bolts right out one by one can crack the cover.",
     "kind": "order",
-    "when": "off",
+    "when": "both",
     "confidence": "VERIFIED",
     "applies": "all NA",
     "sources": [
@@ -2302,9 +2301,9 @@
     ]
    },
    {
-    "text": "A bar bolted to two of the small pulley holes holds the crank while you turn the centre bolt. In both videos it rests against the alternator area.",
+    "text": "A holding tool on the crank, resting against the alternator, stops it turning while you work on the centre bolt. One owner made his from a bar and two spare bolts in the small pulley holes.",
     "kind": "tip",
-    "when": "off",
+    "when": "both",
     "confidence": "VERIFIED",
     "applies": "1.6",
     "sources": [
@@ -2327,7 +2326,7 @@
     ]
    },
    {
-    "text": "Loctite 660 on a worn keyway is a gamble. One owner found the pulley had moved after about 1,000 miles and had to repeat it. He blamed a gap too wide for the compound and possibly an oil leak.",
+    "text": "Loctite 660 on a worn keyway is a gamble. One owner found the pulley had moved after about 1,000 miles. He did it again with metal shims in the gap, and in May 2022 he reported the car was still running.",
     "kind": "caution",
     "when": "both",
     "confidence": "SINGLE SOURCE",
@@ -2338,7 +2337,7 @@
       "title": "Miata Timing Belt Job + Short Nose Crank Wobble Repair With Loctite 660! Jimmy Has No Garage Ep.14 (Jimmy Has No Garage)",
       "type": "video",
       "where": "description",
-      "says": "Reports the marks no longer lined up after about 1,000 miles.",
+      "says": "Edits of September 2020 and May 2022: marks moved after about 1,000 miles; later still running after the second repair.",
       "checked": "2026-12-22"
      },
      {
@@ -2921,7 +2920,7 @@
       "url": "https://www.youtube.com/watch?v=t8mzKnWDLRA",
       "title": "NA 1.6 Miata Head Rebuild + Exhintake (Connor's Corner)",
       "type": "video transcript",
-      "where": "3:35",
+      "where": "4:00",
       "says": "All 16 exhaust valves from both heads were pitted.",
       "checked": "2026-12-22"
      }
@@ -3532,14 +3531,14 @@
     "kind": "check",
     "when": "on",
     "confidence": "VERIFIED",
-    "applies": "1.6",
+    "applies": "unclear",
     "sources": [
      {
       "url": "https://www.youtube.com/watch?v=E7X0rNitmJ8",
       "title": "Bottom End Assembly - 500HP 1.6L Forged Miata Engine Build Pt.1 (Caveman Mechanic)",
       "type": "video transcript",
       "where": "11:23",
-      "says": "Dot to the front.",
+      "says": "Dot to the front (aftermarket pistons).",
       "checked": "2026-12-22"
      },
      {
@@ -3547,7 +3546,7 @@
       "title": "Miata Piston & Rod Install Guide (BuildingTheEXOCET)",
       "type": "video transcript",
       "where": "0:47",
-      "says": "F stands for front.",
+      "says": "F stands for front (1.8 pistons).",
       "checked": "2026-12-22"
      }
     ]
@@ -3666,10 +3665,10 @@
     ]
    },
    {
-    "text": "The grooves in the thrust washers face outwards, away from the cap.",
+    "text": "The side of the thrust washer with the grooves faces outwards, toward the crank.",
     "kind": "check",
     "when": "on",
-    "confidence": "SINGLE SOURCE",
+    "confidence": "INFERRED",
     "applies": "unclear",
     "sources": [
      {
@@ -3677,10 +3676,11 @@
       "title": "How to install a Miata Crankshaft and Main Bearings (The Daily Drift)",
       "type": "video transcript",
       "where": "23:18",
-      "says": "Grooved side to the outside. The caption wording is rough here.",
+      "says": "Says the little \"hooks\" go to the outside, on the outer face.",
       "checked": "2026-12-22"
      }
-    ]
+    ],
+    "reasoning": "The video says hooks, not grooves. That this means the oil grooves is our reading of it. Confirm in the factory manual."
    },
    {
     "text": "Bearing shells with an oil hole go in the block, lined up with the oil passage. Fit them dry on the back and oil only the running face.",
@@ -3711,6 +3711,14 @@
       "type": "video transcript",
       "where": "7:31",
       "says": "Shells go in dry on a clean surface.",
+      "checked": "2026-12-22"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=kEBBnqaTjL4",
+      "title": "Miata Piston & Rod Install Guide (BuildingTheEXOCET)",
+      "type": "video transcript",
+      "where": "4:23",
+      "says": "Rod shell goes in dry too (1.8).",
       "checked": "2026-12-22"
      }
     ]
@@ -3752,7 +3760,7 @@
   ],
   "oil_jets": [
    {
-    "text": "Fit the oil jets before the crank goes in. There is no good access to them afterwards.",
+    "text": "Fit the oil jets before the crank goes in. One builder does it first because he doubts there is room for tools afterwards.",
     "kind": "order",
     "when": "on",
     "confidence": "VERIFIED",
@@ -4025,7 +4033,7 @@
       "url": "https://www.youtube.com/watch?v=PLy0x8dlKis",
       "title": "1.6L/1.8L Miata Crankshaft Saver Keyway Repair (Permanent Fix) (Melted Piston)",
       "type": "video transcript",
-      "where": "4:44",
+      "where": "4:19",
       "says": "Uses blue Loctite (later nose)",
       "checked": "2026-12-22"
      }
@@ -4054,6 +4062,50 @@
     }
    ],
    "note": "The video applies the cam pulley figure to these bolts. Most of that range is above the factory maximum."
+  },
+  {
+   "topic": "Is Loctite on a worn short-nose keyway a real repair?",
+   "steps": [
+    "crank_sprocket"
+   ],
+   "severity": "medium",
+   "parts_json": "not a torque",
+   "positions": [
+    {
+     "value": "Possible if the damage is small, otherwise repair or replace the engine",
+     "source": {
+      "url": "https://www.youtube.com/watch?v=tqHuZDkIY0M",
+      "title": "Short Nose vs Long nose vs Big Nose 1.6 Cranks! - 4K - FM Live 9-12-24 (Flyin' Miata)",
+      "type": "video transcript",
+      "where": "19:41",
+      "says": "Possible if the damage is small, otherwise repair or replace the engine",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "value": "First attempt slipped, the second with shims held for a track day",
+     "source": {
+      "url": "https://www.youtube.com/watch?v=0w1zSqx9UAM",
+      "title": "Miata Loctite Fix Follow Up after 1000 miles... (Jimmy Has No Garage)",
+      "type": "video transcript",
+      "where": "2:23",
+      "says": "First attempt slipped, the second with shims held for a track day",
+      "checked": "2026-12-22"
+     }
+    },
+    {
+     "value": "A failed short-nose crank has to be replaced",
+     "source": {
+      "url": "https://www.youtube.com/watch?v=lXh-noWPZ1o",
+      "title": "90-93 Mazda Miata Mx5 1.6L B6-DOHC 192K Mile Complete Engine Teardown (I Do Cars)",
+      "type": "video transcript",
+      "where": "2:23",
+      "says": "A failed short-nose crank has to be replaced",
+      "checked": "2026-12-22"
+     }
+    }
+   ],
+   "note": "Opinions differ and the evidence is one car. Treat it as a stopgap."
   },
   {
    "topic": "Order of key and timing pulley when refitting",
