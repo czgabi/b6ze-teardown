@@ -46114,26 +46114,7 @@
    "material_confidence": "INFERRED",
    "material_reasoning": "Assumed from normal practice for this kind of part; no source opened states it for this engine.",
    "function": "Front case and cover that hold the thermostat and fan switch.",
-   "failures": [
-    {
-     "title": "Neck O-ring leak",
-     "symptoms": "Coolant at the front of the head.",
-     "cause": "O-ring hardens.",
-     "remedy": "Replace with the belt.",
-     "confidence": "SINGLE SOURCE",
-     "sources": [
-      {
-       "url": "https://flyinmiata.com/en-ca/products/na6-short-nose-timing-belt-kit",
-       "says": "Almost every car needs new tensioner and idler pulleys at belt time; the tensioner spring only sets position and is not fatigued. Kit includes cam, crank, cover, thermostat-neck and sensor seals.",
-       "checked": "2026-12-22",
-       "type": "web",
-       "accessed_via": "page text read in full",
-       "access_note": "HTTP 200 to a direct text fetch on 2026-12-22."
-      }
-     ],
-     "note": "Only shown by its inclusion in a vendor's belt kit."
-    }
-   ],
+   "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
     "geometry": "INVENTED"
@@ -46198,16 +46179,6 @@
      "leaf": null,
      "image": null,
      "says": "Pump set with rubber seal strip, gasket and inlet gasket; pulley; thermostat set, cover and case; rear water outlet. Gaskets non-asbestos.",
-     "checked": "2026-12-22",
-     "accessed_via": "page text read in full"
-    },
-    {
-     "for": "failure: Neck O-ring leak",
-     "url": "https://flyinmiata.com/en-ca/products/na6-short-nose-timing-belt-kit",
-     "page": null,
-     "leaf": null,
-     "image": null,
-     "says": "Almost every car needs new tensioner and idler pulleys at belt time; the tensioner spring only sets position and is not fatigued. Kit includes cam, crank, cover, thermostat-neck and sensor seals.",
      "checked": "2026-12-22",
      "accessed_via": "page text read in full"
     },
@@ -54889,7 +54860,26 @@
    "material_confidence": "NOT FOUND",
    "material_reasoning": null,
    "function": "not found",
-   "failures": [],
+   "failures": [
+    {
+     "title": "Neck O-ring leak",
+     "symptoms": "Coolant at the front of the head.",
+     "cause": "O-ring hardens.",
+     "remedy": "Replace with the belt.",
+     "confidence": "SINGLE SOURCE",
+     "sources": [
+      {
+       "url": "https://flyinmiata.com/en-ca/products/na6-short-nose-timing-belt-kit",
+       "says": "Almost every car needs new tensioner and idler pulleys at belt time; the tensioner spring only sets position and is not fatigued. Kit includes cam, crank, cover, thermostat-neck and sensor seals.",
+       "checked": "2026-12-22",
+       "type": "web",
+       "accessed_via": "page text read in full",
+       "access_note": "HTTP 200 to a direct text fetch on 2026-12-22."
+      }
+     ],
+     "note": "Only shown by its inclusion in a vendor's belt kit."
+    }
+   ],
    "confidence": {
     "part_number": "NOT FOUND",
     "geometry": "INVENTED"
@@ -54904,6 +54894,16 @@
     "size_basis": "filler"
    },
    "sources": [
+    {
+     "for": "failure: Neck O-ring leak",
+     "url": "https://flyinmiata.com/en-ca/products/na6-short-nose-timing-belt-kit",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Almost every car needs new tensioner and idler pulleys at belt time; the tensioner spring only sets position and is not fatigued. Kit includes cam, crank, cover, thermostat-neck and sensor seals.",
+     "checked": "2026-12-22",
+     "accessed_via": "page text read in full"
+    },
     {
      "for": "geometry",
      "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
