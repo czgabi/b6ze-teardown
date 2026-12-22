@@ -1,0 +1,11 @@
+name: Something is broken or awkward
+description: Display, controls, animation, speed
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happens, and what you expected }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Address of the view, description: "Copy the part after # in the address bar; it holds the step, part and engine." }
+  - type: input
+    attributes: { label: Browser and graphics card }

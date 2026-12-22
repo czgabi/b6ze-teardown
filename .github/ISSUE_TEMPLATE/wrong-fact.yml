@@ -1,0 +1,13 @@
+name: Wrong fact, size or part number
+description: Something on the page does not match the real engine
+labels: [fact]
+body:
+  - type: input
+    attributes: { label: Part or page, placeholder: "Oil pump, step 31, What swaps ..." }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What it says, and what is right }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Source, description: "Address and page, or a photo or measurement of your own. Say which engine and year." }
+    validations: { required: true }
