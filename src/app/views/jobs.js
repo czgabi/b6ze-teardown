@@ -6,7 +6,9 @@ const KEY = 'b6ze.jobs', store = { all: {}, kept: true, load() { try { const o =
 const list = v => v.length < 2 ? v.join('') : `${v.slice(0, -1).join(', ')} and ${v.at(-1)}`, low = s => /^[A-Z]{2}/.test(s) ? s : s[0].toLowerCase() + s.slice(1), many = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const WHY = { way: 'In the way of', tool: 'No room for the socket at', carry: 'Carries parts of', with: 'Leaves together with' };
 // scroll inside the page's own box only, never the document
-const into = (e, box, host) => { const sc = getComputedStyle(box).overflowY === 'visible' ? host : box; sc.scrollTo({ top: sc.scrollTop + e.getBoundingClientRect().top - sc.getBoundingClientRect().top - 8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+let going = 0; const into = (e, box, host) => { const sc = getComputedStyle(box).overflowY === 'visible' ? host : box, me = ++going, off = () => e.getBoundingClientRect().top - sc.getBoundingClientRect().top - 8, to = behavior => sc.scrollTo({ top: sc.scrollTop + off(), behavior }); to(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+  // rows out of sight get their real height only on the way there: put it right, unless the reader has taken over
+  for (const k of ['wheel', 'touchstart', 'pointerdown', 'keydown']) sc.addEventListener(k, () => { if (me === going) going++; }, { once: true, passive: true }); const right = n => setTimeout(() => { if (me !== going || !e.isConnected) return; if (Math.abs(off()) > 3) to('auto'); if (n > 1) right(n - 1); }, 450); right(3); };
 
 // tools and sockets of a plan: what the guide names for its steps, and the spanner sizes of the fasteners that come out
 export function toolsFor(p, facts) {
