@@ -66,3 +66,9 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - Two rounds of picture checks done: presets, all 45 steps, four crank angles, six pages. Last faults fixed: exhaust 45 mm too far out, step 36 hidden behind the laid-aside sump, seven job plans.
 - Weakest parts: SOURCES.md.
 - Not tested: integrated graphics, real phones, Safari, Firefox.
+
+## Round 2 (after the first complete version)
+- User wants: engine switching and comparison, tuning, fewer made-up shapes, a better interface, speed. Research and reviews are in `research/` (`ui_*.md`, `speed_*.md`, `shapes_*.json`, `check_*.json`).
+- New shell: grouped pages, one search, addresses (`#/step/<id>`, `#/part/<id>@<engine>`, `#/<page>/<item>`), light and dark, works without WebGL (`?flat`).
+- `more.json` (other engines, swaps, tuning) -> `src/app/more.js` (logic) -> `versions.js` (switch, card note) and `views/{compare,swaps,tuning}.js`. Rebuild with `node tools/build-more.mjs`.
+- Cylinder spacing 85.5 -> 86 (four photo measurements). Later size changes come from `research/fixes_*.json`, which go over `overrides.json`.

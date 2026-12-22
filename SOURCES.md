@@ -91,6 +91,15 @@ Sources: the 1990 factory manual, owners' write-ups, 43 opened videos (35 transc
 - Many owner tips came from forum.mx5oc.co.uk. Its robots.txt excludes the crawler used here. That was noticed only after the pages had been read, and nothing more was fetched from it. Claims that rest on it alone are at most SINGLE SOURCE.
 - No source was found on priming the oil pump of this engine, on whether head bolts may be reused, or proving that a snapped belt leaves the valves unharmed.
 
+## Other engines, swaps and tuning
+Kept in `more.json`, made by `tools/build-more.mjs` from `research/variants.json`, `interchange.json` and `tuning.json`. Every entry was read once; 401 records were then read a second time by separate readers (`research/check_variants.json`, `check_tuning.json`). Their corrections stand in `research/corrections_r2.mjs`: 16 wrong claims, 47 that said more than the source, 35 corrected values. On the page "Read once" and "Could not be opened again" mark the rest.
+- 9 MX-5 engines from 1989 to 2005, 249 sources. Swaps are judged for the early 1.6 with the short crank nose only.
+- A gain is shown with its speaker. A figure from a seller is never rated VERIFIED.
+- Prices were seen on 2026-12-22.
+- Weak: valve sizes and factory cam timing of the 1.8 engines, almost everything about the 1998-2005 1.6 and the 90 hp car, and more than half of the parts of each other engine have no comparison at all ("Not known").
+- mazdapartsnow.com refused a second reading, so the numbers of the 1996-97 water pump, thermostat and alternator bracket rest on one reading.
+- The model keeps the shapes of the early 1.6. Another engine only changes colours and text.
+
 ## Not found
 Lifter diameter and height, piston crown relief depth, deck clearance and valve lift stated for this engine, sump and manifold bolt counts, engine overall size and weight, any Mazda bulletin on the crank nose, and any public CAD or scan of a B6ZE block, head, crank or complete engine.
 
