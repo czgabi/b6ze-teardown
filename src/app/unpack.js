@@ -1,5 +1,5 @@
 // Unpacks the data in the background: base64, gunzip and decoding run in a few workers while the main thread sets up the picture and the shaders.
-import WORK from 'worker-text';
+import WORK from 'worker-text'; import TREES from 'trees-text';
 export const read = async node => { const s = node.textContent; node.remove(); const raw = Uint8Array.from(atob(s), c => c.charCodeAt(0)); return new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); };
 
 // nodes named "<kind>:<what>" (kinds: see work.mjs), the most urgent first -> { name: promise }. Falls back to the main thread where workers are not allowed.
@@ -12,3 +12,8 @@ export function unpack(nodes) {
     w.onmessage = ({ data }) => { if (data.e) j.no(new Error(data.e)); else j.ok(data.m); next(); }; w.onerror = e => { e.preventDefault?.(); w.terminate(); over(); if (j) { here(j); j = null; } own(); }; next(); }
   return out;
 }
+
+// a worker for search trees -> { build(position, index): promise, stop }, or null where workers are not allowed. Both arrays are handed over.
+export function treeWorker() { let w, url; try { url = URL.createObjectURL(new Blob([TREES], { type: 'text/javascript' })); w = new Worker(url); } catch { return null; } let wait = null;
+  w.onmessage = ({ data }) => data.e ? wait.no(new Error(data.e)) : wait.ok(data.d); w.onerror = e => { e.preventDefault?.(); wait?.no(new Error('the worker stopped')); };
+  return { build: (position, index) => new Promise((ok, no) => { wait = { ok, no }; w.postMessage({ position, index }, [position.buffer, index.buffer]); }), stop() { w.terminate(); URL.revokeObjectURL(url); } }; }

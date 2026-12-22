@@ -45,7 +45,7 @@ export const view = { id: 'bolts', name: 'Bolts and torques', tip: 'Every fasten
     const bar = el('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Bolts and torques' }, [['table', 'All fasteners'], ['patterns', 'Bolt patterns'], ['sockets', 'Sockets you need']].map(([k, n]) => tabs[k] = btn(n, () => setTab(k), { role: 'tab', id: 'bt-' + k, 'aria-selected': 'false' })));
     bar.addEventListener('keydown', e => { const L = Object.keys(tabs), d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; e.preventDefault(); e.stopPropagation(); const k = L[(L.indexOf(S.tab) + d + L.length) % L.length]; setTab(k); tabs[k].focus(); });
     host.append(el('div', { class: 'top' }, bar), ...Object.values(panes));
-    function setTab(k) { S.tab = k; for (const t in tabs) { tabs[t].setAttribute('aria-selected', String(t === k)); tabs[t].tabIndex = t === k ? 0 : -1; panes[t].hidden = t !== k; } if (k !== 'patterns') stop(); else draw(); host.scrollTop = 0; app.moved?.(); }
+    function setTab(k) { const other = S.tab !== k; S.tab = k; for (const t in tabs) { tabs[t].setAttribute('aria-selected', String(t === k)); tabs[t].tabIndex = t === k ? 0 : -1; panes[t].hidden = t !== k; } if (k !== 'patterns') stop(); else draw(); if (other) host.scrollTop = 0; /* touching it makes the browser lay out the whole table at once */ app.moved?.(); }
 
     // --- all fasteners ---
     const uniq = (f, sort = (a, b) => a - b) => [...new Set(rows.map(f).filter(v => v != null))].sort(sort), count = p => rows.filter(p).length, opt = (v, t) => el('option', { value: String(v) }, t);
