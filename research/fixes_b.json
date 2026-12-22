@@ -1,0 +1,1289 @@
+{
+ "_comment": "Second round, bottom end, core and lubrication. Same sections as overrides.json. Values come from research/check_shapes.json unless the method says otherwise.",
+ "dims": {
+  "main_bearing_caps": {
+   "width_z": {
+    "value": 95.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-2"
+   },
+   "thickness_x": {
+    "value": 19.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern), at the bolt pads",
+    "error": "+/-2"
+   },
+   "web_thickness": {
+    "value": 11,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern), between the pads",
+    "error": "+/-2"
+   },
+   "bolt_spacing_z": {
+    "value": 75.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-1"
+   }
+  },
+  "main_bearing_cap_bolts": {
+   "head_across_flats": {
+    "value": 14,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern): head circle 13.1-13.4",
+    "error": "+/-1"
+   },
+   "flange_diameter": {
+    "value": 18.3,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "18-18.5"
+   },
+   "thread": {
+    "value": "M10",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "kept: the ARP sheet that would settle it refuses automated reading",
+    "error": null
+   }
+  },
+  "crankshaft": {
+   "main_bearing_x": {
+    "value": "-43, 43, 129, 215, 301",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "follows the 86 mm cylinder spacing",
+    "error": "+/-0.5"
+   },
+   "pump_drive_diameter": {
+    "value": 39,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "read on the inner rotor, scaled on photos of a stripped pump (Japanese 1990 car)",
+    "error": "+/-1.5"
+   },
+   "pump_drive_flats": {
+    "value": 36,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "read on the inner rotor, scaled on photos of a stripped pump (Japanese 1990 car)",
+    "error": "+/-1.5"
+   },
+   "step2_diameter": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "front seal 30 x 44 x 7 on three maker pages"
+   }
+  },
+  "cylinder_block": {
+   "head_bolt_x": {
+    "value": [
+     -43,
+     43,
+     129,
+     215,
+     301
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "follows the 86 mm cylinder spacing",
+    "error": "+/-0.5"
+   },
+   "water_pump_bore": {
+    "value": {
+     "z": -2,
+     "y": 155.5
+    },
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "centre from check_shapes.json, scaled on photos",
+    "error": "+/-3"
+   },
+   "water_pump_bolts_yz": {
+    "value": [
+     [
+      192,
+      -35
+     ],
+     [
+      164.5,
+      47.5
+     ],
+     [
+      119,
+      -41.5
+     ],
+     [
+      87,
+      27.7
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "check_shapes.json, scaled on photos",
+    "error": "+/-3"
+   },
+   "pan_rail_width": {
+    "value": "114 exhaust, 110 intake; inner edge 93 / 87",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-3"
+   },
+   "deck_hole_map": {
+    "value": "as the head gasket",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "holes placed from the gasket hole map in shapes_b.json; teardrop shapes from a photo of the deck",
+    "error": "+/-1.5"
+   }
+  },
+  "thrust_bearings": {
+   "oil_grooves": {
+    "value": 2,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "counted on a photo of the loose washers (Japanese 1990 car)",
+    "error": null
+   },
+   "groove_angle": {
+    "value": 64,
+    "unit": "deg",
+    "confidence": "INFERRED",
+    "method": "from each end of the washer, read on the same photo",
+    "error": "+/-5"
+   }
+  },
+  "main_bearings_upper": {
+   "wall": {
+    "value": 2.01,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "IPSA page"
+   }
+  },
+  "main_bearings_lower": {
+   "wall": {
+    "value": 2.01,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "IPSA page"
+   }
+  },
+  "pistons": {
+   "compression_height": {
+    "value": 32,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller page of a piston in the original size; the sister engine form prints 31.8",
+    "error": "+/-0.2"
+   },
+   "dish_diameter": {
+    "value": 58,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "ratio on a photo of the crown",
+    "error": "+/-4"
+   },
+   "dish_depth": {
+    "value": 1.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "crown volume 3.5 cc spread over the dish",
+    "error": "+/-0.5"
+   }
+  },
+  "rod_bolts": {
+   "thread": {
+    "value": "M9",
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "shop page names eight M9 bolts for B6 and BP",
+    "error": null
+   }
+  },
+  "rod_bearings": {
+   "width": {
+    "value": 17,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "IPSA page; its MX-5 entry starts in 1993"
+   }
+  },
+  "rear_main_seal": {
+   "inner_diameter": {
+    "value": 83,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "width": {
+    "value": 9,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   }
+  },
+  "pilot_bearing": {
+   "outer_diameter": {
+    "value": 35,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "6202 bearing on two shop pages"
+   },
+   "inner_diameter": {
+    "value": 15,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "6202 bearing on two shop pages"
+   },
+   "width": {
+    "value": 11,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "6202 bearing on two shop pages"
+   }
+  },
+  "oil_jets": {
+   "bolt_position": {
+    "value": "21 behind each cylinder centre, 56 to the intake side",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-3"
+   },
+   "tip_position": {
+    "value": "6 to 13 ahead of the bolt, about 18.5 to the intake side",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-4"
+   }
+  },
+  "oil_jet_valves": {
+   "across_flats": {
+    "value": 12,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-1.5"
+   }
+  },
+  "oil_jet_gaskets": {
+   "outer_diameter": {
+    "value": 18,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern): eye and washer about 19 together",
+    "error": "+/-2"
+   }
+  },
+  "crank_timing_pulley": {
+   "bolt_circle": {
+    "value": 45.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "three own scales on photos: tooth tips, plates, bolt length",
+    "error": "+/-2"
+   },
+   "tapped_hole_angles": {
+    "value": [
+     52,
+     132,
+     -56,
+     -133
+    ],
+    "unit": "deg",
+    "confidence": "INFERRED",
+    "method": "from the key, plus toward exhaust; plate homography on photos",
+    "error": "+/-6"
+   },
+   "plain_hole_angles": {
+    "value": [
+     99,
+     -109
+    ],
+    "unit": "deg",
+    "confidence": "INFERRED",
+    "method": "two small holes beside the tapped ones, read against the four tapped holes on one photo; radius taken as the bolt circle",
+    "error": "+/-8"
+   }
+  },
+  "crank_pulley_bolt": {
+   "across_flats": {
+    "value": 21,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo beside the M6 bolts",
+    "error": "+/-1.5"
+   },
+   "thread": {
+    "value": "M12x1.75",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "pitch 1.83 times that of the M6 bolts beside it",
+    "error": null
+   },
+   "length_under_head": {
+    "value": 41,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same photo",
+    "error": "+/-3"
+   },
+   "flange_diameter": {
+    "value": 30.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same photo: 30 to 32",
+    "error": "+/-1"
+   }
+  },
+  "tensioner_pulley": {
+   "diameter": {
+    "value": 52,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "width": {
+    "value": 25,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "overall_width": {
+    "value": 31,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Dayco page; Febi prints 32",
+    "error": "+/-1"
+   }
+  },
+  "idler_pulley": {
+   "diameter": {
+    "value": 52,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "width": {
+    "value": 25,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "overall_width": {
+    "value": 31.4,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Dayco page"
+   }
+  },
+  "oil_pump_assembly": {
+   "width_z": {
+    "value": [
+     -157,
+     114
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "pivot eye and pan flange, scaled on the block",
+    "error": "+/-5"
+   }
+  },
+  "oil_pump_rotor_inner": {
+   "lobes": {
+    "value": 10,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "counted on the photo of the open pump; one pump",
+    "error": 0
+   },
+   "drive_bore": {
+    "value": "39 round, two flats 36 apart",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on photos of a stripped pump (Japanese 1990 car)",
+    "error": "+/-1.5"
+   }
+  },
+  "oil_pump_rotor_outer": {
+   "lobes": {
+    "value": 11,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "spaces counted on the same photo; one pump",
+    "error": 0
+   }
+  },
+  "oil_pump_cover": {
+   "screw_holes_yz": {
+    "value": [
+     [
+      29,
+      37.4
+     ],
+     [
+      40,
+      -17.4
+     ],
+     [
+      0,
+      -44
+     ],
+     [
+      -42.8,
+      -13.7
+     ],
+     [
+      -43.8,
+      28.5
+     ],
+     [
+      -3.4,
+      50.5
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on photos of a stripped pump (Japanese 1990 car); the photographed cover has seven ears, two of them merged into one at [0,-44] as an estimate, because the US catalogue draws six",
+    "error": "+/-2, the merged one +/-5"
+   },
+   "centre_hole": {
+    "value": 43.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on photos of a stripped pump (Japanese 1990 car)",
+    "error": "+/-3"
+   }
+  },
+  "oil_pump_cover_screws": {
+   "count": {
+    "value": 6,
+    "unit": "pcs",
+    "confidence": "SINGLE SOURCE",
+    "method": "US factory catalogue, leaf n933",
+    "error": null
+   }
+  },
+  "oil_pump_gasket": {
+   "strip_width": {
+    "value": 5.2,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "proportion on catalogue leaf n933",
+    "error": "+/-2"
+   }
+  },
+  "oil_pump_relief_valve": {
+   "spring_outer_diameter": {
+    "value": 11.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "read against the steel rule in the photo",
+    "error": "+/-0.4"
+   }
+  },
+  "oil_pickup_strainer": {
+   "tube_diameter": {
+    "value": 17.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on figure 05U0BX-209 with the pan bolts",
+    "error": "+/-2"
+   },
+   "strainer_diameter": {
+    "value": 63.8,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on figure 05U0BX-209, reduced because it lies nearer the viewer",
+    "error": "+/-6"
+   }
+  },
+  "oil_pan": {
+   "length_x": {
+    "value": [
+     -80,
+     317
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "follows the pump flange and the rear face of the block",
+    "error": "+/-3"
+   },
+   "width_z": {
+    "value": 224,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "as the block rail: 114 exhaust, 110 intake, scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-6"
+   },
+   "depth": {
+    "value": 127,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "estimate for the shape, no measurement",
+    "error": "unknown, allow 20% or more"
+   }
+  },
+  "oil_pan_bolts": {
+   "count": {
+    "value": 18,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "positions counted on figure 05U0BX-209 and catalogue leaf n915; the two long ones come on top",
+    "error": null
+   },
+   "rail_hole_positions_x": {
+    "value": [
+     -16.5,
+     43,
+     101.5,
+     155,
+     213,
+     268
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-2.5"
+   },
+   "rail_hole_offset_z": {
+    "value": 103.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-2"
+   },
+   "rear_corner_holes": {
+    "value": "X 303, Z +81.5 and -81.5",
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on a photo of the bare block from below (camera fit on the bearing cap pattern)",
+    "error": "+/-3"
+   },
+   "thread": {
+    "value": "M6x20",
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "catalogue number 99796-0620",
+    "error": null
+   }
+  },
+  "oil_pan_baffle": {
+   "length_x": {
+    "value": 343,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on figure 05U0BX-209",
+    "error": "+/-10"
+   },
+   "width_z": {
+    "value": 222,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "just inside the pan rail",
+    "error": "+/-6"
+   },
+   "arc_radius": {
+    "value": 89,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "estimate for the shape, no measurement",
+    "error": "unknown"
+   }
+  },
+  "oil_drain_plug": {
+   "across_flats": {
+    "value": 19,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "thread": {
+    "value": "M14x1.5",
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages",
+    "error": null
+   },
+   "thread_length": {
+    "value": 17,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages",
+    "error": "+/-0.5"
+   },
+   "overall_length": {
+    "value": 28,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   }
+  },
+  "oil_drain_washer": {
+   "outer_diameter": {
+    "value": 24,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages"
+   },
+   "inner_diameter": {
+    "value": 18.25,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "makers print 18 to 18.3",
+    "error": "+/-0.2"
+   },
+   "thickness": {
+    "value": 1.43,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "makers print 1.3 to 1.5",
+    "error": "+/-0.1"
+   }
+  },
+  "oil_filter": {
+   "gasket_diameters": {
+    "value": "54 inside, 62 outside",
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages",
+    "error": "+/-1"
+   },
+   "thread": {
+    "value": "M20x1.5",
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "printed on the makers' pages",
+    "error": null
+   }
+  },
+  "oil_filter_joint": {
+   "thread": {
+    "value": "M20x1.5",
+    "unit": null,
+    "confidence": "VERIFIED",
+    "method": "follows the filter, printed on several makers' pages",
+    "error": null
+   }
+  },
+  "oil_pressure_sender": {
+   "thread": {
+    "value": "1/8 BSPT (28 threads per inch)",
+    "unit": null,
+    "confidence": "SINGLE SOURCE",
+    "method": "one maker page for B61P-18-501",
+    "error": null
+   }
+  },
+  "intake_valve_springs": {
+   "coils": {
+    "value": 8,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "printed on the 1986 homologation form of the sister engine, count read clearly on the exhaust side",
+    "error": null
+   }
+  },
+  "exhaust_valve_springs": {
+   "coils": {
+    "value": 8,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "printed on the 1986 homologation form of the sister engine, count read clearly on the exhaust side",
+    "error": null
+   }
+  },
+  "engine_end_plate": {
+   "starter_holes_zy": {
+    "value": [
+     [
+      -176.1,
+      89.2
+     ],
+     [
+      -108.7,
+      97.4
+     ],
+     [
+      -170,
+      4
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "distances 85.3, 111.6 and 67.9 printed for the starter flange, laid on the lower gearbox hole; checked against figure 05U0BX-103",
+    "error": "+/-6"
+   }
+  }
+ },
+ "dims_drop": {
+  "crank_pulley_bolt": [
+   "shank_diameter"
+  ]
+ },
+ "dims_sources": {
+  "main_bearing_caps": [
+   {
+    "url": "https://www.ebay.com/itm/840032625932",
+    "says": "Photo of the bare block from below: five caps in place",
+    "checked": "2026-12-22"
+   }
+  ],
+  "crankshaft": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+    "says": "Photo of the open pump: bore of the inner rotor, round with two flats",
+    "checked": "2026-12-22"
+   }
+  ],
+  "thrust_bearings": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine4.html",
+    "says": "Photo of two loose thrust washers, two grooves each",
+    "checked": "2026-12-22"
+   }
+  ],
+  "main_bearings_upper": [
+   {
+    "url": "https://spareto.com/products/ipsa-crankshaft-bearing-set/mb069100",
+    "says": "IPSA MB069100: wall 2.01, housing 54.02",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+    "says": "Miki Press book on the NA Roadster, sample pages: main shells 2.0 thick, 17.5 wide; thrust 2.5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "main_bearings_lower": [
+   {
+    "url": "https://spareto.com/products/ipsa-crankshaft-bearing-set/mb069100",
+    "says": "IPSA MB069100: wall 2.01, housing 54.02",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+    "says": "Miki Press book on the NA Roadster, sample pages: main shells 2.0 thick, 17.5 wide; thrust 2.5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "pistons": [
+   {
+    "url": "https://www.nsbconcept.com/en/16l-16v-b6/158876-pistons-forged-1-6l-16v-b6-mazda.html",
+    "says": "Forged pistons 1.6 16v B6 Mazda: compression height 32, pin 20, standard bore 78.00, standard ratio 9.4",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/valve2/capasity.html",
+    "says": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE): B6 pistons stand proud of the block; shoulder about 0.5 mm",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ebay.com/itm/137990366804",
+    "says": "eBay listing 137990366804 (already in parts.json): four B6 pistons, crowns up",
+    "checked": "2026-12-22"
+   }
+  ],
+  "rod_bolts": [
+   {
+    "url": "https://cdn.arp-bolts.com/instructions/118-6401.pdf",
+    "says": "ARP 118-6401 rod bolt instructions: Mazda 1.6L (B6) and 1.8L (BP) DOHC, press fit, 38 ft-lb",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.pegasusautoracing.com/productdetails.asp?RecID=9126",
+    "says": "ARP rod bolts, Miata 1.6/1.8: eight M9 rod bolts with 12-point nuts",
+    "checked": "2026-12-22"
+   }
+  ],
+  "rod_bearings": [
+   {
+    "url": "https://spareto.com/products/ipsa-big-end-bearings/cr039000",
+    "says": "IPSA CR039000: width 17, wall 1.5, housing 48.02",
+    "checked": "2026-12-22"
+   }
+  ],
+  "rear_main_seal": [
+   {
+    "url": "https://spareto.com/products/corteco-shaft-seal-crankshaft/19016503b",
+    "says": "Corteco 19016503B: 83 x 100 x 9, dust lip, left-hand twist, MVQ silicone",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/ajusa-shaft-seal-crankshaft/15037300",
+    "says": "Ajusa 15037300: 83 x 100 x 9",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/reinz-shaft-seal-crankshaft-1/81-53404-00",
+    "says": "Reinz 81-53404-00: 83 x 100 x 9",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/elring-seal-ring/195-740",
+    "says": "Elring 195.740: 83 x 100 x 9",
+    "checked": "2026-12-22"
+   }
+  ],
+  "pilot_bearing": [
+   {
+    "url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+    "says": "Febest AS-6202-2RS (on the F801-11-303 page): 6202, 15 x 35 x 11",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.mecatechnic.com/en-GB/p/flywheel-bearing-for-mazda-mx-5-na-nb-nbfl_MX18934",
+    "says": "Flywheel bearing for MX-5 NA NB NBFL: 11 / 35 / 15",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_jets": [
+   {
+    "url": "https://www.ebay.com/itm/840032625932",
+    "says": "Photo of the bare block from below: four jets in place",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_jet_valves": [
+   {
+    "url": "https://www.ebay.com/itm/840032625932",
+    "says": "Photo of the bare block from below: heads of the four jet bolts",
+    "checked": "2026-12-22"
+   }
+  ],
+  "crank_timing_pulley": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+    "says": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE): pulley face nearly square to the camera",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "eBay listing 900089545288 (already in parts.json): three discs and the pulley show the same uneven spacing",
+    "checked": "2026-12-22"
+   }
+  ],
+  "crank_pulley_bolt": [
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "eBay listing 900089545288 (already in parts.json): bolt beside four M6 bolts",
+    "checked": "2026-12-22"
+   }
+  ],
+  "tensioner_pulley": [
+   {
+    "url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+    "says": "Hutchinson HTG173: 52 x 25",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/dayco-tensioner-pulley-timing-belt/atb2123",
+    "says": "Dayco ATB2123: 52, face 25.0, overall 31.0",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/gates-tensioner-pulley-timing-belt/t41031",
+    "says": "Gates T41031: 52, overall 31",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/febi-bilstein-tensioner-pulley-timing-belt/17492",
+    "says": "Febi 17492: overall 32",
+    "checked": "2026-12-22"
+   }
+  ],
+  "idler_pulley": [
+   {
+    "url": "https://spareto.com/products/blue-print-deflection-guide-pulley-timing-belt/adm57614",
+    "says": "Blue Print ADM57614: 52 x 25, overall 31",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/febi-bilstein-deflection-guide-pulley-timing-belt/17494",
+    "says": "Febi 17494: 52 x 25, overall 31",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/dayco-deflection-guide-pulley-timing-belt/atb2097",
+    "says": "Dayco ATB2097: overall 31.4",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_assembly": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+    "says": "Photos of the opened pump from behind",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_rotor_inner": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+    "says": "Photo of the open pump with both rotors",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_rotor_outer": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+    "says": "Photo of the open pump with both rotors",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_cover": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+    "says": "Photo of the pump cover",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Catalogue leaf n933: cover with six ears, six screws",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_cover_screws": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Catalogue leaf n933: quantity 6",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_gasket": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Catalogue leaf n933: strip gasket with eyes",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pump_relief_valve": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+    "says": "Photo of the relief valve parts beside a steel rule",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_strainer_gasket": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8, figures of the engine from below",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pickup_strainer": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8, figure 05U0BX-209: engine from below without the pan",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine2.html",
+    "says": "Photo of the domed mesh and the rolled rim",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pan": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8 and catalogue leaf n915",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ebay.com/itm/840032625932",
+    "says": "Photo of the bare block from below: pan rail",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pan_bolts": [
+   {
+    "url": "https://www.ebay.com/itm/840032625932",
+    "says": "Photo of the bare block from below: pan bolt holes",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8 and catalogue leaf n915",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pan_baffle": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8 and catalogue leaf n915",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pan_gasket_a": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8, figure 05U0BX-209 with the notches marked",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pan_gasket_b": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page D-8, figure 05U0BX-209 with the notches marked",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_drain_plug": [
+   {
+    "url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+    "says": "Metzger 8030089: M14x1.5, 19 mm spanner, thread length 16.5, total 28",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/fa1-sealing-plug-oil-sump/257-845-001",
+    "says": "FA1 257.845.001: M14x1.5, 19 mm, length 17; needs seal ring 905.330.100",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_drain_washer": [
+   {
+    "url": "https://spareto.com/products/reinz-seal-oil-drain-plug/41-70168-00",
+    "says": "Reinz 41-70168-00: 18 x 24 x 1.5, copper",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/febi-bilstein-seal-oil-drain-plug/22149",
+    "says": "Febi 22149: 18 x 24 x 1.3, aluminium",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/fa1-seal-ring/905-330-100",
+    "says": "FA1 905.330.100: 18 x 24 x 1.5, copper",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_filter": [
+   {
+    "url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+    "says": "Mann W 67/1: M20x1.5, OD 66, height 65, gasket 54/62",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/knecht-oil-filter/oc-195",
+    "says": "Knecht OC 195: M20x1.5, OD 65.2, height 65.6, gasket 54.5/62.5, 16 Nm",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/filtron-oil-filter/op595",
+    "says": "Filtron OP595: M20x1.5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_filter_joint": [
+   {
+    "url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+    "says": "Mann W 67/1: M20x1.5, OD 66, height 65, gasket 54/62",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/knecht-oil-filter/oc-195",
+    "says": "Knecht OC 195: M20x1.5, OD 65.2, height 65.6, gasket 54.5/62.5, 16 Nm",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/filtron-oil-filter/op595",
+    "says": "Filtron OP595: M20x1.5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_pressure_sender": [
+   {
+    "url": "https://spareto.com/products/herth-plus-buss-jakoparts-oil-pressure-switch/j5614001",
+    "says": "Herth+Buss J5614001: 1/8 BSPT",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/ashika-oil-pressure-switch/11-03-305",
+    "says": "Ashika 11-03-305: 1/8 x 28 PT",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://quadesl.com/miata_oil.html",
+    "says": "Miata oil pressure page: block thread 1/8-28 BPT (NB car)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "rod_caps": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine3.html",
+    "says": "Photo of rod caps from below",
+    "checked": "2026-12-22"
+   }
+  ],
+  "engine_end_plate": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page B-43, figure 05U0BX-103: holes round the starter opening of the end plate",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "geometry_set": {
+  "main_bearing_caps": {
+   "geom_confidence": "INFERRED",
+   "position": "One at each main journal, X = -43, 43, 129, 215, 301; joint face on the crank axis, caps hang below.",
+   "description": "Five separate slim cast-iron caps. Square pads under the two bolts, a much thinner web between them, and a raised rim round the bearing on both faces. Arrow to the front, cap number and a small raised flat underneath.",
+   "reasoning": "Outline, widths and bolt spacing scaled on a photo of the bare block from below. Height and rim width are not visible there and remain estimates."
+  },
+  "main_bearing_cap_bolts": {
+   "geom_confidence": "INFERRED",
+   "position": "Two per cap, 75.5 apart, pointing up from below.",
+   "description": "Hex flange-head bolts screwed up into the block, a square mark on the head.",
+   "reasoning": "Head and flange scaled on a photo of the bare block from below. Length and thread are not proven."
+  },
+  "crankshaft": {
+   "position": "Axis is X. Pins 1 and 4 together, 2 and 3 opposite. Main journals at X = -43, 43, 129, 215, 301."
+  },
+  "cylinder_block": {
+   "position": "Deck at Y=+206.6, pan rail at Y=-15. Cylinder centres X = 0, 86, 172, 258."
+  },
+  "thrust_bearings": {
+   "position": "At main bearing No. 4 counted from the front, X about 215.",
+   "description": "Separate half-moon washers with two broad oil grooves facing the crank, ends drawn in slightly."
+  },
+  "connecting_rods": {
+   "position": "Cylinder centres X = 0, 86, 172, 258. One per pin."
+  },
+  "pistons": {
+   "position": "Cylinder centres X = 0, 86, 172, 258. Crown level with the deck at top dead centre."
+  },
+  "pilot_bearing": {
+   "geom_confidence": "INFERRED",
+   "description": "Sealed deep-groove ball bearing, size 6202.",
+   "reasoning": "Size printed on two pages; seals and rounding are drawn as on any bearing of that size."
+  },
+  "oil_jets": {
+   "geom_confidence": "INFERRED",
+   "description": "Eye held by one bolt, a small brass block beside it, and a thin tube that runs toward the bore and then bends sharply forward and up.",
+   "reasoning": "Shape and place read on the photo of the block from below. Tube thickness and block height are estimates."
+  },
+  "oil_jet_valves": {
+   "geom_confidence": "INFERRED",
+   "description": "Short hollow hex bolt with a wide washer face, one per jet.",
+   "reasoning": "Head seen on the photo from below; length and thread are estimates."
+  },
+  "crank_timing_pulley": {
+   "description": "Sintered steel gear with a flange at the rear, a raised boss with a wide lug at the key, four tapped holes at uneven angles for the accessory pulley and two small plain holes. A mark sits at one tooth.",
+   "reasoning": "Hole pattern scaled on photos. How far the boss stands out and the radius of the two small holes are estimates."
+  },
+  "crank_pulley_bolt": {
+   "geom_confidence": "INFERRED",
+   "reasoning": "Head, flange, length and thread scaled on one photo of the short-nose set. Head height is an estimate."
+  },
+  "tensioner_pulley": {
+   "position": "Intake side: Z -78.9, Y 173.4, belt plane.",
+   "reasoning": "Measured on photos at Z -74, Y 175 (+/-4). With both rollers at the measured places a 145-tooth belt is 5.3 mm short of closing, so both sit at the nearest pair that closes it."
+  },
+  "idler_pulley": {
+   "position": "Exhaust side: Z +75.8, Y 180.5, belt plane.",
+   "reasoning": "Measured on photos at Z +70, Y 182.5 (+/-4). Moved to the nearest place where the 145-tooth belt closes; see the tensioner."
+  },
+  "oil_pump_assembly": {
+   "position": "Front face of the block around the crank nose, X about -84 to -58. The alternator pivot runs on into an ear of the block behind it, to X -13.",
+   "description": "Irregular cast cover, open behind with a band round its edge. Round boss with the seal in the middle; a flat pan flange with rounded corners hangs below. A long triangular arm on the intake side ends in the alternator pivot eye. A short arm on the exhaust side ends in a bolt eye. Behind, a raised rim takes the rotors and their cover; suction opens on the exhaust side, pressure leaves over the top and passes the relief valve.",
+   "reasoning": "Outline from figure 05U0BX-203, the rear side from photos of an opened pump (Japanese 1990 car). Depths of the pockets and channels are estimates."
+  },
+  "oil_pump_rotor_inner": {
+   "description": "Trochoid rotor with ten lobes and a round bore with two flats.",
+   "reasoning": "Lobes counted, bore scaled on the photo. Lobe height follows from the outside sizes and an offset of 2.2 read on the photo."
+  },
+  "oil_pump_rotor_outer": {
+   "description": "Ring with eleven spaces, one more than the inner has lobes.",
+   "reasoning": "Spaces counted on the photo; their shape is the envelope of the inner rotor in motion."
+  },
+  "oil_pump_cover": {
+   "geom_confidence": "INFERRED",
+   "position": "On the back of the pump body, over the rotors, X about -61 to -59.",
+   "description": "Flat plate with six uneven ears, a large hole in the middle and two shallow port recesses on the rotor side.",
+   "reasoning": "Outline and screw places from a photo of a Japanese pump, number of ears from the US catalogue (leaf n933). Thickness is an estimate."
+  },
+  "oil_pump_cover_screws": {
+   "geom_confidence": "INFERRED",
+   "description": "Countersunk cross-head screws, one per ear.",
+   "reasoning": "Head type from the photo, number from the US catalogue. Size M6 and length are estimates."
+  },
+  "oil_pump_gasket": {
+   "geom_confidence": "INFERRED",
+   "position": "Between pump and block, X -58.6 to -58.",
+   "description": "A thin strip that runs from bolt to bolt with an eye at each, not a full plate.",
+   "reasoning": "Shape from catalogue leaf n933, one source; bolt places are those of the pump. Strip width is by proportion."
+  },
+  "oil_pump_relief_valve": {
+   "description": "Hollow plunger with a small nose, coil spring that sits inside it, plain washer and cotter pin.",
+   "reasoning": "Spring length is factory, its diameter read on a photo with a rule. Plunger diameter and lengths are estimates."
+  },
+  "oil_strainer_gasket": {
+   "geom_confidence": "INFERRED",
+   "description": "Flat gasket with two bolt holes and rounded ends, as the flange of the pickup.",
+   "reasoning": "Outline follows the flange in figure 05U0BX-209 and the pump photo; scaled, about +/-4 mm."
+  },
+  "oil_pickup_strainer": {
+   "geom_confidence": "INFERRED",
+   "position": "From the pump inlet at the front, along the exhaust side under the baffle, to the middle of the sump at X about 226.",
+   "description": "Wide bent steel tube with a two-bolt flange, a flat strap to a stud under the baffle, and a round strainer with a rolled rim and a woven mesh that bulges down.",
+   "reasoning": "Route and strap from figure 05U0BX-209, mesh and rim from a photo of a B6 pickup. Heights are estimates."
+  },
+  "oil_pan": {
+   "geom_confidence": "INFERRED",
+   "position": "Flange at Y=-15, bottom at about Y=-142. Deepest part at the rear.",
+   "reasoning": "Flange and bolt places scaled on the block photo, the rest of the shape from figures on page D-8 and catalogue leaf n915. I found no clear photo of a genuine 1.6 pan; 1.8 pans differ. Depth is the weakest number. The shallow step under the baffle rails and the size of the loop plate inside are guesses."
+  },
+  "oil_pan_bolts": {
+   "geom_confidence": "INFERRED",
+   "position": "Six in line along each rail, one in each rear corner, two each side up into the oil pump, plus two long bolts at the rear.",
+   "description": "Small flange bolts; two long bolts at the rear.",
+   "reasoning": "The twelve in line and the rear corners are scaled on the block photo. The four in the pump are placed from the figures, about +/-5 mm. Length of the long bolts is an estimate."
+  },
+  "oil_pan_baffle": {
+   "geom_confidence": "INFERRED",
+   "description": "Pressed steel half-tube with three broad bands raised toward the crank under the middle main bearings, a flat pad with two holes in the floor of each bay, long ribs and narrow slots up the sides, and flat rails held by five bolts a side. The rear end is drawn in round the corner bolts.",
+   "reasoning": "Shape from figure 05U0BX-209 seen from below and catalogue leaf n915 seen from above. Depths of the pressings are estimates."
+  },
+  "oil_pan_gasket_a": {
+   "geom_confidence": "INFERRED",
+   "description": "Curved rubber strip with a forked end each side and a small projection in the middle that fits a notch in the pump.",
+   "reasoning": "Shape from figure 05U0BX-209 and catalogue leaf n915; the radius follows the pump. Thickness is an estimate."
+  },
+  "oil_pan_gasket_b": {
+   "geom_confidence": "INFERRED",
+   "description": "Curved rubber strip with a forked end each side and a small projection in the middle that fits a notch in the rear cover.",
+   "reasoning": "Shape from figure 05U0BX-209 and catalogue leaf n915; the radius follows the rear cover. Thickness is an estimate."
+  },
+  "oil_drain_plug": {
+   "geom_confidence": "INFERRED",
+   "description": "Hex plug with a wide flange and a short step that carries the washer.",
+   "reasoning": "Sizes printed on two maker pages. The 18 mm step follows from the washer bore. Its place is read off figures on D-7 and D-8, about +/-15 mm."
+  },
+  "oil_drain_washer": {
+   "geom_confidence": "INFERRED",
+   "description": "Flat crush washer.",
+   "reasoning": "Sizes printed on maker pages for 9956-41-800."
+  },
+  "rod_caps": {
+   "geom_confidence": "INFERRED",
+   "description": "Squared cap with a raised rib across the middle and a round recess for each nut.",
+   "reasoning": "Outline by eye from photos of a stripped B6; bore is factory. Rib height is an estimate."
+  },
+  "rod_bolts": {
+   "geom_confidence": "INFERRED",
+   "position": "29.5 mm either side of the pin axis.",
+   "description": "Pressed-in bolts with round heads above the shoulder, nuts on the cap side.",
+   "reasoning": "Round heads seen on a photo of the old rods; thread M9 from a shop page. Length is an estimate."
+  }
+ }
+}

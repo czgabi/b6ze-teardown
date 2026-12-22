@@ -87,7 +87,8 @@ export function beltPath(P) {
 export const BELT_BACK = 2.6; // pitch line to smooth back (INVENTED, typical of an 8 mm pitch belt)
 export function timingDrive(D) {
   const rc = D.crankTeeth * D.beltPitch / (2 * PI), rk = D.camTeeth * D.beltPitch / (2 * PI);
-  const tY = 168, iZ = 74, iY = 175; // roller heights read from the B-76 front view (INFERRED)
+  const tY = 173.35, iZ = 75.75, iY = 180.5; // INFERRED. Measured on the water pump: tensioner [y,z] [175,-74], idler [182.5,70], +/-4. There the belt path is 5.3 mm too long; this is the nearest set that closes on 145 teeth.
+  // It also agrees with the B-76 front view ([173,-78] and [181,77], +/-6)
   const build = tz => [
     { id: 'crank', z: 0, y: 0, r: rc, dir: 1 }, { id: 'tensioner', z: tz, y: tY, r: D.tensD / 2 + BELT_BACK, dir: -1 },
     { id: 'intake', z: -D.camZ, y: D.camY, r: rk, dir: 1 }, { id: 'exhaust', z: D.camZ, y: D.camY, r: rk, dir: 1 },
