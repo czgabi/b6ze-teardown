@@ -1,0 +1,791 @@
+{
+ "parts": [
+  {
+   "id": "pcv_hose",
+   "name": "PCV hose",
+   "group": "head",
+   "oem_name": "HOSE, P.C.V.",
+   "oem_number": "B61P-13-741",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "PCV hose clips",
+     "torque_name": null,
+     "mazda_number": "99283-1400",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "spring band clip",
+     "size": null,
+     "d": null,
+     "pitch": null,
+     "length": null,
+     "confidence": "VERIFIED",
+     "reasoning": "Number and place from the figure; a standard part, so it has no row in the list.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n912_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1010-3, leaf n912",
+       "says": "Figure draws clip 99283-1400 at both ends of hose 13-895B",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Black flexible hose in the photos and stippled as a hose in the figures; no source opened names the rubber.",
+   "function": "Carries crankcase gas from the PCV valve in the cam cover to the intake plenum.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 16,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "sized by eye from the cited photo or figure; no measurement logged",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the PCV valve at X=142 up and over to the plenum nipple at X=172, just behind the air valve.",
+    "description": "Short S-shaped black hose with a band clip at each end.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "The catalogue draws the S shape and both clips; the photos show the same route. Diameter and exact curve are by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912",
+     "leaf": 912,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n912_w1600.jpg",
+     "says": "13-895B HOSE,P.C.V. B61P-13-741, quantity 1, drawn from the PCV valve with a clip at each end",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-117, leaf 260",
+     "leaf": 260,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n260_w1600.jpg",
+     "says": "PCV valve sits in the cylinder head cover; its hose leads to the dynamic chamber and blow-by is drawn in by manifold vacuum. The valve is pulled out together with the hose for testing.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/357859791964",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Hose from the valve in the intake cam hump to the nipple on the plenum behind the air valve",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "throttle_water_hose",
+   "name": "Water hose, manifold to throttle body",
+   "group": "induction_fuel",
+   "oem_name": "HOSE, WATER",
+   "oem_number": "B61P-13-681B",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1370-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "Throttle water hose clamps",
+     "torque_name": null,
+     "mazda_number": "JF02-15-538",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "spring band clip",
+     "size": null,
+     "d": null,
+     "pitch": null,
+     "length": null,
+     "confidence": "VERIFIED",
+     "reasoning": "Two of the six JF02-15-538 clamps of section 1399-1; which clamp belongs to which end is read from the figure.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n932_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1399-1, leaf n932",
+       "says": "15-538 clamp, water hose, JF02-15-538, quantity 6. The figure draws them on the ends of the three small water hoses.",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Black flexible hose in the photos and stippled as a hose in the figures; no source opened names the rubber.",
+   "function": "Brings warm coolant from the front of the intake manifold flange to the idle speed valve under the throttle body.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 19.6,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "outside; read against the air valve barrel in the engine bay photos, no measurement logged",
+      "error": "unknown, allow 20% or more"
+     },
+     "bore": {
+      "value": 14.5,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "follows the air valve stubs as drawn from the photos",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the front end of the manifold flange (X=-37, Y=246) outwards under the throttle body to the outer nipple of the idle valve.",
+    "description": "Curved black hose, clamped at both ends, tucked under the throttle body.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "Both ends are factory: point X in catalogue figure 1370 and the drawing on E-2. Which of the two idle valve nipples it takes is INFERRED from the arrows on F-97; the curve between the ends is by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1370-1, leaf n931",
+     "leaf": 931,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "says": "13-681A HOSE,WATER B61P-13-681B, quantity 1, drawn from the throttle body to point X, the fitting on the inlet manifold",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-2, leaf 131",
+     "leaf": 131,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n131_w1600.jpg",
+     "says": "Coolant flow drawing with arrows: from the outlet at the front of the intake flange to the throttle body, on to the side stub of the air valve, out of its end stub, forward and down to the thermostat case. Band clips at the hose ends.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-97, leaf 240",
+     "leaf": 240,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "says": "Idle speed control drawing: a black line marks the coolant running into the idle valve, across to the air valve and out of the air valve towards the front.",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "air_valve_inlet_hose",
+   "name": "Water hose, throttle body to air valve",
+   "group": "induction_fuel",
+   "oem_name": "HOSE, WATER",
+   "oem_number": "B61P-13-682A",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1370-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "Air valve inlet hose clamps",
+     "torque_name": null,
+     "mazda_number": "JF02-15-538",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "spring band clip",
+     "size": null,
+     "d": null,
+     "pitch": null,
+     "length": null,
+     "confidence": "VERIFIED",
+     "reasoning": "Two of the six JF02-15-538 clamps of section 1399-1; which clamp belongs to which end is read from the figure.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n932_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1399-1, leaf n932",
+       "says": "15-538 clamp, water hose, JF02-15-538, quantity 6. The figure draws them on the ends of the three small water hoses.",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Black flexible hose in the photos and stippled as a hose in the figures; no source opened names the rubber.",
+   "function": "Carries coolant from the idle speed valve up to the air valve, which passes extra air only while the engine is cold.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 19.6,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "outside; read against the air valve barrel in the engine bay photos, no measurement logged",
+      "error": "unknown, allow 20% or more"
+     },
+     "bore": {
+      "value": 14.5,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "follows the air valve stubs as drawn from the photos",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the inner nipple of the idle valve up between throttle flange and head, then back to the side stub of the air valve.",
+    "description": "Shorter of the two hoses at the front of the air valve.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "Ends from catalogue figure 1370 (point Z on the throttle body) and the arrows on E-2 and F-97. The forward sweep beside the plenum neck is in three photos; the lower part is hidden there and drawn by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1370-1, leaf n931",
+     "leaf": 931,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "says": "13-672 HOSE,WATER B61P-13-682A, quantity 1, drawn from the air valve to point Z on the throttle body",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-2, leaf 131",
+     "leaf": 131,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n131_w1600.jpg",
+     "says": "Coolant flow drawing with arrows: from the outlet at the front of the intake flange to the throttle body, on to the side stub of the air valve, out of its end stub, forward and down to the thermostat case. Band clips at the hose ends.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-97, leaf 240",
+     "leaf": 240,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "says": "Idle speed control drawing: a black line marks the coolant running into the idle valve, across to the air valve and out of the air valve towards the front.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-98, leaf 241",
+     "leaf": 241,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n241_w1600.jpg",
+     "says": "Air valve: drain coolant before taking off its water hoses; the shaft must move as it is warmed",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/357859791964",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Two braided-look black hoses with band clips leave the front of the air valve and dive between plenum neck and cam cover",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "air_valve_outlet_hose",
+   "name": "Water hose, air valve to thermostat case",
+   "group": "induction_fuel",
+   "oem_name": "HOSE, WATER",
+   "oem_number": "B61P-13-691A",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1370-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "Air valve outlet hose clamps",
+     "torque_name": null,
+     "mazda_number": "JF02-15-538",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "spring band clip",
+     "size": null,
+     "d": null,
+     "pitch": null,
+     "length": null,
+     "confidence": "VERIFIED",
+     "reasoning": "Two of the six JF02-15-538 clamps of section 1399-1; which clamp belongs to which end is read from the figure.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n932_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1399-1, leaf n932",
+       "says": "15-538 clamp, water hose, JF02-15-538, quantity 6. The figure draws them on the ends of the three small water hoses.",
+       "checked": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Black flexible hose in the photos and stippled as a hose in the figures; no source opened names the rubber.",
+   "function": "Returns coolant from the air valve to the thermostat case.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 19.6,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "outside; read against the air valve barrel in the engine bay photos, no measurement logged",
+      "error": "unknown, allow 20% or more"
+     },
+     "bore": {
+      "value": 14.5,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "follows the air valve stubs as drawn from the photos",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the end stub of the air valve forward and down past the intake-side edge of the timing cover, then in to the thermostat case.",
+    "description": "The long hose of the set, clamped at both ends. The factory also holds it with bracket B61P-13-685A, which is not modelled.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "Catalogue figure 1370 does not name the far end. E-2 shows it running to the thermostat case, and B-80 shows a clamped hose meeting a stub there. The curve is by eye. Where the stub sits on the case is INFERRED.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1370-1, leaf n931",
+     "leaf": 931,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "says": "13-691B HOSE,WATER B61P-13-691A, quantity 1, the long hose from the air valve, with bracket 13-611 (B61P-13-685A)",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page E-2, leaf 131",
+     "leaf": 131,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n131_w1600.jpg",
+     "says": "Coolant flow drawing with arrows: from the outlet at the front of the intake flange to the throttle body, on to the side stub of the air valve, out of its end stub, forward and down to the thermostat case. Band clips at the hose ends.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-97, leaf 240",
+     "leaf": 240,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "says": "Idle speed control drawing: a black line marks the coolant running into the idle valve, across to the air valve and out of the air valve towards the front.",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-80, leaf 106",
+     "leaf": 106,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n106_w1600.jpg",
+     "says": "Manifold fitting figure: a short clamped hose emerges in front of runner 1 and meets a stub at the thermostat housing",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/357859791964",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Upper part of the hose, from the air valve towards the front",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "regulator_vacuum_hose",
+   "name": "Vacuum hose, manifold to pressure regulator",
+   "group": "induction_fuel",
+   "oem_name": "not found",
+   "oem_number": "not found",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "One hose drawn on manual page F-6; no catalogue row found",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [],
+   "material": "Rubber",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Black flexible hose in the photos and stippled as a hose in the figures; no source opened names the rubber.",
+   "function": "Lets the fuel pressure regulator sense manifold vacuum, so fuel pressure follows intake pressure.",
+   "failures": [],
+   "confidence": {
+    "part_number": "NOT FOUND",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": "No figure or row read (sections 1010, 1300, 1320, 1325, 1370, 1399) names this hose. Section 1370 lists one length of plain hose, 99351-04999, without saying where it goes; it may be this one, but that is a guess.",
+   "geometry": {
+    "dimensions": {
+     "hose_diameter": {
+      "value": 9.6,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "sized by eye from the cited photo or figure; no measurement logged",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "From the small plenum nipple at X=214 back and down to the regulator at the rear end of the fuel rail.",
+    "description": "Short thin hose. No clips are modelled.",
+    "finish": "Black rubber; plated clips",
+    "reasoning": "F-6 draws a short hose from the rear of the plenum to the regulator. Its ends follow the two nipples of the model; the loop is by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-6, leaf 149",
+     "leaf": 149,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n149_w1600.jpg",
+     "says": "Vacuum hose routing diagram: a short hose joins the rear of the manifold to the pressure regulator",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "function",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page F-113, leaf 256",
+     "leaf": 256,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "says": "Injector removal: disconnect the PCV hose and the vacuum hose before the fuel rail comes off",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/357859791964",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Thin line from the rear nipple of the plenum towards the regulator",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "accelerator_cable_bracket",
+   "name": "Accelerator cable bracket",
+   "group": "induction_fuel",
+   "oem_name": "BRACKET, ACCEL WIRE",
+   "oem_number": "B61P-13-665",
+   "earlier_or_additional_numbers": [],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1300-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "hardware": [
+    {
+     "what": "Accelerator cable bracket to manifold",
+     "torque_name": null,
+     "mazda_number": "99794-0612B",
+     "number_confidence": "VERIFIED",
+     "qty": 2,
+     "kind": "flange bolt",
+     "size": "M6",
+     "d": 6,
+     "pitch": 1,
+     "length": 12,
+     "confidence": "INFERRED",
+     "reasoning": "The number is read in the factory catalogue figure; size and length are decoded from its last four digits. Two bolt heads are INFERRED from the manual figure on B-80.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1300-1, leaf n923",
+       "says": "Bolt 99794-0612B drawn at bracket 13-665B",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n106_w1600.jpg",
+       "title": "1990 Mazda MX-5 Miata Workshop Manual",
+       "type": "factory manual",
+       "where": "page B-80, leaf 106",
+       "says": "Two bolt heads on the bracket between runners 1 and 2",
+       "checked": "2026-12-22"
+      }
+     ],
+     "qty_note": "INFERRED: two heads visible on B-80"
+    }
+   ],
+   "material": "Pressed steel",
+   "material_confidence": "INFERRED",
+   "material_reasoning": "Drawn as a bent sheet bracket; no source opened states the metal.",
+   "function": "Holds the end of the accelerator cable in line with the wheel on the throttle body.",
+   "failures": [],
+   "confidence": {
+    "part_number": "VERIFIED",
+    "geometry": "INVENTED"
+   },
+   "part_number_notes": null,
+   "geometry": {
+    "dimensions": {
+     "plate_height": {
+      "value": 41,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "sized by eye from the cited photo or figure; no measurement logged",
+      "error": "unknown, allow 20% or more"
+     },
+     "plate_width": {
+      "value": 26.5,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "sized by eye from the cited photo or figure; no measurement logged",
+      "error": "unknown, allow 20% or more"
+     },
+     "thickness": {
+      "value": 2.3,
+      "unit": "mm",
+      "confidence": "INVENTED",
+      "method": "assumed sheet thickness; nothing read",
+      "error": "unknown, allow 20% or more"
+     }
+    },
+    "position": "On the cast pad on the outer side of the plenum, between runners 1 and 2.",
+    "description": "Small bent plate with two bolts and a turned-out eye with an open slot for the cable.",
+    "finish": "Dark coated steel",
+    "reasoning": "Place, two bolts and the hooked eye are drawn on B-80; the part is drawn alone in catalogue figure 1300. Sizes are by eye.",
+    "size_basis": "by eye from a figure or photo"
+   },
+   "sources": [
+    {
+     "for": "part_number",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1300-1, leaf n923",
+     "leaf": 923,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "says": "13-665B BRACKET,ACCEL WIRE B61P-13-665, quantity 1, drawn beside the inlet manifold with bolt 99794-0612B",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "1990 Mazda MX-5 Workshop Manual (Form 1193-10-89C), page B-80, leaf 106",
+     "leaf": 106,
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n106_w1600.jpg",
+     "says": "Bracket with two bolts and a hooked arm on the outside of the plenum",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ebay.com/itm/357859791964",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Cable end held at the bracket on the outside of the plenum",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "teardown": [
+  {
+   "step": "intake",
+   "id": "pcv_hose",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dist": 130,
+   "phase": 0,
+   "flex": true,
+   "why": "Joins cover and plenum, so it must be off before the manifold moves. F-113 also takes it off by itself."
+  },
+  {
+   "step": "intake",
+   "id": "air_valve_outlet_hose",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dist": 160,
+   "phase": 0,
+   "flex": true,
+   "why": "Joins the air valve to the thermostat case, so it must be off before the manifold moves."
+  },
+  {
+   "step": "intake",
+   "id": "air_valve_inlet_hose",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dist": 260,
+   "phase": 1,
+   "flex": false,
+   "stay": true,
+   "why": "Both ends are on the manifold assembly: travels with it. Add the id to the existing group move."
+  },
+  {
+   "step": "intake",
+   "id": "throttle_water_hose",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dist": 260,
+   "phase": 1,
+   "flex": false,
+   "stay": true,
+   "why": "Both ends are on the manifold assembly: travels with it. Add the id to the existing group move."
+  },
+  {
+   "step": "intake",
+   "id": "regulator_vacuum_hose",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dist": 260,
+   "phase": 1,
+   "flex": false,
+   "stay": true,
+   "why": "Both ends are on the manifold assembly: travels with it. Add the id to the existing group move."
+  },
+  {
+   "step": "intake",
+   "id": "accelerator_cable_bracket",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dist": 260,
+   "phase": 1,
+   "flex": false,
+   "stay": true,
+   "why": "Both ends are on the manifold assembly: travels with it. Add the id to the existing group move."
+  },
+  {
+   "step": "throttle_strip",
+   "id": "air_valve_inlet_hose",
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "dist": 130,
+   "phase": 0,
+   "flex": true,
+   "why": "F-94 and F-98: hoses off before the throttle body and air valve."
+  },
+  {
+   "step": "throttle_strip",
+   "id": "throttle_water_hose",
+   "dir": [
+    0,
+    -1,
+    0
+   ],
+   "dist": 120,
+   "phase": 0,
+   "flex": true,
+   "why": "F-94: hoses off before the throttle body."
+  },
+  {
+   "step": "fuel_strip",
+   "id": "regulator_vacuum_hose",
+   "dir": [
+    0,
+    1,
+    0
+   ],
+   "dist": 90,
+   "phase": 0,
+   "flex": true,
+   "why": "F-113: vacuum hose off before the rail."
+  },
+  {
+   "step": "fuel_strip",
+   "id": "accelerator_cable_bracket",
+   "dir": [
+    0,
+    0,
+    -1
+   ],
+   "dist": 70,
+   "phase": 0,
+   "flex": false,
+   "why": "Bolted on from outside. The manual gives no order for it; placed here before the bare manifold moves."
+  }
+ ],
+ "not_modelled": [
+  {
+   "what": "Bracket for the long water hose",
+   "number": "B61P-13-685A",
+   "leaf": 931,
+   "note": "Listed with quantity 1. The figure does not show what it bolts to, so it is not modelled. Its clamp is one of the two B61P-13-447 in section 1399."
+  },
+  {
+   "what": "TUBE, VACUUM",
+   "number": "B61P-20-371",
+   "leaf": 931,
+   "note": "Short bent tube drawn next to the throttle gasket, dashed line to the front of the manifold. Its purpose is not stated in the pages read."
+  },
+  {
+   "what": "CAP, BLIND",
+   "number": "1010-13-104",
+   "leaf": 932,
+   "note": "Cap at the front of the manifold."
+  },
+  {
+   "what": "CAP (MT)",
+   "number": "0223-42-307",
+   "leaf": 932,
+   "note": "Cap on a fitting at the rear of the manifold, manual cars only."
+  },
+  {
+   "what": "BRKT. SURGE TANK",
+   "number": "B61P-13-140",
+   "leaf": 923,
+   "note": "Small bracket with bolt 99794-0816; its place is not clear from the figure."
+  },
+  {
+   "what": "HOSE, WATER BY-PASS",
+   "number": "B61P-15-261A",
+   "leaf": 935,
+   "note": "Engine part: thermostat case to water inlet, two 15-538 clamps. Belongs to the front or accessories module; not in parts.json yet."
+  }
+ ]
+}

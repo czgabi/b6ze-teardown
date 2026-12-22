@@ -49,7 +49,7 @@ Valve lift 7.85 mm (a cam maker), piston compression height 31.90 mm (an afterma
 | Valve springs | 26.1 mm outside, 3.7 wire | The same 1986 form |
 | Most bolt sizes | see below | Decoded from the Mazda part number |
 
-Most materials (111 of 158 parts) are inferred from normal practice. 
+Most materials are inferred from normal practice. 
 
 ## Conflicts
 1. **Snapped belt.** Reported non-interference by Wikipedia and in owner answers; unmarked in Mitchell's table and absent from an AERA/Gates list, both of which say they are incomplete. projectjdm.org calls it an interference engine. No factory statement and no measured piston-to-valve clearance was found.

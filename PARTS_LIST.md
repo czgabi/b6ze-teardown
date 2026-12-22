@@ -1,6 +1,6 @@
 # Parts list
 
-Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are sold as engine sets, so the number shown is the set's.
+Generated from parts.json by `npm run list`. 164 parts. Bearings and rings are sold as engine sets, so the number shown is the set's.
 
 ## Bottom end (30)
 
@@ -37,26 +37,26 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Engine end plate | B61P-10-901A | 1 | VERIFIED | INVENTED | filler |
 | Rod caps | not found | 4 | NOT FOUND | INVENTED | filler |
 
-## Head (30)
+## Head (31)
 
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Cylinder head | B61P-10-100B | 1 | VERIFIED | INFERRED | measured or factory |
 | Head gasket | B6F4-10-271A | 1 | VERIFIED | INFERRED | measured or factory |
-| Head bolts | B660-10-135A | 10 | VERIFIED | INVENTED | filler |
+| Head bolts | B660-10-135A | 10 | VERIFIED | INFERRED | measured or factory |
 | Head bolt washers | B630-10-138A | 10 | VERIFIED | INVENTED | filler |
 | Intake camshaft | B660-12-420C | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust camshaft | B61P-12-440 | 1 | VERIFIED | INFERRED | measured or factory |
 | Cam bearing caps | not found | 10 | NOT FOUND | INFERRED | measured or factory |
-| Cam cap bolts | B660-10-126 | 20 | VERIFIED | INVENTED | filler |
+| Cam cap bolts | B660-10-126 | 20 | VERIFIED | INFERRED | measured or factory |
 | Cam seals | F801-10-602 | 2 | VERIFIED | INFERRED | measured or factory |
 | Hydraulic lifters | B660-12-101 | 16 | VERIFIED | INFERRED | measured or factory |
 | Intake valves | B6S7-12-111 | 8 | VERIFIED | INFERRED | measured or factory |
 | Exhaust valves | B660-12-121 | 8 | VERIFIED | INFERRED | measured or factory |
 | Intake valve springs | BJ01-12-125 | 8 | VERIFIED | INFERRED | measured or factory |
 | Exhaust valve springs | B61P-12-125 | 8 | VERIFIED | INFERRED | measured or factory |
-| Spring retainers upper | BJ01-12-113 | 16 | VERIFIED | INVENTED | filler |
-| Spring seats lower | B660-12-123 | 16 | VERIFIED | INVENTED | filler |
+| Spring retainers upper | BJ01-12-113 | 16 | VERIFIED | INFERRED | measured or factory |
+| Spring seats lower | B660-12-123 | 16 | VERIFIED | INFERRED | measured or factory |
 | Valve keepers | B660-12-114 | 32 | VERIFIED | INVENTED | filler |
 | Intake valve guides | B6Z0-10-280 | 8 | VERIFIED | INFERRED | measured or factory |
 | Exhaust valve guides | B6Z0-10-290 | 8 | VERIFIED | INFERRED | measured or factory |
@@ -64,13 +64,14 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Valve seats | not found | 16 | NOT FOUND | INFERRED | measured or factory |
 | Cam cover | B61P-10-210C | 1 | VERIFIED | INFERRED | measured or factory |
 | Cam cover gasket | B61P-10-235 | 1 | VERIFIED | INVENTED | filler |
-| Cam cover bolts | B660-10-244 | 11 | VERIFIED | INVENTED | filler |
+| Cam cover bolts | B660-10-244 | 11 | VERIFIED | INFERRED | measured or factory |
 | Oil filler cap | 0453-10-250A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Pcv valve | BP05-13-890 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Breather hose | B61P-13-740A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Cam cover baffles | B61P-10-22X | 2 | VERIFIED | INVENTED | filler |
 | Valve guide clips | B660-10-106 | 16 | VERIFIED | INVENTED | filler |
 | Breather metal pipe | B61P-13-74XA | 1 | VERIFIED | INVENTED | filler |
+| PCV hose | B61P-13-741 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
 ## Timing (23)
 
@@ -80,12 +81,12 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Crank timing pulley | B366-11-321A | 1 | VERIFIED | INFERRED | measured or factory |
 | Intake cam pulley | B6S7-12-425A | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust cam pulley | B6S7-12-425A | 1 | VERIFIED | INFERRED | measured or factory |
-| Cam pulley bolts | 99784-1035 | 2 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Cam pulley bolts | 99784-1035 | 2 | VERIFIED | INFERRED | measured or factory |
 | Tensioner pulley | B660-12-700C | 1 | VERIFIED | INFERRED | measured or factory |
 | Tensioner spring | B660-12-711C | 1 | VERIFIED | INFERRED | measured or factory |
-| Tensioner lock bolt | 99796-1045 | 1 | VERIFIED | INVENTED | filler |
+| Tensioner lock bolt | 99796-1045 | 1 | VERIFIED | INFERRED | measured or factory |
 | Idler pulley | B660-12-730B | 1 | VERIFIED | INFERRED | measured or factory |
-| Idler bolt | 99796-1045 | 1 | VERIFIED | INVENTED | filler |
+| Idler bolt | 99796-1045 | 1 | VERIFIED | INFERRED | measured or factory |
 | Crank pulley bolt | B630-11-406C | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Crank accessory pulley | B6S7-11-401A | 1 | VERIFIED | INFERRED | measured or factory |
 | Crank pulley small bolts | B631-11-405 | 4 | VERIFIED | INVENTED | by eye from a figure or photo |
@@ -105,8 +106,8 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Oil pump assembly | B660-14-100E | 1 | VERIFIED | INFERRED | measured or factory |
-| Oil pump rotor inner | B660-14-132 | 1 | VERIFIED | INVENTED | filler |
-| Oil pump rotor outer | B660-14-141 | 1 | VERIFIED | INVENTED | filler |
+| Oil pump rotor inner | B660-14-132 | 1 | VERIFIED | INFERRED | measured or factory |
+| Oil pump rotor outer | B660-14-141 | 1 | VERIFIED | INFERRED | measured or factory |
 | Oil pump relief valve | 0221-14-115 | 1 | VERIFIED | INFERRED | measured or factory |
 | Oil pickup strainer | B61P-14-240 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Oil pan | B6Y0-10-400C | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
@@ -133,7 +134,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Water pump | 8AB8-15-010 | 1 | VERIFIED | INFERRED | measured or factory |
 | Water pump gasket | B621-15-116A | 1 | VERIFIED | INVENTED | filler |
 | Water pump pulley | B366-15-131A | 1 | VERIFIED | INFERRED | measured or factory |
-| Water pump pulley bolts | 99794-0612 | not found | VERIFIED | INVENTED | filler |
+| Water pump pulley bolts | 99794-0612 | not found | VERIFIED | INFERRED | measured or factory |
 | Thermostat | 8AN1-15-171 | 1 | VERIFIED | INVENTED | filler |
 | Thermostat housing | B61P-15-172 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Thermostat gasket | B621-15-173 | 1 | VERIFIED | INVENTED | filler |
@@ -145,7 +146,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Water thermoswitch | N350-18-840 | 1 | INFERRED | INVENTED | filler |
 | Thermostat housing oring | not found | not found | NOT FOUND | INVENTED | filler |
 
-## Induction fuel (16)
+## Induction fuel (21)
 
 | Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
@@ -165,6 +166,11 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Fuel rail insulators | B675-13-158 | 2 | VERIFIED | INVENTED | filler |
 | Fuel rail bolts | F8B3-13-164 | 2 | VERIFIED | INVENTED | filler |
 | Throttle dashpot | not found | not found | NOT FOUND | INVENTED | filler |
+| Water hose, manifold to throttle body | B61P-13-681B | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Water hose, throttle body to air valve | B61P-13-682A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Water hose, air valve to thermostat case | B61P-13-691A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
+| Vacuum hose, manifold to pressure regulator | not found | 1 | NOT FOUND | INVENTED | by eye from a figure or photo |
+| Accelerator cable bracket | B61P-13-665 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
 ## Exhaust (6)
 
@@ -174,7 +180,7 @@ Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are s
 | Exhaust manifold gasket | B695-13-460A | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold heat shield | B61P-13-380B | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Exhaust manifold studs | B660-10-104A | 9 | VERIFIED | INFERRED | measured or factory |
-| Exhaust manifold nuts | B6S7-13-465 | 9 | VERIFIED | INVENTED | filler |
+| Exhaust manifold nuts | B6S7-13-465 | 9 | VERIFIED | INFERRED | measured or factory |
 | Oxygen sensor | B61R-18-861A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
 ## Electrical accessory (18)

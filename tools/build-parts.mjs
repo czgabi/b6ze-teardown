@@ -71,6 +71,8 @@ for (const [id, group] of order) {
   };
   parts.push(rec);
 }
+// parts found missing during the geometry review: complete records, researched after the main list
+for (const f of ['extra_parts.json', 'extra_parts_front.json']) if (has(f)) for (const p of R(f).parts) { if (parts.some(q => q.id === p.id)) throw new Error('extra part already listed: ' + p.id); parts.push(p); }
 const tally = k => Object.fromEntries([...RANK, 'NOT FOUND'].map(r => [r, parts.filter(p => p.confidence[k] === r).length]));
 const dimTally = () => { const c = {}; for (const p of parts) for (const d of Object.values(p.geometry.dimensions)) { const k = norm(d?.confidence); c[k] = (c[k] || 0) + 1; } return c; };
 const out = {
