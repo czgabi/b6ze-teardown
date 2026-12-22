@@ -37,6 +37,13 @@ How it fits together:
 - Geometry done. Merged: 158 parts, 4 excluded, 7 out of scope. 9/9 data tests pass. Decisions and reasons: research/overrides.json.
 - Rebuild: `npm run parts`; test: `npm test`; links: `npm run links` (sites in parallel, 2.5 s apart within a site).
 
+## User direction, 2026-12-22 (overrides the original order of priorities where they differ)
+"it must be fully animated (tested), disassembly/assembly tuts wherever its avaliable, bolt patterns, torques, gotchas, part info,
+part list on the site easy navigatable with info and highlight (other parts ghosting etc), its more a technical site than a beauty one"
+- Guide runs both ways: take apart and put together, each with its own text. Data: research/guide_manual.json (factory pages) and
+  research/guide_owner.json (owner know-how, opened sources only) -> merged into parts.json `guide` -> page.
+- Not found in a source = say so on the page. Every animation is tested in both directions in a browser.
+
 ## Phase 2 notes
 - Axes: origin on the crank axis under cylinder 1, +X rearward, +Y up, +Z exhaust side (car's left). Crank turns clockwise from the front.
 - Model the deck at 206.6, sump rail at -14.9. Solve cam height/spacing, valve angle and tensioner position together so a 145-tooth belt closes.

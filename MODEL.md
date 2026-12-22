@@ -63,6 +63,6 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Exhaust manifold | gaskets z 98..100, flange z 100..110, outlet flange near (262, 45, 175) facing down and rearward, heat shield outside |
 | Thermostat housing | head front face opening r 17 at y=258, z=0, bolts at z +/-28, y=258; housing from x=-81 forward to about x=-160, neck up towards -Z; stays below y=330 and clear of the belt (inside the arch between the pulleys, |z|<15 at y 330, below the belt span is free) |
 | Rear water outlet | head rear face x=317, hole r 22 at y=250, z=+38, bolts at +/-30 in z |
-| Cam angle sensor | on the intake cam axis; head rear housing bore r 23.5 x 300..322, sensor x 322..388 |
+| Cam angle sensor | on the intake cam axis; two-piece housing: lower half in the head, upper half = cas_housing_cap (its two M8 bolts at x=329, z=-76 +/-33 belong to the cap part); bore r 23.5, housing x 300..338; sensor flange face x=338, spigot from x=304, body x 338..404 |
 | Coil pack | x 330..392, z -20..125, y 330..392 |
 | Hangers | front: exhaust side, head face x -60, z 100..; rear: intake side x 300 |
