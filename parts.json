@@ -6868,6 +6868,35 @@
    "checked": "2026-12-22"
   }
  ],
+ "guide": {
+  "levels": [
+   "VERIFIED",
+   "SINGLE SOURCE",
+   "INFERRED",
+   "GENERAL KNOWLEDGE",
+   "CONTESTED"
+  ],
+  "counts": {
+   "VERIFIED": 0,
+   "SINGLE SOURCE": 0,
+   "INFERRED": 0,
+   "GENERAL KNOWLEDGE": 0,
+   "CONTESTED": 0
+  },
+  "steps_with_factory_text": 0,
+  "steps": {},
+  "facts": [],
+  "torque_cross_checks": [],
+  "conflicts": [],
+  "leads": [],
+  "not_found": [],
+  "log": {
+   "downgraded": 0,
+   "dropped": [],
+   "unknown_steps": [],
+   "corrected": 0
+  }
+ },
  "model": {
   "_comment": "Switches read by the geometry build.",
   "cover_lettering": "raised"

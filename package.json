@@ -7,7 +7,7 @@
     "links": "node tools/check-links.mjs",
     "test": "node --test tests/*.test.mjs",
     "geometry": "node tools/build-geometry.mjs",
-    "test:quick": "node --test tests/data.test.mjs tests/mechanism.test.mjs",
+    "test:quick": "node --test tests/data.test.mjs tests/mechanism.test.mjs tests/guide.test.mjs",
     "page": "node tools/build-page.mjs",
     "list": "node tools/parts-list.mjs",
     "view": "node tools/serve.mjs 5178"
