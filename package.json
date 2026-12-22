@@ -9,6 +9,7 @@
     "geometry": "node tools/build-geometry.mjs",
     "test:quick": "node --test tests/data.test.mjs tests/mechanism.test.mjs tests/guide.test.mjs",
     "page": "npm run -s parts && node tools/build-page.mjs",
+    "bake": "node tools/bake.mjs",
     "list": "node tools/parts-list.mjs",
     "view": "node tools/serve.mjs 5178"
   },

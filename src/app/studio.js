@@ -1,5 +1,5 @@
 // The gallery: daylight from a tall window on the left, pale lichen-grey walls, and the shadows on the ground.
-import * as THREE from 'three'; import { LOAD, inst as table } from './material.js';
+import * as THREE from 'three'; import { SIZES } from './light.mjs'; import { LOAD, inst as table } from './material.js';
 export const FLOOR = -380; // ground level, mm in engine coordinates
 const ROOM = 5600, C = new THREE.Vector3(130, 0, 0), WINDOW = new THREE.Vector3(-.80, 0, -.60);
 
@@ -17,6 +17,11 @@ export function makeEnvironment(renderer, bright = .62) {
   put(.1, 9, 3.4, 9.6, 1, -3.5, '#3b4340', .5); put(4.4, 7, .1, 4.2, .5, 9.5, '#39413f', .5); put(3.4, 8, .1, 4.5, 1, -9.6, '#414946', .5); // dark returns
   const g = new THREE.PMREMGenerator(renderer), rt = g.fromScene(s, .012, .1, 60); g.dispose(); s.traverse(o => o.material?.dispose()); box.dispose(); return rt.texture;
 }
+
+// The same map, ready-made (light.mjs). The texture can be used for building shaders before its contents have come; fill() puts them in.
+export function lightTexture() { const images = Array.from({ length: 6 }, () => ({ width: SIZES[0], height: SIZES[0], mipmaps: SIZES.map(w => ({ width: w, height: w, data: null })) })), t = new THREE.CompressedCubeTexture(images, THREE.RGBAFormat, THREE.HalfFloatType);
+  Object.assign(t, { isPMREMTexture: true, isRenderTargetTexture: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, generateMipmaps: false }); t.onUpdate = () => { for (const m of images) for (const l of m.mipmaps) l.data = null; }; // the graphics chip has it now
+  return { t, fill(px) { let o = 0; SIZES.forEach((w, l) => { for (const m of images) m.mipmaps[l].data = px.subarray(o, o += w * w * 4); }); t.needsUpdate = true; } }; }
 
 const WALL = `uniform vec3 uWallA, uWallB; const vec3 WIN = vec3(${WINDOW.x}, 0., ${WINDOW.z});
   vec3 wallCol(vec3 p) { vec3 d = normalize(p); float side = dot(normalize(p.xz + 1e-4), WIN.xz) * .5 + .5; float up = clamp(d.y * 1.1 + .35, 0., 1.);
@@ -44,6 +49,7 @@ export function makeKey(scene) {
   const L = new THREE.DirectionalLight('#fff3e2', 2.5); L.castShadow = true; L.shadow.mapSize.set(4096, 4096); L.shadow.bias = -.0004; L.shadow.normalBias = .7; L.shadow.radius = 3; L.shadow.camera.layers.set(3); scene.add(L, L.target);
   const dir = new THREE.Vector3(-1.0, 1.28, -.42).normalize(), a = new THREE.Vector3().crossVectors(dir, new THREE.Vector3(0, 1, 0)).normalize(), b = new THREE.Vector3().crossVectors(a, dir), p = new THREE.Vector3(); let last = '';
   const fill = new THREE.DirectionalLight('#dfe9f5', .35); fill.position.set(.6, .5, 1); scene.add(fill); // sky fill from the visitor's side
+  for (const l of [L, fill]) { l.layers.enable(1); l.layers.enable(2); } // every pass over the scene counts the same lights, or three.js would keep changing shaders between the passes
   let soft = null; return { light: L, dir, set(s) { soft = s.fill; L.intensity = s.key; fill.color.set(soft[0]); fill.position.set(...soft[3]); }, ghosts(on) { if (soft) fill.intensity = soft[on ? 2 : 1]; }, // the second light throws no shadow, so it is turned down when one can see through the walls
     fit(centre, radius) { const r = Math.ceil(radius / 60) * 60, k = [...centre.toArray().map(v => Math.round(v / 20)), r].join(); if (k !== last) { last = k; const c = L.shadow.camera; c.left = c.bottom = -r; c.right = c.top = r; c.near = 100; c.far = 2 * r + 2600; c.updateProjectionMatrix(); L.target.position.set(...centre.toArray().map(v => Math.round(v / 20) * 20)); this.r = r; L.shadow.normalBias = .35 + r / 1400; } this.jitter(0, 0); },
     jitter(u, v) { const s = .085, D = (this.r || 500) + 1500; p.copy(dir).addScaledVector(a, u * s).addScaledVector(b, v * s).normalize(); L.position.copy(L.target.position).addScaledVector(p, D); L.target.updateMatrixWorld(); L.updateMatrixWorld(); } };
@@ -57,7 +63,7 @@ export function makeContact(renderer, room) {
   const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { t: { value: null }, d: { value: new THREE.Vector4() } }, vertexShader: 'varying vec2 v; void main() { v = uv; gl_Position = vec4(position.xy, 0., 1.); }',
     fragmentShader: 'varying vec2 v; uniform sampler2D t; uniform vec4 d; void main() { vec2 a = vec2(0.); float s = 0.; for (int i = -9; i <= 9; i++) { float x = float(i) / 9., w = exp(-x * x * 2.5); s += w; a.r += w * texture2D(t, v + d.xy * x).r; a.g += w * texture2D(t, v + d.zw * x).g; } gl_FragColor = vec4(a / s, 0., 1.); }' }));
   const qs = new THREE.Scene(), qc = new THREE.Camera(); qs.add(quad); room.u.uContact.value = O.texture; const black = new THREE.Color(0); let half = 1500;
-  return { place(p) { half = Math.max(p.w, p.d) / 2 + 20; Object.assign(cam, { left: -half, right: half, top: half, bottom: -half }); cam.position.set(p.x, FLOOR - 1, p.z); cam.up.set(0, 0, 1); cam.lookAt(p.x, 1000, p.z); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); room.u.uContactM.value.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse); },
+  return { own: [new THREE.Mesh(quad.geometry, quad.material)], mat, place(p) { half = Math.max(p.w, p.d) / 2 + 20; Object.assign(cam, { left: -half, right: half, top: half, bottom: -half }); cam.position.set(p.x, FLOOR - 1, p.z); cam.up.set(0, 0, 1); cam.lookAt(p.x, 1000, p.z); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); room.u.uContactM.value.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse); },
     render(scene) { const bg = new THREE.Color(), al = renderer.getClearAlpha(); renderer.getClearColor(bg); const sm = renderer.shadowMap.autoUpdate, sn = renderer.shadowMap.needsUpdate; renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = false; renderer.setClearColor(black, 1);
       scene.overrideMaterial = mat; renderer.setRenderTarget(A); renderer.clear(); renderer.render(scene, cam); scene.overrideMaterial = null; const q = quad.material.uniforms, near = 9 / half / 2, far = 95 / half / 2;
       for (const [src, dst, k, y] of [[A, B, 1, 0], [B, O, 1, 1], [O, B, .6, 0], [B, O, .6, 1]]) { q.t.value = src.texture; q.d.value.set(y ? 0 : near * k, y ? near * k : 0, y ? 0 : far * k, y ? far * k : 0); renderer.setRenderTarget(dst); renderer.render(qs, qc); }
