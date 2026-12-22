@@ -1,0 +1,8 @@
+{
+ "exclude": {
+  "crank_pulley_boss": "Long-nose part. On the short-nose engine the accessory pulley bolts straight to the timing pulley (Mazda parts catalogue AU-NA01-07, section 1100, leaf n917: no boss listed or drawn).",
+  "fuel_pulsation_damper": "Not fitted. Absent from the factory manual's fuel system page (F-100) and from the parts catalogue (leaf n927).",
+  "cas_drive_or_plug": "Not a separate part: the cam angle sensor is driven by a slot in the rear end of the intake camshaft (manual B-73)."
+ },
+ "parts": {}
+}
