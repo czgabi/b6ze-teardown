@@ -58,7 +58,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Cam pulleys | r 58 at y=342, z=+/-76, x -108.5..-83.5; bolt heads to x=-116 |
 | Cam cover | flange y=342.5 (gasket 1.0 exposed), humps outer z 22..108 each side, top y 388; front arch x -141..-70, z +/-141, top y 407, D bulges to x=-157; bottom edge of the arch y=342.5 where the upper timing cover meets it |
 | Intake flange fixings | (x,y): top (-34,268) (42,268) (128,268) (213,268) (292,268); bottom (11,226) (90,226) (166,226) (245,226). Ports centre y=248.6, 44 x 24, injector notch above |
-| Exhaust flange studs | M10 at (0,262) (85,262) (172,262) (258,262) top; (-26,214) (46,214) (129,214) (211,214) (283,214) bottom. Ports centre y=235.6, 44 x 22 |
+| Exhaust flange studs | M10, measured from a port cover that fits the head: top (-28.75,260.2) (85.25,266.6) (171.25,266.6) (285.25,260.2); centre (128.25,229); bottom (-28.75,214) (44.25,214) (212.25,214) (285.25,214). Ports centre y=235.6, 44 x 22 |
 | Intake manifold | flange z -101..-113 (gasket z -101..-100), plenum axis z=-195, y=330, x -70..285; throttle body x -145..-75 at the front end |
 | Exhaust manifold | gaskets z 98..100, flange z 100..110, outlet flange near (262, 45, 175) facing down and rearward, heat shield outside |
 | Thermostat housing | head front face opening r 17 at y=258, z=0, bolts at z +/-28, y=258; housing from x=-81 forward to about x=-160, neck up towards -Z; stays below y=330 and clear of the belt (inside the arch between the pulleys, |z|<15 at y 330, below the belt span is free) |

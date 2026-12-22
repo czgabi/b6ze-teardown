@@ -1,10 +1,10 @@
 # Parts list
 
-Generated from parts.json by the merge step. 158 parts. Bearings and rings are sold as engine sets, so the number shown is the set’s.
+Generated from parts.json by `npm run list`. 158 parts. Bearings and rings are sold as engine sets, so the number shown is the set's.
 
 ## Bottom end (30)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Cylinder block | B64J-10-300 | 1 | VERIFIED | INFERRED | measured or factory |
 | Main bearing caps | not found | 5 | NOT FOUND | INVENTED | by eye from a figure or photo |
@@ -31,15 +31,15 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Pilot bearing | F801-11-303 | 1 | VERIFIED | INVENTED | filler |
 | Oil jets | B660-10-580A | 4 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Piston pin clips | 0221-11-205 | 8 | VERIFIED | INVENTED | filler |
-| Flywheel ring gear | B367-11-502 | 1 | VERIFIED | NOT FOUND | none |
-| Oil jet valves | SE01-10-730 | 4 | VERIFIED | NOT FOUND | none |
-| Oil jet gaskets | SE01-10-715 | 8 | VERIFIED | NOT FOUND | none |
+| Flywheel ring gear | B367-11-502 | 1 | VERIFIED | INVENTED | filler |
+| Oil jet valves | SE01-10-730 | 4 | VERIFIED | INVENTED | filler |
+| Oil jet gaskets | SE01-10-715 | 8 | VERIFIED | INVENTED | filler |
 | Engine end plate | B61P-10-901A | 1 | VERIFIED | INVENTED | filler |
 | Rod caps | not found | 4 | NOT FOUND | INVENTED | filler |
 
-## Head and valvetrain (30)
+## Head (30)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Cylinder head | B61P-10-100B | 1 | VERIFIED | INFERRED | measured or factory |
 | Head gasket | B6F4-10-271A | 1 | VERIFIED | INFERRED | measured or factory |
@@ -69,12 +69,12 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Pcv valve | BP05-13-890 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Breather hose | B61P-13-740A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Cam cover baffles | B61P-10-22X | 2 | VERIFIED | INVENTED | filler |
-| Valve guide clips | B660-10-106 | 16 | VERIFIED | NOT FOUND | none |
+| Valve guide clips | B660-10-106 | 16 | VERIFIED | INVENTED | filler |
 | Breather metal pipe | B61P-13-74XA | 1 | VERIFIED | INVENTED | filler |
 
-## Timing drive (23)
+## Timing (23)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Timing belt | B6S7-12-205A | 1 | VERIFIED | INFERRED | measured or factory |
 | Crank timing pulley | B366-11-321A | 1 | VERIFIED | INFERRED | measured or factory |
@@ -97,12 +97,12 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Timing cover bolts | 99796-0625B | not found | VERIFIED | INVENTED | by eye from a figure or photo |
 | Front main seal | B630-10-602 | 1 | VERIFIED | INFERRED | measured or factory |
 | Crank pulley plate | B630-11-408B | 1 | VERIFIED | INVENTED | filler |
-| Timing belt outer plate | B631-11-414 | 1 | VERIFIED | NOT FOUND | none |
+| Timing belt outer plate | B631-11-414 | 1 | VERIFIED | INVENTED | filler |
 | Timing seal plate | B61P-10-540B | 1 | VERIFIED | INVENTED | filler |
 
 ## Lubrication (21)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Oil pump assembly | B660-14-100E | 1 | VERIFIED | INFERRED | measured or factory |
 | Oil pump rotor inner | B660-14-132 | 1 | VERIFIED | INVENTED | filler |
@@ -118,17 +118,17 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Oil pressure sender | B61P-18-501 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Dipstick | B61P-10-450C | 1 | VERIFIED | INVENTED | filler |
 | Dipstick tube | B61P-10-440 | 1 | VERIFIED | INVENTED | filler |
-| Oil filter joint | B630-10-319 | 1 | VERIFIED | NOT FOUND | none |
+| Oil filter joint | B630-10-319 | 1 | VERIFIED | INVENTED | filler |
 | Oil pan gasket a | B6F4-10-427 | 1 | VERIFIED | INVENTED | filler |
 | Oil pan gasket b | B6F4-10-428 | 1 | VERIFIED | INVENTED | filler |
 | Oil pump gasket | B630-14-113 | 1 | VERIFIED | INVENTED | filler |
 | Oil pump cover | B630-14-121 | 1 | VERIFIED | INVENTED | filler |
-| Oil pump cover screws | FE1H-14-124 | 6 | VERIFIED | NOT FOUND | none |
+| Oil pump cover screws | FE1H-14-124 | 6 | VERIFIED | INVENTED | filler |
 | Oil strainer gasket | 0810-14-171A | 1 | VERIFIED | INVENTED | filler |
 
 ## Cooling (14)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Water pump | 8AB8-15-010 | 1 | VERIFIED | INFERRED | measured or factory |
 | Water pump gasket | B621-15-116A | 1 | VERIFIED | INVENTED | filler |
@@ -140,14 +140,14 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Water inlet pipe | B61P-15-160 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Rear water outlet cover | B61P-15-179A | 1 | VERIFIED | INFERRED | measured or factory |
 | Coolant temp sensor | 8574-18-840 | 1 | INFERRED | INVENTED | filler |
-| Thermostat case | B61P-15-176B | 1 | INFERRED | NOT FOUND | none |
+| Thermostat case | B61P-15-176B | 1 | INFERRED | INVENTED | filler |
 | Water bypass pipe | B61P-15-290B | 1 | VERIFIED | INVENTED | filler |
 | Water thermoswitch | N350-18-840 | 1 | INFERRED | INVENTED | filler |
 | Thermostat housing oring | not found | not found | NOT FOUND | INVENTED | filler |
 
-## Induction and fuel (16)
+## Induction fuel (16)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Intake manifold | B61P-13-100D | 1 | VERIFIED | INFERRED | measured or factory |
 | Intake manifold gasket | B61P-13-111 | 1 | VERIFIED | INVENTED | filler |
@@ -162,24 +162,24 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Injector seals upper | 8574-13-253 | 4 | VERIFIED | INVENTED | filler |
 | Injector seals lower | JE06-13-257 | 4 | VERIFIED | INVENTED | filler |
 | Fuel pressure regulator | B61P-13-280 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
-| Fuel rail insulators | B675-13-158 | 2 | VERIFIED | NOT FOUND | none |
-| Fuel rail bolts | F8B3-13-164 | 2 | VERIFIED | NOT FOUND | none |
+| Fuel rail insulators | B675-13-158 | 2 | VERIFIED | INVENTED | filler |
+| Fuel rail bolts | F8B3-13-164 | 2 | VERIFIED | INVENTED | filler |
 | Throttle dashpot | not found | not found | NOT FOUND | INVENTED | filler |
 
 ## Exhaust (6)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Exhaust manifold | B61P-13-450A | 1 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold gasket | B695-13-460A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Exhaust manifold heat shield | B61P-13-380B | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
-| Exhaust manifold studs | B660-10-104A | 9 | VERIFIED | INVENTED | filler |
+| Exhaust manifold studs | B660-10-104A | 9 | VERIFIED | INFERRED | measured or factory |
 | Exhaust manifold nuts | B6S7-13-465 | 9 | VERIFIED | INVENTED | filler |
 | Oxygen sensor | B61R-18-861A | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 
-## Ignition, electrical and mounts (18)
+## Electrical accessory (18)
 
-| Part | OEM number | Qty | Number | Geometry | Size basis |
+| Part | OEM number | Qty | Number | Shape | Size basis |
 |---|---|---|---|---|---|
 | Coil pack | B61P-18-10XC | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Coil bracket | not found | 1 | NOT FOUND | INVENTED | filler |
@@ -196,20 +196,6 @@ Generated from parts.json by the merge step. 158 parts. Bearings and rings are s
 | Engine mount bracket left | NA01-39-030 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Engine mount bracket right | NA01-39-020 | 1 | VERIFIED | INVENTED | by eye from a figure or photo |
 | Plug wire protectors | B660-10-241 | 2 | VERIFIED | INVENTED | filler |
-| Starter brackets | B61P-18-410 | 2 | VERIFIED | NOT FOUND | none |
-| Engine mount rubbers | NA01-39-040 | 2 | VERIFIED | NOT FOUND | none |
+| Starter brackets | B61P-18-410 | 2 | VERIFIED | INVENTED | filler |
+| Engine mount rubbers | NA01-39-040 | 2 | VERIFIED | INVENTED | filler |
 | Cas housing cap | not found | not found | NOT FOUND | INVENTED | filler |
-
-## Left out
-
-- cas_drive_or_plug: Not a separate part: the cam angle sensor is driven by a slot in the rear end of the intake camshaft (manual B-73).
-- crank_pulley_boss: Long-nose part. On the short-nose engine the accessory pulley bolts straight to the timing pulley (Mazda parts catalogue AU-NA01-07, section 1100, leaf n917: no boss listed or drawn).
-- fuel_pulsation_damper: Not fitted. Absent from the factory manual's fuel system page (F-100) and from the parts catalogue (leaf n927).
-- alternator_bracket: Same part as alternator_adjuster. The manual (B-37, item 6) calls the slotted upper strap 'alternator bracket'; the catalogue lists only that strap, 18-361. The lower pivot is a bolt through the engine casting.
-- clutch_disc: Clutch, not engine
-- clutch_cover: Clutch, not engine
-- ac_compressor_bracket: Optional equipment (A/C cars)
-- ac_belt_idler: Optional equipment (A/C cars)
-- ps_pump_bracket: Optional equipment (power steering cars)
-- airflow_meter: In the air cleaner, off the engine
-- timing_belt_guide_plate_inner: Already covered by timing_belt_guide_plate

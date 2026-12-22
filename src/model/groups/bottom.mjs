@@ -1,0 +1,150 @@
+// Cylinder block, main bearings and caps, rear seal, flywheel, end plate, piston oil jets.
+const { hypot, sqrt, max, min, abs, PI, sin, cos } = Math;
+// ---- distance fields that know their own bounds, so big unions stay fast (also used by lube.mjs) ----
+const B = (f, ...b) => { f.b = b; return f; };
+const sd2 = pts => (u, v) => { let d = 1e18, s = 1; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const [ax, ay] = pts[i], [bx, by] = pts[j], ex = bx - ax, ey = by - ay, wx = u - ax, wy = v - ay, t = max(0, min(1, (wx * ex + wy * ey) / (ex * ex + ey * ey))), qx = wx - ex * t, qy = wy - ey * t; d = min(d, qx * qx + qy * qy); const a = v >= ay, b = v < by, c = ex * wy > ey * wx; if ((a && b && c) || (!a && !b && !c)) s = -s; } return s * sqrt(d); };
+const slab = (A, H) => sqrt(max(A, 0) ** 2 + max(H, 0) ** 2) + min(max(A, H), 0);
+export const sd = L => ({
+  box: (x0, y0, z0, x1, y1, z1, r = 3) => B(L.S.box(x0, y0, z0, x1, y1, z1, r), x0, y0, z0, x1, y1, z1),
+  cap: (a, b, r0, r1 = r0) => { const R = max(r0, r1); return B(L.S.cap(a, b, r0, r1), ...a.map((v, i) => min(v, b[i]) - R), ...a.map((v, i) => max(v, b[i]) + R)); },
+  cyl: (a, b, r, e = 1.5) => B(L.S.cyl(a, b, r, e), ...a.map((v, i) => min(v, b[i]) - (v === b[i] ? r : 0)), ...a.map((v, i) => max(v, b[i]) + (v === b[i] ? r : 0))),
+  path: (pts, r) => pts.slice(1).map((p, i) => sd(L).cap(pts[i], p, Array.isArray(r) ? r[i] : r, Array.isArray(r) ? r[i + 1] : r)),
+  // outline in (z, y) or (x, y), grown by R with round corners, between two planes, edge radius e
+  polyX: (pts, x0, x1, R = 4, e = 2) => { const f = sd2(pts), m = (x0 + x1) / 2, h = (x1 - x0) / 2, us = pts.map(p => p[0]), vs = pts.map(p => p[1]); return B((x, y, z) => slab(f(z, y) - R + e, abs(x - m) - h + e) - e, x0, min(...vs) - R, min(...us) - R, x1, max(...vs) + R, max(...us) + R); },
+  polyZ: (pts, z0, z1, R = 4, e = 2) => { const f = sd2(pts), m = (z0 + z1) / 2, h = (z1 - z0) / 2, us = pts.map(p => p[0]), vs = pts.map(p => p[1]); return B((x, y, z) => slab(f(x, y) - R + e, abs(z - m) - h + e) - e, min(...us) - R, min(...vs) - R, z0, max(...us) + R, max(...vs) + R, z1); },
+  // smooth union that skips far-away members
+  U: (k, ...fs) => { fs = fs.flat(3).filter(Boolean); return (x, y, z) => { let d = 1e9; for (const f of fs) { const b = f.b; if (b) { const q = max(b[0] - x, x - b[3], b[1] - y, y - b[4], b[2] - z, z - b[5]); if (q >= d + k) continue; } const e = f(x, y, z), h = max(k - abs(d - e), 0) / k; d = min(d, e) - h * h * k * .25; } return d; }; },
+});
+// shared by block, end plate, sump and seal housing: [z, y]
+export const BELL = { up: [[85, 196], [-85, 196]], low: [[173, 6], [-170, 4]], pan: [[138, -75], [-138, -75], [75, -133], [-75, -133]] };
+export const REAR_BOLTS = [[37, 55], [-40, 55], [68, 2], [-68, 2]], PUMP_BOLTS = [[-63, 93], [-90, 59], [-39, 55], [33, 56], [-95, 10], [94, 14]];
+export const PAN_X = [-45, 5, 55, 105, 155, 205, 255, 300], LONG = [298, 108];
+const STARTER = [-126, 55], GAL = [66, -72], JET = [22, -55], FEET = 66;
+const DIP = { p: [292, 60, 84], d: [8, 312, 44] };
+
+export default function ({ D, L, add, MAIN_X, HEAD_BOLTS }) {
+  const { fin, U, cut, circ, rect, h2, u2, exX, exY, exZ, cylX, cylY, cylZ, box, tr, frameY, place, latheX, latheY, ringX, ringY } = L, Q = sd(L), C = D.cylX, M = MAIN_X, br = D.bore / 2;
+  const iron = m => fin(m, 'machIron');
+
+  // ================= block casting =================
+  const side = (z, r0, list) => list.map(([x, y, r = r0]) => Q.cyl([x, y, 50 * Math.sign(z)], [x, y, z], r, 1.5));
+  const PLUG_I = [[112, 148], [193, 150], [264, 150]], PLUG_E = [[128, 148], [200, 148], [268, 148]], PLUG_S = [[32, 139], [57.5, 139]];
+  const padI = [[5, 155], [60, 155], [32, 105]], padE = [[30, 155], [85, 155], [57, 105]];
+  const bossI = [[72, 22], [22, 24], [140, 18]], bossE = [[-42, 172, 11], [-42, 128, 11], [16, 14], [105, 14], [196, 14], [240, 60, 9]];
+  const upper = Q.U(14, Q.box(-60.5, 60, -65, 319.5, 209.5, 65, 6), C.map(c => Q.cyl([c, 60, 0], [c, 200, 0], 69, 4)));
+  const skirt = (x, y, z) => max(hypot(y, z) - 93, abs(x - 129.5) - 190, -17.5 - y);
+  const body = Q.U(26, upper, skirt);
+  const webs = tri => [0, 1, 2].map(i => { const a = tri[i], b = tri[(i + 1) % 3]; return [a, b]; });
+  const ext = Q.U(7, body,
+    Q.box(-60.5, 192, -70, 319.5, 209.5, 70, 4), [[-46, 1], [-46, -1], [45, -1], [130, -1], [304, 1], [304, -1], [214, -1]].map(([x, s]) => Q.cyl([x, 184, 62 * s], [x, 209.5, 62 * s], 13, 3)),
+    // pan rails with a boss over every sump bolt
+    [1, -1].map(s => [Q.box(-60.5, -17.5, s > 0 ? 70 : -100, 319.5, -5, s > 0 ? 100 : -70, 3), PAN_X.map(x => Q.cyl([x, -17, 91 * s], [x, 6, 91 * s], 8.5, 3))]),
+    // front face: flange that carries pump and covers
+    Q.polyX([[-92, -12], [92, -12], [88, 22], [46, 64], [-44, 90], [-62, 92], [-88, 62]], -60.5, -46, 9, 3), PUMP_BOLTS.map(([z, y]) => Q.cyl([-60.5, y, z], [-34, y, z], 10.5, 3)), [1, -1].map(s => Q.path([[-52, 200, 66 * s], [-52, 100, 66 * s], [-52, 70, 70 * s]], 8)),
+    // low forward ear on the intake side
+    Q.polyX([[-90, -8], [-116, -8], [-114, 4], [-90, 8]], -60.5, -27, 8, 3), Q.cap([-26, 0, -92], [20, -2, -92], 9, 4),
+    // rear face, upper ears and bellhousing arms
+    [1, -1].map(s => [Q.path([[309, 196, 80 * s], [309, 140, 68 * s], [309, 84, 72 * s]], [9, 7, 9]), Q.cap([278, 197, 60 * s], [311, 196, 85 * s], 10, 12), Q.cyl([299, 196, 85 * s], [319.5, 196, 85 * s], 13, 2), Q.cyl([LONG[0], -17.5, LONG[1] * s], [LONG[0], 9, LONG[1] * s], 11, 3)]),
+    Q.polyX([[78, 72], [173, 6], [78, -4]], 304, 319.5, 13, 2.5), Q.cap([250, 2, 86], [309, 1, 162], 11, 9), Q.cap([256, 66, 72], [309, 16, 160], 7, 5.5), Q.cap([214, 16, 88], [256, 66, 72], 3, 6),
+    Q.polyX([[-78, 3], [-170, 4], [-78, -6]], 304, 319.5, 12, 2.5), Q.cap([250, -3, -86], [309, -1, -160], 11, 9),
+    // intake side
+    side(-94.5, 12.5, padI), webs(padI).map(([a, b]) => Q.cap([...a, -70], [...b, -70], 7)), Q.cyl([115, 62, -55], [115, 62, -98.5], 36, 3), Q.cap([115, 62, -70], [150, 40, -70], 16, 8),
+    Q.cap([-56, ...GAL], [300, ...GAL], 11), side(-90.5, 12.5, [[165, 118]]), Q.cap([165, 118, -72], [165, 66, -72], 9), side(-98, 9, bossI), side(-73.5, 23, PLUG_I), side(-72, 17, [PLUG_S[0]]),
+    Q.path([[45, 190, -70], [47, 172, -68], [56, 150, -66]], [8, 6, 4]), Q.path([[130, 190, -70], [140, 165, -68], [150, 110, -67]], [8, 5, 3]), Q.cap([236, 190, -68], [240, 100, -70], 5, 3), Q.cap([75, 60, -76], [60, 5, -90], 5, 4),
+    // exhaust side
+    side(92.5, 12.5, padE), webs(padE).map(([a, b]) => Q.cap([...a, 70], [...b, 70], 7)), side(73.5, 23, PLUG_E), side(72, 17, [PLUG_S[1]]), side(84, 9, bossE.slice(0, 2)), side(98, 8.5, bossE.slice(2, 5)), side(86, 9, [bossE[5]]),
+    M.slice(1, 4).map((m, i) => Q.path([[m - 6 + i * 2, 194, 68], [m, 110, 69], [m + 4, 62, 75], [m + 8, 28, 90], [m + 8, -8, 95]], [5, 4, 4, 4.5, 6])), Q.path([[98, 140, 71], [103, 168, 72], [126, 180, 72], [150, 172, 72], [160, 150, 70]], 7),
+    Q.cap([292, 62, 84.4], [290.7, 8, 77], 10, 11), Q.path([[-20, 194, 68], [-14, 120, 69], [-8, 60, 75], [-4, 0, 94]], [4, 3.5, 3.5, 4]));
+  // crankcase bays: wide in the rod plane, drawn in towards the bulkheads
+  const bay = C.map((c, i) => (x, y, z) => { const a = abs(x - c), r = hypot(y, z), R = 88.6 - max(0, a - 15) * 1.06, q = hypot(x - c, z) - 43.5; let d = max((r - R) * .69, a - 31.6, i > 1 ? -z - 79.4 : -1e9); return max(d, -max(q, 68 - y)); });
+  const col = HEAD_BOLTS.map(([x, z]) => { const s = Math.sign(z); return (X, Z) => { const t = max(0, min(1, (Z - z) / (20 * s))); return hypot(X - x, Z - z - 20 * s * t) - 9; }; });
+  const jacket = (x, y, z) => { const v = max(abs(y - 145.5) - 50.5); if (v > 12) return v; const ax = abs(x - 129.5) - 163.5, az = abs(z) - 46.5; let d = hypot(max(ax, 0), max(az, 0)) + min(max(ax, az), 0) - 14; for (const c of C) d = max(d, 43.5 - hypot(x - c, z)); for (const k of col) d = max(d, -k(x, z)); return slab(d + 3, v + 3) - 3; };
+  const starter = Q.box(157, 11, -158, 330, 103, -83.2, 2), win = Q.polyX([[101, 34], [101, 9], [136, 9]], 290, 330, 4, 1);
+  const f = (x, y, z) => { let d = ext(x, y, z); if (d > 6) return d; for (const b of bay) d = max(d, -b(x, y, z)); d = max(d, -jacket(x, y, z)); if (x > 150) d = max(d, -starter(x, y, z), -win(x, y, z)); return d; };
+  let blk = L.cast(f, [-64, -21, -186, 323, 213, 190], 3.4, 'castIron', .06);
+
+  // ================= machining =================
+  const cs = [];
+  cs.push(box(-80, D.deck, -200, 340, 230, 200), box(-80, -40, -200, 340, D.rail, 200), box(-80, -40, -200, -58, 230, 200), box(317, -40, -200, 340, 230, 200));                      // deck, rail, front, rear
+  cs.push(box(160, 110, -120, 170, 130, -88).scale(1).intersect(cylZ(-120, -88, 14, 165, 118)), ...padI.map(([x, y]) => cylZ(-120, -92, 15, x, y)), ...padE.map(([x, y]) => cylZ(90, 120, 15, x, y)), cylZ(-110, -88, 15, 165, 118), cylZ(-110, -96, 40, 115, 62));
+  cs.push(...bossI.map(([x, y]) => cylZ(-110, -97, 11, x, y)), ...bossE.map(([x, y], i) => cylZ(i < 2 ? 83 : i < 5 ? 97 : 85, 110, 13, x, y)));
+  const drill = (geo, r) => geo; // plain names keep the lists readable
+  cs.push(...padI.map(([x, y]) => cylZ(-93, -68, 5.05, x, y, 20)), ...padE.map(([x, y]) => cylZ(66, 91, 5.05, x, y, 20)), ...bossI.map(([x, y]) => cylZ(-99, -(x < 100 ? 90 : 90), 4.05, x, y, 16)), ...bossE.map(([x, y], i) => cylZ((i < 2 ? 83 : i < 5 ? 97 : 85) - (i < 2 ? 16 : 7), 100, i < 2 ? 5.05 : 4.05, x, y, 16)));
+  cs.push(...HEAD_BOLTS.map(([x, z]) => latheY([[165, 4.2], [167, 5.05], [D.deck - 1, 5.05], [D.deck, 6.05], [D.deck + 1, 6.05]], 24).translate([x, 0, z])));
+  cs.push(...PAN_X.flatMap(x => [92, -92].map(z => cylY(-16, 0, 3.05, x, z, 16))), ...[1, -1].map(s => cylY(-16, 3, 5.05, LONG[0], LONG[1] * s, 20)));
+  cs.push(...[[200, -42, 9.5], [200, 36, 9.5], [120, -46, 22], [112, 38, 22], [165, 46, 20]].map(([y, z, d]) => cylX(-59, -58 + d, 4.05, y, z, 16)), ...PUMP_BOLTS.map(([z, y]) => cylX(-59, -36, 4.05, y, z, 16)), ...REAR_BOLTS.map(([z, y]) => cylX(301, 318, 3.05, y, z, 16)));
+  cs.push(...BELL.low.map(([z, y]) => cylX(295, 330, 5.5, y, z, 20)), ...BELL.up.map(([z, y]) => cylX(290, 330, 5.2, y, z, 20)));
+  cs.push(cylX(-59, -44.6, 39.5, 155, -4), cylX(305, 318, 20, 155, 0), latheX([[-59, 28.6], [-57.6, 27.4], [-57.2, 26.97], [311, 26.97]], 72), cylX(308.4, 318, 46), ringX([[-60, 0], [-60, 40.7], [-58, 40.7], [-57, 39.5], [-57, 0]], 72).translate([0, 155, -4]));
+  cs.push(...M.map((m, i) => box(i ? m - 12.5 : -60, -20, -52.05, i < 4 ? m + 12.5 : 320, 0, 52.05)), ...M.flatMap(m => [cylX(m + 8.9, m + 12.6, 37), cylX(m - 12.6, m - 8.9, 37)]), ...M.flatMap(m => [38, -38].map(z => latheY([[-1, 6], [0, 6], [1, 5.05], [23, 5.05], [26, .1]], 20).translate([m, 0, z]))));
+  // oil ways: main gallery, feeds to the mains, filter pad passages, sender, jets
+  cs.push(cylX(-59, 302, 6, ...GAL, 20), ...M.map(m => place(cylY(0, 73, 3.2, 0, 0, 14), [m, ...GAL], [0, -GAL[0], -GAL[1]])));
+  cs.push(cylZ(-99, -87.5, 29, 115, 62).subtract(cylZ(-99, -80, 14.5, 115, 62)), cylZ(-99, -70, 9.98, 115, 62), cylZ(-99, -82, 5, 136, 62, 16), cylZ(-90, -76, 5, 165, 118, 20), cylZ(-90, -72, 3, 165, 118, 12), cylY(66, 118, 3, 165, -72, 12));
+  cs.push(...C.flatMap(c => [cylY(40, FEET, 9, c + JET[0], JET[1], 28), cylY(60, 84, 4.05, c + JET[0], JET[1], 16)]), place(cylY(-90, 30, 4.6, 0, 0, 20), DIP.p, DIP.d), place(cylY(0, 30, 14, 0, 0, 24), DIP.p, DIP.d), cylY(-20, 30, 7, -43, -110, 24));
+  for (const [list, a, b] of [[PLUG_I, -80, -59], [PLUG_E, 59, 80]]) cs.push(...list.map(([x, y]) => cylZ(a, b, 17, x, y, 40)));
+  cs.push(cylZ(-80, -59, 12, ...PLUG_S[0], 32), cylZ(59, 80, 12, ...PLUG_S[1], 32));
+  // deck: teardrops, triangles between bores, long corner holes, small oil and dowel holes
+  const deckHole = u2(C.flatMap(c => [1, -1].flatMap(s => [1, -1].map(t => h2(circ(4.8, c + 24.5 * t, 53.5 * s, 20), circ(2.7, c + 12 * t, 56 * s, 14))))), M.slice(1, 4).flatMap(m => [1, -1].map(s => h2(circ(1.7, m - 3.2, 27 * s, 10), circ(1.7, m + 3.2, 27 * s, 10), circ(1.7, m, 18.5 * s, 10)))));
+  const corner = u2([1, -1].flatMap(s => [h2(circ(5, -47, 56 * s, 20), circ(4, -35, 62 * s, 16)), h2(circ(5, 303, 56 * s, 20), circ(4, 291, 62 * s, 16))]), circ(3.2, 45, -62, 14), circ(3.2, 128, -62, 14), circ(2.6, 60, 62, 14), circ(2.6, 146, 62, 14), circ(6.5, -44, -20.5, 24).intersect(rect(-60, -1, -59, 0)));
+  const black = [exY(deckHole, 188, 210), exY(corner, 160, 210), ...C.map(c => cylX(c - 31.3, c + 31.3, 69.3))];
+  blk = cut(blk, iron(U(cs)), fin(U(black), 'castIron'), fin(U(C.map(c => latheY([[40, br], [D.deck - .6, br], [D.deck, br + .6], [D.deck + 1, br + .6]], 96).translate([c, 0, 0]))), 'ground'));
+  // pressed core plugs: thin dished cups
+  const cup = (r, t = 6) => L.latheRing([[0, 0], [0, r - 2], [t, r - 1.4], [t, r], [-1, r], [-1.6, r - 1], [-1.6, 0]], r > 15 ? 40 : 32), steel = m => fin(m, 'zincYellow');
+  const cups = [...PLUG_I.map(([x, y]) => cup(17).rotate([180, 0, 0]).translate([x, y, -66])), ...PLUG_E.map(([x, y]) => cup(17).translate([x, y, 66])), cup(12).rotate([180, 0, 0]).translate([...PLUG_S[0], -65]), cup(12).translate([...PLUG_S[1], 65]), L.toX(cup(20)).translate([310, 155, 0]),
+    latheX([[-58, 5], [-57.4, 6], [-50, 6]], 20).subtract(L.toX(L.prism(L.hexCs(6), 4)).translate([-58.5, 0, 0])).translate([0, ...GAL])];
+  add('cylinder_block', U(blk, steel(U(cups))));
+
+  // ================= main bearings =================
+  const CS = Q.U(5, Q.polyX([[-47, 6], [47, 6], [47, -35], [29, -35], [22, -40.2], [-22, -40.2], [-29, -35], [-47, -35]], -8.9, 8.9, 5, 1.6), Q.box(-8.9, -45.4, -20, 8.9, -30, 20, 2));
+  const dent = Q.U(2, Q.box(-20, -27, -53, -6.9, -8, -34, 1.5), Q.box(6.9, -27, -53, 20, -8, -34, 1.5), Q.box(-20, -27, 34, -6.9, -8, 53, 1.5), Q.box(6.9, -27, 34, 20, -8, 53, 1.5));
+  let cap = L.cast((x, y, z) => max(CS(x, y, z), -dent(x, y, z)), [-11, -48, -54, 11, 4, 54], 2, 'castIron', .05);
+  cap = cut(cap, iron(U(box(-20, 0, -60, 20, 20, 60), latheX([[-9, 28], [-8.1, 26.97], [8.1, 26.97], [9, 28]], 64), ...[38, -38].flatMap(z => [cylY(-50, 5, 5.1, 0, z, 20), cylY(-50, -39.8, 11.5, 0, z, 32)]))));
+  const st = [[0, 0, 4, 1], [0, 0, 1, 4], [0, 3.5, 1, 7.5], [3, 0, 4, 4], [3, 3.5, 4, 7.5], [0, 3.3, 4, 4.3], [0, 6.5, 4, 7.5]], DIG = [[3, 4], [0, 1, 4, 5, 6], [0, 3, 4, 5, 6], [2, 3, 4, 5], [0, 2, 3, 5, 6]];
+  const arrow = u2(rect(-3, 6, 6, 8), L.poly([[-3, 3], [-3, 11], [-7.5, 7]]));
+  add('main_bearing_caps', M.map((m, i) => ({ geo: U(cap, fin(exY(u2(arrow, DIG[i].map(k => rect(st[k][1] - 3.7, -(st[k][2]) - 5, st[k][3] - 3.7, -st[k][0] - 5))), -46, -44.5), 'castIron')), at: tr(m, 0, 0) })));
+  const mb = L.bolt({ d: 10, L: 61, af: 17, head: 7, flange: 21, finish: 'phosphate' });
+  add('main_bearing_cap_bolts', M.flatMap(m => [38, -38].map(z => ({ geo: mb, at: frameY([m, -39.8, z], [0, -1, 0]) }))));
+  const ri = D.main / 2 + .02, sh = ringX([[-8.5, ri + .3], [-8.2, ri], [8.2, ri], [8.5, ri + .3], [8.8, 26.4], [8.8, 26.97], [-8.8, 26.97], [-8.8, 26.4]], 64);
+  const up = box(-20, 0.02, -40, 20, 40, 40), dn = box(-20, -40, -40, 20, -.02, 40), tang = s => box(-7.5, s > 0 ? .02 : -6, 24.99, -1.5, s > 0 ? 6 : -.02, 26.9);
+  const lined = m => fin(m, 'grey');
+  add('main_bearings_upper', (g => M.map(m => ({ geo: g, at: tr(m, 0, 0) })))(cut(lined(sh.intersect(up)), fin(U(ringX([[-2, 20], [-1.6, ri + 1], [1.6, ri + 1], [2, 20]], 64), place(cylY(20, 30, 3.2, 0, 0, 16), [0, 0, 0], [0, GAL[0], GAL[1]]), place(cylY(20, 30, 2.2, 0, 0, 12), [0, 0, 0], [0, 1, .9])), 'bronze'))));
+  add('main_bearings_lower', (g => M.map(m => ({ geo: g, at: tr(m, 0, 0) })))(lined(sh.intersect(dn))));
+  const tw = cut(fin(ringX([[8.95, 27.6], [8.95, 31], [11.1, 31], [11.45, 30.6], [11.45, 28], [11.1, 27.6]], 64).intersect(up), 'steel'), fin(U(...[45, 90, 135].map(a => box(10.9, 25, -1.5, 13, 33, 1.5).rotate([a - 90, 0, 0]))), 'bronze'));
+  add('thrust_bearings', U(tw, tw.rotate([0, 180, 0])).translate([M[3], 0, 0]));
+
+  // ================= rear seal and its carrier =================
+  add('rear_main_seal', U(fin(ringX([[317.2, 46], [317.2, 50], [327, 50], [327, 46.5], [326.4, 46], [325.2, 46], [325.2, 48], [319, 48], [319, 46]], 96), 'steel'), fin(ringX([[318.9, 46.3], [318.9, 47.95], [325.1, 47.95], [325.1, 44.6], [326.3, 42.3], [326.8, 41.55], [326.2, 41.5], [324.6, 43.4], [323.4, 43.8], [321.4, 41.55], [320.8, 41.55], [319.4, 43.4]], 96), 'rubber')));
+  const hs = Q.U(4, Q.cyl([315, 0, 0], [327, 0, 0], 57, 1.5), REAR_BOLTS.map(([z, y]) => Q.cyl([315, y, z], [324.5, y, z], 9, 1.2)), Q.polyX([[-94, -13.5], [94, -13.5], [92, -8], [60, -4], [-60, -4], [-92, -8]], 315, 322.5, 3.5, 1.2), Q.path([[319, 50, 34], [319, 20, 55], [319, 0, 64]], 4), Q.path([[319, 50, -36], [319, 20, -55], [319, 0, -64]], 4), [[-30, 47], [30, 47], [0, 55]].map(([z, y]) => Q.cap([319, y, z], [325, y * .97, z * .97], 3)));
+  let hous = L.cast(hs, [312, -60, -101, 330, 68, 101], 2, 'castAl', .05);
+  const below = u2(rect(57.02, -40, 120, -14.9), rect(-120, -40, -57.02, -14.9), rect(-120, -40, 120, -14.9).subtract(circ(57.02)));
+  hous = cut(hous, fin(U(box(300, -80, -120, 317, 80, 120), cylX(316, 317.2, 48), cylX(317.2, 330, 50, 0, 0, 96), exX(below, 310, 330), ...REAR_BOLTS.map(([z, y]) => cylX(323.6, 330, 7.5, y, z, 24))), 'machAl'));
+  const sb = L.bolt({ d: 6, L: 19, af: 10, head: 4.2, flange: 13, finish: 'zincYellow' });
+  add('rear_main_seal_housing', U(cut(hous, fin(U(REAR_BOLTS.map(([z, y]) => cylX(315, 330, 3.02, y, z, 20))), 'machAl')), ...REAR_BOLTS.map(([z, y]) => sb.transform(frameY([323.6, y, z], [1, 0, 0])))));
+
+  // ================= flywheel =================
+  const crank = { t: 'crank' }, six = [0, 1, 2, 3, 4, 5].map(i => i * PI / 3), at35 = six.map(a => [35 * cos(a), 35 * sin(a)]);
+  let fw = fin(ringX([[331, 17.5], [331, 60], [331.8, 61], [340, 64], [340, 88], [331.8, 93], [331, 95], [331, 117.2], [331.8, 118], [343, 118], [343, 116.5], [354, 116.5], [354.8, 115.7], [354.8, 101], [356, 100.4], [356, 64], [355.2, 63], [345, 60], [343, 58], [343, 17.5]], 128), 'castIron');
+  fw = cut(fw, fin(ringX([[330.9, 17], [330.9, 45], [331.02, 45], [331.02, 17]], 96), 'machIron'), fin(ringX([[355.9, 64.6], [355.9, 100], [357, 100], [357, 64.6]], 128), 'ground'), iron(U(cylX(330, 345, 17.5, 0, 0, 48), ...at35.map(([y, z]) => cylX(330, 345, 5.1, y, z, 20)), ringX([[342.9, 17], [342.9, 49], [344, 49], [344, 17]], 96), ringX([[354.7, 101.5], [354.7, 115.4], [356, 115.4], [356, 101.5]], 128),
+    ...six.map(a => cylX(340, 357, 4.05, 108.5 * cos(a + .26), 108.5 * sin(a + .26), 16)), ...[0, 2, 4].map(i => cylX(347, 357, 4, 108.5 * cos(six[i] + .52), 108.5 * sin(six[i] + .52), 16)), ...[0, 1, 2, 3, 4, 5].map(i => cylX(330, 336, 4.5, 105 * cos(i * .16 + 2), 105 * sin(i * .16 + 2), 16)))));
+  add('flywheel', { geo: U(fw, ...[0, 2, 4].map(i => fin(latheX([[347, 4], [358.6, 4], [359.4, 3.2]], 20).translate([0, 108.5 * cos(six[i] + .52), 108.5 * sin(six[i] + .52)]), 'steel'))), mot: crank });
+  const N = 110, tp = []; for (let i = 0; i < N; i++) for (const [r, u] of [[119, -.36], [121.4, -.27], [123.8, -.12], [123.8, .12], [121.4, .27], [119, .36]]) { const a = (i + u) * 2 * PI / N; tp.push([r * sin(a), r * cos(a)]); } tp.reverse();
+  add('flywheel_ring_gear', { geo: fin(exX(L.CrossSection.nonZero([tp]).subtract(circ(118, 0, 0, 128)), 333, 343, [.7, .5]), 'steel'), mot: crank });
+  const fb = L.bolt({ d: 10, L: 23, af: 17, head: 7, flange: 20, finish: 'phosphate' });
+  add('flywheel_bolts', at35.map(([y, z]) => ({ geo: fb, at: frameY([342.9, y, z], [1, 0, 0]), mot: crank })));
+  add('pilot_bearing', { geo: U(fin(ringX([[331.2, 15], [331.2, 17.1], [331.6, 17.5], [341.8, 17.5], [342.2, 17.1], [342.2, 15]], 48), 'ground'), fin(ringX([[331.2, 7.9], [331.6, 7.5], [341.8, 7.5], [342.2, 7.9], [342.2, 10], [331.2, 10]], 40), 'ground'), fin(ringX([[331.7, 10], [331.7, 15], [341.7, 15], [341.7, 10]], 40), 'rubber')), mot: crank });
+
+  // ================= end plate =================
+  const ear = (l, r = 13) => l.map(([z, y]) => circ(r, z, y, 32)), sC = [...STARTER];
+  const outer = u2(h2(...ear(BELL.up), circ(20, 60, 128), circ(20, -60, 128)), h2(...ear([BELL.up[0], [140, 80]]), circ(30, 70, 110)), h2(...ear([[140, 80], BELL.low[0]]), circ(20, 110, 20)), h2(circ(46, ...sC), circ(20, -78, 130), circ(20, -80, 60)), h2(circ(14, -85, 196), circ(12, -90, 120), circ(12, -70, 120)), h2(circ(46, ...sC), ...ear([BELL.low[1]])), h2(...ear([...BELL.low, ...BELL.pan], 12)));
+  const open = circ(128, 0, 0, 96).subtract(u2(circ(41, ...sC), rect(-140, 116, 140, 130)));
+  const holes = u2(circ(34, ...sC, 48), ear([...BELL.low, ...BELL.pan], 5.5), ear(BELL.up, 5.3), L.slot(137, 60, 124, 96, 7), circ(3.3, -126 - 40, 55, 14), circ(5.5, -126, 95.5, 16), circ(5.5, -160, 32, 16));
+  add('engine_end_plate', fin(exX(L.roundCs(outer.subtract(open), 3).subtract(holes), 317, 318.5, .3), 'zinc'));
+
+  // ================= piston oil jets: banjo, hollow bolt with check ball, two copper washers =================
+  const [jx, jz] = JET, y0 = FEET, tube = L.sweep(L.bend([[jx, y0 - 4, jz + 5], [jx, y0 - 4, jz + 17], [jx - 1.5, y0 - 3.6, -31], [jx - 2, y0 + .6, -28.6]], 4), 1.5, { n: 10 });
+  const jet = fin(U(cut(U(cylY(y0 - 7, y0 - 1, 7.4, jx, jz, 32), box(jx - 3.4, y0 - 6.4, jz + 4, jx + 3.4, y0 - 1.6, jz + 13)), cylY(y0 - 8, y0, 4.3, jx, jz, 24)), tube), 'steel');
+  const jb = L.bolt({ d: 8, L: 18, af: 12, head: 4.6, finish: 'zincYellow' }), jv = cut(jb, fin(U(cylY(-19, -5, 1.8, 0, 0, 12), cylX(-6, 6, 1.4, -5, 0, 10)), 'steel')), ball = fin(L.Manifold.sphere(1.79, 12).translate([0, -9, 0]), 'ground');
+  const cw = L.washerY(13.4, 8.1, 1, 'copper');
+  add('oil_jets', C.map(c => ({ geo: jet, at: tr(c, 0, 0) })));
+  const jvb = U(jv, ball); add('oil_jet_valves', C.map(c => ({ geo: jvb, at: frameY([c + jx, y0 - 8, jz], [0, -1, 0]) })));
+  add('oil_jet_gaskets', C.flatMap(c => [y0 - 1, y0 - 8].map(y => ({ geo: cw, at: tr(c + jx, y, jz) }))));
+}

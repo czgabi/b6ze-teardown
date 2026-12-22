@@ -3,6 +3,31 @@ import fs from 'node:fs'; import { createRequire } from 'node:module';
 const opentype = createRequire(import.meta.url)('opentype.js');
 const { abs, max, min, hypot, sqrt, PI, sin, cos } = Math;
 
+// Edge-collapse simplifier for sculpted castings: keeps every point within about `err` of the sculpted skin and spends
+// triangles only where the surface bends. L.cast's own simplify leaves flat and single-curved areas dense.
+export function sculpt(L, f, [x0, y0, z0, x1, y1, z1], edge, finish, err = .045, maxLen = 40) {
+  const { Manifold, Mesh } = L; const src = Manifold.levelSet(p => -f(p[0], p[1], p[2]), { min: [x0, y0, z0], max: [x1, y1, z1] }, edge, 0, -1).simplify(.02); if (src.status() !== 'NoError' || src.isEmpty()) throw new Error('sculpt failed ' + src.status());
+  const g = src.getMesh(), np = g.numProp, nV = g.vertProperties.length / np, P = new Float64Array(nV * 3), T = Uint32Array.from(g.triVerts), nT = T.length / 3; for (let i = 0; i < nV; i++) for (let k = 0; k < 3; k++) P[i * 3 + k] = g.vertProperties[i * np + k];
+  const Q = new Float64Array(nV * 11), adj = Array.from({ length: nV }, () => []), dead = new Uint8Array(nT), gone = new Uint8Array(nV), ver = new Uint32Array(nV);
+  const nrm = (a, b, c, o) => { const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2], vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2]; o[0] = uy * vz - uz * vy; o[1] = uz * vx - ux * vz; o[2] = ux * vy - uy * vx; const l = Math.hypot(o[0], o[1], o[2]); if (l > 0) { o[0] /= l; o[1] /= l; o[2] /= l; } return l; };
+  const at = i => [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]], n = [0, 0, 0];
+  for (let t = 0; t < nT; t++) { const v = [T[t * 3], T[t * 3 + 1], T[t * 3 + 2]], a = at(v[0]); const A = nrm(a, at(v[1]), at(v[2]), n) / 2, e = -(n[0] * a[0] + n[1] * a[1] + n[2] * a[2]); const q = [n[0] * n[0], n[0] * n[1], n[0] * n[2], n[0] * e, n[1] * n[1], n[1] * n[2], n[1] * e, n[2] * n[2], n[2] * e, e * e, 1]; for (const i of v) { adj[i].push(t); for (let k = 0; k < 11; k++) Q[i * 11 + k] += q[k] * A; } }
+  const cost = (u, v, p) => { const o = u * 11, w = v * 11, q = k => Q[o + k] + Q[w + k], [x, y, z] = p; return Math.max(0, q(0) * x * x + 2 * q(1) * x * y + 2 * q(2) * x * z + 2 * q(3) * x + q(4) * y * y + 2 * q(5) * y * z + 2 * q(6) * y + q(7) * z * z + 2 * q(8) * z + q(9)) / (q(10) || 1); };
+  const best = (u, v) => { const a = at(u), b = at(v); if (Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) > maxLen) return null; let p = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2], c = cost(u, v, p); // step the midpoint back onto the field, then compare with the ends
+    { const h = .05, d = f(...p), gx = (f(p[0] + h, p[1], p[2]) - d) / h, gy = (f(p[0], p[1] + h, p[2]) - d) / h, gz = (f(p[0], p[1], p[2] + h) - d) / h, l = gx * gx + gy * gy + gz * gz; if (l > .3 && Math.abs(d) < 1) { const r = [p[0] - gx * d / l, p[1] - gy * d / l, p[2] - gz * d / l], cr = cost(u, v, r); if (cr < c) { c = cr; p = r; } } }
+    const ca = cost(u, v, a), cb = cost(u, v, b); if (ca < c * .8) { c = ca; p = a; } if (cb < c * .8) { c = cb; p = b; } return [c, p]; };
+  const H = [], lim = err * err, push = e => { let i = H.length; H.push(e); while (i) { const j = (i - 1) >> 1; if (H[j][0] <= e[0]) break; H[i] = H[j]; i = j; } H[i] = e; }, pop = () => { const r = H[0], e = H.pop(), m = H.length; if (m) { let i = 0; for (;;) { let c = 2 * i + 1; if (c >= m) break; if (c + 1 < m && H[c + 1][0] < H[c][0]) c++; if (H[c][0] >= e[0]) break; H[i] = H[c]; i = c; } H[i] = e; } return r; };
+  const offer = (u, v) => { const r = best(u, v); if (r && r[0] < lim) push([r[0], u, v, r[1], ver[u], ver[v]]); };
+  for (let t = 0; t < nT; t++) for (let k = 0; k < 3; k++) { const a = T[t * 3 + k], b = T[t * 3 + (k + 1) % 3]; if (a < b) offer(a, b); }
+  const ringOf = u => { const s = new Set(); for (const t of adj[u]) for (let k = 0; k < 3; k++) if (T[t * 3 + k] !== u) s.add(T[t * 3 + k]); return s; }, m = [0, 0, 0];
+  const keeps = (u, other, p) => { for (const t of adj[u]) { const v = [T[t * 3], T[t * 3 + 1], T[t * 3 + 2]]; if (v.includes(other)) continue; const a = v.map(at); nrm(...a, n); a[v.indexOf(u)] = p; const l = nrm(...a, m); const e = Math.max(Math.hypot(a[0][0] - a[1][0], a[0][1] - a[1][1], a[0][2] - a[1][2]), Math.hypot(a[2][0] - a[1][0], a[2][1] - a[1][1], a[2][2] - a[1][2]), Math.hypot(a[0][0] - a[2][0], a[0][1] - a[2][1], a[0][2] - a[2][2])); if (l < e * e * .02 || n[0] * m[0] + n[1] * m[1] + n[2] * m[2] < .9) return false; } return true; };
+  while (H.length) { const [, u, v, p, a, b] = pop(); if (gone[u] || gone[v] || ver[u] !== a || ver[v] !== b) continue; const ru = ringOf(u), rv = ringOf(v); let both = 0; for (const x of ru) if (rv.has(x)) both++; if (both !== 2 || !keeps(u, v, p) || !keeps(v, u, p)) continue;
+    for (const t of adj[v]) { let k = 0; for (; k < 3; k++) if (T[t * 3 + k] === u) break; if (k < 3) { dead[t] = 1; continue; } for (k = 0; k < 3; k++) if (T[t * 3 + k] === v) T[t * 3 + k] = u; adj[u].push(t); } gone[v] = 1; adj[v] = []; const nb = new Set([...ru, ...rv]); nb.delete(u); nb.delete(v); for (const x of nb) adj[x] = adj[x].filter(t => !dead[t]); adj[u] = adj[u].filter(t => !dead[t]);
+    P[u * 3] = p[0]; P[u * 3 + 1] = p[1]; P[u * 3 + 2] = p[2]; for (let k = 0; k < 11; k++) Q[u * 11 + k] += Q[v * 11 + k]; ver[u]++; for (const x of ringOf(u)) offer(u, x); }
+  const id = new Int32Array(nV).fill(-1), V = [], F = []; for (let t = 0; t < nT; t++) if (!dead[t]) for (let k = 0; k < 3; k++) { const v = T[t * 3 + k]; if (id[v] < 0) { id[v] = V.length / 3; V.push(P[v * 3], P[v * 3 + 1], P[v * 3 + 2]); } F.push(id[v]); }
+  const o = new Manifold(new Mesh({ numProp: 3, vertProperties: new Float32Array(V), triVerts: new Uint32Array(F) })); if (o.status() !== 'NoError') throw new Error('sculpt: ' + o.status()); const r = L.fin(o, finish); L.sdfOf.set(r.originalID(), f); return r;
+}
+
 export default function ({ D, L, add, parts }) {
   const { S, cut, fin } = L, U = (...a) => L.U(a.flat(9)), d = (k, id = 'cam_cover') => D.d(id, k), raw = (k, id = 'cam_cover') => D.raw(id, k);
   const FY = D.flangeY + 1;                       // cover flange, 1 mm of gasket showing under it
@@ -28,7 +53,7 @@ export default function ({ D, L, add, parts }) {
   const ss = t => { t = max(0, min(1, t)); return t * t * (3 - 2 * t); };
   const Y0 = FY - 5;                              // cast below the flange, then machined back
   const flange = (x, y, z) => { const w = 112 + 6.5 * ss((-2 - x) / 58) + (z < 0 ? 6 * ss((x - 278) / 14) : 0); const a = abs(z) - w, b = abs(x - 121) - 196; const s = rnd(a, b, 7); return rnd(s, y - (FY + 6.5), 2); };
-  const valley = (x, y, z) => rnd(rnd(y - FLOOR, x - 313, 4), abs(z) - 40, 1);
+  const valley = (x, y, z) => max(rnd(rnd(y - FLOOR, x - 313, 4), abs(z) - 40, 1), -78 - x);
   const pcvU = [0, .5, -.866], pcvP = [d('pcv_hole') && raw('pcv_hole')[0], 368, -92], onPcv = s => pcvP.map((v, i) => v + pcvU[i] * s);
   const EAR = 360, LIP = 357;
   const ears = [...BI.map(x => post(x, -BZ, -96, 8.6, Y0, EAR)), ...BE.map(x => post(x, BZ, 96, 8.6, Y0, EAR))];
@@ -42,7 +67,7 @@ export default function ({ D, L, add, parts }) {
     near(S.cyl([BRX, BRY, 88], [BRX, BRY, 114], 9.8, 1.5), BRX - 10, BRY - 10, 88, BRX + 10, BRY + 10, 114),
     near(S.cyl(onPcv(-4), onPcv(20.5), 15.2, 1.5), 126, 350, -118, 158, 392, -80));
   // raised rim of the arch's lower edge
-  const outer2 = (x, y, z) => outer(x, y, z) - (x < -66 ? 1.4 * ss((FY + 5.5 - y) / 2) : 0);
+  const outer2 = (x, y, z) => outer(x, y, z) - (x < -66 ? 1.3 * ss((FY + 8.5 - y) / 5) : 0);
   const cavity = S.U(4, hump(WALL, -72.5, X1 - WALL, 11), (x, y, z) => max(rnd(rnd(y - (FLOOR - WALL), x - 309, 3), abs(z) - 40, 1), -72.5 - x));
   const archIn = arch(WALL, -137, -77.5, 10, -153);
   const shell = (x, y, z) => { const a = outer2(x, y, z), b = -min(cavity(x, y, z), archIn(x, y, z)); const h = max(1.5 - abs(a - b), 0) / 1.5; return max(a, b) + h * h * 1.5 * .25; };
@@ -56,8 +81,9 @@ export default function ({ D, L, add, parts }) {
   const collars = PLUG.map(x => vcyl(x, 0, 20.5, Y0, 356, 1)), vb = BV.map(x => vcyl(x, 0, 8.6, Y0, 356, 1));
   const f = S.U(3, shell, collars, vb, seats, ribs, dots);
   // raised rims on the valley floor
-  const cs = S.U(2, f, PLUG.map(x => vcyl(x, 0, 17.6, 355, FLOOR + 1.6, 1)), BV.map(x => vcyl(x, 0, 8.8, 355, FLOOR + 2.8, 1)), CLIP.map(([x, z]) => near(S.box(x - 5, 355, z - 4.5, x + 5, FLOOR + 1.4, z + 9, 1), x - 5, 355, z - 5, x + 5, 360, z + 9)));
-  let cover = L.cast(cs, [-163, Y0 - 2, -146, 342, 401, 146], 2.45, 'castAl', .035);
+  let cover = sculpt(L, f, [-163, Y0 - 2, -146, 342, 411, 146], 2.4, 'castAl', .05);
+  const rims = [...PLUG.map(x => L.latheY([[355, 19.4], [FLOOR + .1, 18.6], [FLOOR + .5, 18], [FLOOR + 1.3, 17.7], [FLOOR + 1.6, 17.3]], 64).translate([x, 0, 0])), ...BV.map(x => L.latheY([[355, 10.6], [FLOOR + .1, 9.9], [FLOOR + .7, 9.2], [FLOOR + 2.3, 8.7], [FLOOR + 2.8, 8.2]], 40).translate([x, 0, 0])), ...CLIP.map(([x, z]) => L.exY(L.roundCs(L.rect(x - 5, z - 4.5, x + 5, z + 9), 1.5), 355, FLOOR + 1.4, [0, .5]))];
+  cover = cover.add(fin(U(rims), 'castAl'));
 
   // ---- lettering ----
   const relief = d('lettering_relief'), raised = parts.model?.cover_lettering !== 'recessed';
@@ -77,7 +103,7 @@ export default function ({ D, L, add, parts }) {
   const zd = [rp([[802, 218], [1074, 3], [1130, 3], [1130, 92], [858, 304], [780, 304]]), rp([[1074, 0], [1492, 0, 112], [1492, 304, 96], [1146, 304], [1146, 76], [1050, 160], [1000, 100]])];
   const mz = L.u2(m, aA(497, false), aA(1515, true), zd).subtract(L.u2(aCut(497), aCut(1515), rp([[1242, 90, 8], [1379, 90, 34], [1379, 226, 34], [1242, 226, 8]]))).add(L.u2(rp([[832, 2], [1026, 2], [922, 86], [832, 86]]), rp([[912, 304], [1107, 304], [1107, 224], [1012, 224]])));
   const [mx0, mx1] = raw('mazda_text_x'), mh = d('mazda_text_height'), mzz = d('mazda_text_z'), mb = mz.bounds(); const mazda = mz.translate(-mb.min[0], -mb.min[1]).scale([(mx1 - mx0) / (mb.max[0] - mb.min[0]), mh / (mb.max[1] - mb.min[1])]).translate(mx0, mzz - mh / 2);
-  for (const c of [dohc, mazda]) { const b = c.bounds(), z0 = b.min[1] - 3, z1 = b.max[1] + 3; const col = fin(L.exY(c, 366, 396), 'castAl'), skin = L.cast(hump(raised ? -relief : relief, -80, X1, 15), [b.min[0] - 4, 364, z0, b.max[0] + 4, 394, z1], 2, raised ? 'machAl' : 'castAl', .012);
+  for (const c of [dohc, mazda]) { const b = c.bounds(), z0 = b.min[1] - 3, z1 = b.max[1] + 3; const col = fin(L.exY(c, 366, 396), 'castAl'), skin = sculpt(L, hump(raised ? -relief : relief, -80, X1, 15), [b.min[0] - 4, 364, z0, b.max[0] + 4, 394, z1], 2, raised ? 'machAl' : 'castAl', .012);
     cover = raised ? cover.add(col.intersect(skin)) : cover.subtract(col.subtract(skin)); }
 
   // ---- machining ----

@@ -7,7 +7,10 @@
     "links": "node tools/check-links.mjs",
     "test": "node --test tests/*.test.mjs",
     "geometry": "node tools/build-geometry.mjs",
-    "test:quick": "node --test tests/data.test.mjs tests/mechanism.test.mjs"
+    "test:quick": "node --test tests/data.test.mjs tests/mechanism.test.mjs",
+    "page": "node tools/build-page.mjs",
+    "list": "node tools/parts-list.mjs",
+    "view": "node tools/serve.mjs 5178"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",

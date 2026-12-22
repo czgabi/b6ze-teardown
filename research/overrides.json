@@ -280,6 +280,52 @@
     "method": "clears the connecting rods' sweep",
     "error": null
    }
+  },
+  "exhaust_manifold_studs": {
+   "stud_positions_xy": {
+    "value": [
+     [
+      -28.75,
+      260.2
+     ],
+     [
+      85.25,
+      266.6
+     ],
+     [
+      171.25,
+      266.6
+     ],
+     [
+      285.25,
+      260.2
+     ],
+     [
+      128.25,
+      229
+     ],
+     [
+      -28.75,
+      214
+     ],
+     [
+      44.25,
+      214
+     ],
+     [
+      212.25,
+      214
+     ],
+     [
+      285.25,
+      214
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "measured from a printable port cover made to fit the 1.6 head (Thingiverse 7326616); spacing only, height above the crank is inferred",
+    "error": "+/-0.3 on spacing"
+   }
   }
  },
  "dims_drop": {
@@ -290,5 +336,30 @@
  "model": {
   "_comment": "Switches read by the geometry build.",
   "cover_lettering": "raised"
- }
+ },
+ "dims_sources": {
+  "exhaust_manifold_studs": [
+   {
+    "url": "https://www.thingiverse.com/thing:7326616/files",
+    "says": "Printable exhaust port cover for the NA 1.6 head; its nine stud holes were measured from the STL, symmetric to within 0.2 mm",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cylinder_head": [
+   {
+    "url": "https://www.thingiverse.com/thing:7326616/files",
+    "says": "Printable exhaust port cover for the NA 1.6 head; its nine stud holes were measured from the STL, symmetric to within 0.2 mm",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "geometry_text": {
+  "cam_cover": {
+   "replace": [
+    "The lettering is RECESSED into the casting: in three photos from different viewpoints the visible letter walls are always the far ones.",
+    "Whether the lettering is raised or recessed is contested; see the note. The model shows it raised."
+   ]
+  }
+ },
+ "filler_note": "No size or shape data was found for this part. What the model shows is plausible filler."
 }

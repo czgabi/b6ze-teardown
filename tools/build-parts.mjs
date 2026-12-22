@@ -28,14 +28,15 @@ const fixLeaf = o => { if (Array.isArray(o)) o.forEach(fixLeaf); else if (o && t
 for (const [id, patch] of Object.entries(ov.specs)) Object.assign(spec.specs.find(s => s.id === id), patch, { decided_in: 'research/overrides.json' });
 spec.interference.contrary = ov.interference_contrary;
 // A shape whose every size is filler is INVENTED, whatever the research file called it.
-const geomRating = g => { const r = norm(g.geom_confidence); if (r !== 'INFERRED') return r;
+const geomRating = g => { const r = norm(g.geom_confidence); if (r !== 'INFERRED' && !(r === 'INVENTED' && Object.values(ov.dims?.[g.id] || {}).some(d => d.confidence === 'SINGLE SOURCE'))) return r;
   const sizes = Object.entries(g.dimensions || {}).filter(([k, d]) => d && d.unit === 'mm' && d.value != null && !/clearance|gap|play|lift(?!er)|deflection|runout|travel|torque/i.test(k)).map(([, d]) => d); return sizes.some(d => norm(d.confidence) !== 'INVENTED' && norm(d.confidence) !== 'NOT FOUND') ? r : 'INVENTED'; };
 
 // What the best size on a part rests on, so that INVENTED can be read honestly.
-const sizeBasis = g => { const D = Object.values(g.dimensions || {}).filter(Boolean); if (!g.dimensions) return 'none'; if (geomRating(g) !== 'INVENTED') return 'measured or factory';
+const sizeBasis = g => { const D = Object.values(g.dimensions || {}).filter(Boolean); if (!g.dimensions) return 'filler'; if (geomRating(g) !== 'INVENTED') return 'measured or factory';
   return D.some(d => /by eye/.test(d.method || '')) ? 'by eye from a figure or photo' : 'filler'; };
 // Dimensions changed after Phase 1, each with its reason.
 for (const [id, set] of Object.entries(ov.dims || {})) { const g = pick(G, id); if (!g.dimensions) throw new Error('dims override for unknown shape ' + id); Object.assign(g.dimensions, set); for (const k of ov.dims_drop?.[id] || []) delete g.dimensions[k]; }
+for (const [id, { replace: [from, to] }] of Object.entries(ov.geometry_text || {})) { const g = pick(G, id); if (!g.description?.includes(from)) throw new Error('text override no longer matches: ' + id); g.description = g.description.replace(from, to); }
 const parts = [], excluded = [];
 for (const [id, group] of order) {
   const { pn_confidence, pn_source, ...o } = ov.parts[id] || {}, m = pick(M, id), g = pick(G, id);
@@ -52,11 +53,11 @@ for (const [id, group] of order) {
     material: m.material || 'not found', material_confidence: norm(m.material_confidence), material_reasoning: m.material_reasoning || null,
     function: m.function || 'not found',
     failures: m.failures || [],
-    confidence: { part_number: norm(p.pn_confidence), geometry: geomRating(g) },
+    confidence: { part_number: norm(p.pn_confidence), geometry: geomRating(g) === 'NOT FOUND' ? 'INVENTED' : geomRating(g) }, // the page models every part, so 'nothing found' means filler
     part_number_notes: p.notes || null,
-    geometry: { dimensions: g.dimensions || {}, position: g.position || null, description: g.description || null, finish: g.finish || null, reasoning: g.reasoning || (g.dimensions ? 'Form taken from the cited figure or photo; no measured size.' : 'No geometry researched yet.'),
+    geometry: { dimensions: g.dimensions || {}, position: g.position || null, description: g.description || null, finish: g.finish || null, reasoning: g.reasoning || (g.dimensions ? 'Form taken from the cited figure or photo; no measured size.' : ov.filler_note),
       size_basis: sizeBasis(g) },
-    sources: [...src('part_number', p.sources), ...src('material/function', m.sources), ...(m.failures || []).flatMap(f => src('failure: ' + f.title, f.sources)), ...src('geometry', g.sources)],
+    sources: [...src('part_number', p.sources), ...src('material/function', m.sources), ...(m.failures || []).flatMap(f => src('failure: ' + f.title, f.sources)), ...src('geometry', [...(g.sources || []), ...(ov.dims_sources?.[id] || [])])],
     ...o,
   };
   parts.push(rec);

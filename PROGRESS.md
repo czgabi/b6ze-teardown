@@ -1,7 +1,16 @@
 # PROGRESS
 
 ## State
-Phase 1 (research) COMPLETE. STOPPED at the checkpoint: do not start Phase 2 until the user says OK.
+Phase 1 approved by the user on 2026-12-22, who asked for Phase 2 and gave a free hand (parallel agents, downloads for reference).
+Phases 2 and 3 are being built together. Read MODEL.md first: it is the contract between all model files.
+
+How it fits together:
+- `src/dims.mjs` reads sizes from parts.json -> `src/kin.mjs` (slider-crank, cams, belt solver) -> `src/pose.mjs` (where each part is at a crank angle).
+- `src/model/groups/*.mjs` build solids with manifold-3d -> `npm run geometry` -> `build/geo/*.json+bin` (not in git).
+- `src/teardown.mjs` = service order and directions; `src/moves.mjs` resolves them per instance.
+- `src/app/*` = the page; `npm run page` writes index.html. `npm run view` = live progress viewer on port 5178.
+- Checks: `npm run test:quick` (seconds), `npm test` (adds overlap over 720 degrees and teardown paths),
+  `tools/check-overlap.mjs`, `tools/check-teardown.mjs`, `tools/shot.mjs` for screenshots.
 
 ## Decisions
 - Variant: US-market 1990 MX-5 Miata, B6ZE, 5MT, short-nose crank. Reason: the factory workshop manual that is readable
@@ -32,4 +41,10 @@ Phase 1 (research) COMPLETE. STOPPED at the checkpoint: do not start Phase 2 unt
 - Axes: origin on the crank axis under cylinder 1, +X rearward, +Y up, +Z exhaust side (car's left). Crank turns clockwise from the front.
 - Model the deck at 206.6, sump rail at -14.9. Solve cam height/spacing, valve angle and tensioner position together so a 145-tooth belt closes.
 - Piston reliefs, lifter size and gasket thickness are INVENTED: valve-to-piston results from the model are not evidence about the real engine.
-- Open user questions: lettering recessed or raised; download of the two Thingiverse port covers.
+- User answers: lettering is RAISED (their word; close-up photos still look recessed, so the card says contested; one-word switch in overrides.json model.cover_lettering).
+  Reference models may be downloaded for measuring, not copying. Thingiverse refuses scripts; the user saved the exhaust cover STL by hand (git-ignored).
+  Its nine stud holes gave the exhaust stud pattern (tools/measure-stl.mjs), which corrected two studs read off photos.
+- Cam position changed from the photo reading (333 / 145.5) to the factory front view (342 / 152): only that closes a 145-tooth belt
+  (tensioner then lands within 1 mm of the drawing) and leaves a plausible 18.7 mm for the hydraulic lifter.
+- Lobe outline is computed from the factory events and lobe height for a flat follower; its contact reaches 14.0 mm off centre, so the lifter must be at least 28 mm: supports the invented 30.
+- Piston skirt is 55 mm so that it clears the 67 mm counterweights. Valve reliefs are sized to clear full lift (INVENTED).

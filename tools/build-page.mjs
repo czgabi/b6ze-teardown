@@ -1,0 +1,20 @@
+// Builds the exhibit into one self-contained index.html (works from file://, no network). Usage: npm run page
+import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { fileURLToPath } from 'node:url';
+import esbuild from 'esbuild'; import { encode } from '../src/app/pack.mjs';
+const root = path.dirname(path.dirname(fileURLToPath(import.meta.url))), at = (...p) => path.join(root, ...p), t0 = Date.now();
+const common = { bundle: true, minify: !process.argv.includes('--debug'), write: false, legalComments: 'none', absWorkingDir: root, logLevel: 'warning' };
+const js = (await esbuild.build({ ...common, entryPoints: ['src/app/main.js'], format: 'iife', target: 'es2022' })).outputFiles[0].text;
+const css = (await esbuild.build({ ...common, entryPoints: ['src/app/style.css'], loader: { '.woff2': 'dataurl' } })).outputFiles[0].text;
+const block = (name, bytes) => `<script type="application/octet-stream" data-pack="${name}">${zlib.gzipSync(bytes, { level: 9 }).toString('base64')}</script>`;
+const blocks = [block('parts', Buffer.from(JSON.stringify(JSON.parse(fs.readFileSync(at('parts.json'), 'utf8')))))];
+const dir = at('build/geo'), names = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [], sizes = [];
+for (const n of names) {
+  try { // a module may be half written by a running build: leave it out rather than fail
+    const man = JSON.parse(fs.readFileSync(path.join(dir, n + '.json'), 'utf8')), bin = fs.readFileSync(path.join(dir, n + '.bin'));
+    const b = block('geo:' + n, encode(man, bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length))); blocks.push(b); sizes.push(`${n} ${(b.length / 1e6).toFixed(1)}`);
+  } catch (e) { console.warn(`left out ${n}: ${e.message}`); }
+}
+const safe = s => s.replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--');
+const html = fs.readFileSync(at('src/app/page.html'), 'utf8').replace('/*CSS*/', () => css.replace(/<\/style/gi, '<\\/style')).replace('<!--DATA-->', () => blocks.join('\n')).replace('/*JS*/', () => safe(js));
+fs.writeFileSync(at('index.html'), html);
+console.log(`index.html ${(html.length / 1e6).toFixed(1)} MB (script ${(js.length / 1e3).toFixed(0)} kB; geometry MB: ${sizes.join(', ') || 'none'}) in ${Date.now() - t0} ms`);

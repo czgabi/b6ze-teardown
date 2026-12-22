@@ -23,19 +23,19 @@
    "geometry": {
     "VERIFIED": 0,
     "SINGLE SOURCE": 0,
-    "INFERRED": 50,
-    "INVENTED": 96,
-    "NOT FOUND": 12
+    "INFERRED": 51,
+    "INVENTED": 107,
+    "NOT FOUND": 0
    },
    "dimensions": {
     "VERIFIED": 117,
     "INFERRED": 140,
     "INVENTED": 173,
-    "SINGLE SOURCE": 6
+    "SINGLE SOURCE": 7
    },
    "invented_geometry_basis": {
     "by eye from a figure or photo": 36,
-    "filler": 60
+    "filler": 71
    }
   }
  },
@@ -10667,6 +10667,15 @@
      "image": null,
      "says": "Remanufactured 1990-93 1.6 head, six near-square views (background retouched)",
      "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.thingiverse.com/thing:7326616/files",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Printable exhaust port cover for the NA 1.6 head; its nine stud holes were measured from the STL, symmetric to within 0.2 mm",
+     "checked": "2026-12-22"
     }
    ]
   },
@@ -13491,7 +13500,7 @@
      }
     },
     "position": "Flange at Y about 341. Runs from X=-157 (front bulges) to +325.",
-    "description": "One-piece casting. Two long smooth rounded humps run front to rear, one over each cam, with no ribs or fins on top. Between them is a flat sunken valley with four round plug wells and three bolt bosses. The rear ends of the humps are rounded, each with a small radius edge. At the front a full-width raised arch crosses both humps, taller than them, with half-round ends. Its front face carries two D-shaped bulges over the cam pulleys, flat side down, with a small vertical boss between them. Lettering on the intake hump: DOHC 16-VALVE, in wide square capitals. On the exhaust hump: mazda, in the lower-case 1975-97 wordmark. Both read front to rear with letter tops towards the intake side, so you read them standing on the exhaust side. The lettering is RECESSED into the casting: in three photos from different viewpoints the visible letter walls are always the far ones. Black oil cap at the front of the exhaust hump. A straight breather pipe leaves the exhaust side just behind it. The PCV valve sits in a grommet on the intake hump's outer flank, near the front of cylinder 3. Two lugs project at the rear: one beside the valley for the coil bracket, one at the exhaust corner. Two black plastic lead combs screw to the valley. Underside has three pressed baffle plates held by screws.",
+    "description": "One-piece casting. Two long smooth rounded humps run front to rear, one over each cam, with no ribs or fins on top. Between them is a flat sunken valley with four round plug wells and three bolt bosses. The rear ends of the humps are rounded, each with a small radius edge. At the front a full-width raised arch crosses both humps, taller than them, with half-round ends. Its front face carries two D-shaped bulges over the cam pulleys, flat side down, with a small vertical boss between them. Lettering on the intake hump: DOHC 16-VALVE, in wide square capitals. On the exhaust hump: mazda, in the lower-case 1975-97 wordmark. Both read front to rear with letter tops towards the intake side, so you read them standing on the exhaust side. Whether the lettering is raised or recessed is contested; see the note. The model shows it raised. Black oil cap at the front of the exhaust hump. A straight breather pipe leaves the exhaust side just behind it. The PCV valve sits in a grommet on the intake hump's outer flank, near the front of cylinder 3. Two lugs project at the rear: one beside the valley for the coil bracket, one at the exhaust corner. Two black plastic lead combs screw to the valley. Underside has three pressed baffle plates held by screws.",
     "finish": "Bare cast aluminium, fine satin silver-grey. Dirt collects in the letters and makes them look dark. No paint, no coloured badge.",
     "reasoning": "Shape, wording and bolt layout are VERIFIED (see shape_confidence). Every dimension is scaled from photos, so the part as a whole is INFERRED. Form, wording and bolt layout agree across at least five independent photo sources, one tagged as a 1990 US car. Dimensions remain scaled. Conflict: a parts-seller guide says the 1.6 has raised letters and the 1.8 recessed; I did not open that page, and the photos contradict it.",
     "size_basis": "measured or factory"
@@ -22320,7 +22329,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -22338,13 +22347,57 @@
       "confidence": "INVENTED",
       "method": "filler: plausible size, no measurement",
       "error": "not measured"
+     },
+     "stud_positions_xy": {
+      "value": [
+       [
+        -28.75,
+        260.2
+       ],
+       [
+        85.25,
+        266.6
+       ],
+       [
+        171.25,
+        266.6
+       ],
+       [
+        285.25,
+        260.2
+       ],
+       [
+        128.25,
+        229
+       ],
+       [
+        -28.75,
+        214
+       ],
+       [
+        44.25,
+        214
+       ],
+       [
+        212.25,
+        214
+       ],
+       [
+        285.25,
+        214
+       ]
+      ],
+      "unit": "mm",
+      "confidence": "SINGLE SOURCE",
+      "method": "measured from a printable port cover made to fit the 1.6 head (Thingiverse 7326616); spacing only, height above the crank is inferred",
+      "error": "+/-0.3 on spacing"
      }
     },
     "position": "Four above the ports at X=0, 85, 172, 258; five below at X=-26, 46, 129, 211, 283.",
     "description": "Plain studs in the head.",
     "finish": "Rusty steel",
     "reasoning": "Nine studs are drawn in the head. The head photo shows eleven tapped holes; the two extra (X=-27 and 284, top row) have no stud and I do not know their use. Positions scaled from photo.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -22400,6 +22453,15 @@
      "leaf": null,
      "image": null,
      "says": "Remanufactured 1990-93 1.6 head, six near-square views (background retouched)",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.thingiverse.com/thing:7326616/files",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Printable exhaust port cover for the NA 1.6 head; its nine stud holes were measured from the STL, symmetric to within 0.2 mm",
      "checked": "2026-12-22"
     }
    ]
@@ -24427,7 +24489,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -24435,8 +24497,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -24566,7 +24628,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -24574,8 +24636,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -24617,7 +24679,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -24625,8 +24687,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -24658,7 +24720,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -24666,8 +24728,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -24699,7 +24761,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -24707,8 +24769,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25193,7 +25255,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -25201,8 +25263,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25383,7 +25445,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -25391,8 +25453,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25436,7 +25498,7 @@
    "failures": [],
    "confidence": {
     "part_number": "INFERRED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": "CONFLICT inside the factory catalogue: the illustration's code 15-176B points at the ring gasket and 15-160C at the case, while the table names say the reverse. Which number is the bare case is unresolved.",
    "geometry": {
@@ -25444,8 +25506,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25549,7 +25611,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -25557,8 +25619,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25590,7 +25652,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -25598,8 +25660,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25636,7 +25698,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -25644,8 +25706,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
@@ -25677,7 +25739,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "NOT FOUND"
+    "geometry": "INVENTED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -25685,8 +25747,8 @@
     "position": null,
     "description": null,
     "finish": null,
-    "reasoning": "No geometry researched yet.",
-    "size_basis": "none"
+    "reasoning": "No size or shape data was found for this part. What the model shows is plausible filler.",
+    "size_basis": "filler"
    },
    "sources": [
     {
