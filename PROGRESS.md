@@ -11,3 +11,7 @@ Phase 1 (research) in progress. STOP after Phase 1 and wait for the user's OK.
 
 ## Log
 - Project created, shared research brief and part ids written.
+- Part numbers done (research/part_numbers.json). Source found: Mazda US 1990 parts catalogue AU-NA01-07, bound into the
+  same archive.org scan from leaf n896. Main thread re-read leaves n917, n920, n933: every number on them matches the records.
+  Oil pump B660-14-100E is damaged in the scan; completed from two seller pages.
+- Waiting on: specs, geometry/photos/CAD, materials/failures.

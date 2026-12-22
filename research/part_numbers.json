@@ -1,0 +1,4617 @@
+{
+ "variant": "US 1990 MX-5 Miata, B6ZE, manual gearbox, short-nose crankshaft",
+ "checked": "2026-12-22",
+ "rules": {
+  "oem_number": "Number for the latest 1990-model VIN range in Mazda's catalogue; earlier numbers are in supersessions or additional_numbers",
+  "pn_confidence": "VERIFIED = read on the page image of Mazda's own 1990 US catalogue; INFERRED = numbers are factory-listed but which one is this part is inferred; NOT FOUND = no separate number"
+ },
+ "parts": [
+  {
+   "id": "cylinder_block",
+   "oem_name": "BLOCK, CYLINDER",
+   "oem_number": "B64J-10-300",
+   "additional_numbers": [
+    {
+     "number": "B6A7-10-300G",
+     "what": "fitted up to VIN 100072"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). From VIN NA35**-100072; first cars used B6A7-10-300G",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "B6A7-10-300G to VIN 100072, B64J-10-300 from 100072, quantity 1 each",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "No bracketed successor is printed for B6A7-10-300G, so no interchange is claimed.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "main_bearing_caps",
+   "oem_name": "(drawn inside the CYLINDER BLOCK assembly)",
+   "oem_number": "not found",
+   "parent_assembly": "B64J-10-300",
+   "supersessions": [],
+   "quantity": 5,
+   "quantity_basis": "Counted on the illustration",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "Five caps are drawn inside the box of the block assembly 10-300 and have no number of their own",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Not sold separately in this catalogue.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "main_bearing_cap_bolts",
+   "oem_name": "BOLT, BEARING CAP",
+   "oem_number": "B630-10-352",
+   "supersessions": [],
+   "quantity": 10,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "B630-10-352, quantity 10",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "crankshaft",
+   "oem_name": "CRANKSHAFT",
+   "oem_number": "B616-11-300B",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B616-11-300B, quantity 1; checked at magnification and in the catalogue's own number index",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-crankshaft-16-1572/3177",
+     "says": "Lists B6S7-11-300A for 1.6 cars; nose type not stated",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT/not for this variant: I.L. Motorsport sells B6S7-11-300A for 1.6 cars without stating the nose type; do not use it here.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "crank_woodruff_key",
+   "oem_name": "KEY, WOODRUFF-PULLEY",
+   "oem_number": "B630-11-317A",
+   "supersessions": [
+    {
+     "from": "B630-11-317",
+     "to": "B630-11-317A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B630-11-317 up to VIN 133591",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B630-11-317 to VIN 133591, B630-11-317A from 133591",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-small-crankshaft-pulley-woodruff-key-4009/3176",
+     "says": "Lists B630-11-317A and B630-11-317 for the small (short-nose) crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "main_bearings_upper",
+   "oem_name": "METAL SET, MAIN BRG. (STD)",
+   "oem_number": "B6Y2-11-SG0",
+   "supersessions": [],
+   "quantity": 5,
+   "quantity_basis": "Catalogue: 1 set per engine. Five upper shells inferred from the five caps drawn on leaf n913",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "B6Y2-11-SG0 STD, 1 set; undersizes B6Y1-11-SHX (0.50) and B6Y1-11-SH0 (0.25)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Sold only as a main-bearing set; the number is the STD set and covers upper and lower shells. Quantity = shells, inferred from five journals.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "main_bearings_lower",
+   "oem_name": "METAL SET, MAIN BRG. (STD)",
+   "oem_number": "B6Y2-11-SG0",
+   "supersessions": [],
+   "quantity": 5,
+   "quantity_basis": "Catalogue: 1 set per engine. Five lower shells inferred from the five caps drawn on leaf n913",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "B6Y2-11-SG0 STD, 1 set; undersizes B6Y1-11-SHX (0.50) and B6Y1-11-SH0 (0.25)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Sold only as a main-bearing set; the number is the STD set and covers upper and lower shells. Quantity = shells, inferred from five journals.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "thrust_bearings",
+   "oem_name": "METAL SET, THRUST (STD)",
+   "oem_number": "B6Y1-11-SJ0",
+   "supersessions": [
+    {
+     "from": "B6Y0-11-SJ0",
+     "to": "B6Y1-11-SJ0",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n919_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y3-11-SJ0",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/crankshaft-bearings",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B6Y0-11-SJ0 up to VIN 147140",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-3, leaf n919",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n919_w1600.jpg",
+     "says": "B6Y0-11-SJ0 to VIN 147140, B6Y1-11-SJ0 from 147140; quantity 1 set, two half washers drawn",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/crankshaft-bearings",
+     "says": "Lists thrust bearing B6Y3-11-SJ0 for the 1990 Miata 1.6",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Quantity is 1 set of 2 half washers.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "connecting_rods",
+   "oem_name": "ROD, CONNECTING",
+   "oem_number": "B6S7-11-210D",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B6S7-11-210E",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B6S7-11-210D, quantity 4",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "says": "Lists connecting rod B6S7-11-210E",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "rod_bolts",
+   "oem_name": "(drawn inside the CONNECTING ROD assembly)",
+   "oem_number": "not found",
+   "parent_assembly": "B6S7-11-210D",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "Inferred: 8 rod nuts are listed",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "Bolts are drawn within rod assembly 11-210; only the nut has a number",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "rod_nuts",
+   "oem_name": "NUT, CONNECTING ROD",
+   "oem_number": "B6S7-11-215A",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B6S7-11-215A, quantity 8",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "rod_bearings",
+   "oem_name": "METAL SET, CONN. ROD (STD)",
+   "oem_number": "B6Y1-11-SE0",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y0-11-SE0",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 8,
+   "quantity_basis": "Catalogue: 1 set per engine. Eight shells inferred (two per rod)",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "B6Y1-11-SE0 STD, 1 set; undersizes -SF0 (0.25), -SFX (0.50), -SFY (0.75)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "says": "Lists bearing set B6Y0-11-SE0",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT: catalogue B6Y1-11-SE0, dealer B6Y0-11-SE0; relation not stated.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "piston_pin_bushes",
+   "oem_name": "(not listed)",
+   "oem_number": "not found",
+   "parent_assembly": "B6S7-11-210D",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "Inferred: one per rod if fitted",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "No small-end bush is listed or drawn separately",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The catalogue neither lists nor names a bush, so whether one is fitted must come from the workshop manual.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "pistons",
+   "oem_name": "PISTON SET (STD, MT)",
+   "oem_number": "B6Z2-11-SA0C",
+   "supersessions": [
+    {
+     "from": "B6Z2-11-SA0B",
+     "to": "B6Z2-11-SA0C",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n919_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; B6Z2-11-SA0B up to VIN 106797. Automatic uses B6Z5-11-SA0",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-3, leaf n919",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n919_w1600.jpg",
+     "says": "MT: B6Z2-11-SA0B to VIN 106797, B6Z2-11-SA0C from 106797, quantity 4",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~piston~b6z211sa0c",
+     "says": "Piston B6Z2-11-SA0C, fits 1990-93 Miata",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "piston_pins",
+   "oem_name": "(drawn inside the PISTON SET)",
+   "oem_number": "not found",
+   "parent_assembly": "B6Z2-11-SA0C",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "Inferred: one per piston",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "The pin is drawn inside piston set 23-200, held by two clips",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The pin clip has its own number, 0221-11-205 x8 (see extra_parts): a full-floating pin.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "piston_ring_top",
+   "oem_name": "RING SET, PISTON (STD, MT)",
+   "oem_number": "B6Y4-11-SC0A",
+   "supersessions": [
+    {
+     "from": "B6Y4-11-SC0",
+     "to": "B6Y4-11-SC0A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y4-11-SC0B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 4,
+   "quantity_basis": "Catalogue: 1 set per engine. Four top rings inferred (one per piston)",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B6Y3-11-SC0",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "MT: B6Y4-11-SC0 to VIN 123222, B6Y4-11-SC0A STD from 123222, 1 set",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "says": "Lists ring set B6Y4-11-SC0B",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Sold only as an engine set; this number is the whole set, not a single ring.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "piston_ring_second",
+   "oem_name": "RING SET, PISTON (STD, MT)",
+   "oem_number": "B6Y4-11-SC0A",
+   "supersessions": [
+    {
+     "from": "B6Y4-11-SC0",
+     "to": "B6Y4-11-SC0A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y4-11-SC0B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 4,
+   "quantity_basis": "Catalogue: 1 set per engine. Four second rings inferred (one per piston)",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B6Y3-11-SC0",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "MT: B6Y4-11-SC0 to VIN 123222, B6Y4-11-SC0A STD from 123222, 1 set",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "says": "Lists ring set B6Y4-11-SC0B",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Sold only as an engine set; this number is the whole set, not a single ring.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "piston_ring_oil",
+   "oem_name": "RING SET, PISTON (STD, MT)",
+   "oem_number": "B6Y4-11-SC0A",
+   "supersessions": [
+    {
+     "from": "B6Y4-11-SC0",
+     "to": "B6Y4-11-SC0A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y4-11-SC0B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 4,
+   "quantity_basis": "Catalogue: 1 set per engine. Four oil rings inferred (one per piston)",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B6Y3-11-SC0",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "MT: B6Y4-11-SC0 to VIN 123222, B6Y4-11-SC0A STD from 123222, 1 set",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/pistons-rings-bearings",
+     "says": "Lists ring set B6Y4-11-SC0B",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Sold only as an engine set; this number is the whole set, not a single ring.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "rear_main_seal",
+   "oem_name": "SEAL, OIL-CRANKSHAFT",
+   "oem_number": "B630-11-312",
+   "supersessions": [
+    {
+     "from": "B630-11-312",
+     "to": "BP05-11-312",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~rear-main-seal~bp0511312",
+     "stated_as": "dealer page, 'Replaces'"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "BP05-11-312",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~rear-main-seal~bp0511312",
+     "link_to_catalogue_number": "stated on page"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "B630-11-312, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~rear-main-seal~bp0511312",
+     "says": "BP05-11-312, replaces B630-11-312",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "rear_main_seal_housing",
+   "oem_name": "COVER, REAR",
+   "oem_number": "B366-11-310B",
+   "supersessions": [
+    {
+     "from": "B366-11-310",
+     "to": "B366-11-310B",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B366-11-310 up to VIN 111969",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "B366-11-310 to VIN 111969, B366-11-310B from 111969",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "flywheel",
+   "oem_name": "WHEEL, FLY (MT)",
+   "oem_number": "B61P-11-500",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-11-500A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/transmission/clutch-flywheel",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B61P-11-500 (MT), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/transmission/clutch-flywheel",
+     "says": "Lists flywheel B61P-11-500A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "flywheel_bolts",
+   "oem_name": "BOLT, LOCK-FLY WHEEL (MT)",
+   "oem_number": "F201-11-511",
+   "supersessions": [],
+   "quantity": 6,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "F201-11-511 (MT), quantity 6",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-flywheel-lock-bolt-4392/3170",
+     "says": "Lists F201-11-511A, 6 per flywheel",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "I.L. Motorsport shows a later suffix (F201-11-511A); no page states the change.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "pilot_bearing",
+   "oem_name": "BEARING, BALL-FLY WHEEL (MT)",
+   "oem_number": "F801-11-303",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "F801-11-303 (MT), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/transmission/clutch-flywheel",
+     "says": "Lists pilot bearing F801-11-303",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "bottom_end"
+  },
+  {
+   "id": "oil_jets",
+   "oem_name": "JET, OIL",
+   "oem_number": "B660-10-580A",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "B660-10-580A, quantity 4",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Each jet is held by valve SE01-10-730 (x4) with two gaskets SE01-10-715 (x8 in total); see extra_parts.",
+   "group": "bottom_end"
+  },
+  {
+   "id": "cylinder_head",
+   "oem_name": "HEAD, CYLINDER",
+   "oem_number": "B61P-10-100B",
+   "supersessions": [
+    {
+     "from": "B61P-10-100A",
+     "to": "B61P-10-100B",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-10-100H",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-10-100A up to VIN 119257",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B61P-10-100A to VIN 119257, B61P-10-100B from 119257",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists cylinder head B61P-10-100H",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922/285",
+     "says": "Lists B61P-10-100H, A, B and F on one product",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "head_gasket",
+   "oem_name": "GASKET, CYLINDER HEAD",
+   "oem_number": "B6F4-10-271A",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B6F4-10-271B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "B6F4-10-271A, non-asbestos, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists B6F4-10-271B; states that set 8DN1-10-271 is replaced by it",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "head_bolts",
+   "oem_name": "BOLT, CYLINDER HEAD",
+   "oem_number": "B660-10-135A",
+   "supersessions": [],
+   "quantity": 10,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B660-10-135A, quantity 10",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-bolt-1209/285",
+     "says": "Lists B660-10-135A, 10 needed",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "head_bolt_washers",
+   "oem_name": "WASHER, PLAIN CYL. HEAD",
+   "oem_number": "B630-10-138A",
+   "supersessions": [],
+   "quantity": 10,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B630-10-138A, quantity 10",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "intake_camshaft",
+   "oem_name": "CAMSHAFT (MT)",
+   "oem_number": "B660-12-420C",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B660-12-420F",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B64J-12-420",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B660-12-420C (MT), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "says": "Lists intake camshaft, manual, B660-12-420F",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "exhaust_camshaft",
+   "oem_name": "CAMSHAFT, EXHAUST (MT)",
+   "oem_number": "B61P-12-440",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-12-440A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B6A7-12-440A",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-2, leaf n922",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n922_w1600.jpg",
+     "says": "B61P-12-440 (MT), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "says": "Lists exhaust camshaft, manual, B61P-12-440A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "cam_bearing_caps",
+   "oem_name": "(drawn inside the CYLINDER HEAD assembly)",
+   "oem_number": "not found",
+   "parent_assembly": "B61P-10-100B",
+   "supersessions": [],
+   "quantity": 10,
+   "quantity_basis": "Inferred: 20 cap bolts at two per cap",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "Caps are drawn inside head assembly 10-100 and have no number of their own",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Caps are not sold separately.",
+   "group": "head"
+  },
+  {
+   "id": "cam_cap_bolts",
+   "oem_name": "BOLT, CAMSHAFT CAP",
+   "oem_number": "B660-10-126",
+   "supersessions": [],
+   "quantity": 20,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B660-10-126, quantity 20",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-bolt-for-camshaft-cap-6215/277",
+     "says": "Lists KL02-10-126 and B660-10-126",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "KL02-10-126 appears beside it at I.L. Motorsport; direction of any supersession is not stated.",
+   "group": "head"
+  },
+  {
+   "id": "cam_seals",
+   "oem_name": "SEAL, OIL",
+   "oem_number": "F801-10-602",
+   "supersessions": [
+    {
+     "from": "F801-10-602",
+     "to": "FS05-10-602A",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~seal~fs0510602a",
+     "stated_as": "dealer page, 'Replaces'"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "FS05-10-602A",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~seal~fs0510602a",
+     "link_to_catalogue_number": "stated on page"
+    }
+   ],
+   "quantity": 2,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "F801-10-602, quantity 2",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~seal~fs0510602a",
+     "says": "FS05-10-602A, replaces F801-10-602 among others",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The dealer category page labels it 'Front Cover Oil Seal'.",
+   "group": "head"
+  },
+  {
+   "id": "hydraulic_lifters",
+   "oem_name": "ADJUSTER, HYDRAULIC LASH",
+   "oem_number": "B660-12-101",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "KL01-12-101B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 16,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B660-12-101 (Nittan Valve), quantity 16",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists lifter KL01-12-101B",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-hydraulic-lifter-1885/277",
+     "says": "Lists KL01-12-101B, 16 needed",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "intake_valves",
+   "oem_name": "VALVE, INLET",
+   "oem_number": "B6S7-12-111",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B6S7-12-111, quantity 8",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists intake valve B6S7-12-111",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/genuine-inlet-valve-4495/277",
+     "says": "Lists B6S7-12-111",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "exhaust_valves",
+   "oem_name": "VALVE, EXHAUST",
+   "oem_number": "B660-12-121",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B695-12-121B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B660-12-121, quantity 8",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists exhaust valve B695-12-121B",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-valve-4965/277",
+     "says": "Lists BJ01-12-121",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT between sellers for the current part: dealer B695-12-121B, I.L. Motorsport BJ01-12-121. Neither states a chain from B660-12-121.",
+   "group": "head"
+  },
+  {
+   "id": "intake_valve_springs",
+   "oem_name": "SPRING, VALVE",
+   "oem_number": "BJ01-12-125",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "BJ01-12-125, quantity 8 (12-114B, drawn on the intake side)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Labels BJ01-12-125 as intake",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-valve-spring-mk1-16-115-hp-intake-7789/277",
+     "says": "Lists BJ01-12-125, intake",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Catalogue does not name the side in words; the side is read from the illustration and agrees with the dealer's intake/exhaust labels.",
+   "group": "head"
+  },
+  {
+   "id": "exhaust_valve_springs",
+   "oem_name": "SPRING, OUT.-VALVE",
+   "oem_number": "B61P-12-125",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B61P-12-125, quantity 8 (12-114A, drawn on the exhaust side)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Labels B61P-12-125 as exhaust",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Catalogue does not name the side in words; the side is read from the illustration and agrees with the dealer's intake/exhaust labels.",
+   "group": "head"
+  },
+  {
+   "id": "spring_retainers_upper",
+   "oem_name": "SEAT, VALVE SPG-UP.",
+   "oem_number": "BJ01-12-113",
+   "additional_numbers": [
+    {
+     "number": "BJ01-12-113",
+     "what": "intake side, 8"
+    },
+    {
+     "number": "B660-12-113",
+     "what": "exhaust side, 8"
+    }
+   ],
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B6BF-12-113",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 16,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1: 8 + 8",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "BJ01-12-113 x8 and B660-12-113 x8",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Labels BJ01-12-113 intake and B6BF-12-113 exhaust",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Intake and exhaust retainers differ. Catalogue does not name the side in words; the side is read from the illustration and agrees with the dealer's intake/exhaust labels.",
+   "group": "head"
+  },
+  {
+   "id": "spring_seats_lower",
+   "oem_name": "SEAT, VALVE SPG.-LWR",
+   "oem_number": "B660-12-123",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B660-12-123A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 16,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B660-12-123, quantity 16",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists lower seat B660-12-123A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "valve_keepers",
+   "oem_name": "COTTER, VALVE",
+   "oem_number": "B660-12-114",
+   "supersessions": [],
+   "quantity": 32,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B660-12-114, quantity 32",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists keeper B660-12-114",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx5-valve-cotters-5561/277",
+     "says": "Lists B660-12-114",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "intake_valve_guides",
+   "oem_name": "GUIDE, VALVE",
+   "oem_number": "B6Z0-10-280",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n912_w1600.jpg",
+     "says": "B6Z0-10-280, quantity 8 (23-080, drawn on the inlet side)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Catalogue says only 'GUIDE, VALVE'; the side is read from the illustration, where the other guide sits by the opposite manifold studs.",
+   "group": "head"
+  },
+  {
+   "id": "exhaust_valve_guides",
+   "oem_name": "GUIDE, VALVE",
+   "oem_number": "B6Z0-10-290",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n912_w1600.jpg",
+     "says": "B6Z0-10-290, quantity 8 (23-090, drawn on the exhaust side)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Catalogue says only 'GUIDE, VALVE'; the side is read from the illustration, where the other guide sits by the opposite manifold studs.",
+   "group": "head"
+  },
+  {
+   "id": "valve_stem_seals",
+   "oem_name": "SEAL, VALVE",
+   "oem_number": "B660-10-155",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "KL02-10-155",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 16,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B660-10-155, quantity 16",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists valve seal KL02-10-155",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-valve-stem-seal-exhaust-1259/277",
+     "says": "Lists KL02-10-155 and B660-10-155; says cars up to chassis 133232 also used it on the inlets",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-valve-stem-seal-inlet-1258/277",
+     "says": "Lists KL01-10-155 for inlet valves, 8",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT: catalogue has one seal for all 16 valves; I.L. Motorsport splits inlet and exhaust after chassis 133232.",
+   "group": "head"
+  },
+  {
+   "id": "valve_seats",
+   "oem_name": "(not listed)",
+   "oem_number": "not found",
+   "parent_assembly": "B61P-10-100B",
+   "supersessions": [],
+   "quantity": 16,
+   "quantity_basis": "Inferred: one per valve",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "No valve seat insert is listed or drawn separately from the head",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "cam_cover",
+   "oem_name": "COVER, CYLINDER HEAD",
+   "oem_number": "B61P-10-210C",
+   "supersessions": [
+    {
+     "from": "B61P-10-210B",
+     "to": "B61P-10-210C",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-10-210B up to VIN 119498",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B61P-10-210B to VIN 119498, B61P-10-210C from 119498",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "cam_cover_gasket",
+   "oem_name": "GASKET, HEAD COVER",
+   "oem_number": "B61P-10-235",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-10-235B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "B61P-10-235, non-asbestos, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/cylinder-head-valves",
+     "says": "Lists B61P-10-235B; states that 8DN1-10-235 is replaced by it",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "cam_cover_bolts",
+   "oem_name": "BOLT, CYLINDER HEAD COVER",
+   "oem_number": "B660-10-244",
+   "supersessions": [],
+   "quantity": 11,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "B660-10-244, quantity 11",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "oil_filler_cap",
+   "oem_name": "CAP, OIL FILLER",
+   "oem_number": "0453-10-250A",
+   "additional_numbers": [
+    {
+     "number": "0324-10-252",
+     "what": "cap gasket, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "0453-10-250A, quantity 1; its gasket is 0324-10-252",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx5-oil-lid-black-original-3917/285",
+     "says": "Lists 0453-10-250A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "pcv_valve",
+   "oem_name": "VALVE, P.C.V.",
+   "oem_number": "BP05-13-890",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n912_w1600.jpg",
+     "says": "BP05-13-890, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Sits in rubber seal E301-13-338A; hose to the manifold is B61P-13-741.",
+   "group": "head"
+  },
+  {
+   "id": "breather_hose",
+   "oem_name": "HOSE, VENT.-PURGE CONT. V.",
+   "oem_number": "B61P-13-740A",
+   "additional_numbers": [
+    {
+     "number": "B61P-13-742A",
+     "what": "hose at the cam cover"
+    },
+    {
+     "number": "B61P-13-743A",
+     "what": "hose at the far end"
+    },
+    {
+     "number": "B61P-13-74XA",
+     "what": "steel pipe (leaf n911)"
+    },
+    {
+     "number": "B61P-13-741",
+     "what": "separate PCV hose"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-3, leaf n912",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n912_w1600.jpg",
+     "says": "B61P-13-740A, quantity 1: the assembly of hoses B61P-13-742A and B61P-13-743A, pipe B61P-13-74XA and orifice B61P-13-986",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "head"
+  },
+  {
+   "id": "cas_drive_or_plug",
+   "oem_name": "(not listed)",
+   "oem_number": "not found",
+   "supersessions": [],
+   "quantity": 0,
+   "quantity_basis": "No such part in sections 1010, 1200 or 6600",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "No drive adapter or rear camshaft plug is listed or drawn with the head, cover or valve system",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "By illustration (n920, n1199) the sensor couples straight to the open rear end of a camshaft. The blind/sealing cap 13-104 (F667-13-104, later FEA7-13-104) closes a water-hose spigot and is not a cam plug.",
+   "group": "head"
+  },
+  {
+   "id": "timing_belt",
+   "oem_name": "BELT, TIMING",
+   "oem_number": "B6S7-12-205A",
+   "supersessions": [
+    {
+     "from": "B6S7-12-205A",
+     "to": "B6S7-12-205D",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-belt~b6s712205d",
+     "stated_as": "dealer page, 'Replaces'"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B6S7-12-205D",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-belt~b6s712205d",
+     "link_to_catalogue_number": "stated on page"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B6S7-12-205A, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-belt~b6s712205d",
+     "says": "B6S7-12-205D, replaces B6S7-12-205, -205A, -205B and -205C",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "crank_timing_pulley",
+   "oem_name": "PULLEY, TIMING BELT",
+   "oem_number": "B366-11-321A",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft only",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B366-11-321A, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~crankshaft-gear~b36611321a",
+     "says": "Fits 1990 Miata and 1990-91 323/Protege",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/pulleytiming-belt-3546/3176",
+     "says": "Lists B366-11-321A for the small crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Not for this variant: long-nose pulley B3C7-11-321.",
+   "group": "timing"
+  },
+  {
+   "id": "intake_cam_pulley",
+   "oem_name": "PULLEY, CAMSHAFT",
+   "oem_number": "B6S7-12-425A",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Catalogue quantity 2 per engine, one per camshaft",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B6S7-12-425A, quantity 2: the same pulley on both camshafts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "says": "Lists cam gear B6S7-12-425A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "exhaust_cam_pulley",
+   "oem_name": "PULLEY, CAMSHAFT",
+   "oem_number": "B6S7-12-425A",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Catalogue quantity 2 per engine, one per camshaft",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "B6S7-12-425A, quantity 2: the same pulley on both camshafts",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "says": "Lists cam gear B6S7-12-425A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "cam_pulley_bolts",
+   "oem_name": "(standard bolt, illustration callout)",
+   "oem_number": "99784-1035",
+   "additional_numbers": [
+    {
+     "number": "99951-1030",
+     "what": "washer"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 2,
+   "quantity_basis": "Inferred: one central bolt drawn per pulley, two pulleys",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "Callouts 99784-1035 (bolt) and 99951-1030 (washer) at the camshaft pulley",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "tensioner_pulley",
+   "oem_name": "TENSIONER, T.BELT",
+   "oem_number": "B660-12-700C",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B660-12-700F",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-2, leaf n922",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n922_w1600.jpg",
+     "says": "B660-12-700C, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "says": "Lists tensioner B660-12-700F",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "tensioner_spring",
+   "oem_name": "SPRING, TENSIONER",
+   "oem_number": "B660-12-711C",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-2, leaf n922",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n922_w1600.jpg",
+     "says": "B660-12-711C, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "tensioner_lock_bolt",
+   "oem_name": "(standard bolt, illustration callout)",
+   "oem_number": "99796-1045",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Inferred: one drawn",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "Callout 99796-1045 at the tensioner",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "idler_pulley",
+   "oem_name": "IDLER, TIMING BELT",
+   "oem_number": "B660-12-730B",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B660-12-730C",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1200-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-2, leaf n922",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n922_w1600.jpg",
+     "says": "B660-12-730B, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/camshaft-timing",
+     "says": "Lists idler B660-12-730C",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "idler_bolt",
+   "oem_name": "(standard bolt, illustration callout)",
+   "oem_number": "99796-1045",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Inferred: one drawn",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1200-1, leaf n920",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w1600.jpg",
+     "says": "Callout 99796-1045 at the idler",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Same number as the tensioner bolt.",
+   "group": "timing"
+  },
+  {
+   "id": "crank_pulley_bolt",
+   "oem_name": "BOLT, LOCK-C.SHAFT PULLEY",
+   "oem_number": "B630-11-406C",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft only",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B630-11-406C, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/crankshaft-pulley-lock-bolt-3382/3170",
+     "says": "Lists B630-11-406C for the small crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "crank_pulley_boss",
+   "oem_name": "(does not exist on this variant)",
+   "oem_number": "not found",
+   "supersessions": [],
+   "quantity": 0,
+   "quantity_basis": "Not in the catalogue for this car",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "No boss is listed or drawn. From the outside in: 4 small bolts, lock bolt, plate, pulley, outer plate, guide plate, timing pulley, key",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/pulley-boss-original-3379/3176",
+     "says": "Lists boss B3C7-11-400 for the large crankshaft, from VIN 209446",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/genuine-mazda-pulley-spacer-4776/3176",
+     "says": "Lists spacer B3C7-11-408 for the large crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "NOT FOR THIS VARIANT: boss B3C7-11-400 and spacer B3C7-11-408 are long-nose parts. Do not model a separate boss on a short-nose engine.",
+   "group": "timing"
+  },
+  {
+   "id": "crank_accessory_pulley",
+   "oem_name": "PULLEY, CRANKSHAFT",
+   "oem_number": "B6S7-11-401A",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft only",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B6S7-11-401A, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~pulley~b6s711401a",
+     "says": "Pulley B6S7-11-401A, 1990-92 Miata listed",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-crankshaft-pulley-for-small-crankshaft-4512/3176",
+     "says": "Lists B6S7-11-401A for the small crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Not for this variant: long-nose pulley B6S8-11-401.",
+   "group": "timing"
+  },
+  {
+   "id": "crank_pulley_small_bolts",
+   "oem_name": "BOLT, PULLEY",
+   "oem_number": "B631-11-405",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B631-11-405, quantity 4",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-pulley-screw-small-crankshaft-5273/3170",
+     "says": "Lists B631-11-405, 4 per pulley, small crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "timing_belt_guide_plate",
+   "oem_name": "PLATE, TIMING BELT GUIDE",
+   "oem_number": "B541-11-404",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B541-11-404, quantity 1; a separate outer plate B631-11-414 is also listed",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Two plates exist here; see timing_belt_outer_plate in extra_parts.",
+   "group": "timing"
+  },
+  {
+   "id": "timing_cover_upper",
+   "oem_name": "COVER (UP.), TIMING CHAIN",
+   "oem_number": "B61P-10-510",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B61P-10-510, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-parts",
+     "says": "Lists upper cover B61P-10-510",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The factory table prints 'timing chain', but the engine has a timing belt.",
+   "group": "timing"
+  },
+  {
+   "id": "timing_cover_middle",
+   "oem_name": "COVER, TIMING BELT-C.",
+   "oem_number": "B660-10-521B",
+   "supersessions": [
+    {
+     "from": "B660-10-521A",
+     "to": "B660-10-521B",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B660-10-521A up to VIN 111021",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "B660-10-521A to VIN 111021, B660-10-521B from 111021",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-parts",
+     "says": "Labels B660-10-521B 'Lower; Passenger Side'",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT in naming only: the factory calls it the centre cover, the dealer a lower cover.",
+   "group": "timing"
+  },
+  {
+   "id": "timing_cover_lower",
+   "oem_name": "COVER, TIMING BELT-LWR",
+   "oem_number": "B660-10-501D",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B660-10-501E",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-parts",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B660-10-501D, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-parts",
+     "says": "Lists B660-10-501E, 'Lower; Driver Side'",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "timing_cover_gaskets",
+   "oem_name": "GASKET(L) and four related gaskets",
+   "oem_number": "B61P-10-512",
+   "additional_numbers": [
+    {
+     "number": "B61P-10-512",
+     "what": "GASKET(L)"
+    },
+    {
+     "number": "B61P-10-513",
+     "what": "GASKET(INN), TIMING BELT(L)"
+    },
+    {
+     "number": "B61P-10-514",
+     "what": "GASKET(C), TIMING BELT(L) (leaf n916)"
+    },
+    {
+     "number": "B660-10-522",
+     "what": "middle cover (leaf n916)"
+    },
+    {
+     "number": "B660-10-502B",
+     "what": "lower cover"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 5,
+   "quantity_basis": "QTY column: one of each of five numbers",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B61P-10-512, B61P-10-513 and B660-10-502B on n915; B61P-10-514 and B660-10-522 on n916, one each",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-parts",
+     "says": "Lists -512, -513, B660-10-502B and B660-10-522",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "timing"
+  },
+  {
+   "id": "timing_cover_bolts",
+   "oem_name": "(standard bolts, illustration callouts)",
+   "oem_number": "99796-0625B",
+   "additional_numbers": [
+    {
+     "number": "99796-0625B",
+     "what": "middle and lower covers"
+    },
+    {
+     "number": "99794-0635",
+     "what": "middle/lower cover"
+    }
+   ],
+   "supersessions": [],
+   "quantity": "not found",
+   "quantity_basis": "Not stated in the catalogue: number is a standard-fastener callout on the illustration",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "Callouts 99796-0625B (middle and lower covers) and 99794-0635 (middle/lower)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The upper-cover bolt callout could not be read.",
+   "group": "timing"
+  },
+  {
+   "id": "front_main_seal",
+   "oem_name": "SEAL, OIL",
+   "oem_number": "B630-10-602",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft only",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B630-10-602, quantity 1, drawn in the oil pump",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-front-oil-seal-small-crankshaft-1074",
+     "says": "Lists BP01-10-602A and B630-10-602 for the small crankshaft, 30 x 44 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "BP01-10-602A is listed beside it by I.L. Motorsport; no direction of change is stated.",
+   "group": "timing"
+  },
+  {
+   "id": "oil_pump_assembly",
+   "oem_name": "PUMP, OIL",
+   "oem_number": "B660-14-100E",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose crankshaft only",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "Quantity 1; the third and fourth characters are damaged in this scan ('B6..-14-100E')",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b66014100e",
+     "says": "B660-14-100E, fits 1990 Miata only",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-oil-pump-small-crankshaft-1804/292",
+     "says": "Lists B660-14-100E for the small crankshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The damaged characters were read from the dealer and specialist pages, which agree. Not for this variant: long-nose pumps B6S8-14-100 (suffixes E to J).",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pump_rotor_inner",
+   "oem_name": "GEAR, INNER",
+   "oem_number": "B660-14-132",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B660-14-132, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pump_rotor_outer",
+   "oem_name": "GEAR, OUTER",
+   "oem_number": "B660-14-141",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B660-14-141, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pump_relief_valve",
+   "oem_name": "PLUNGER, CONTROL",
+   "oem_number": "0221-14-115",
+   "additional_numbers": [
+    {
+     "number": "0324-14-116A",
+     "what": "relief spring"
+    },
+    {
+     "number": "0222-14-118",
+     "what": "spring sheet"
+    },
+    {
+     "number": "99221-3035",
+     "what": "split pin (illustration callout)"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "Plunger 0221-14-115, spring 0324-14-116A, spring sheet 0222-14-118, one each",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pickup_strainer",
+   "oem_name": "STRAINER, OIL",
+   "oem_number": "B61P-14-240",
+   "additional_numbers": [
+    {
+     "number": "0810-14-171A",
+     "what": "strainer gasket, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B61P-14-240, quantity 1; gasket 0810-14-171A",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pump",
+     "says": "Lists oil pick-up B61P-14-240",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pan",
+   "oem_name": "PAN, OIL",
+   "oem_number": "B6Y0-10-400C",
+   "supersessions": [
+    {
+     "from": "B6Y0-10-400B",
+     "to": "B6Y0-10-400C",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y0-10-400D",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pan",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B6Y0-10-400B up to VIN 137180",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B6Y0-10-400B to VIN 137180, B6Y0-10-400C from 137180",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pan",
+     "says": "Lists oil pan B6Y0-10-400D",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pan_baffle",
+   "oem_name": "PLATE, OIL BAFFLE-CYL. BLK",
+   "oem_number": "B61P-10-40YA",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B61P-10-40YA, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pan",
+     "says": "Lists baffle B61P-10-40YA",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pan_bolts",
+   "oem_name": "(standard bolts, illustration callouts)",
+   "oem_number": "99796-0620",
+   "additional_numbers": [
+    {
+     "number": "99796-0620",
+     "what": "pan bolt"
+    },
+    {
+     "number": "99940-0600",
+     "what": "nut"
+    },
+    {
+     "number": "99794-0612",
+     "what": "inner bolt"
+    },
+    {
+     "number": "B6S7-10-465",
+     "what": "long bolt, 2"
+    }
+   ],
+   "supersessions": [],
+   "quantity": "not found",
+   "quantity_basis": "Not stated in the catalogue: number is a standard-fastener callout on the illustration; only the long bolt has a stated quantity (2)",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "Callouts 99796-0620 bolts, 99940-0600 nuts and 99794-0612 inner bolt; long bolt B6S7-10-465 is tabulated, quantity 2",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_drain_plug",
+   "oem_name": "PLUG, DRAIN",
+   "oem_number": "B6S7-10-404A",
+   "supersessions": [
+    {
+     "from": "B6S7-10-404",
+     "to": "B6S7-10-404A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B6S7-10-404 up to VIN 137180",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B6S7-10-404 to VIN 137180, B6S7-10-404A from 137180",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_drain_washer",
+   "oem_name": "(standard washer, illustration callout)",
+   "oem_number": "99564-1800",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Inferred: one drain plug",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "Callout 99564-1800 at the drain plug",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_filter",
+   "oem_name": "CARTRIDGE, OIL FILTER",
+   "oem_number": "B6Y1-14-302",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B6Y1-14-302A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pump",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B6Y1-14-302, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pump",
+     "says": "Lists oil filter B6Y1-14-302A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "oil_pressure_sender",
+   "oem_name": "SWITCH, OIL PRESSURE",
+   "oem_number": "B61P-18-501",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 6600-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-1, leaf n1199",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1199_w1600.jpg",
+     "says": "B61P-18-501, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/senders",
+     "says": "Lists oil pressure sender B61P-18-501",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "dipstick",
+   "oem_name": "GAUGE, OIL LEVEL",
+   "oem_number": "B61P-10-450C",
+   "supersessions": [
+    {
+     "from": "B61P-10-450B",
+     "to": "B61P-10-450C",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-10-450B up to VIN 118378",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "B61P-10-450B to VIN 118378, B61P-10-450C from 118378",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "lubrication"
+  },
+  {
+   "id": "dipstick_tube",
+   "oem_name": "PIPE, OIL LEVEL GAUGE",
+   "oem_number": "B61P-10-440",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "B61P-10-440, quantity 1; O-ring at the foot",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The O-ring's number reads 99541-00907 but its first digit is damaged in the scan.",
+   "group": "lubrication"
+  },
+  {
+   "id": "water_pump",
+   "oem_name": "PUMP SET, WATER",
+   "oem_number": "8AB8-15-010",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B660-15-010R-ME",
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~water-pump~b66015010rme",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "8AB8-15-010, quantity 1; the set includes pump, gaskets, rubber seal and bypass O-ring",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~water-pump~b66015010rme",
+     "says": "Remanufactured pump B660-15-010R-ME, discontinued",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "The bare pump has no number of its own in this catalogue.",
+   "group": "cooling"
+  },
+  {
+   "id": "water_pump_gasket",
+   "oem_name": "GASKET, WATER PUMP",
+   "oem_number": "B621-15-116A",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "B621-15-116A, non-asbestos, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "cooling"
+  },
+  {
+   "id": "water_pump_pulley",
+   "oem_name": "PULLEY, WATER PUMP",
+   "oem_number": "B366-15-131A",
+   "supersessions": [
+    {
+     "from": "B366-15-131",
+     "to": "B366-15-131A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B366-15-131 up to VIN 119257",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "B366-15-131 to VIN 119257, B366-15-131A from 119257",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/belts-cooling/water-pump",
+     "says": "Lists pulley B366-15-131A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "cooling"
+  },
+  {
+   "id": "water_pump_pulley_bolts",
+   "oem_name": "(standard bolt, illustration callout)",
+   "oem_number": "99794-0612",
+   "supersessions": [],
+   "quantity": "not found",
+   "quantity_basis": "Not stated in the catalogue: number is a standard-fastener callout on the illustration",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "Callout 99794-0612 at the water pump pulley",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "cooling"
+  },
+  {
+   "id": "thermostat",
+   "oem_name": "THERMOSTAT SET",
+   "oem_number": "8AN1-15-171",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "8AK1-15-171-9U",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/belts-cooling/water-pump",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "8AN1-15-171, quantity 1; set of thermostat and cover gasket",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/belts-cooling/water-pump",
+     "says": "Lists thermostat 8AK1-15-171-9U",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "cooling"
+  },
+  {
+   "id": "thermostat_housing",
+   "oem_name": "COVER, THERMOSTAT",
+   "oem_number": "B61P-15-172",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-2, leaf n936",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n936_w1600.jpg",
+     "says": "B61P-15-172, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/belts-cooling/water-pump",
+     "says": "Lists 'thermostat housing upper' B61P-15-172",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "This is the hose-side cover. The lower case is thermostat_case in extra_parts.",
+   "group": "cooling"
+  },
+  {
+   "id": "thermostat_gasket",
+   "oem_name": "GASKET, THERMOSTAT COVER",
+   "oem_number": "B621-15-173",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Catalogue quantity 2 per engine; one is at the thermostat (illustration n935)",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-2, leaf n936",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n936_w1600.jpg",
+     "says": "B621-15-173, quantity 2: one at the thermostat, one at the rear water outlet",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "cooling"
+  },
+  {
+   "id": "water_inlet_pipe",
+   "oem_name": "INLET, WATER PUMP",
+   "oem_number": "B61P-15-160",
+   "additional_numbers": [
+    {
+     "number": "B621-15-165",
+     "what": "inlet gasket, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-1, leaf n935",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n935_w1600.jpg",
+     "says": "B61P-15-160, quantity 1; gasket B621-15-165",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "cooling"
+  },
+  {
+   "id": "rear_water_outlet_cover",
+   "oem_name": "OUTLET, WATER",
+   "oem_number": "B61P-15-179A",
+   "supersessions": [
+    {
+     "from": "B61P-15-179",
+     "to": "B61P-15-179A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n936_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-15-179 up to VIN 100712",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-2, leaf n936",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n936_w1600.jpg",
+     "says": "B61P-15-179 to VIN 100712, B61P-15-179A from 100712",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Uses the second B621-15-173 gasket.",
+   "group": "cooling"
+  },
+  {
+   "id": "coolant_temp_sensor",
+   "oem_name": "SENSOR, WATER TEMP.",
+   "oem_number": "8574-18-840",
+   "additional_numbers": [
+    {
+     "number": "8574-18-840",
+     "what": "drawn at the rear water outlet, washer 99564-1200"
+    },
+    {
+     "number": "N350-18-840",
+     "what": "drawn at the front by the thermostat, O-ring F8B5-18-T41 'WATER THERMO SW.'"
+    },
+    {
+     "number": "B541-18-51X",
+     "what": "UNIT, HEAT GAUGE: dashboard gauge sender, 1 (leaf n1199)"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 6600-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-2, leaf n1200",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1200_w1600.jpg",
+     "says": "Two sensors under one name: N350-18-840 (Denso) and 8574-18-840 (Nihon Thermostat), one each",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/senders",
+     "says": "Lists both 8574-18-840 (Nihon) and N350-18-840 (Denso) as temperature senders",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Both numbers are factory-listed. Which one is the engine-computer sensor is INFERRED: the front one's O-ring is named for a thermo switch, which points to the fan switch. The dealer page reads as if they were alternative makes, but the factory illustration puts them in different places.",
+   "group": "cooling"
+  },
+  {
+   "id": "intake_manifold",
+   "oem_name": "MANIFOLD, INLET",
+   "oem_number": "B61P-13-100D",
+   "supersessions": [
+    {
+     "from": "B61P-13-100B",
+     "to": "B61P-13-100C",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    },
+    {
+     "from": "B61P-13-100C",
+     "to": "B61P-13-100D",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1300",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-13-100C fits most 1990 cars (VIN 100773-146945)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1300, leaf n923",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "says": "B61P-13-100B to VIN 100773; -100C to 146945; -100D from 146945",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "intake_manifold_gasket",
+   "oem_name": "GASKET, IN.MANIFOLD",
+   "oem_number": "B61P-13-111",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1300",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1300, leaf n923",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "says": "B61P-13-111, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/air-fuel-delivery/intake-manifold",
+     "says": "Lists gasket B61P-13-111",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "intake_manifold_support",
+   "oem_name": "STAY, MANIFOLD",
+   "oem_number": "B61P-13-121",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1300",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1300, leaf n923",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n923_w1600.jpg",
+     "says": "B61P-13-121, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "A surge-tank bracket B61P-13-140 is listed separately.",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "throttle_body",
+   "oem_name": "BODY, THROTTLE (MT)",
+   "oem_number": "B61P-13-640B",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1364",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B64J-13-640",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1364, leaf n930",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n930_w1600.jpg",
+     "says": "B61P-13-640B (MT), quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "throttle_body_gasket",
+   "oem_name": "GASKET",
+   "oem_number": "B6S7-13-655",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1370-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1370-1, leaf n931",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "says": "B6S7-13-655, non-asbestos, quantity 1; drawn between throttle body and manifold",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "throttle_position_sensor",
+   "oem_name": "SENSOR, THROTTLE (MT)",
+   "oem_number": "B630-18-911",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1364",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B6S8-18-911",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1364, leaf n930",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n930_w1600.jpg",
+     "says": "B630-18-911 (MT), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/air-fuel-delivery/throttle-body",
+     "says": "Lists B630-18-911 for the manual",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "idle_air_control_valve",
+   "oem_name": "VALVE, BY-PASS AIR CONTROL",
+   "oem_number": "B61P-20-660",
+   "additional_numbers": [
+    {
+     "number": "B551-13-W89",
+     "what": "gasket, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1364",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1364, leaf n930",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n930_w1600.jpg",
+     "says": "B61P-20-660, quantity 1, drawn under the throttle body with gasket B551-13-W89",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT: the dealer calls B61P-13-190A 'Idle Air Control'. The factory calls that part 'VALVE, AIR' and lists this separate valve on the throttle body.",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "air_valve",
+   "oem_name": "VALVE, AIR (MT)",
+   "oem_number": "B61P-13-190A",
+   "additional_numbers": [
+    {
+     "number": "B6S7-13-ZC7",
+     "what": "O-ring, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1370-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B64J-13-190",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1370-1, leaf n931",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n931_w1600.jpg",
+     "says": "B61P-13-190A (MT), quantity 1, drawn on the manifold with O-ring B6S7-13-ZC7",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/emission-components",
+     "says": "Labels B61P-13-190A 'Idle Air Control', manual",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "fuel_rail",
+   "oem_name": "DISTRIBUTOR, FUEL",
+   "oem_number": "B61P-13-150",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "B61P-13-150, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "fuel_injectors",
+   "oem_name": "INJECTOR, FUEL",
+   "oem_number": "B6S7-13-250",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "B6S7-13-250, quantity 4",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/air-fuel-delivery/fuel-injection",
+     "says": "Lists injector B6S7-13-250",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "injector_seals_upper",
+   "oem_name": "RING, 'O'",
+   "oem_number": "8574-13-253",
+   "additional_numbers": [
+    {
+     "number": "8574-13-252",
+     "what": "grommet, 4"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "8574-13-253, quantity 4; grommet 8574-13-252, quantity 4",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "injector_seals_lower",
+   "oem_name": "INSULATOR, INJECTION",
+   "oem_number": "JE06-13-257",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "JE06-13-257, quantity 4",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "fuel_pressure_regulator",
+   "oem_name": "PRESSURE RG., FUEL",
+   "oem_number": "B61P-13-280",
+   "additional_numbers": [
+    {
+     "number": "G601-13-253",
+     "what": "O-ring, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "B61P-13-280, quantity 1; O-ring G601-13-253",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/air-fuel-delivery/fuel-injection",
+     "says": "Lists regulator B61P-13-280",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "fuel_pulsation_damper",
+   "oem_name": "(not listed)",
+   "oem_number": "not found",
+   "supersessions": [],
+   "quantity": 0,
+   "quantity_basis": "Not in the catalogue for this car",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "No damper is listed or drawn with the fuel rail; none appears on the fuel system illustration (section 1320, leaf n925)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Evidence that this variant has no separate pulsation damper; check against the workshop manual before leaving it out.",
+   "group": "induction_fuel"
+  },
+  {
+   "id": "exhaust_manifold",
+   "oem_name": "MANIFOLD, EXHAUST",
+   "oem_number": "B61P-13-450A",
+   "supersessions": [
+    {
+     "from": "B61P-13-450",
+     "to": "B61P-13-450A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-13-450B",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/exhaust-manifold",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1310",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-13-450 up to VIN 113830",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "B61P-13-450 to VIN 113830, B61P-13-450A from 113830",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/exhaust-manifold",
+     "says": "Lists exhaust manifold B61P-13-450B",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "exhaust"
+  },
+  {
+   "id": "exhaust_manifold_gasket",
+   "oem_name": "GASKET, EX.MANIFOLD",
+   "oem_number": "B695-13-460A",
+   "additional_numbers": [
+    {
+     "number": "B695-13-462",
+     "what": "second gasket, stacked, 1"
+    }
+   ],
+   "supersessions": [
+    {
+     "from": "B695-13-460",
+     "to": "B695-13-460A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B695-13-462",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/exhaust-manifold",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1310",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B695-13-460 up to VIN 116316",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "B695-13-460 to VIN 116316, B695-13-460A from 116316; a second gasket B695-13-462 is also listed, one each",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/exhaust-manifold",
+     "says": "Lists gasket B695-13-462",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Two gaskets are stacked on this engine.",
+   "group": "exhaust"
+  },
+  {
+   "id": "exhaust_manifold_heat_shield",
+   "oem_name": "INSULATOR, HEAT",
+   "oem_number": "B61P-13-380B",
+   "additional_numbers": [
+    {
+     "number": "B61P-13-380A",
+     "what": "fitted up to VIN 130310"
+    }
+   ],
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-13-380D",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/exhaust-manifold",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1310",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-13-380A up to VIN 130310",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "B61P-13-380A to VIN 130310, B61P-13-380B from 130310",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/emission-control-exhaust/exhaust-manifold",
+     "says": "Lists heat shield B61P-13-380D",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "No interchange between -380A and -380B is printed; bracket B61P-13-468 arrives at the same VIN.",
+   "group": "exhaust"
+  },
+  {
+   "id": "exhaust_manifold_studs",
+   "oem_name": "STUD, EX. MANIFOLD",
+   "oem_number": "B660-10-104A",
+   "supersessions": [],
+   "quantity": 9,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B660-10-104A, quantity 9",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-stud-exhaust-manifold-to-cylinderhead-1352/285",
+     "says": "Lists B660-10-104A, B661-10-104 and BP8J-10-104, 9 needed",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "exhaust"
+  },
+  {
+   "id": "exhaust_manifold_nuts",
+   "oem_name": "NUT, EX.MANIFOLD",
+   "oem_number": "B6S7-13-465",
+   "supersessions": [],
+   "quantity": 9,
+   "quantity_basis": "QTY column, Mazda catalogue 1310",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1310, leaf n924",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n924_w1600.jpg",
+     "says": "B6S7-13-465, quantity 9",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "exhaust"
+  },
+  {
+   "id": "oxygen_sensor",
+   "oem_name": "SENSOR, OXYGEN",
+   "oem_number": "B61R-18-861A",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 6600-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-2, leaf n1200",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1200_w1600.jpg",
+     "says": "B61R-18-861A, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "exhaust"
+  },
+  {
+   "id": "coil_pack",
+   "oem_name": "COIL & IGNITER",
+   "oem_number": "B61P-18-10XC",
+   "supersessions": [
+    {
+     "from": "B61P-18-10XB",
+     "to": "B61P-18-10XC",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-18-10XD",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/ignition-system",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1800-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-18-10XB fits most 1990 cars (up to VIN 152930)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-1, leaf n952",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "says": "B61P-18-10XB to VIN 152930, B61P-18-10XC from 152930",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/ignition-system",
+     "says": "Lists coil assembly with igniter B61P-18-10XD",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "coil_bracket",
+   "oem_name": "(drawn as part of COIL & IGNITER)",
+   "oem_number": "not found",
+   "parent_assembly": "B61P-18-10XC",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "Illustration",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-1, leaf n952",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "says": "Coils are drawn on their bracket as one assembly, 18-10X",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Fixings listed separately: bolt B61P-18-1A5A, spacer B61P-13-348, rubber B61P-13-363A, coupler clip B61R-18-266A.",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "plug_wires",
+   "oem_name": "CORD SET, HI. TENSION",
+   "oem_number": "B61P-18-140B",
+   "additional_numbers": [
+    {
+     "number": "B61P-18-160B",
+     "what": "lead 1"
+    },
+    {
+     "number": "B61P-18-170B",
+     "what": "lead 2"
+    },
+    {
+     "number": "B61P-18-180B",
+     "what": "lead 3"
+    },
+    {
+     "number": "B61P-18-190B",
+     "what": "lead 4 (leaf n953)"
+    }
+   ],
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "0000-18-102A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/ignition-system",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 4,
+   "quantity_basis": "Four single leads listed, one each; the set number has quantity 1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-1, leaf n952",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "says": "Set B61P-18-140B x1; single leads B61P-18-160B, -170B, -180B (n952) and -190B (n953)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/ignition-system",
+     "says": "Lists cable set 0000-18-102A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "spark_plugs",
+   "oem_name": "PLUG, SPARK (STD.)",
+   "oem_number": "BP03-18-110",
+   "additional_numbers": [
+    {
+     "number": "BP04-18-110",
+     "what": "Denso K20PR-U11, standard alternative"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1800-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-1, leaf n952",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg",
+     "says": "Standard plugs: BP03-18-110 (NGK BKR6E-11) or BP04-18-110 (Denso K20PR-U11), quantity 4",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [
+    {
+     "brand": "NGK",
+     "number": "BKR6E-11",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg"
+    },
+    {
+     "brand": "Denso",
+     "number": "K20PR-U11",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n952_w1600.jpg"
+    }
+   ],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "cam_angle_sensor",
+   "oem_name": "SENSOR, CRANK ANGLE",
+   "oem_number": "B61P-18-230",
+   "additional_numbers": [
+    {
+     "number": "B366-18-1A5",
+     "what": "fixing bolt, 1"
+    }
+   ],
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-18-230A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/ignition-system",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 6600-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-1, leaf n1199",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1199_w1600.jpg",
+     "says": "B61P-18-230, quantity 1; bolt B366-18-1A5",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/electrical/ignition-system",
+     "says": "Lists 'Crankshaft Sensor' B61P-18-230A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Mazda calls it the crank angle sensor although a camshaft drives it.",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "cam_angle_sensor_oring",
+   "oem_name": "RING, 'O'",
+   "oem_number": "99541-03801",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 6600-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 6600-1, leaf n1199",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1199_w1600.jpg",
+     "says": "99541-03801 (11-373J), quantity 1, drawn at the crank angle sensor",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "alternator",
+   "oem_name": "ALTERNATOR (MT)",
+   "oem_number": "B61P-18-300D",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "B61P-18-300F",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/charging-starting/alternator",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1830-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox; automatic uses B64J-18-300A",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1830-1, leaf n955",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n955_w1600.jpg",
+     "says": "B61P-18-300D (MT), quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/charging-starting/alternator",
+     "says": "Lists alternator B61P-18-300F",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "alternator_bracket",
+   "oem_name": "(not listed)",
+   "oem_number": "not found",
+   "supersessions": [],
+   "quantity": 0,
+   "quantity_basis": "No separate bracket in sections 1580, 1800 or 1830",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "NOT FOUND",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-2, leaf n953",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "says": "Only the strap 18-361 is listed; the lower pivot is drawn with bolt 99800-10105 and nut 99940-1001 and no separate bracket",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "See alternator_adjuster. Where the pivot lugs are cast should be settled from photos.",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "alternator_adjuster",
+   "oem_name": "STRAP, ALTERNATOR",
+   "oem_number": "B61P-18-360A",
+   "additional_numbers": [
+    {
+     "number": "FE38-15-966",
+     "what": "adjusting bolt, 1 (leaf n952)"
+    },
+    {
+     "number": "F201-18-363",
+     "what": "strap spacer, 1"
+    }
+   ],
+   "supersessions": [
+    {
+     "from": "B61P-18-360",
+     "to": "B61P-18-360A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1800-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61P-18-360 up to VIN 126490",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-2, leaf n953",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "says": "B61P-18-360 to VIN 126490, B61P-18-360A from 126490; spacer F201-18-363. Adjusting bolt FE38-15-966 is on n952",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/charging-starting/alternator",
+     "says": "Lists adjusting bracket B61P-18-360A, bolt FE38-15-966, spacer FP02-18-363",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "alternator_belt",
+   "oem_name": "BELT 'V'",
+   "oem_number": "B6S7-18-381B",
+   "supersessions": [
+    {
+     "from": "B6S7-18-381A",
+     "to": "B6S7-18-381B",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1800-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B6S7-18-381A up to VIN 142998",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-2, leaf n953",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "says": "B6S7-18-381A to VIN 142998, B6S7-18-381B from 142998; 'Auto-Flex-3 A-34.7'",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~alternator-belt~b6s718381b",
+     "says": "Replaces B6S7-18-381A; 1990-94 Miata",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Drives alternator and water pump together (illustration n939).",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "starter_motor",
+   "oem_name": "STARTER",
+   "oem_number": "B61R-18-400A",
+   "supersessions": [
+    {
+     "from": "B61R-18-400",
+     "to": "B61R-18-400A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n957_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1840-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). B61R-18-400 up to VIN 129010",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1840-1, leaf n957",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n957_w1600.jpg",
+     "says": "B61R-18-400 (asbestos) to VIN 129010, B61R-18-400A (non-asbestos) from 129010",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "engine_hanger_front",
+   "oem_name": "HANGER, ENGINE",
+   "oem_number": "B660-10-561",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "B660-10-561: quantity 2 to VIN 126490 (front and rear), 1 from 126490",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "engine_hanger_rear",
+   "oem_name": "HANGER, ENGINE-REAR",
+   "oem_number": "B61P-10-565",
+   "additional_numbers": [
+    {
+     "number": "B660-10-561",
+     "what": "rear hanger up to VIN 126490"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). From VIN 126490; earlier cars used a second B660-10-561",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "B61P-10-565, quantity 1, from VIN 126490",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "No interchange is printed.",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "engine_mount_bracket_left",
+   "oem_name": "BRACKET(L), ENGINE",
+   "oem_number": "NA01-39-030",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 3900-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 3900-1, leaf n1045",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "says": "NA01-39-030, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-trans-mounting",
+     "says": "Lists NA01-39-030, driver side",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "Left = driver's side on a US car.",
+   "group": "electrical_accessory"
+  },
+  {
+   "id": "engine_mount_bracket_right",
+   "oem_name": "BRACKET(R), ENGINE",
+   "oem_number": "NA01-39-020",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 3900-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 3900-1, leaf n1045",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "says": "NA01-39-020, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-trans-mounting",
+     "says": "Lists NA01-39-020, passenger side",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "",
+   "group": "electrical_accessory"
+  }
+ ],
+ "extra_parts": [
+  {
+   "id": "crank_pulley_plate",
+   "oem_name": "PLATE, CRANKSHAFT PULLEY",
+   "oem_number": "B630-11-408B",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Short-nose only",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B630-11-408B, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "timing_belt_outer_plate",
+   "oem_name": "PLATE (OUT), TIMING BELT",
+   "oem_number": "B631-11-414",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "B631-11-414, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "piston_pin_clips",
+   "oem_name": "CLIP",
+   "oem_number": "0221-11-205",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-1, leaf n917",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w1600.jpg",
+     "says": "0221-11-205, quantity 8",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "flywheel_ring_gear",
+   "oem_name": "GEAR, RING-FLY WHEEL (MT)",
+   "oem_number": "B367-11-502",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1100-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1100-2, leaf n918",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n918_w1600.jpg",
+     "says": "B367-11-502 (MT)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_jet_valves",
+   "oem_name": "VALVE, OIL JET",
+   "oem_number": "SE01-10-730",
+   "supersessions": [],
+   "quantity": 4,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-2, leaf n914",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w1600.jpg",
+     "says": "SE01-10-730, quantity 4",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_jet_gaskets",
+   "oem_name": "GASKET, OIL JET",
+   "oem_number": "SE01-10-715",
+   "supersessions": [],
+   "quantity": 8,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "SE01-10-715, quantity 8",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_filter_joint",
+   "oem_name": "JOINT",
+   "oem_number": "B630-10-319",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1030-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1030-1, leaf n913",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n913_w1600.jpg",
+     "says": "B630-10-319, quantity 1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_pan_gasket_a",
+   "oem_name": "GASKET, OIL PAN",
+   "oem_number": "B6F4-10-427",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B6F4-10-427, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pan",
+     "says": "Lists B6F4-10-427",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_pan_gasket_b",
+   "oem_name": "GASKET, OIL PAN",
+   "oem_number": "B6F4-10-428",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-1, leaf n915",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w1600.jpg",
+     "says": "B6F4-10-428, quantity 1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/oil-pan",
+     "says": "Lists B6F4-10-428",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "timing_seal_plate",
+   "oem_name": "PLATE, SEAL-T.BELT COVER U",
+   "oem_number": "B61P-10-540B",
+   "additional_numbers": [
+    {
+     "number": "B61P-10-544",
+     "what": "rubber seal, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "B61P-10-540B, quantity 1; rubber seal B61P-10-544",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "engine_end_plate",
+   "oem_name": "PLATE, END (MT)",
+   "oem_number": "B61P-10-901A",
+   "supersessions": [
+    {
+     "from": "B61P-10-901",
+     "to": "B61P-10-901A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1040-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1040-2, leaf n916",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+     "says": "B61P-10-901 to VIN 111969, B61P-10-901A from 111969",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_pump_gasket",
+   "oem_name": "GASKET, OIL PUMP",
+   "oem_number": "B630-14-113",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B630-14-113",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_pump_cover",
+   "oem_name": "COVER, OIL PUMP",
+   "oem_number": "B630-14-121",
+   "supersessions": [],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "B630-14-121",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "oil_pump_cover_screws",
+   "oem_name": "SCREW, OIL PUMP COVER",
+   "oem_number": "FE1H-14-124",
+   "supersessions": [],
+   "quantity": 6,
+   "quantity_basis": "QTY column, Mazda catalogue 1400",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1400, leaf n933",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w1600.jpg",
+     "says": "FE1H-14-124, quantity 6",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "cam_cover_baffles",
+   "oem_name": "PLATE, OIL BAFFLE-IN. SIDE / -EX.",
+   "oem_number": "B61P-10-22X",
+   "additional_numbers": [
+    {
+     "number": "B6S7-10-22Y",
+     "what": "second baffle, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 2,
+   "quantity_basis": "QTY column: one of each",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B61P-10-22X and B6S7-10-22Y, one each",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "plug_wire_protectors",
+   "oem_name": "PROTECTOR, HT.CORD-S.TANK",
+   "oem_number": "B660-10-241",
+   "supersessions": [],
+   "quantity": 2,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-2, leaf n911",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n911_w1600.jpg",
+     "says": "B660-10-241, quantity 2",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "valve_guide_clips",
+   "oem_name": "CLIP, VALVE GUIDE",
+   "oem_number": "B660-10-106",
+   "supersessions": [],
+   "quantity": 16,
+   "quantity_basis": "QTY column, Mazda catalogue 1010-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1010-1, leaf n910",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n910_w1600.jpg",
+     "says": "B660-10-106, quantity 16",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "thermostat_case",
+   "oem_name": "CASE, THERMOSTAT",
+   "oem_number": "B61P-15-176B",
+   "additional_numbers": [
+    {
+     "number": "B61P-15-170B",
+     "what": "printed as 'PIPE, WATER PUMP' (15-160C, leaf n935); the illustration puts this code on the whole case"
+    }
+   ],
+   "supersessions": [
+    {
+     "from": "B61P-15-176A",
+     "to": "B61P-15-176B",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n936_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-2",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-2, leaf n936",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n936_w1600.jpg",
+     "says": "Table: CASE, THERMOSTAT B61P-15-176A to VIN 100090, -176B after",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": "CONFLICT inside the factory catalogue: the illustration's code 15-176B points at the ring gasket and 15-160C at the case, while the table names say the reverse. Which number is the bare case is unresolved."
+  },
+  {
+   "id": "water_bypass_pipe",
+   "oem_name": "PIPE, BY PASS",
+   "oem_number": "B61P-15-290B",
+   "supersessions": [
+    {
+     "from": "B61P-15-290",
+     "to": "B61P-15-290A",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n937_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    },
+    {
+     "from": "B61P-15-290A",
+     "to": "B61P-15-290B",
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n937_w1600.jpg",
+     "stated_as": "successor printed in brackets under the old number in the Mazda catalogue"
+    }
+   ],
+   "quantity": 1,
+   "quantity_basis": "QTY column, Mazda catalogue 1500-3",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1500-3, leaf n937",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n937_w1600.jpg",
+     "says": "B61P-15-290 to VIN 122908, -290A to 141901, -290B after",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "fuel_rail_insulators",
+   "oem_name": "INSULATOR, FUEL DIST.",
+   "oem_number": "B675-13-158",
+   "supersessions": [],
+   "quantity": 2,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "B675-13-158, quantity 2",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "fuel_rail_bolts",
+   "oem_name": "BOLT, FUEL DISTRIBUTOR",
+   "oem_number": "F8B3-13-164",
+   "supersessions": [],
+   "quantity": 2,
+   "quantity_basis": "QTY column, Mazda catalogue 1325",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1325, leaf n927",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n927_w1600.jpg",
+     "says": "F8B3-13-164, quantity 2",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "starter_brackets",
+   "oem_name": "BRACKET, STARTER",
+   "oem_number": "B61P-18-410",
+   "additional_numbers": [
+    {
+     "number": "B660-18-411C",
+     "what": "second bracket, 1"
+    }
+   ],
+   "supersessions": [],
+   "quantity": 2,
+   "quantity_basis": "QTY column: one of each",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 1800-2, leaf n953",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n953_w1600.jpg",
+     "says": "B61P-18-410 and B660-18-411C, one each",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  },
+  {
+   "id": "engine_mount_rubbers",
+   "oem_name": "RUBBER, ENGINE MT.",
+   "oem_number": "NA01-39-040",
+   "supersessions": [],
+   "current_dealer_numbers": [
+    {
+     "number": "NA01-39-040A",
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-trans-mounting",
+     "link_to_catalogue_number": "NOT stated; same function and car, chain not proven"
+    }
+   ],
+   "quantity": 2,
+   "quantity_basis": "QTY column, Mazda catalogue 3900-1",
+   "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range)",
+   "pn_confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "Mazda Parts Catalog AU-NA01-07 (Feb 1992), section 3900-1, leaf n1045",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n1045_w1600.jpg",
+     "says": "NA01-39-040, quantity 2",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1990-mazda-miata/engine/engine-trans-mounting",
+     "says": "Lists mount NA01-39-040A",
+     "checked": "2026-12-22"
+    }
+   ],
+   "aftermarket_crossrefs": [],
+   "notes": ""
+  }
+ ],
+ "blocked_sites": [
+  {
+   "site": "realmazdaparts.com, coxmazdaparts.com, amayama.com, partsouq.com, miata.net, ebay.com",
+   "result": "403 to the fetch tool"
+  },
+  {
+   "site": "mazdapartsdirect, jimellismazdaparts, mazdaswag, megazip",
+   "result": "403, reported by the coordinator, not retried"
+  },
+  {
+   "site": "7zap.com",
+   "result": "Opened normally, then asked for a free account at the 1990 1.6 car; stopped there"
+  },
+  {
+   "site": "flyinmiata.com",
+   "result": "429, twice"
+  },
+  {
+   "site": "epc-data.com",
+   "result": "Timed out"
+  },
+  {
+   "site": "japancats.ru",
+   "result": "European catalogue only"
+  },
+  {
+   "site": "rockauto.com",
+   "result": "Page showed only 'Loading'"
+  },
+  {
+   "site": "miataroadster /oem-parts, mossmiata",
+   "result": "404"
+  },
+  {
+   "site": "reach.dog",
+   "result": "410"
+  },
+  {
+   "site": "news.mazdausa.com restoration parts list (PDF)",
+   "result": "Not opened: the brief forbids PDF downloads"
+  }
+ ],
+ "unconfirmed_leads": [
+  {
+   "lead": "B660-15-010F, B660-15-010E and BPY1-15-010 as bare water pumps",
+   "why_unconfirmed": "seen only in a search result"
+  },
+  {
+   "lead": "B3C7-11-400 boss offered on eBay for 1991.5-95 cars (long-nose)",
+   "why_unconfirmed": "seen only in a search result"
+  },
+  {
+   "lead": "National 228250 seal",
+   "why_unconfirmed": "seen only in a search result"
+  },
+  {
+   "lead": "Flyin' Miata seal kits 04-29020 and 04-26030",
+   "why_unconfirmed": "seen only in a search result"
+  }
+ ]
+}
