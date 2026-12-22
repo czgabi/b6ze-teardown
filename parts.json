@@ -23,19 +23,19 @@
    "geometry": {
     "VERIFIED": 0,
     "SINGLE SOURCE": 0,
-    "INFERRED": 68,
-    "INVENTED": 90,
+    "INFERRED": 69,
+    "INVENTED": 89,
     "NOT FOUND": 0
    },
    "dimensions": {
     "VERIFIED": 124,
-    "INFERRED": 155,
-    "INVENTED": 140,
+    "INFERRED": 156,
+    "INVENTED": 139,
     "SINGLE SOURCE": 28
    },
    "invented_geometry_basis": {
     "by eye from a figure or photo": 33,
-    "filler": 57
+    "filler": 56
    }
   }
  },
@@ -35366,7 +35366,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": "KL02-10-126 appears beside it at I.L. Motorsport; direction of any supersession is not stated.",
    "geometry": {
@@ -35379,11 +35379,11 @@
       "error": "+/-0"
      },
      "head_across_flats": {
-      "value": 10,
+      "value": 12,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "standard flange head for M8 in the sourced head table; the M8 thread itself is still filler",
+      "error": null
      },
      "thread": {
       "value": "M8",
@@ -35397,7 +35397,7 @@
     "description": "Small dark hex bolts with washer face.",
     "finish": "Dark steel",
     "reasoning": "Count from photos.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {

@@ -828,6 +828,15 @@
     "method": "decoded from the Mazda washer number 99951-1030",
     "error": null
    }
+  },
+  "cam_cap_bolts": {
+   "head_across_flats": {
+    "value": 12,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "standard flange head for M8 in the sourced head table; the M8 thread itself is still filler",
+    "error": null
+   }
   }
  },
  "dims_drop": {

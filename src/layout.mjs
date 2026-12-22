@@ -22,7 +22,8 @@ export function clusterUnits(inst, quantity = {}) {
     const sig = x.id + '|' + x.moves.map(m => m.step + ':' + m.phase + ':' + m.vec.map(v => round(v)).join()).join(';'); (fams.get(sig) || fams.set(sig, []).get(sig)).push(i); });
   for (const list of fams.values()) {
     const id = inst[list[0]].id, q = SETS[id] ?? (+quantity[id] || total.get(id)), n = max(1, min(list.length, round(q * list.length / total.get(id))));
-    const lead = [...list].sort((a, b) => inst[b].vol - inst[a].vol || a - b).slice(0, n); const mine = lead.map(i => ({ id, members: [i], lead: inst[i], step: inst[i].moves.at(-1).step }));
+    // paired halves share a place: one lead per place
+    const order = [...list].sort((a, b) => inst[b].vol - inst[a].vol || a - b), seen = new Set(), own = i => { const k = inst[i].M.slice(12, 15).map(v => v.toFixed(1)).join(); return !seen.has(k) && !!seen.add(k); }, lead = (SETS[id] ? (f => [...f, ...order.filter(i => !f.includes(i))])(order.filter(own)) : order).slice(0, n); const mine = lead.map(i => ({ id, members: [i], lead: inst[i], step: inst[i].moves.at(-1).step }));
     for (const i of list) if (!lead.includes(i)) mine.reduce((a, u) => { const d = hypot(...u.lead.c.map((v, k) => v - inst[i].c[k])); return d < a.d ? { d, u } : a; }, { d: Infinity }).u.members.push(i);
     units.push(...mine);
   }
