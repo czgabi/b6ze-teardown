@@ -11,7 +11,7 @@ common.plugins = [{ name: 'found-views', setup(b) { b.onResolve({ filter: /^foun
 const js = (await esbuild.build({ ...common, entryPoints: ['src/app/main.js'], format: 'iife', target: 'es2022' })).outputFiles[0].text;
 const css = (await esbuild.build({ ...common, entryPoints: ['src/app/style.css'], loader: { '.woff2': 'dataurl' } })).outputFiles[0].text;
 const block = (name, bytes) => `<script type="application/octet-stream" data-pack="${name}">${zlib.gzipSync(bytes, { level: 9 }).toString('base64')}</script>`;
-const blocks = [block('parts', Buffer.from(JSON.stringify(JSON.parse(fs.readFileSync(at('parts.json'), 'utf8')))))];
+const blocks = [block('parts', Buffer.from(JSON.stringify(JSON.parse(fs.readFileSync(at('parts.json'), 'utf8'))))), ...(fs.existsSync(at('more.json')) ? [block('more', fs.readFileSync(at('more.json')))] : [])];
 const dir = at('build/geo'), names = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [], sizes = [];
 const { readDims } = await import('../src/dims.mjs'), { makeKin, timingDrive } = await import('../src/kin.mjs'), { makePose } = await import('../src/pose.mjs'), P = JSON.parse(fs.readFileSync(at('parts.json'), 'utf8')), D = readDims(P), K = makeKin(D), pose = makePose(D, K, timingDrive(D)), have = new Set();
 for (const n of names) {

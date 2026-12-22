@@ -1,0 +1,2851 @@
+{
+ "meta": {
+  "checked": "2026-12-22",
+  "base": "US 1990 MX-5 Miata, B6ZE 1.6, short-nose crank, manual",
+  "how_to_read": {
+   "verdicts": "Verdict is for bolting the donor part to the 1990 1.6 engine or car. For whole engines it is for the car.",
+   "dealer_catalogue": "mazdapartsnow.com republishes Mazda's catalogue. A shared number there counts as one source, and a few 1994 rows are doubtful (see conflicts).",
+   "stocker": "5xracing.com hosts a copy of the Stocker guide; it is counted as the same source."
+  },
+  "groups": [
+   "whole engine",
+   "bottom end",
+   "timing and front drive",
+   "lubrication",
+   "cylinder head",
+   "valve gear",
+   "cooling",
+   "clutch and gearbox",
+   "fuel and air",
+   "exhaust",
+   "electrical",
+   "mounts and sump"
+  ]
+ },
+ "swaps": [
+  {
+   "id": "engine_bp_1994_97",
+   "group": "whole engine",
+   "name": "Complete 1.8 engine, 1994-97 MX-5",
+   "part": "cylinder_block",
+   "from": "1994-97 MX-5 1.8 (BP05), complete engine",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Use the 1.8 metal mount brackets. The rubber mounts stay the same.",
+    "Use the 1.8 intake manifold, exhaust manifold, injectors and fuel rail.",
+    "With the 1.6 ECU, keep the 1.6 throttle body with its throttle sensor and idle valve. It needs an adapter plate, and the manifold has to be drilled and tapped.",
+    "With the 1.6 ECU, keep the 1.6 coils on a different bracket and swap the two coil signal wires so that the 1.8 plug leads fit.",
+    "Lengthen the cam angle sensor wiring by about 20 cm: the sensor moves from the intake side to the exhaust side.",
+    "A car that came with a short-nose crank needs the 1.8 crank pulley and water pump pulley and the 1994-97 alternator. Enlarge the alternator ring terminal to 8 mm.",
+    "Use the 1.8 thermostat neck and 1994-97 intake pipe. That loses the fan switch, so fit the switch somewhere else, for example in the top hose.",
+    "Move the 1.6 two-wire coolant sensor to the 1.8 head. Fit the 1.6 oil pressure sender unless the donor is a 1994.",
+    "Use the 1994-97 header, and the 1994-97 downpipe and catalytic converter unless you weld in an oxygen sensor boss.",
+    "Use the 1.8 throttle cable or a cable bracket. The engine is about 22 mm longer, all of it at the front."
+   ],
+   "why": "The simplest 1.8 swap. One builder who kept the 1.6 ECU got no more peak power, but more low-end torque.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Whole document",
+     "says": "Mechanical parts follow the engine and electronic parts follow the car. Lists the parts to use and reuse, and calls 1994-97 the easiest and cheapest donor",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Whole 1.8 engine compatible with the listed accessories and a swap kit; can run the stock 1990-93 ECU",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Article text",
+     "says": "1.8 fitted to a 1.6 car with the 1.6 ECU: 22 mm longer, cam sensor wires lengthened about 8 in, about the same peak power, more torque",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    },
+    {
+     "url": "https://lucacarmods.com/en/blogs/blog/mazda-mx-5-1-6-to-1-8-engine-swap",
+     "title": "Luca Car Mods: MX-5 1.6 to 1.8 engine swap",
+     "where": "Article text",
+     "says": "Adapter plate, coil bracket, swapped coil signal wires, fan switch, cam sensor wiring about 20 cm longer, 1.8 throttle cable",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "engine_bp4w_1999_00",
+   "group": "whole engine",
+   "name": "Complete 1.8 engine, 1999-2000 MX-5",
+   "part": "cylinder_block",
+   "from": "1999-2000 MX-5 1.8 (BP4W), complete engine",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Everything listed for the 1994-97 engine applies.",
+    "Bolt the 1.6 cam angle sensor to the back of the 1999 head, where a blanking plate is fitted, and ignore the 1999 crank and cam sensors.",
+    "Keep the 1999-2000 intake manifold and fuel rail. Fit the 1.6 fuel pressure regulator in place of the rail damper, because the later car has no return line.",
+    "The variable intake (VICS) needs an rpm switch or a programmable ECU.",
+    "Use a 1994-97 alternator and a 1994-97 header, not the 1999 ones.",
+    "Remove the three-wire coolant sensor. Fit the 1.6 two-wire sensor there and the gauge sensor in the plugged hole beside it."
+   ],
+   "why": "Better intake ports, livelier cams and 9.5:1 compression. It costs more to buy.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Donor-engine section, 1999-00",
+     "says": "Easy swap; needs a 1999-05 intake manifold, rpm switch for VICS, 1.6 regulator on the 1999-00 rail",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table, BP4W complete",
+     "says": "1.6 cars need the swap kit, 1994-97 exhaust, alternator and pressure regulator; can run the stock 1990-93 ECU",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://mazdas247.com/forum/goto/post?id=3097877",
+     "title": "mazdas247: '90 1.6 to '99 1.8 swap",
+     "where": "Posts 11-19",
+     "says": "A 1999 engine in a 1990 car: 1.6 cam sensor bolts to the 1999 head, wires lengthened, 1.6 regulator on the 1999 rail, 1.8 brackets",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "engine_vvt_2001_05",
+   "group": "whole engine",
+   "name": "Complete 1.8 VVT engine, 2001-05 MX-5",
+   "part": "cylinder_block",
+   "from": "2001-05 MX-5 1.8 VVT (BP-Z3 / BP6D), complete engine",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Everything listed for the 1999-2000 engine applies, including the 1994-97 alternator and header.",
+    "The 1.6 ECU cannot work the variable valve timing. You need a programmable ECU, or a separate VVT controller.",
+    "The oil pipe for the VVT is where the coils would go, so move the coils or replace the pipe with a flexible line.",
+    "The intake manifold has four cold-start flaps. They rest open. If you remove them, seal the holes.",
+    "With a return-type fuel system, use a 1999-2000 fuel rail."
+   ],
+   "why": "Highest compression (10:1) and a stronger bottom end. Without VVT control most of the gain is lost.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Donor-engine section, 2001-05",
+     "says": "1.6 ECU cannot operate the VVT, so the powerband is flat; oil line blocks the coil position; 10:1 compression; main bearing support plate",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table, NB2 VVT complete",
+     "says": "1.6 needs the same swap parts plus an aftermarket ECU that controls VVT",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://sps-motorsportshop.com/en/performance-packages/performance-parts-packages/mx-5-na/na-1.8/naturally-aspirated-packages/3861/sps-motorsport-1-8l-vvt-swap-kit",
+     "title": "SPS Motorsport: 1.8 VVT swap kit",
+     "where": "Product description",
+     "says": "Sells a kit to put the 2001-05 VVT engine in 1.6 and other cars; needs a standalone ECU and the complete engine",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "engine_msm_2004_05",
+   "group": "whole engine",
+   "name": "Mazdaspeed turbo engine, 2004-05",
+   "part": "cylinder_block",
+   "from": "2004-05 Mazdaspeed MX-5 1.8 turbo, complete engine",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "The changes listed for the VVT engine are the starting point.",
+    "The pipe from turbo to intercooler cannot be used, so one has to be made.",
+    "Exhaust parts have to be made.",
+    "A programmable ECU is strongly recommended."
+   ],
+   "why": "A factory turbo bottom end. Expect the most fabrication of the MX-5 engines.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Donor-engine section, MSM",
+     "says": "Best for turbo use; intercooler pipe impossible to use and custom exhaust parts needed",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Mazdaspeed section, full engine",
+     "says": "Physically fits, but wiring, ECU, intake and exhaust are not fully compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "engine_b6_long_nose_1991_93",
+   "group": "whole engine",
+   "name": "Complete later 1.6 engine, mid-1991 to 1993",
+   "part": "cylinder_block",
+   "from": "Mid-1991 to 1993 MX-5 1.6 with the 27 mm crank nose",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "Keep the donor engine's own crank pulley, timing gear, oil pump and front seal. Do not carry the short-nose parts over.",
+    "Check the alternator pulley and belt: the catalogue gives 1990 and 1992 cars different alternator pulley numbers."
+   ],
+   "why": "Gets rid of the short-nose crank with no change to wiring or fuel system.",
+   "confidence": "INFERRED",
+   "reasoning": "No opened source describes this exact swap. The catalogue uses the same numbers for the brackets, manifolds, electrics and clutch on 1990 and 1992 cars; only the crank-nose parts differ.",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1992-mazda-miata/engine/engine-mounting",
+     "title": "Mazda dealer catalogue: 1992 mazda miata",
+     "where": "Parts list",
+     "says": "The 1992 car lists the same head, cams, pistons, water pump, alternator, starter, coil, ECU, injectors and flywheel numbers as the 1990 page",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~bracket~na0139020",
+     "title": "Mazda dealer catalogue: NA01-39-020",
+     "where": "Vehicle fitment table",
+     "says": "Lists NA01-39-020 for: 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~alternator~b61p18300f",
+     "title": "Mazda dealer catalogue: B61P-18-300F",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-18-300F for: 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b66114100",
+     "title": "Mazda dealer catalogue: B661-14-100",
+     "where": "Vehicle fitment table",
+     "says": "Lists B661-14-100 for: 1991-1993 Miata (1.6); 1992-1993 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "engine_b6t_323_gtx",
+   "group": "whole engine",
+   "name": "1.6 turbo engine (B6T) from the 323 GTX / GT",
+   "part": "cylinder_block",
+   "from": "1988-89 Mazda 323 GT and GTX 1.6 turbo (front- or four-wheel drive)",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Move over the MX-5 parts that suit a lengthwise engine: sump and pickup, intake manifold, coolant outlets and pipes, mount brackets, flywheel and clutch.",
+    "The coolant outlet position on the head differs, so one opening has to be plugged.",
+    "The 323 has a distributor. The MX-5 ECU needs the cam angle sensor and coil pack.",
+    "The stock 1.6 ECU does not manage boost, so fuel and ignition control have to be added.",
+    "The turbo manifold and pipes were made for a sideways engine and need checking or replacing."
+   ],
+   "why": "Closely related to the B6ZE, with low-compression pistons for boost.",
+   "confidence": "INFERRED",
+   "reasoning": "Shared gasket, cam, pump and rod numbers show how close the engines are, and forum users swap parts the other way. No opened source documents the whole engine going into an MX-5.",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~b6f410271b",
+     "title": "Mazda dealer catalogue: B6F4-10-271B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6F4-10-271B for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b66014100e",
+     "title": "Mazda dealer catalogue: B660-14-100E",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-14-100E for: 1988-1989 323 GT, GTX (1.6); 1990 Miata (1.6); 1990-1991 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~camshaft~b66012420f",
+     "title": "Mazda dealer catalogue: B660-12-420F",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-12-420F for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://fordfestiva.com/forums/forum/customized-modifications/custom-engine-drivetrain/43898-b6-miata-head-on-b6t",
+     "title": "Ford Festiva forum: B6 Miata head on B6T",
+     "where": "Posts 6, 7 and 11",
+     "says": "A Miata head, block and pistons work on a B6T with one freeze plug; the coolant port is used differently",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://www.clubprotege.com/forum/forum/mazda-323-bf-1986-1989/general-discussion-bf-chassis/1406822-323-gtx-restoration",
+     "title": "Club Protege: 323 GTX restoration",
+     "where": "Post 2",
+     "says": "Says the 1.6 Miata bottom end bolts in place of the B6T, with slightly higher compression",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "B6 section",
+     "says": "323 GTX pistons are 7.8:1, Miata 5-speed 9.4:1",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "engine_bpt_323_gtr",
+   "group": "whole engine",
+   "name": "1.8 turbo engine (BPT) from the 323 GTX/GTR or Laser TX3",
+   "part": "cylinder_block",
+   "from": "Mazda 323/Familia or Ford Laser 1.8 turbo, four-wheel drive",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Fit a sump and pickup from a 1.8 MX-5. The 1.6 sump does not fit, and the donor sump is for four-wheel drive.",
+    "Change the intake manifold and throttle body, and move the thermostat to the other end of the engine.",
+    "Fit an MX-5 cam angle sensor and coils in place of the distributor.",
+    "The original turbo manifold probably will not fit, according to the same thread.",
+    "Treat the rest as a 1.8 swap: 1.8 mount brackets, clutch choice and front pulleys."
+   ],
+   "why": "A factory turbo 1.8 with oil and coolant passages for the turbo already in the block.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://clubprotege.com/forum/archive/index.php/t-27132.html",
+     "title": "Club Protege: B6 to BPT swap (2006)",
+     "where": "Posts of 13-14 October 2006",
+     "says": "Sump from a 1.8 Miata needed, 1.6 one will not fit a BPT; intake, thermostat, cam sensor and coils must change; doubts the turbo manifold fits",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://archive.org/details/ford-laser-tx-3-inc-4-wd-and-turbo-technicians-notes",
+     "title": "Ford Laser TX3 4WD and Turbo technician's notes (1989)",
+     "where": "Engine section, cylinder head and block pages (text layer only)",
+     "says": "Turbo block has extra oil and coolant passages, the sump has a turbo oil return; head differs from the non-turbo BP only in the intake ports",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "id": "engine_bp_escort_protege",
+   "group": "whole engine",
+   "name": "1.8 engine from the Escort GT, Tracer LTS or Protege",
+   "part": "cylinder_block",
+   "from": "1990s Ford Escort GT, Mercury Tracer LTS, Mazda Protege / 323 1.8 twin-cam",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Move over the 1.8 MX-5 parts for a lengthwise engine: sump and pickup, water pipes and outlets, thermostat housing, mount brackets, intake and exhaust manifolds.",
+    "Replace the distributor with a cam angle sensor and coils.",
+    "The engine then needs the same changes as a 1994-97 MX-5 1.8.",
+    "Check the crank nose first. The catalogue lists 1990-91 Protege 1.8 engines with the same small-nose pulley and timing gear as the 1990 MX-5."
+   ],
+   "why": "Often a cheap way to a 1.8, but only the bare engine is useful.",
+   "confidence": "INFERRED",
+   "reasoning": "Built from shared and different part numbers. The two owner articles about this swap on miata.net refused access, so the list of parts to move is not confirmed.",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~bp2610271",
+     "title": "Mazda dealer catalogue: BP26-10-271",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP26-10-271 for: 1999-2000, 1994-1997 Miata (1.8); 1990-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~crankshaft~bp0611300d",
+     "title": "Mazda dealer catalogue: BP06-11-300D",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP06-11-300D for: 1999-2005, 1994-1997 Miata (1.8); 1992-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~camshaft~bp0512420e",
+     "title": "Mazda dealer catalogue: BP05-12-420E",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP05-12-420E for: 1994-1997 Miata (1.8); 1990-1996 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~crankshaft-gear~b36611321a",
+     "title": "Mazda dealer catalogue: B366-11-321A",
+     "where": "Vehicle fitment table",
+     "says": "Lists B366-11-321A for: 1990-1991 323 (1.6); 1990 Miata (1.6); 1990-1991 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/parts-list/1994-mazda-protege/engine/oil-pump",
+     "title": "Mazda dealer catalogue: 1994 mazda protege",
+     "where": "Parts list",
+     "says": "1994 Protege 1.8 twin-cam shares pistons, rods, crank, cams, valves, head gasket and oil pump numbers with the 1994 MX-5, but has its own sump, pulley, flywheel and distributor",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "crank_big_nose",
+   "group": "bottom end",
+   "name": "Later 1.6 crank with the 27 mm nose",
+   "part": "crankshaft",
+   "from": "Mid-1991 to 1993 MX-5 1.6",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Change the oil pump and front seal to the large-nose type.",
+    "Change the timing gear, key, crank bolt, pulley boss, spacer and accessory pulley as a set.",
+    "The engine has to come apart. Measure the main and rod bearings and choose new shells."
+   ],
+   "why": "Replaces the weak short-nose pulley joint for good.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://teamcapri.com/forum/index.php?topic=4300.0",
+     "title": "Team Capri: short nose / long nose crankshaft interchangeability (2019)",
+     "where": "Reply 3, 8 August 2019",
+     "says": "The larger crank fits the 1.6 blocks, but the pump, timing gear, backing plate, balancer and spacers must all change",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://treasurecoastmiata.com/i-23790223-new-oem-90-05-miata-crank-pulley-components-kit.html",
+     "title": "Treasure Coast Miata: crank pulley components kit",
+     "where": "Options list",
+     "says": "Separate timing gear, key, bolt, boss and pulley numbers for short-nose and long-nose 1.6 cars",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-belt~b3c711321",
+     "title": "Mazda dealer catalogue: B3C7-11-321",
+     "where": "Vehicle fitment table",
+     "says": "Lists B3C7-11-321 for: 1992-1994 323 (1.6); 1999-2005, 1991-1997 Miata (1.6, 1.8); 1992-1995 MX-3 (1.6, 1.8 6-cyl); 1992-1998 Protege (1.5, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b66114100",
+     "title": "Mazda dealer catalogue: B661-14-100",
+     "where": "Vehicle fitment table",
+     "says": "Lists B661-14-100 for: 1991-1993 Miata (1.6); 1992-1993 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.clubprotege.com/forum/forum/1st-generation-mazda-protege-familia-1990-1994/engine-drivetrain-bg-chassis/34697-is-this-the-big-nose-crank",
+     "title": "Club Protege: is this the big nose crank",
+     "where": "Post 13",
+     "says": "Small and long nose 22 mm, big nose 27 mm",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "crank_b6s7_replacement",
+   "group": "bottom end",
+   "name": "Replacement crank B6S7-11-300A",
+   "part": "crankshaft",
+   "from": "Mazda service crank B6S7-11-300A",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "sources disagree",
+   "what_changes": [
+    "Measure the nose before buying. If it is 22 mm, the short-nose pump, seal and timing gear are said to fit.",
+    "If it is 27 mm, treat it as the later crank and change all the front parts."
+   ],
+   "why": "If it really has a 22 mm nose with a longer keyway, it would cure the weak joint without a new pump.",
+   "confidence": "CONTESTED",
+   "positions": [
+    {
+     "position": "It is a 22 mm service crank that takes the short-nose front parts",
+     "source": "Club Protege, two threads"
+    },
+    {
+     "position": "It is the crank of the 1991-93 car, whose pump, timing gear and pulley numbers are the large-nose ones",
+     "source": "Mazda dealer catalogue fitment tables"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.clubprotege.com/forum/forum/mazda-323-bf-1986-1989/engine-drivetrain-bf-chassis/61648-long-nose-big-nose-crank-info-needed",
+     "title": "Club Protege: long nose / big nose crank info",
+     "where": "Posts 6, 7, 13",
+     "says": "Owner measured a B6S7 crank: 22 mm nose, longer keyway; a short-nose timing gear slides on",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://www.clubprotege.com/forum/forum/1st-generation-mazda-protege-familia-1990-1994/engine-drivetrain-bg-chassis/34697-is-this-the-big-nose-crank",
+     "title": "Club Protege: is this the big nose crank",
+     "where": "Post 14",
+     "says": "The long nose was only a service replacement for failed short-nose cranks",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~crankshaft~b6s711300a",
+     "title": "Mazda dealer catalogue: B6S7-11-300A",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S7-11-300A for: 1991-1993 Miata (1.6); 1992-1995 MX-3 (1.6, 1.8 6-cyl)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "crank_bp",
+   "group": "bottom end",
+   "name": "1.8 crank",
+   "part": "crankshaft",
+   "from": "1994-2005 MX-5 1.8, Protege 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Nothing practical: the 1.8 cylinders are further apart, so the crank is longer."
+   ],
+   "why": "You cannot make a 1.8 out of a 1.6 block with a crank.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Crankshaft not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.clubprotege.com/forum/forum/mazda-323-bf-1986-1989/engine-drivetrain-bf-chassis/61648-long-nose-big-nose-crank-info-needed",
+     "title": "Club Protege: long nose / big nose crank info",
+     "where": "Post 4",
+     "says": "The BP is a longer engine with a much longer crank",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~crankshaft~bp0611300d",
+     "title": "Mazda dealer catalogue: BP06-11-300D",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP06-11-300D for: 1999-2005, 1994-1997 Miata (1.8); 1992-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "crank_pulley_later",
+   "group": "timing and front drive",
+   "name": "Later crank pulley",
+   "part": "crank_accessory_pulley",
+   "from": "Mid-1991 to 1993 1.6, or 1994-97 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "It bolts to a separate boss that the short-nose engine does not have.",
+    "Four slots in the pulley face mean short nose. Eight mean the later type."
+   ],
+   "why": "A pulley bought as \"1.6\" may be the wrong one. Count the slots first.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table, crank pulley",
+     "says": "Only for the mid-1991 to 1993 long-nose crank, and only with the 1994-97 alternator and water pump pulley",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Alternator section",
+     "says": "Small-nose crank has four slots, big-nose eight",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://treasurecoastmiata.com/i-23790223-new-oem-90-05-miata-crank-pulley-components-kit.html",
+     "title": "Treasure Coast Miata: crank pulley components kit",
+     "where": "Options list",
+     "says": "B6S7-11-401A for short nose, B6S8-11-401 for long nose",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~pulley~b6s711401a",
+     "title": "Mazda dealer catalogue: B6S7-11-401A",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S7-11-401A for: 1990-1991 323 (1.6); 1990-1992 Miata (1.6); 1990-1991 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "crank_timing_gear_later",
+   "group": "timing and front drive",
+   "name": "Later crank timing gear, key and bolt",
+   "part": "crank_timing_pulley",
+   "from": "Mid-1991 to 2005 MX-5",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "It is bored for the 27 mm nose. The short nose is 22 mm.",
+    "It only goes on together with the later crank."
+   ],
+   "why": "The short-nose and later front parts are two separate sets.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table, crank gear",
+     "says": "Mid-year 1991-93 long-nose crank only",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~crankshaft-gear~b36611321a",
+     "title": "Mazda dealer catalogue: B366-11-321A",
+     "where": "Vehicle fitment table",
+     "says": "Lists B366-11-321A for: 1990-1991 323 (1.6); 1990 Miata (1.6); 1990-1991 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-belt~b3c711321",
+     "title": "Mazda dealer catalogue: B3C7-11-321",
+     "where": "Vehicle fitment table",
+     "says": "Lists B3C7-11-321 for: 1992-1994 323 (1.6); 1999-2005, 1991-1997 Miata (1.6, 1.8); 1992-1995 MX-3 (1.6, 1.8 6-cyl); 1992-1998 Protege (1.5, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://treasurecoastmiata.com/i-23790223-new-oem-90-05-miata-crank-pulley-components-kit.html",
+     "title": "Treasure Coast Miata: crank pulley components kit",
+     "where": "Options list",
+     "says": "B366-11-321A short nose, B3C7-11-321 later",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "front_seal_later",
+   "group": "timing and front drive",
+   "name": "Later front crank seal",
+   "part": "front_main_seal",
+   "from": "Mid-1991 to 2005 MX-5",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Order the seal by nose type, not by year alone."
+   ],
+   "why": "The wrong seal will leak or not go on.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://planet-miata.com/front-crankshaft-seal/",
+     "title": "Planet Miata: front crankshaft seal",
+     "where": "Product options",
+     "says": "Sells the seal in separate 90-91 short nose, 91-93 big nose and 94-05 options",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "oil_pump_later",
+   "group": "lubrication",
+   "name": "Later oil pump",
+   "part": "oil_pump_assembly",
+   "from": "Mid-1991 to 2000 MX-5, Protege 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The gear that sits on the crank is made for the larger nose.",
+    "It goes on only together with the later crank."
+   ],
+   "why": "Uprated pumps are sold in separate versions for the same reason.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://boundarypumps.com/shop/mazda/1-8l-bp-mazda/bp-1-6l-small-nose-crank-high-flow-billet-oil-pump/",
+     "title": "Boundary: 1.6 small nose crank oil pump",
+     "where": "Fitment line",
+     "says": "Short-nose pump is listed for 1989-1991.5 cars, 36 mm drive diameter",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://boundarypumps.com/shop/mazda/1-8l-bp-mazda/mazda-ford-bp-assembled-oil-pump/",
+     "title": "Boundary: BP oil pump assembly",
+     "where": "Fitment line",
+     "says": "BP pump is listed for 1991.5-2000, and not recommended for 2001-05 VVT",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b66014100e",
+     "title": "Mazda dealer catalogue: B660-14-100E",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-14-100E for: 1988-1989 323 GT, GTX (1.6); 1990 Miata (1.6); 1990-1991 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b6s814100j",
+     "title": "Mazda dealer catalogue: B6S8-14-100J",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S8-14-100J for: 1994-1997 Miata (1.8); 1994-1995 MX-3 (1.6, 1.8 6-cyl); 1994-1998 Protege (1.5, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://teamcapri.com/forum/index.php?topic=4300.0",
+     "title": "Team Capri: short nose / long nose crankshaft interchangeability (2019)",
+     "where": "Reply 3",
+     "says": "The larger crank needs a different oil pump",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "oil_pump_323_gtx",
+   "group": "lubrication",
+   "name": "Oil pump from the 323 turbo",
+   "part": "oil_pump_assembly",
+   "from": "1988-89 Mazda 323 GT / GTX 1.6, 1990-91 Protege 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Widens the search for a pump that fits the short-nose crank.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pump~b66014100e",
+     "title": "Mazda dealer catalogue: B660-14-100E",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-14-100E for: 1988-1989 323 GT, GTX (1.6); 1990 Miata (1.6); 1990-1991 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "rear_main_seal_all",
+   "group": "bottom end",
+   "name": "Rear crank seal",
+   "part": "rear_main_seal",
+   "from": "All 1990-2005 MX-5, 323, Protege, MX-3",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "One seal for all of them, so it is easy to find.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~rear-main-seal~bp0511312",
+     "title": "Mazda dealer catalogue: BP05-11-312",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP05-11-312 for: 2011-2014 2 (1.5); 1986-1994 323 (1.6); 1999-2005, 1990-1997 Miata (1.6, 1.8); 1992-1995 MX-3 (1.6, 1.8 6-cyl); 1990-2001 Protege (1.5, 1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "rods_bp",
+   "group": "bottom end",
+   "name": "Connecting rods",
+   "part": "connecting_rods",
+   "from": "1994-2005 MX-5 1.8, Protege 1.8, MX-3 1.6, 323 GTX replacement rods",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "Weigh the set. Rods from different engines may differ by a few grams."
+   ],
+   "why": "Later rods are easy to find. Original 323 GTX rods were thicker and had larger bolts, but Mazda now supplies the MX-5 rod in their place.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~connecting-rod~b6s711210e",
+     "title": "Mazda dealer catalogue: B6S7-11-210E",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S7-11-210E for: 1988-1989 323 GT, GTX (1.6); 1999-2005, 1990-1997 Miata (1.6, 1.8); 1994-1995 MX-3 (1.6, 1.8 6-cyl); 1990-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Rods: direct fit",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "B6 and BP sections",
+     "says": "1.6 and 1.8 use the same rods; GTX rods about 580 g against 540 g, superseded by the Miata rod",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "pistons_bp",
+   "group": "bottom end",
+   "name": "1.8 pistons",
+   "part": "pistons",
+   "from": "Any 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The 1.8 bore is 83 mm. The 1.6 bore is 78 mm."
+   ],
+   "why": "Not an upgrade path for a 1.6 block.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Pistons not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "1.8 is a stretched 1.6 with an 83 mm bore",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "pistons_b6t",
+   "group": "bottom end",
+   "name": "323 turbo pistons",
+   "part": "pistons",
+   "from": "1988-89 Mazda 323 GT / GTX 1.6 turbo",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Fit them as a full set with their own rings.",
+    "Compression falls to about 7.8:1, so the engine is weaker until boost is added.",
+    "The bore must be measured and prepared as in any piston change."
+   ],
+   "why": "Used for turbo builds, where low compression leaves more room for boost.",
+   "confidence": "INFERRED",
+   "reasoning": "The forum reports the exchange in the other direction. The rods and head gasket share numbers between the two engines.",
+   "sources": [
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "B6 section",
+     "says": "GTX pistons 7.8:1 with a heavy dish; Miata 5-speed 9.4:1",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fordfestiva.com/forums/forum/customized-modifications/custom-engine-drivetrain/43898-b6-miata-head-on-b6t",
+     "title": "Ford Festiva forum: B6 Miata head on B6T",
+     "where": "Post 11",
+     "says": "Miata head, block and pistons work on a B6T, and all parts interchange",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "head_bp",
+   "group": "cylinder head",
+   "name": "1.8 head on the 1.6 block",
+   "part": "cylinder_head",
+   "from": "1994-97 MX-5 1.8, Escort GT, Protege 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Nothing practical: the cylinders are spaced differently, so bolts, bores and passages do not line up."
+   ],
+   "why": "For 1.8 head flow you need the whole 1.8 engine.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Cylinder head not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Manifolds and cams do not interchange because of the bore spacing",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~b6f410271b",
+     "title": "Mazda dealer catalogue: B6F4-10-271B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6F4-10-271B for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~bp2610271",
+     "title": "Mazda dealer catalogue: BP26-10-271",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP26-10-271 for: 1999-2000, 1994-1997 Miata (1.8); 1990-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "head_1999_05",
+   "group": "cylinder head",
+   "name": "1999-2005 head on the 1.6 block",
+   "part": "cylinder_head",
+   "from": "1999-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Same reason as the 1994-97 head."
+   ],
+   "why": "The well-known \"99 head\" upgrade is for 1.8 blocks only.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table, cylinder heads",
+     "says": "Compatible with the 1.8, not with the 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "99-00 section",
+     "says": "Describes the 1999-00 head only as a fit for earlier 1.8 blocks",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~bp2610271",
+     "title": "Mazda dealer catalogue: BP26-10-271",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP26-10-271 for: 1999-2000, 1994-1997 Miata (1.8); 1990-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "head_1999_on_bp",
+   "group": "cylinder head",
+   "name": "1999-2000 head on a 1994-97 1.8 block",
+   "part": "cylinder_head",
+   "from": "1999-2000 MX-5 1.8 (BP4W)",
+   "to": "1994-97 BP 1.8, after a 1.8 swap",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Use the 1999-2000 intake manifold. The earlier one does not match the ports.",
+    "Fit a cam angle sensor to the back of the head. The drive for it is still there.",
+    "Control the variable intake valve, for example with an rpm switch.",
+    "Compression ends up lower than in a full 1999 engine unless the pistons are changed too."
+   ],
+   "why": "Better ports and cams on a cheap 1994-97 bottom end. Only relevant once a 1.8 is in the car.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "99-00 section",
+     "says": "Fits an earlier 1.8 block with VICS control, cam angle sensor and 99+ intake manifold; 1999 pistons give 9.5:1 against 9.0:1",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table",
+     "says": "BP4W head compatible with the 1994-97 1.8",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "head_b6t",
+   "group": "cylinder head",
+   "name": "323 turbo head on the 1.6 block",
+   "part": "cylinder_head",
+   "from": "1988-89 Mazda 323 GT / GTX 1.6 turbo",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Sort out the coolant outlets. The MX-5 head sends coolant out at the front, and the 323 uses a different opening.",
+    "Check the back of the head for the cam angle sensor drive; the 323 uses a distributor.",
+    "Check which intake manifold and injector position match the head. Forum posts disagree about where the injectors sit."
+   ],
+   "why": "Little to gain: the intake cam, exhaust valves and head gasket carry the same numbers as the MX-5.",
+   "confidence": "INFERRED",
+   "reasoning": "Reported by owners in the opposite direction (MX-5 head on a B6T block). The shared head gasket number supports it.",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~b6f410271b",
+     "title": "Mazda dealer catalogue: B6F4-10-271B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6F4-10-271B for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~exhaust-valve~b69512121b",
+     "title": "Mazda dealer catalogue: B695-12-121B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B695-12-121B for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6); 1995 MX-3 (1.6, 1.8 6-cyl)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://fordfestiva.com/forums/forum/customized-modifications/custom-engine-drivetrain/43898-b6-miata-head-on-b6t",
+     "title": "Ford Festiva forum: B6 Miata head on B6T",
+     "where": "Posts 6, 7, 10, 11",
+     "says": "The Miata head works on a B6T block with one freeze plug; posters disagree on injector position",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://www.clubprotege.com/forum/forum/mazda-323-bf-1986-1989/engine-drivetrain-bf-chassis/38170-miata-intake-manifold-on-b6t-head",
+     "title": "Club Protege: Miata intake manifold on B6T head",
+     "where": "Post 2",
+     "says": "The Miata intake manifold bolts to the B6T head",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "head_gasket_323",
+   "group": "cylinder head",
+   "name": "Head gasket",
+   "part": "head_gasket",
+   "from": "1988-89 Mazda 323 GT / GTX 1.6 turbo, 1990-93 MX-5 1.6",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "The same gasket was used on the factory turbo 1.6.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~head-gasket~b6f410271b",
+     "title": "Mazda dealer catalogue: B6F4-10-271B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6F4-10-271B for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "cams_bp_hydraulic",
+   "group": "valve gear",
+   "name": "1.8 camshafts, hydraulic type",
+   "part": "intake_camshaft",
+   "from": "1990-97 1.8 (MX-5, Protege, Escort GT)",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Nothing practical: the lobes and bearings are spaced for the longer 1.8 head."
+   ],
+   "why": "1.6 cam upgrades have to be made for the 1.6.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Camshafts not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Camshafts do not interchange because of the bore spacing",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~camshaft~bp0512420e",
+     "title": "Mazda dealer catalogue: BP05-12-420E",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP05-12-420E for: 1994-1997 Miata (1.8); 1990-1996 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "cams_1999",
+   "group": "valve gear",
+   "name": "1999-2005 camshafts",
+   "part": "intake_camshaft",
+   "from": "1999-2005 MX-5 1.8, solid lifters",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "They are 1.8 length and run on solid lifters with adjusting discs."
+   ],
+   "why": "They can go in an earlier 1.8 head with their own lifters and thicker shims, not in a 1.6.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table, camshafts",
+     "says": "Not compatible with NA engines: solid against hydraulic lifters",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP and 99-00 sections",
+     "says": "1.6 and 1.8 cams do not interchange; in an earlier 1.8 head the 99+ cams need solid lifters and thicker shims",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "cam_intake_323",
+   "group": "valve gear",
+   "name": "Intake camshaft from the 323 turbo",
+   "part": "intake_camshaft",
+   "from": "1988-89 Mazda 323 GT / GTX 1.6 turbo",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "Fit it with matching lifters and check wear, as with any used cam."
+   ],
+   "why": "It is the same part, so there is no power to gain. The exhaust cam was not listed for the 323.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~camshaft~b66012420f",
+     "title": "Mazda dealer catalogue: B660-12-420F",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-12-420F for: 1988-1989 323 GT, GTX (1.6); 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "lifters_hydraulic",
+   "group": "valve gear",
+   "name": "Hydraulic lifters",
+   "part": "hydraulic_lifters",
+   "from": "1994-97 MX-5 1.8, 323 GTX, Protege 1.8, 626, MX-6, MX-3",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "The later lifter KL01-12-101B is the one Mazda sells for the 1.6 today.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~valve-lifters~kl0112101b",
+     "title": "Mazda dealer catalogue: KL01-12-101B",
+     "where": "Vehicle fitment table",
+     "says": "Lists KL01-12-101B for: 1988-1989 323 GT, GTX (1.6); 1993-1997 626 (2.0, 2.5 6-cyl); 1990-1997 Miata (1.6, 1.8); 1996-2002 Millenia (2.5 6-cyl); 1992-1995 MX-3 (1.6, 1.8 6-cyl); 1993-1997 MX-6 (2.0, 2.5 6-cyl); 1991-1996 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "1.6 and 1.8 share the same hydraulic lash adjusters",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "cam_gears_na",
+   "group": "timing and front drive",
+   "name": "Cam pulleys",
+   "part": "intake_cam_pulley",
+   "from": "1994-97 MX-5 1.8, 2001-05 exhaust side, Protege 1.8, MX-3",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Adjustable pulleys sold for the 1.8 fit too, if the maker agrees. The VVT intake pulley does not.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-pulley~b6s712425a",
+     "title": "Mazda dealer catalogue: B6S7-12-425A",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S7-12-425A for: 2001-2005, 1990-1997 Miata (1.6, 1.8); 1994-1995 MX-3 (1.6, 1.8 6-cyl); 1990-1998 Protege (1.5, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Cam gears: direct fit",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Cam gears interchange",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table",
+     "says": "1999-05 exhaust and 1999-00 intake gears fit any NA engine; the VVT intake gear does not",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "timing_belt_all",
+   "group": "timing and front drive",
+   "name": "Timing belt",
+   "part": "timing_belt",
+   "from": "All 1990-2005 MX-5, Protege 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "The water pump and crank seal sold in the same kit differ by engine, so check the kit contents."
+   ],
+   "why": "One belt number for every MX-5 of these years.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~timing-belt~b6s712205d",
+     "title": "Mazda dealer catalogue: B6S7-12-205D",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S7-12-205D for: 1999-2005, 1990-1997 Miata (1.6, 1.8); 1994 MX-3 (1.6); 1990-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.clubprotege.com/forum/forum/mazda-323-bf-1986-1989/engine-drivetrain-bf-chassis/61648-long-nose-big-nose-crank-info-needed",
+     "title": "Club Protege: long nose / big nose crank info",
+     "where": "Post 4",
+     "says": "The timing belt is the same on the BP",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "tensioner_all",
+   "group": "timing and front drive",
+   "name": "Belt tensioner pulley",
+   "part": "tensioner_pulley",
+   "from": "All 1990-2005 MX-5, 323 GTX, Protege, MX-3",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Easy to find from any of these engines.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~belt-tensioner~b66012700f",
+     "title": "Mazda dealer catalogue: B660-12-700F",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-12-700F for: 1988-1989 323 GT, GTX (1.6); 1999-2005, 1990-1997 Miata (1.6, 1.8); 1994-1995 MX-3 (1.6, 1.8 6-cyl); 1991-2001 Protege (1.5, 1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Timing belt tensioner interchanges",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "idler_all",
+   "group": "timing and front drive",
+   "name": "Belt idler pulley",
+   "part": "idler_pulley",
+   "from": "All 1990-2005 MX-5, 323 GTX, Protege, MX-3",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Easy to find from any of these engines.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~idler-pulley~b66012730c",
+     "title": "Mazda dealer catalogue: B660-12-730C",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-12-730C for: 1988-1989 323 GT, GTX (1.6); 1999-2005, 1990-1997 Miata (1.6, 1.8); 1994-1995 MX-3 (1.6, 1.8 6-cyl); 1991-2001 Protege (1.5, 1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "cam_cover_bp",
+   "group": "cylinder head",
+   "name": "1.8 cam cover",
+   "part": "cam_cover",
+   "from": "Any 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The 1.8 head is longer."
+   ],
+   "why": "Covers have to match the head.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Valve cover not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table",
+     "says": "2001-05 cover fits only a VVT 1.8 engine or head",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "water_pump_na8",
+   "group": "cooling",
+   "name": "Water pump from a 1994-96 1.8",
+   "part": "water_pump",
+   "from": "1994-96 MX-5 1.8, 323 GTX, 1990-94 Protege twin-cam",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Keep the 1.6 pulley.",
+    "If the pump body has the 1.8 lug for the alternator, cut it off, because it hits the 1.6 alternator bracket."
+   ],
+   "why": "Mazda lists one rebuilt pump for both engines. The lug is the only difference owners report.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~water-pump~b66015010rme",
+     "title": "Mazda dealer catalogue: B660-15-010R-ME",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-15-010R-ME for: 1988-1989 323 GT, GTX (1.6); 1990-1996 Miata (1.6, 1.8); 1990-1994 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Water pump interchanges",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Alternator section",
+     "says": "With the 1.6 alternator, use a 1.6 pump or cut the alternator tab off the 1.8 pump",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://mazdas247.com/forum/goto/post?id=3097877",
+     "title": "mazdas247: '90 1.6 to '99 1.8 swap",
+     "where": "Post 15",
+     "says": "The 1.8 pump tab fouls the 1.6 alternator bracket",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "water_pump_pulley_18",
+   "group": "cooling",
+   "name": "1.8 water pump pulley",
+   "part": "water_pump_pulley",
+   "from": "1994-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "It takes a flat four-rib belt. The 1.6 uses a V-belt.",
+    "It only works with the 1.8 crank pulley and alternator, and the 1.8 crank pulley does not fit a short nose."
+   ],
+   "why": "All three pulleys on that belt have to be the same type.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Long-nose crank only, with the 1994-97 alternator and crank pulley",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Alternator section",
+     "says": "1.6 cars use a V-belt, 1.8 cars a four-rib belt",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Cooling section",
+     "says": "Not compatible with the 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "radiator_na8",
+   "group": "cooling",
+   "name": "Radiator from a 1994-97 car",
+   "part": null,
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Mazda uses one number for 1990-97 manual cars.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~radiator~bpe815200",
+     "title": "Mazda dealer catalogue: BPE8-15-200",
+     "where": "Vehicle fitment table",
+     "says": "Lists BPE8-15-200 for: 1990-1997 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Cooling table",
+     "says": "Radiator: direct fit",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "radiator_nb",
+   "group": "cooling",
+   "name": "Radiator from a 1999-2005 car",
+   "part": null,
+   "from": "1999-2005 MX-5",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The mountings differ, so brackets would have to be made."
+   ],
+   "why": "Buy one for 1990-97.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Cooling section",
+     "says": "Radiator not compatible, different mounting",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "thermostat_neck_18",
+   "group": "cooling",
+   "name": "1.8 thermostat neck",
+   "part": "thermostat_housing",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "There is no hole for the fan switch, so the switch has to go somewhere else.",
+    "Use the 1.8 top hose."
+   ],
+   "why": "Needed in a 1.8 swap with the 1.8 intake pipe. On a 1.6 engine there is no reason to change it.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table, thermostat housing",
+     "says": "Compatible, but loses the fan switch and needs a 1.8 upper hose",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Fan wiring section",
+     "says": "Lists ways to refit the fan switch",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Article text",
+     "says": "The 1.8 housing has no fan sensor, so the 1.6 pipe was moved over",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "bypass_pipe",
+   "group": "cooling",
+   "name": "Coolant by-pass pipe",
+   "part": "water_bypass_pipe",
+   "from": "1994-96 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Useful when the 1.6 pipe has rusted.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~by-pass-pipe~b61p15290b",
+     "title": "Mazda dealer catalogue: B61P-15-290B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-15-290B for: 1990-1996 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "clutch_set_18",
+   "group": "clutch and gearbox",
+   "name": "1.8 flywheel, clutch disc and cover as a set",
+   "part": "flywheel",
+   "from": "1994-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Change flywheel, disc and cover together.",
+    "The 1.6 gearbox, release bearing and pilot bearing stay."
+   ],
+   "why": "A 215 mm clutch in place of the 200 mm one. It is the usual choice when the 1.6 clutch slips after tuning.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Drivetrain table",
+     "says": "1.8 flywheel fits with the 1.8 disc and cover, and the reverse",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://5xracing.com/i-2894728-act-prolite-flywheel-for-1994-2005-mazda-miata.html",
+     "title": "5X Racing: ACT Prolite flywheel 1994-2005",
+     "where": "Fitment text",
+     "says": "1.8 flywheel bolts to a 1990-93 crank, but will not take a 1.6 clutch",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Clutch section",
+     "says": "Disc diameters 215 mm and 200 mm; the clutch must match the flywheel",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~release-bearing~b62216510",
+     "title": "Mazda dealer catalogue: B622-16-510",
+     "where": "Vehicle fitment table",
+     "says": "Lists B622-16-510 for: 1999-2005, 1990-1997 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "clutch_18_on_16_flywheel",
+   "group": "clutch and gearbox",
+   "name": "1.8 clutch on the 1.6 flywheel",
+   "part": "flywheel",
+   "from": "1994-2005 MX-5 1.8 clutch disc and cover",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Fit the 1.8 flywheel as well."
+   ],
+   "why": "Mixed sets do not bolt together.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Clutch section",
+     "says": "A 1.6 flywheel needs a 1.6 clutch",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Drivetrain table",
+     "says": "1.8 disc and cover require the 1.8 flywheel",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://5xracing.com/i-6739651-fidanza-aluminum-flywheel-for-1990-1993-1-6l-mazda-miata.html",
+     "title": "5X Racing: Fidanza flywheel 1990-93 1.6",
+     "where": "Fitment text",
+     "says": "The 1.6 flywheel fits 1.8 cars only with a 1.6 clutch",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "pilot_bearing_all",
+   "group": "clutch and gearbox",
+   "name": "Pilot bearing",
+   "part": "pilot_bearing",
+   "from": "All 1990-2005 MX-5 and many other Mazdas",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "A common, cheap part.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~bearings~f80111303",
+     "title": "Mazda dealer catalogue: F801-11-303",
+     "where": "Vehicle fitment table",
+     "says": "Lists F801-11-303 for: 1986-1994 323 (1.6); 1984-2002 626 (2.0, 2.0, 2.2, 2.5 6-cyl); 1988-1990 929 (3.0 6-cyl); 1986, 1984 B2000 (2.0); 1987-1993, 1984 B2200 (2.2, 2.2); 1989-1993 B2600 (2.6); 1984-1985 GLC (1.5); 1999-2005, 1990-1997 Miata (1.6, 1.8); 1989-1991 MPV (3.0 6-cyl); 1992-1995 MX-3 (1.6, 1.8 6-cyl); 1988-1997 MX-6 (2.0, 2.2, 2.5 6-cyl); 1990-2003 Protege (1.5, 1.6, 1.8, 2.0); 2002-2003 Protege5 (2.0)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "gearbox_na8",
+   "group": "clutch and gearbox",
+   "name": "5-speed gearbox from a 1994-97 car",
+   "part": null,
+   "from": "1994-97 MX-5 1.8, manual",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "The same works in reverse: the 1.6 gearbox can stay behind a 1.8.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Drivetrain table",
+     "says": "Manual transmission: direct fit",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Article text",
+     "says": "The 1.6 transmission fits the 1.8",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "gearbox_nb_6speed",
+   "group": "clutch and gearbox",
+   "name": "5- or 6-speed gearbox from a 1999-2005 car",
+   "part": null,
+   "from": "1999-2005 MX-5, manual",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Use the later gear lever.",
+    "Move over the early speedometer gear and cable.",
+    "A starter from the other generation may catch only two of its three bolts."
+   ],
+   "why": "A sixth gear, at the cost of small changes.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Transmission section",
+     "says": "Compatible with any NA manual; needs the NB shifter and NA speedometer gear and cable",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.locostusa.com/forums/viewtopic.php?f=4&t=11084",
+     "title": "LocostUSA: Miata 5-speed to 6-speed comparison (2010)",
+     "where": "Post of 11 October 2010",
+     "says": "Similar bolt pattern, length and mounting points; 5-speed starter fits with two of three bolts",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "differential_18",
+   "group": "clutch and gearbox",
+   "name": "1.8 differential",
+   "part": null,
+   "from": "1994-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Change the differential, the propeller shaft and both drive shafts together.",
+    "The final drive ratio may change, so check it against the gearbox."
+   ],
+   "why": "A larger ring gear (7 in instead of 6 in). Needed when a stronger engine is planned; not needed just to fit a 1.8.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Drivetrain table",
+     "says": "Differential fits with a 1994-05 driveshaft and axles; ring gear 6 in on 1990-93, 7 in on 1994-97",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Drivetrain section",
+     "says": "1.6 needs the newer driveshaft and axles",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Drivetrain",
+     "says": "The builder kept the 1.6 car's differential behind the 1.8",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "injectors_18",
+   "group": "fuel and air",
+   "name": "1.8 injectors",
+   "part": "fuel_injectors",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "They fit the holes, but they flow more: about 230 cc/min against 205.",
+    "The stock 1.6 ECU does not know that, so the mixture has to be corrected."
+   ],
+   "why": "Only useful with a tuned ECU or boost.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table, fuel injectors",
+     "says": "Direct fit; higher flow needs supporting changes",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Injector note, later correction",
+     "says": "1.6 injectors 205 cc, 1.8 injectors 230 cc",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~injector~bp0613250",
+     "title": "Mazda dealer catalogue: BP06-13-250",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP06-13-250 for: 1991-1994 323 (1.6); 1994-1997 Miata (1.8); 1990-1996 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "injectors_626",
+   "group": "fuel and air",
+   "name": "Injectors with the same number",
+   "part": "fuel_injectors",
+   "from": "1990-92 626 and MX-6 2.2, 1990-91 929, 1994-95 MX-3 1.6",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "Have used injectors cleaned and flow-tested."
+   ],
+   "why": "More cars to look for spare injectors on.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~injector~b6s713250",
+     "title": "Mazda dealer catalogue: B6S7-13-250",
+     "where": "Vehicle fitment table",
+     "says": "Lists B6S7-13-250 for: 1990-1992 626 (2.2); 1990-1991 929 (3.0 6-cyl); 1990-1993 Miata (1.6); 1994-1995 MX-3 (1.6); 1990-1992 MX-6 (2.2)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "fuel_rail_18",
+   "group": "fuel and air",
+   "name": "1.8 fuel rail",
+   "part": "fuel_rail",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The injectors are spaced for the longer engine."
+   ],
+   "why": "A 1.8 engine keeps its own rail.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Fuel rail not compatible, not an upgrade on its own",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Fuel section",
+     "says": "A 1994-97 engine needs the 1994-97 rail",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "throttle_body_18",
+   "group": "fuel and air",
+   "name": "1.8 throttle body",
+   "part": "throttle_body",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The bolt pattern differs.",
+    "The 1.6 ECU cannot read the 1.8 throttle sensor."
+   ],
+   "why": "No gain in size: both have a 55 mm bore.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Throttle body not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Throttle body section",
+     "says": "Different bolt pattern; 1.8 sensor does not work with the 1.6 ECU",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Throttle body",
+     "says": "Both 55 mm; holes and idle passages differ",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "throttle_afm_escort",
+   "group": "fuel and air",
+   "name": "Throttle body and air flow meter from the Escort GT",
+   "part": "throttle_body",
+   "from": "1990-93 Ford Escort GT, Mercury Tracer LTS 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "Compare the plugs and sensors before fitting."
+   ],
+   "why": "A possible source of spares.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Says these cars use the same throttle body and flow meter as the 1.6 Miata",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "maf_18",
+   "group": "fuel and air",
+   "name": "1.8 air mass sensor and airbox",
+   "part": null,
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The 1.6 ECU expects the signal of its own flap-type meter.",
+    "The 1.8 airbox does not take the 1.6 meter either."
+   ],
+   "why": "With the stock ECU, keep the 1.6 air flow meter, also behind a 1.8 engine.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Mass air flow sensor and air box not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "afm_rx7",
+   "group": "fuel and air",
+   "name": "Air flow meter from the RX-7",
+   "part": null,
+   "from": "1986-88 Mazda RX-7, non-turbo",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "It is larger, so the stock airbox does not fit. You need an adapter and another filter.",
+    "Adjust the flap spring and check the mixture with a wideband sensor."
+   ],
+   "why": "A small gain at high revs: about 4 hp is quoted for a stock 1.6.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "http://hikickracing.blogspot.com/2010/10/s4-rx-7-air-flow-meter-and-adaptor-part.html",
+     "title": "Hi-Kick Racing: S4 RX-7 air flow meter",
+     "where": "Article text",
+     "says": "Basically the same meter with a larger opening; works on a stock 1.6 after calibration",
+     "checked": "2026-12-22",
+     "type": "other"
+    },
+    {
+     "url": "http://www.jimrothe.com/mazda/afm_project/index.html",
+     "title": "Jim Rothe: AFM upgrade notes",
+     "where": "Article text",
+     "says": "Says the 1.6 Miata meter has the same pins and signals; quotes about 4.1 hp measured by Randy Stocker. The author had not done the change",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "id": "intake_manifold_18",
+   "group": "fuel and air",
+   "name": "1.8 intake manifold",
+   "part": "intake_manifold",
+   "from": "Any 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The ports and bolts are spaced for the longer head."
+   ],
+   "why": "Intake upgrades must be made for the 1.6.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Intake manifold not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Does not interchange because of the bore spacing",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~manifold-gasket~b61p13111",
+     "title": "Mazda dealer catalogue: B61P-13-111",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-13-111 for: 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~manifold-gasket~bp0513111",
+     "title": "Mazda dealer catalogue: BP05-13-111",
+     "where": "Vehicle fitment table",
+     "says": "Lists BP05-13-111 for: 1991-1994 323 (1.6); 1994-1997 Miata (1.8); 1990-1998 Protege (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "exhaust_manifold_18",
+   "group": "exhaust",
+   "name": "1.8 exhaust manifold or header",
+   "part": "exhaust_manifold",
+   "from": "Any 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The flange would have to be replaced. One builder welded a 1.8 flange to 1.6 pipes to do the opposite."
+   ],
+   "why": "Buy headers for the 1990-93 car. After a 1.8 swap you need the 1994-97 type.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Exhaust manifold not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Does not interchange because of the bore spacing",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Exhaust section",
+     "says": "A 1.8 engine must have a 1.8 header",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Header",
+     "says": "Bore spacing differs; made a header from a 1.8 flange and 1.6 pipes",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "exhaust_manifold_b6t",
+   "group": "exhaust",
+   "name": "323 turbo exhaust manifold",
+   "part": "exhaust_manifold",
+   "from": "1988-89 Mazda 323 GT / GTX 1.6 turbo",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "It was made for a sideways engine, so turbo position, steering shaft, engine bay clearance and exhaust all need checking.",
+    "The turbo needs oil and coolant pipes, and the engine needs fuel control for boost."
+   ],
+   "why": "A cast factory turbo manifold with the same port gasket.",
+   "confidence": "INFERRED",
+   "reasoning": "The catalogue uses the same manifold gasket for both cars, so the ports and studs should match. No opened source shows it fitted in an MX-5.",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~manifold-gasket~b69513462",
+     "title": "Mazda dealer catalogue: B695-13-462",
+     "where": "Vehicle fitment table",
+     "says": "Lists B695-13-462 for: 1988-1989 323 GT, GTX (1.6); 1990-1994 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~manifold~b66013450b",
+     "title": "Mazda dealer catalogue: B660-13-450B",
+     "where": "Vehicle fitment table",
+     "says": "Lists B660-13-450B for: 1988-1989 323 (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "coils_18",
+   "group": "electrical",
+   "name": "1.8 ignition coils",
+   "part": "coil_pack",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "They are not compatible with the 1.6 electronics.",
+    "They work only with a programmable ECU and some wiring."
+   ],
+   "why": "In a 1.8 swap the 1.6 coils are kept.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Ignition coils section",
+     "says": "1.8 coils are not compatible with the 1.6 electronics",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Ignition coil pack not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Wiring",
+     "says": "The 1.8 coil pack has two connectors, so the 1.6 coils were used",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "cas_18",
+   "group": "electrical",
+   "name": "Cam angle sensor",
+   "part": "cam_angle_sensor",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [
+    "Reset the ignition timing.",
+    "The plug on the 1.8 sensor points up (12 o'clock) instead of about 10 o'clock."
+   ],
+   "why": "A good source of spares, and it lets you keep the 1.6 ECU in a 1.8 swap.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Cam angle sensor section",
+     "says": "The two differ technically but interchange and give the same signal",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table, cam sensor",
+     "says": "Compatible, same timing range, plug at another angle",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Cam angle sensor interchanges",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~camshaft-position-sensor~b61p18230a",
+     "title": "Mazda dealer catalogue: B61P-18-230A",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-18-230A for: 1990-1994 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "ecu_18",
+   "group": "electrical",
+   "name": "1.8 ECU and wiring",
+   "part": null,
+   "from": "1994-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The sensors, coils and wiring differ.",
+    "2001-05 cars also have an immobiliser."
+   ],
+   "why": "Swaps keep the 1.6 ECU and loom, or go to a programmable ECU.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Electronics section",
+     "says": "Possible, but far more complicated for little benefit; almost impossible with 2001-05 cars",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "ECU not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Electrical section",
+     "says": "ECU not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "alternator_na8",
+   "group": "electrical",
+   "name": "Alternator from a 1994-97 car",
+   "part": "alternator",
+   "from": "1994-97 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "On the short-nose 1.6 engine the belt type is wrong, and the matching crank pulley does not fit.",
+    "Behind a 1.8 engine it is the right one: enlarge the ring terminal to 8 mm."
+   ],
+   "why": "Buy a 1990-93 alternator for the 1.6. Buy the 1994-97 one for a 1.8 swap.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Electrical table",
+     "says": "Long-nose crank only, with the 1994-97 crank and water pump pulleys",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Alternator section",
+     "says": "Wiring is the same except the larger terminal; short-nose cars need the full 1.8 pulley set on the 1.8 engine",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~alternator~b61p18300f",
+     "title": "Mazda dealer catalogue: B61P-18-300F",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-18-300F for: 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~alternator~bpe818300r00",
+     "title": "Mazda dealer catalogue: BPE8-18-300R-00",
+     "where": "Vehicle fitment table",
+     "says": "Lists BPE8-18-300R-00 for: 1994-1997 Miata (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "alternator_nb",
+   "group": "electrical",
+   "name": "Alternator from a 1999-2005 car",
+   "part": "alternator",
+   "from": "1999-2005 MX-5",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Do not fit it. The ECU of the later car controls its output.",
+    "In a 1990 car it would charge without a limit and damage the electrics."
+   ],
+   "why": "A common and expensive mistake in 1.8 swaps.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Alternator section",
+     "says": "Warns not to use it: output is far too high and will destroy electronics",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Electrical section",
+     "says": "Not compatible, NB alternators are regulated by the ECU",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Later note",
+     "says": "From 1999 the ECU controls charging",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "starter_na8",
+   "group": "electrical",
+   "name": "Starter from a 1994-97 car",
+   "part": "starter_motor",
+   "from": "1994-97 MX-5 1.8, manual",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "One Mazda number for 1990-97.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~starter~b61r18400r00",
+     "title": "Mazda dealer catalogue: B61R-18-400R-00",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61R-18-400R-00 for: 1990-1997 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Starter: direct fit",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Article text",
+     "says": "The 1.6 starter fits the 1.8",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "id": "starter_nb",
+   "group": "electrical",
+   "name": "Starter from a 1999-2005 car",
+   "part": "starter_motor",
+   "from": "1999-2005 MX-5",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "Only two of the three mounting bolts line up."
+   ],
+   "why": "Works in a pinch. The 1990-97 starter is the proper one.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Electrical section",
+     "says": "Fits any manual NA, using two of the three mounting bolts",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "oil_pressure_sender_94",
+   "group": "electrical",
+   "name": "Oil pressure sender from a 1994 car",
+   "part": "oil_pressure_sender",
+   "from": "1994 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "The 1994 car still had a real gauge.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pressure-sending-unit~b61p18501",
+     "title": "Mazda dealer catalogue: B61P-18-501",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-18-501 for: 1990-1994 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Oil pressure sender section",
+     "says": "All 1.8s except the 1994 have a switch; the thread is the same",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "id": "oil_pressure_sender_95",
+   "group": "electrical",
+   "name": "Oil pressure switch from a 1995-2005 car",
+   "part": "oil_pressure_sender",
+   "from": "1995-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "fits with changes",
+   "what_changes": [
+    "It screws in, but it is only an on/off switch.",
+    "The 1990 gauge would no longer show the real pressure, so keep the 1.6 sender."
+   ],
+   "why": "In a 1.8 swap, move your own sender to the new engine.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Oil pressure sender section",
+     "says": "Same thread and plug; gauge and sender must match",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://mazdas247.com/forum/goto/post?id=3097877",
+     "title": "mazdas247: '90 1.6 to '99 1.8 swap",
+     "where": "Post 11",
+     "says": "The 1.8 switch was replaced with the 1.6 sender so that the gauge works",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "mount_rubbers",
+   "group": "mounts and sump",
+   "name": "Rubber engine mounts",
+   "part": "engine_mount_rubbers",
+   "from": "All 1994-2005 MX-5",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "Stiffer competition mounts are sold in the same shape.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~mount~na0139040a",
+     "title": "Mazda dealer catalogue: NA01-39-040A",
+     "where": "Vehicle fitment table",
+     "says": "Lists NA01-39-040A for: 1990-1997 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Motor mounts section",
+     "says": "The rubber mounts are the same on all 1990-05 cars",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://mazdas247.com/forum/goto/post?id=3097877",
+     "title": "mazdas247: '90 1.6 to '99 1.8 swap",
+     "where": "Post 15",
+     "says": "Rubber mounts identical, brackets different",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "id": "mount_brackets_18",
+   "group": "mounts and sump",
+   "name": "1.8 engine mount brackets",
+   "part": "engine_mount_bracket_left",
+   "from": "1994-2005 MX-5 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "Brackets go with the engine: 1.6 brackets on a 1.6, 1.8 brackets on a 1.8."
+   ],
+   "why": "When you buy a 1.8 engine, make sure its brackets come with it.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://s3.us-west-1.amazonaws.com/instructions.flyinmiata/misc/1.8swap.pdf",
+     "title": "Flyin' Miata: 1.6 to 1.8 swap hints, Rev 1.5",
+     "where": "Motor mounts section",
+     "says": "The 1.8 brackets are needed; the 1.6 ones will not work on a 1.8",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/MX5Engine.html",
+     "title": "Randy Stocker: Miata engine history and interchangeability guide",
+     "where": "BP section",
+     "says": "Motor mount brackets do not interchange",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~bracket~na0139030",
+     "title": "Mazda dealer catalogue: NA01-39-030",
+     "where": "Vehicle fitment table",
+     "says": "Lists NA01-39-030 for: 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~bracket~na7539030",
+     "title": "Mazda dealer catalogue: NA75-39-030",
+     "where": "Vehicle fitment table",
+     "says": "Lists NA75-39-030 for: 1999-2000, 1994-1997 Miata (1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "oil_pan_18",
+   "group": "mounts and sump",
+   "name": "1.8 oil pan",
+   "part": "oil_pan",
+   "from": "Any 1.8",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "does not fit",
+   "what_changes": [
+    "The 1.8 block is longer."
+   ],
+   "why": "The end seals share a number up to 2000. The pan and pickup do not.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.redlineautoparts.com/blog/na-18-to-na-16-miata-compatibility-guide-19941997-na8-to-19901993-na6/",
+     "title": "Redline Auto Parts: NA 1.8 to NA 1.6 compatibility guide",
+     "where": "Engine table",
+     "says": "Oil pan not compatible",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.redlineautoparts.com/blog/nb-to-na-miata-compatibility-guide/",
+     "title": "Redline Auto Parts: NB to NA compatibility guide",
+     "where": "Engine table",
+     "says": "1999-05 pans not compatible with the 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://clubprotege.com/forum/archive/index.php/t-27132.html",
+     "title": "Club Protege: B6 to BPT swap (2006)",
+     "where": "Post by protegebob, 13 October 2006",
+     "says": "The 1.6 pan does not fit a 1.8 block",
+     "checked": "2026-12-22",
+     "type": "forum"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-pick-up~b61p14240",
+     "title": "Mazda dealer catalogue: B61P-14-240",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-14-240 for: 1990-1993 Miata (1.6)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "id": "oil_filter_all",
+   "group": "lubrication",
+   "name": "Oil filter",
+   "part": "oil_filter",
+   "from": "All 1990-2005 MX-5 and many other Mazdas",
+   "to": "B6ZE 1.6 short-nose",
+   "verdict": "direct swap",
+   "what_changes": [],
+   "why": "One Mazda number for all of them.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~oil-filter~b6y114302a",
+     "title": "Mazda dealer catalogue: B6Y1-14-302A",
+     "where": "Vehicle fitment table",
+     "says": "Lists the filter for 1990-97 and 1999-2005 Miata 1.6 and 1.8, 323, Protege, 626, MX-3 and RX-7",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "1994 electrics in the dealer catalogue",
+   "positions": [
+    "The dealer catalogue lists the same coil (B61P-18-10XD), igniter and ECU (B61P-18-881R) for 1990-93 1.6 and 1994 1.8 cars",
+    "Flyin' Miata, Redline and Stocker all say the 1.8 coils do not suit the 1.6 electronics; the first two say the same of the ECU"
+   ],
+   "handling": "The specialists are followed. The catalogue row looks like 1.6 data carried into 1994, so a shared \"1994\" electrical number is not proof on its own.",
+   "sources": [
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~ignition-coil~b61p1810xd",
+     "title": "Mazda dealer catalogue: B61P-18-10XD",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-18-10XD for: 1990-1994 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    },
+    {
+     "url": "https://www.mazdapartsnow.com/genuine/mazda~computer~b61p18881r",
+     "title": "Mazda dealer catalogue: B61P-18-881R",
+     "where": "Vehicle fitment table",
+     "says": "Lists B61P-18-881R for: 1990-1994 Miata (1.6, 1.8)",
+     "checked": "2026-12-22",
+     "type": "factory catalogue"
+    }
+   ]
+  },
+  {
+   "topic": "What crank B6S7-11-300A is",
+   "positions": [
+    "A 22 mm service crank with a longer keyway that takes the short-nose front parts (forum measurements)",
+    "The normal 1991-93 crank (dealer catalogue)"
+   ],
+   "handling": "Rated \"sources disagree\". Measure before buying.",
+   "record": "crank_b6s7_replacement"
+  },
+  {
+   "topic": "\"Long nose\" means two things",
+   "positions": [
+    "Many sellers call the mid-1991 27 mm crank \"long nose\"",
+    "Some owners keep \"long nose\" for a 22 mm crank with a longer keyway and call the 27 mm one \"big nose\""
+   ],
+   "handling": "Records give the nose diameter where a source does.",
+   "record": "crank_big_nose"
+  },
+  {
+   "topic": "1.6 mount brackets on a 1.8 engine",
+   "positions": [
+    "Flyin' Miata: the 1.6 brackets will not work",
+    "Stocker's 1997 article: the driver side 1.6 bracket can be used with slotted holes; the passenger side differs because of the starter bracket"
+   ],
+   "handling": "Use the 1.8 brackets.",
+   "record": "mount_brackets_18",
+   "sources": [
+    {
+     "url": "https://fixjunk.com/solomiata/solomiata/oneeight.html",
+     "title": "Randy Stocker: 1.8 engine in a 1.6 car (Grassroots Motorsports 1/97, later updates)",
+     "where": "Motor mounts",
+     "says": "Driver side bracket can be modified with slotted holes",
+     "checked": "2026-12-22",
+     "type": "magazine"
+    }
+   ]
+  },
+  {
+   "topic": "1.8 water pump on a 1.6",
+   "positions": [
+    "The dealer catalogue gives one rebuilt pump for 1990-96",
+    "Flyin' Miata and one builder describe an alternator lug on the 1.8 pump that must be cut to clear the 1.6 bracket"
+   ],
+   "handling": "\"Fits with changes\".",
+   "record": "water_pump_na8"
+  },
+  {
+   "topic": "Clutch and flywheel mixing among Protege owners",
+   "positions": [
+    "1.6 clutch parts can go in the 1.8 gearbox but not the other way",
+    "A 1.8 (G-type) gearbox does not take a 1.6 (F-type) clutch disc because the splines differ"
+   ],
+   "handling": "These posts are about front-wheel-drive gearboxes and were not applied to the MX-5.",
+   "sources": [
+    {
+     "url": "https://www.clubprotege.com/forum/forum/1st-generation-mazda-protege-familia-1990-1994/engine-drivetrain-bg-chassis/22108-1-6-flywheel-and-clutch-on-a-1-8?p=427478",
+     "title": "Club Protege: 1.6 flywheel and clutch on a 1.8",
+     "where": "Posts 4-8",
+     "says": "Posters disagree on front-wheel-drive clutch exchange",
+     "checked": "2026-12-22",
+     "type": "forum"
+    }
+   ]
+  },
+  {
+   "topic": "Injector position on the 323 turbo and MX-5 heads",
+   "positions": [
+    "Injectors sit in the MX-5 head",
+    "The 1.6 MX-5 has them in the manifold; only the 1.8 has them in the head"
+   ],
+   "handling": "Left open in the B6T head record.",
+   "record": "head_b6t"
+  },
+  {
+   "topic": "Injector flow",
+   "positions": [
+    "Stocker first published the 1.8 injectors as flowing about 45% more",
+    "He later corrected this to 205 and 230 cc/min because the test bench was wrong",
+    "The 1999 injectors in one swap measured 254 cc/min at 43.5 psi"
+   ],
+   "handling": "The corrected figures are used.",
+   "record": "injectors_18"
+  }
+ ],
+ "not_found": [
+  "Dipstick and tube: no opened source compares the 1.6 and 1.8 parts.",
+  "Thermostat: the dealer catalogue gives different numbers for 1990-93 (8AK1-15-171) and 1994 (8AB8-15-171), but no source says whether one fits the other housing.",
+  "Front crank seal sizes in millimetres for the two nose types.",
+  "A documented B6T (323 GTX) or Capri XR2 engine in an MX-5. The Capri is not covered by any opened source.",
+  "Exhaust camshaft number of the 323 GTX, so only the intake cam is confirmed as shared.",
+  "A factory statement that parts interchange between the 1.6 and 1.8 MX-5. The evidence is shared numbers plus specialists.",
+  "Whether an engine from the 1998-2005 1.6 MX-5 sold in Europe and Japan swaps directly."
+ ],
+ "leads": [
+  {
+   "claim": "Escort GT engine into a 1991 automatic MX-5, and a second write-up by another owner",
+   "why": "The most direct accounts of the Escort swap",
+   "where": "miata.net/garage/escort1.8.html and escort_to_miata.html",
+   "status": "Blocked (403)"
+  },
+  {
+   "claim": "The Escort dipstick runs through the oil pump, so that hole must be plugged in an MX-5",
+   "where": "mazdaroadster.net archive t-9717; miata.net",
+   "status": "Search result only; page came back empty"
+  },
+  {
+   "claim": "A 1.6 dipstick tube on a 1.8 engine reads wrong and leads to overfilling",
+   "where": "opposite-lock.com topic 76608",
+   "status": "Blocked (403)"
+  },
+  {
+   "claim": "European 1.6 cars from 1998 on have no place for a cam angle sensor",
+   "where": "Flyin' Miata swap notes, page 1",
+   "status": "Read in the notes, one line only; not turned into a record"
+  },
+  {
+   "claim": "Cylinder spacing about 85.7 mm on the 1.6 and 91 mm on the 1.8",
+   "where": "miataturbo.net thread 49782",
+   "status": "Search result only; site not opened"
+  },
+  {
+   "claim": "Kits with a 1.8 Torsen differential, propeller shaft and drive shafts for 1.6 cars",
+   "where": "eaststreetracing.com, mikesmiataparts.com",
+   "status": "Blocked (429)"
+  },
+  {
+   "claim": "Hummelink wiring adapter for a VVT engine on the 1.6 loom",
+   "where": "sps-motorsportshop.com PDF; manuals.plus",
+   "status": "PDF gone (404), copy blocked (403)"
+  },
+  {
+   "claim": "The main bearing support plate of 2001-05 engines bolts to earlier 1.8 blocks with the 2001 oil pan",
+   "where": "Stocker guide",
+   "status": "Read, but it concerns 1.8 blocks only"
+  },
+  {
+   "claim": "MX-5 VVT swap guide by a UK specialist",
+   "where": "bofiracing.com/blog/mx-5-vvt-swaps-complete-guide",
+   "status": "Blocked (403)"
+  },
+  {
+   "claim": "Haynes 61015 (323 and Protege, 1990-2000) and the Ford Laser TX3 notes on archive.org could settle more front-wheel-drive questions",
+   "where": "archive.org/details/haynes-61015",
+   "status": "Opened as text only; the TX3 notes hold a factory table of which turbo and non-turbo 1.8 parts interchange"
+  }
+ ],
+ "blocked_sites": [
+  "miata.net (403)",
+  "classicmotorsports.com (403)",
+  "949racing.com (403)",
+  "realstreetperformance.com (403)",
+  "kelfordcams.com (403)",
+  "mx5world.com (403)",
+  "mx5atlanta.com (403)",
+  "miataforumz.com (403)",
+  "mazda3club.com (403)",
+  "bofiracing.com (403)",
+  "forums.linkecu.com (403)",
+  "flyinmiata.com (429; the swap notes were read from the public file host)",
+  "eaststreetracing.com, mikesmiataparts.com, leroyengineering.com (429)",
+  "mx5nutz.com, clubroadster.net, feoa.net (send automated readers to a paid gate; not followed)",
+  "mazdaracers.com (expired certificate)"
+ ]
+}

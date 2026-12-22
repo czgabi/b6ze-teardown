@@ -1399,13 +1399,13 @@
   },
   {
    "id": "bore_spacing",
-   "value": 85.5,
+   "value": 86,
    "unit": "mm",
-   "tolerance_or_range": "+/-1.5",
+   "tolerance_or_range": "+/-0.5",
    "conditions": null,
    "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
    "confidence": "INFERRED",
-   "reasoning": "Two independent photo measurements: head gasket scaled on its 80 mm bore (85.2-85.8) and head underside scaled on the 31.0 mm intake valve (85.6). Preferred over 87 +/-1.5 read from a factory perspective drawing.",
+   "reasoning": "Four photo measurements agree on 86: the Elring head gasket (86.0-86.2), the Reinz head gasket (85.8-85.9), the intake gasket scaled on its 345 mm length (86.3), and the exhaust stud holes (86.0). They replace two earlier, rougher readings of 85.2-85.8 and 85.6.",
    "sources": [
     {
      "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
@@ -30524,11 +30524,11 @@
       "error": "+/-1.5"
      },
      "bore_spacing": {
-      "value": 85.5,
+      "value": 86,
       "unit": "mm",
       "confidence": "INFERRED",
-      "method": "gasket photo scaled on its 80 mm bore gave 85.2-85.8; reman head underside scaled on the 31.0 mm intake valve gave 85.6",
-      "error": "+/-1"
+      "method": "four photo measurements: two head gaskets (86.0-86.2 and 85.8-85.9), the intake gasket scaled on its 345 mm length (86.3) and the exhaust stud holes (86.0)",
+      "error": "+/-0.5"
      },
      "deck_x_range": {
       "value": [
@@ -30756,6 +30756,15 @@
      "leaf": 93,
      "image": null,
      "says": "Square-on front and rear views of the block",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Head gasket photo, scaled on its 79.5 mm bores: cylinders 86.0 to 86.2 apart",
      "checked": "2026-12-22"
     }
    ]
@@ -47536,11 +47545,11 @@
       "error": "not measured"
      },
      "pitch": {
-      "value": 85.5,
+      "value": 86,
       "unit": "mm",
       "confidence": "INFERRED",
-      "method": "port pitch",
-      "error": "+/-1"
+      "method": "port pitch, the same as the cylinder spacing",
+      "error": "+/-0.5"
      }
     },
     "position": "One per port at X = 0, 85.5, 171, 256.5, leaning up and out from the intake flange.",

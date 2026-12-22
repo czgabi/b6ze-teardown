@@ -1,0 +1,2491 @@
+{
+ "dimensions": [
+  {
+   "part": "front_main_seal",
+   "dimension": "inner_diameter",
+   "value": 30,
+   "unit": "mm",
+   "of": "lip, nominal shaft",
+   "confidence": "VERIFIED",
+   "method": "makers listing replacements for B630-10-602",
+   "error_mm": null,
+   "replaces": "29 INFERRED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/022-160",
+     "title": "Elring 022.160",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-shaft-seal-camshaft/19026018b",
+     "title": "Corteco 19026018B",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7, dust lip, right-hand twist, ACM",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-shaft-seal-camshaft/81-53228-00",
+     "title": "Reinz 81-53228-00",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-shaft-seal-camshaft/15008600",
+     "title": "Ajusa 15008600",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "note": "The same Mazda number is also the camshaft seal."
+  },
+  {
+   "part": "front_main_seal",
+   "dimension": "width",
+   "value": 7,
+   "unit": "mm",
+   "of": "axial width",
+   "confidence": "VERIFIED",
+   "method": "same",
+   "error_mm": null,
+   "replaces": "8 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/022-160",
+     "title": "Elring 022.160",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-shaft-seal-camshaft/19026018b",
+     "title": "Corteco 19026018B",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7, dust lip, right-hand twist, ACM",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-shaft-seal-camshaft/81-53228-00",
+     "title": "Reinz 81-53228-00",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-shaft-seal-camshaft/15008600",
+     "title": "Ajusa 15008600",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "crankshaft",
+   "dimension": "front_seal_land_diameter",
+   "value": 30,
+   "unit": "mm",
+   "of": "journal the front seal runs on",
+   "confidence": "VERIFIED",
+   "method": "nominal shaft size of the seal",
+   "error_mm": null,
+   "replaces": "step2_diameter 29 INFERRED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/022-160",
+     "title": "Elring 022.160",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-shaft-seal-camshaft/19026018b",
+     "title": "Corteco 19026018B",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7, dust lip, right-hand twist, ACM",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-shaft-seal-camshaft/81-53228-00",
+     "title": "Reinz 81-53228-00",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-shaft-seal-camshaft/15008600",
+     "title": "Ajusa 15008600",
+     "where": "dimensions list",
+     "says": "30 x 44 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "rear_main_seal",
+   "dimension": "inner_diameter",
+   "value": 83,
+   "unit": "mm",
+   "of": "lip, nominal shaft",
+   "confidence": "VERIFIED",
+   "method": "makers listing replacements for B630-11-312 / BP05-11-312",
+   "error_mm": null,
+   "replaces": "83 INFERRED +/-5",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/corteco-shaft-seal-crankshaft/19016503b",
+     "title": "Corteco 19016503B",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9, dust lip, left-hand twist, MVQ silicone",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-shaft-seal-crankshaft/15037300",
+     "title": "Ajusa 15037300",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-shaft-seal-crankshaft-1/81-53404-00",
+     "title": "Reinz 81-53404-00",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/195-740",
+     "title": "Elring 195.740",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "rear_main_seal",
+   "dimension": "width",
+   "value": 9,
+   "unit": "mm",
+   "of": "axial width",
+   "confidence": "VERIFIED",
+   "method": "same",
+   "error_mm": null,
+   "replaces": "10 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/corteco-shaft-seal-crankshaft/19016503b",
+     "title": "Corteco 19016503B",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9, dust lip, left-hand twist, MVQ silicone",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-shaft-seal-crankshaft/15037300",
+     "title": "Ajusa 15037300",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-shaft-seal-crankshaft-1/81-53404-00",
+     "title": "Reinz 81-53404-00",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/195-740",
+     "title": "Elring 195.740",
+     "where": "dimensions list",
+     "says": "83 x 100 x 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "pilot_bearing",
+   "dimension": "outer_diameter",
+   "value": 35,
+   "unit": "mm",
+   "of": "bearing 6202",
+   "confidence": "VERIFIED",
+   "method": "bearing size printed by two sellers of the Mazda number F801-11-303",
+   "error_mm": null,
+   "replaces": "35 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+     "title": "Febest AS-6202-2RS (on the F801-11-303 page)",
+     "where": "dimensions list",
+     "says": "6202, 15 x 35 x 11",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.mecatechnic.com/en-GB/p/flywheel-bearing-for-mazda-mx-5-na-nb-nbfl_MX18934",
+     "title": "Flywheel bearing for MX-5 NA NB NBFL",
+     "where": "product text",
+     "says": "11 / 35 / 15",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "pilot_bearing",
+   "dimension": "inner_diameter",
+   "value": 15,
+   "unit": "mm",
+   "of": "bearing 6202",
+   "confidence": "VERIFIED",
+   "method": "bearing size printed by two sellers of the Mazda number F801-11-303",
+   "error_mm": null,
+   "replaces": "15 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+     "title": "Febest AS-6202-2RS (on the F801-11-303 page)",
+     "where": "dimensions list",
+     "says": "6202, 15 x 35 x 11",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.mecatechnic.com/en-GB/p/flywheel-bearing-for-mazda-mx-5-na-nb-nbfl_MX18934",
+     "title": "Flywheel bearing for MX-5 NA NB NBFL",
+     "where": "product text",
+     "says": "11 / 35 / 15",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "pilot_bearing",
+   "dimension": "width",
+   "value": 11,
+   "unit": "mm",
+   "of": "bearing 6202",
+   "confidence": "VERIFIED",
+   "method": "bearing size printed by two sellers of the Mazda number F801-11-303",
+   "error_mm": null,
+   "replaces": "11 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+     "title": "Febest AS-6202-2RS (on the F801-11-303 page)",
+     "where": "dimensions list",
+     "says": "6202, 15 x 35 x 11",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.mecatechnic.com/en-GB/p/flywheel-bearing-for-mazda-mx-5-na-nb-nbfl_MX18934",
+     "title": "Flywheel bearing for MX-5 NA NB NBFL",
+     "where": "product text",
+     "says": "11 / 35 / 15",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "rod_bearings",
+   "dimension": "width",
+   "value": 17,
+   "unit": "mm",
+   "of": "axial width of a shell",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker list for B6Y1-11-SE0",
+   "error_mm": null,
+   "replaces": "17 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ipsa-big-end-bearings/cr039000",
+     "title": "IPSA CR039000",
+     "where": "dimensions list",
+     "says": "width 17, wall 1.5, housing 48.02",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "main_bearings_upper",
+   "dimension": "wall_thickness",
+   "value": 2,
+   "unit": "mm",
+   "of": "shell wall, also lower shells",
+   "confidence": "VERIFIED",
+   "method": "maker list and Japanese book agree",
+   "error_mm": 0.01,
+   "replaces": "2 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ipsa-crankshaft-bearing-set/mb069100",
+     "title": "IPSA MB069100",
+     "where": "dimensions list",
+     "says": "wall 2.01, housing 54.02",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf",
+     "title": "Miki Press book on the NA Roadster, sample pages",
+     "where": "printed p. 46-47",
+     "says": "main shells 2.0 thick, 17.5 wide; thrust 2.5",
+     "checked": "2026-12-22",
+     "type": "book"
+    }
+   ]
+  },
+  {
+   "part": "timing_belt",
+   "dimension": "tooth_form",
+   "value": "curvilinear, HTD type, 8 mm pitch, 145 teeth, pitch length 1160 mm, 22 mm wide",
+   "unit": null,
+   "of": "belt",
+   "confidence": "VERIFIED",
+   "method": "maker codes 145RHP+220H and HTDA 1160 8000M 22",
+   "error_mm": null,
+   "replaces": "tooth form not stated",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/dayco-timing-belt/94206",
+     "title": "Dayco 94206",
+     "where": "dimensions list",
+     "says": "145 teeth, 22 mm, 145RHP+220H",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/contitech-timing-belt/ct769",
+     "title": "ContiTech CT769",
+     "where": "dimensions list",
+     "says": "145 teeth, 22 mm, HTDA 1160 8000M 22",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "tensioner_pulley",
+   "dimension": "outer_diameter",
+   "value": 52,
+   "unit": "mm",
+   "of": "roller",
+   "confidence": "VERIFIED",
+   "method": "makers of B660-12-700C",
+   "error_mm": null,
+   "replaces": "52 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+     "title": "Hutchinson HTG173",
+     "where": "dimensions list",
+     "says": "52 x 25",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dayco-tensioner-pulley-timing-belt/atb2123",
+     "title": "Dayco ATB2123",
+     "where": "dimensions list",
+     "says": "52, face 25.0, overall 31.0",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/gates-tensioner-pulley-timing-belt/t41031",
+     "title": "Gates T41031",
+     "where": "dimensions list",
+     "says": "52, overall 31",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/febi-bilstein-tensioner-pulley-timing-belt/17492",
+     "title": "Febi 17492",
+     "where": "dimensions list",
+     "says": "overall 32",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "tensioner_pulley",
+   "dimension": "face_width",
+   "value": 25,
+   "unit": "mm",
+   "of": "belt face",
+   "confidence": "VERIFIED",
+   "method": "same",
+   "error_mm": null,
+   "replaces": "25 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+     "title": "Hutchinson HTG173",
+     "where": "dimensions list",
+     "says": "52 x 25",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dayco-tensioner-pulley-timing-belt/atb2123",
+     "title": "Dayco ATB2123",
+     "where": "dimensions list",
+     "says": "52, face 25.0, overall 31.0",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/gates-tensioner-pulley-timing-belt/t41031",
+     "title": "Gates T41031",
+     "where": "dimensions list",
+     "says": "52, overall 31",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/febi-bilstein-tensioner-pulley-timing-belt/17492",
+     "title": "Febi 17492",
+     "where": "dimensions list",
+     "says": "overall 32",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "tensioner_pulley",
+   "dimension": "overall_width",
+   "value": 31,
+   "unit": "mm",
+   "of": "with bracket and hub",
+   "confidence": "VERIFIED",
+   "method": "same; two makers print 32",
+   "error_mm": 1,
+   "replaces": "not in parts.json",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+     "title": "Hutchinson HTG173",
+     "where": "dimensions list",
+     "says": "52 x 25",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dayco-tensioner-pulley-timing-belt/atb2123",
+     "title": "Dayco ATB2123",
+     "where": "dimensions list",
+     "says": "52, face 25.0, overall 31.0",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/gates-tensioner-pulley-timing-belt/t41031",
+     "title": "Gates T41031",
+     "where": "dimensions list",
+     "says": "52, overall 31",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/febi-bilstein-tensioner-pulley-timing-belt/17492",
+     "title": "Febi 17492",
+     "where": "dimensions list",
+     "says": "overall 32",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "idler_pulley",
+   "dimension": "face_width",
+   "value": 25,
+   "unit": "mm",
+   "of": "belt face; roller 52, overall 31",
+   "confidence": "VERIFIED",
+   "method": "makers of B660-12-730B",
+   "error_mm": null,
+   "replaces": "25 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/blue-print-deflection-guide-pulley-timing-belt/adm57614",
+     "title": "Blue Print ADM57614",
+     "where": "dimensions list",
+     "says": "52 x 25, overall 31",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/febi-bilstein-deflection-guide-pulley-timing-belt/17494",
+     "title": "Febi 17494",
+     "where": "dimensions list",
+     "says": "52 x 25, overall 31",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dayco-deflection-guide-pulley-timing-belt/atb2097",
+     "title": "Dayco ATB2097",
+     "where": "dimensions list",
+     "says": "overall 31.4",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_drain_plug",
+   "dimension": "thread",
+   "value": "M14x1.5",
+   "unit": null,
+   "of": "plug B6S7-10-404A",
+   "confidence": "VERIFIED",
+   "method": "two makers of the Mazda number",
+   "error_mm": null,
+   "replaces": "M18 INFERRED (hardware note and fasteners.json), model draws M18",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+     "title": "Metzger 8030089",
+     "where": "dimensions list",
+     "says": "M14x1.5, 19 mm spanner, thread length 16.5, total 28",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/fa1-sealing-plug-oil-sump/257-845-001",
+     "title": "FA1 257.845.001",
+     "where": "dimensions list",
+     "says": "M14x1.5, 19 mm, length 17; needs seal ring 905.330.100",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_drain_plug",
+   "dimension": "across_flats",
+   "value": 19,
+   "unit": "mm",
+   "of": "hex",
+   "confidence": "VERIFIED",
+   "method": "same",
+   "error_mm": null,
+   "replaces": "19 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+     "title": "Metzger 8030089",
+     "where": "dimensions list",
+     "says": "M14x1.5, 19 mm spanner, thread length 16.5, total 28",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/fa1-sealing-plug-oil-sump/257-845-001",
+     "title": "FA1 257.845.001",
+     "where": "dimensions list",
+     "says": "M14x1.5, 19 mm, length 17; needs seal ring 905.330.100",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_drain_plug",
+   "dimension": "thread_length",
+   "value": 17,
+   "unit": "mm",
+   "of": "under head",
+   "confidence": "VERIFIED",
+   "method": "16.5 and 17 printed",
+   "error_mm": 0.5,
+   "replaces": "16 in the model, no entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+     "title": "Metzger 8030089",
+     "where": "dimensions list",
+     "says": "M14x1.5, 19 mm spanner, thread length 16.5, total 28",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/fa1-sealing-plug-oil-sump/257-845-001",
+     "title": "FA1 257.845.001",
+     "where": "dimensions list",
+     "says": "M14x1.5, 19 mm, length 17; needs seal ring 905.330.100",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_drain_washer",
+   "dimension": "outer_diameter",
+   "value": 24,
+   "unit": "mm",
+   "of": "washer 99564-1800: 18 inside, 24 outside, 1.0-1.5 thick",
+   "confidence": "VERIFIED",
+   "method": "four makers",
+   "error_mm": null,
+   "replaces": "22 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/reinz-seal-oil-drain-plug/41-70168-00",
+     "title": "Reinz 41-70168-00",
+     "where": "dimensions list",
+     "says": "18 x 24 x 1.5, copper",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/febi-bilstein-seal-oil-drain-plug/22149",
+     "title": "Febi 22149",
+     "where": "dimensions list",
+     "says": "18 x 24 x 1.3, aluminium",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/fa1-seal-ring/905-330-100",
+     "title": "FA1 905.330.100",
+     "where": "dimensions list",
+     "says": "18 x 24 x 1.5, copper",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "note": "An 18 mm hole on an M14 plug means the plug has a shoulder of about 18 mm under the hex. Shoulder INFERRED."
+  },
+  {
+   "part": "oil_filter_joint",
+   "dimension": "thread",
+   "value": "M20x1.5",
+   "unit": null,
+   "of": "filter side",
+   "confidence": "VERIFIED",
+   "method": "makers of filters for B6Y1-14-302",
+   "error_mm": null,
+   "replaces": "no thread in parts.json; model draws 19.9",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+     "title": "Mann W 67/1",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 66, height 65, gasket 54/62",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/knecht-oil-filter/oc-195",
+     "title": "Knecht OC 195",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 65.2, height 65.6, gasket 54.5/62.5, 16 Nm",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/filtron-oil-filter/op595",
+     "title": "Filtron OP595",
+     "where": "dimensions list",
+     "says": "M20x1.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_filter",
+   "dimension": "thread",
+   "value": "M20x1.5",
+   "unit": null,
+   "of": "filter",
+   "confidence": "VERIFIED",
+   "method": "same",
+   "error_mm": null,
+   "replaces": "none",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+     "title": "Mann W 67/1",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 66, height 65, gasket 54/62",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/knecht-oil-filter/oc-195",
+     "title": "Knecht OC 195",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 65.2, height 65.6, gasket 54.5/62.5, 16 Nm",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/filtron-oil-filter/op595",
+     "title": "Filtron OP595",
+     "where": "dimensions list",
+     "says": "M20x1.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_filter",
+   "dimension": "gasket_diameters",
+   "value": "54 inside, 62 outside",
+   "unit": "mm",
+   "of": "rubber ring",
+   "confidence": "VERIFIED",
+   "method": "same",
+   "error_mm": 0.5,
+   "replaces": "model 53.2 / 62.4, no entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+     "title": "Mann W 67/1",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 66, height 65, gasket 54/62",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/knecht-oil-filter/oc-195",
+     "title": "Knecht OC 195",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 65.2, height 65.6, gasket 54.5/62.5, 16 Nm",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/filtron-oil-filter/op595",
+     "title": "Filtron OP595",
+     "where": "dimensions list",
+     "says": "M20x1.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_filter",
+   "dimension": "outer_diameter",
+   "value": "65-69",
+   "unit": "mm",
+   "of": "can; replacement filters, not the genuine one",
+   "confidence": "VERIFIED",
+   "method": "range over six makers; height 60-70",
+   "error_mm": 2,
+   "replaces": "68 x 66 SINGLE SOURCE: stays inside the range",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+     "title": "Mann W 67/1",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 66, height 65, gasket 54/62",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/knecht-oil-filter/oc-195",
+     "title": "Knecht OC 195",
+     "where": "dimensions list",
+     "says": "M20x1.5, OD 65.2, height 65.6, gasket 54.5/62.5, 16 Nm",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/filtron-oil-filter/op595",
+     "title": "Filtron OP595",
+     "where": "dimensions list",
+     "says": "M20x1.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_pressure_sender",
+   "dimension": "thread",
+   "value": "1/8 BSPT (28 threads per inch)",
+   "unit": null,
+   "of": "thread into the block",
+   "confidence": "VERIFIED",
+   "method": "two makers of switches listed for B61P-18-501",
+   "error_mm": null,
+   "replaces": "model 9.9 mm brass thread, no entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/herth-plus-buss-jakoparts-oil-pressure-switch/j5614001",
+     "title": "Herth+Buss J5614001",
+     "where": "dimensions list",
+     "says": "1/8 BSPT",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ashika-oil-pressure-switch/11-03-305",
+     "title": "Ashika 11-03-305",
+     "where": "dimensions list",
+     "says": "1/8 x 28 PT",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://quadesl.com/miata_oil.html",
+     "title": "Miata oil pressure page",
+     "where": "text",
+     "says": "block thread 1/8-28 BPT (NB car)",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "note": "Those makers sell switches (hex 26.5-27). Hex and body of the genuine gauge sender are not proven by them."
+  },
+  {
+   "part": "oil_pump_rotor_inner",
+   "dimension": "lobes",
+   "value": 10,
+   "unit": "pcs",
+   "of": "outer lobes of the inner rotor",
+   "confidence": "INFERRED",
+   "method": "counted on photo dscn1003 after unrolling it to a strip: ten lobes 36 degrees apart",
+   "error_mm": null,
+   "replaces": "9 INFERRED +/-1",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn0994, dscn1003, dscn1002",
+     "says": "straight view into the open pump",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "note": "MODEL IS WRONG: it draws 9."
+  },
+  {
+   "part": "oil_pump_rotor_outer",
+   "dimension": "lobes",
+   "value": 11,
+   "unit": "pcs",
+   "of": "spaces of the outer rotor",
+   "confidence": "INFERRED",
+   "method": "counted on the same strip",
+   "error_mm": null,
+   "replaces": "10 INFERRED +/-1",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn0994, dscn1003, dscn1002",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ]
+  },
+  {
+   "part": "oil_pump_cover_screws",
+   "dimension": "hole_radius",
+   "value": 47,
+   "unit": "mm",
+   "of": "screw holes from the rotor centre",
+   "confidence": "INFERRED",
+   "method": "outer rotor 72 mm as scale; seven holes measure 42 to 51, so not one exact circle",
+   "error_mm": 4,
+   "replaces": "40.8 in the model, no entry",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn0994, dscn1003, dscn1002",
+     "says": "seven tapped holes round the rotor",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "angles_deg": [
+    73,
+    31,
+    -16,
+    -67,
+    -121,
+    -176,
+    145
+   ],
+   "angles_note": "seen from the block side as in the photo, anticlockwise from its right; mirror for the front view"
+  },
+  {
+   "part": "oil_pump_relief_valve",
+   "dimension": "spring_outer_diameter",
+   "value": 11.5,
+   "unit": "mm",
+   "of": "relief spring; wire about 1.5, about 12 coils",
+   "confidence": "INFERRED",
+   "method": "steel ruler in the photo",
+   "error_mm": 0.7,
+   "replaces": "model 11.3, no entry",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photo dscn0999",
+     "says": "two springs beside a millimetre ruler",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ]
+  },
+  {
+   "part": "oil_pan_bolts",
+   "dimension": "rail_hole_positions_x",
+   "value": [
+    -16,
+    42.5,
+    100.5,
+    153,
+    211.3,
+    266
+   ],
+   "unit": "mm",
+   "of": "M6 pan holes in the block rail, each side, X in engine axes",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 2,
+   "replaces": "model PAN_X -21, 29.5, 79.5, 129.5, 179.5, 227, 271, 304",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "underside of a bare B6 block",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ],
+   "note": "MODEL IS WRONG: six holes in line per side, not eight."
+  },
+  {
+   "part": "oil_pan_bolts",
+   "dimension": "rail_hole_offset_z",
+   "value": 102.5,
+   "unit": "mm",
+   "of": "same holes, from the crank axis",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 2,
+   "replaces": "model 96",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "oil_pan_bolts",
+   "dimension": "rear_corner_holes",
+   "value": "X 301, Z +81 and -81",
+   "unit": "mm",
+   "of": "seventh M6 hole per side, moved inward",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 2.5,
+   "replaces": "model has none there",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "oil_pan",
+   "dimension": "rail_outer_half_width",
+   "value": "113 exhaust side, 111 intake side; inner edge about 90",
+   "unit": "mm",
+   "of": "block pan rail",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 3,
+   "replaces": "width_z 205 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ],
+   "note": "Sum is about 223 against 205. It is the block rail; the pan flange itself was not measured."
+  },
+  {
+   "part": "main_bearing_caps",
+   "dimension": "width_z",
+   "value": 94.5,
+   "unit": "mm",
+   "of": "over both bolt pads",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height; four caps gave 47.2 each side",
+   "error_mm": 2,
+   "replaces": "104 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "caps bolted in place",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "main_bearing_caps",
+   "dimension": "thickness_x",
+   "value": 19,
+   "unit": "mm",
+   "of": "at the bolt pads; the web between them is about 12",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 2,
+   "replaces": "17.8 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "main_bearing_caps",
+   "dimension": "bolt_spacing_z",
+   "value": 76,
+   "unit": "mm",
+   "of": "bolt centres",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 1.5,
+   "replaces": "76 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "main_bearing_cap_bolts",
+   "dimension": "thread",
+   "value": "M10",
+   "unit": null,
+   "of": "cap bolt",
+   "confidence": "SINGLE SOURCE",
+   "method": "stud kit that screws into the same block holes",
+   "error_mm": null,
+   "replaces": "M10 INVENTED",
+   "sources": [
+    {
+     "url": "https://cdn.arp-bolts.com/instructions/218-5401.pdf",
+     "title": "ARP 218-5401 main stud instructions",
+     "where": "sheet",
+     "says": "10 mm diameter studs, 60 ft-lb with ARP lubricant",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "note": "Kit covers 1.6 and 1.8. Pitch and length not printed."
+  },
+  {
+   "part": "main_bearing_cap_bolts",
+   "dimension": "across_flats",
+   "value": 14,
+   "unit": "mm",
+   "of": "hex; washer flange about 18.5",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height; round chamfer on the head measures 12.6-13.4, nearest catalogue head is 14",
+   "error_mm": 1.5,
+   "replaces": "17 INVENTED (model flange 21)",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "rod_bolts",
+   "dimension": "thread",
+   "value": "M9",
+   "unit": null,
+   "of": "rod bolt, pressed into the rod, nut on the cap side",
+   "confidence": "SINGLE SOURCE",
+   "method": "ARP kit; the shop page repeats ARP",
+   "error_mm": null,
+   "replaces": "\"M8 or M9\" INVENTED, model draws 8",
+   "sources": [
+    {
+     "url": "https://cdn.arp-bolts.com/instructions/118-6401.pdf",
+     "title": "ARP 118-6401 rod bolt instructions",
+     "where": "sheet",
+     "says": "Mazda 1.6L (B6) and 1.8L (BP) DOHC, press fit, 38 ft-lb",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.pegasusautoracing.com/productdetails.asp?RecID=9126",
+     "title": "ARP rod bolts, Miata 1.6/1.8",
+     "where": "product text",
+     "says": "eight M9 rod bolts with 12-point nuts",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "pistons",
+   "dimension": "compression_height",
+   "value": 32,
+   "unit": "mm",
+   "of": "pin centre to crown edge",
+   "confidence": "SINGLE SOURCE",
+   "method": "replacement piston; agrees with the aftermarket 31.90-31.95 already in specs.json, but no source gives the genuine piston",
+   "error_mm": 0.1,
+   "replaces": "31.9 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.nsbconcept.com/en/16l-16v-b6/158876-pistons-forged-1-6l-16v-b6-mazda.html",
+     "title": "Forged pistons 1.6 16v B6 Mazda",
+     "where": "specification",
+     "says": "compression height 32, pin 20, standard bore 78.00, standard ratio 9.4",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "pistons",
+   "dimension": "height_above_deck",
+   "value": 0.5,
+   "unit": "mm",
+   "of": "piston shoulder above the block face at top dead centre",
+   "confidence": "SINGLE SOURCE",
+   "method": "owner measured with a dial gauge on his own block",
+   "error_mm": 0.2,
+   "replaces": "model: flush or close to it",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/valve2/capasity.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "note of 01.07.29 and first paragraph",
+     "says": "B6 pistons stand proud of the block; shoulder about 0.5 mm",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ]
+  },
+  {
+   "part": "pistons",
+   "dimension": "crown_volume",
+   "value": 3.5,
+   "unit": "cc",
+   "of": "chamber share on the piston side, standard engine; head 38.0, gasket 6.0, total 47.5, ratio 9.41",
+   "confidence": "SINGLE SOURCE",
+   "method": "reference row in his table, origin not stated",
+   "error_mm": null,
+   "replaces": "none",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/valve2/capasity.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "table, last row",
+     "says": "3.5 / 38.0 / 6.0 / 47.5 / 399.46 / 9.41",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ]
+  },
+  {
+   "part": "pistons",
+   "dimension": "dish_diameter",
+   "value": 58,
+   "unit": "mm",
+   "of": "upper edge of the round dish",
+   "confidence": "INFERRED",
+   "method": "crown width 78 as scale in the same photo row",
+   "error_mm": 2.5,
+   "replaces": "model 56-61: agrees, no entry",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/137990366804",
+     "title": "eBay listing 137990366804 (already in parts.json)",
+     "where": "listing photos",
+     "says": "four B6 pistons, crowns up",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": []
+    }
+   ]
+  },
+  {
+   "part": "pistons",
+   "dimension": "dish_depth",
+   "value": 1.6,
+   "unit": "mm",
+   "of": "dish floor below the crown edge",
+   "confidence": "INFERRED",
+   "method": "3.5 to 5.9 cc over the dish area, depending on whether 3.5 cc already allows for the 0.5 mm stand-out",
+   "error_mm": 0.5,
+   "replaces": "model 1.6: agrees, no entry",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/valve2/capasity.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "table",
+     "says": "3.5 cc",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    },
+    {
+     "url": "https://www.ebay.com/itm/137990366804",
+     "title": "eBay listing 137990366804 (already in parts.json)",
+     "where": "listing photos",
+     "says": "dish outline",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": []
+    }
+   ]
+  },
+  {
+   "part": "crank_timing_pulley",
+   "dimension": "bolt_circle",
+   "value": 45.5,
+   "unit": "mm",
+   "of": "four M6 holes",
+   "confidence": "INFERRED",
+   "method": "ellipse through the tooth tips in photo dscn1687, 57.2 mm outside diameter as scale",
+   "error_mm": 1.5,
+   "replaces": "43.7 INFERRED",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn1687 (timing pulley from the front, belt on) and dscn1700 (bare crank nose)",
+     "says": "pulley face nearly square to the camera",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ]
+  },
+  {
+   "part": "crank_timing_pulley",
+   "dimension": "bolt_hole_angles",
+   "value": [
+    54,
+    134,
+    -54,
+    -134
+   ],
+   "unit": "deg",
+   "of": "M6 holes measured from the key",
+   "confidence": "INFERRED",
+   "method": "mean of four discs seen from different directions: the gap across the key is about 107 degrees, the others about 80, 92, 80",
+   "error_mm": 5,
+   "replaces": "even 90 degree spacing in the model",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn1687 (timing pulley from the front, belt on) and dscn1700 (bare crank nose)",
+     "says": "pulley face",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    },
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "three discs and the pulley show the same uneven spacing",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ],
+   "note": "MODEL IS WRONG: the holes are not evenly spaced."
+  },
+  {
+   "part": "crank_pulley_small_bolts",
+   "dimension": "thread",
+   "value": "M6",
+   "unit": null,
+   "of": "four bolts",
+   "confidence": "SINGLE SOURCE",
+   "method": "owner names the tapped holes",
+   "error_mm": null,
+   "replaces": "none",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "text",
+     "says": "four 6 mm threaded holes in the timing pulley hold the crank pulley",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_small_bolts",
+   "dimension": "length",
+   "value": 20,
+   "unit": "mm",
+   "of": "under the flange, with a plain dog point of about 3 mm",
+   "confidence": "INFERRED",
+   "method": "M6 thread pitch as scale, counted along each bolt",
+   "error_mm": 2,
+   "replaces": "22 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "four bolts lying flat",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_bolt",
+   "dimension": "thread",
+   "value": "M12x1.75",
+   "unit": null,
+   "of": "short-nose centre bolt",
+   "confidence": "INFERRED",
+   "method": "thread pitch and width measured against the M6x1 bolts beside it: 1.8 mm pitch, 11.9 mm wide; M14x1.5 does not fit",
+   "error_mm": null,
+   "replaces": "shank 14 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "bolt beside four M6 bolts",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_bolt",
+   "dimension": "length_under_head",
+   "value": 41,
+   "unit": "mm",
+   "of": "under the flange; plain neck about 5 mm, rest threaded",
+   "confidence": "INFERRED",
+   "method": "same scale",
+   "error_mm": 3,
+   "replaces": "38 INVENTED (model 32)",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_bolt",
+   "dimension": "across_flats",
+   "value": 21,
+   "unit": "mm",
+   "of": "hex; flange about 31",
+   "confidence": "INFERRED",
+   "method": "head measures 23 across in side view, which fits a 21 hex (24.2 over corners) and not a 19",
+   "error_mm": 1.5,
+   "replaces": "21 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_plate",
+   "dimension": "outer_diameter",
+   "value": 63,
+   "unit": "mm",
+   "of": "front plate, centre hole about 31",
+   "confidence": "INFERRED",
+   "method": "tooth tips (23 teeth, 57.2 mm outside) set the bolt circle at 45.5 mm; that circle then scales each disc in the parts-laid-out photo",
+   "error_mm": 3,
+   "replaces": "model 58, no entry",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "dark disc with four ring marks",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "timing_belt_outer_plate",
+   "dimension": "outer_diameter",
+   "value": 65.5,
+   "unit": "mm",
+   "of": "plain disc, centre hole about 31",
+   "confidence": "INFERRED",
+   "method": "tooth tips (23 teeth, 57.2 mm outside) set the bolt circle at 45.5 mm; that circle then scales each disc in the parts-laid-out photo",
+   "error_mm": 3,
+   "replaces": "model 64, no entry",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "bright flat disc",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "timing_belt_guide_plate",
+   "dimension": "outer_diameter",
+   "value": 99,
+   "unit": "mm",
+   "of": "over the rubber ring",
+   "confidence": "INFERRED",
+   "method": "tooth tips (23 teeth, 57.2 mm outside) set the bolt circle at 45.5 mm; that circle then scales each disc in the parts-laid-out photo",
+   "error_mm": 4,
+   "replaces": "87 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "dished disc with rubber edge",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "timing_belt_guide_plate",
+   "dimension": "plate_diameter",
+   "value": 75,
+   "unit": "mm",
+   "of": "bright metal inside the rubber ring",
+   "confidence": "INFERRED",
+   "method": "tooth tips (23 teeth, 57.2 mm outside) set the bolt circle at 45.5 mm; that circle then scales each disc in the parts-laid-out photo",
+   "error_mm": 4,
+   "replaces": "70 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "crank_accessory_pulley",
+   "dimension": "outer_diameter",
+   "value": 148,
+   "unit": "mm",
+   "of": "V-groove rim",
+   "confidence": "INFERRED",
+   "method": "two ways: hub hole and camera height give 150; the earlier rear-photo reading 142 rises to 148 with the corrected bolt circle",
+   "error_mm": 6,
+   "replaces": "142 INFERRED +/-8",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "pulley lying face up, and rear view",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "crank_accessory_pulley",
+   "dimension": "front_rim_diameter",
+   "value": 134,
+   "unit": "mm",
+   "of": "slotted front rim",
+   "confidence": "INFERRED",
+   "method": "hub hole as scale, corrected for the rim standing nearer the camera",
+   "error_mm": 6,
+   "replaces": "130 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "oil_jets",
+   "dimension": "bolt_position",
+   "value": "21 behind each cylinder centre, 55.5 to the intake side",
+   "unit": "mm",
+   "of": "jet bolt axis",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height",
+   "error_mm": 3,
+   "replaces": "model 22 and 55: agrees",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "four jets in place",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "part": "oil_jet_valves",
+   "dimension": "across_flats",
+   "value": 12,
+   "unit": "mm",
+   "of": "hollow bolt head; eye below it about 18 wide",
+   "confidence": "INFERRED",
+   "method": "camera position solved from the 85.5 mm bore pitch, 78 mm bores and the five main bolt pairs (rms misfit about 2.5 px on a 1600 px photo); feature then projected to its own height; height of the seat assumed 60 mm above the crank axis",
+   "error_mm": 1.5,
+   "replaces": "model 12 and 14.8, no entry",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "same photo",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "part": "oil_pump_rotor_inner",
+   "shape": "Ten round lobes, 36 degrees apart, in an outer ring with eleven spaces. Bore is round with two opposite flats.",
+   "differs_from_model": "Model has 9 and 10.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn0994, dscn1003, dscn1002",
+     "says": "rotors in the open body",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "oil_pump_cover",
+   "shape": "Flat plate, seven-sided with rounded edges, one ear with a countersunk hole at each corner, large round centre hole. Inner face has two curved port recesses, one broad and one thin. Screws are countersunk and take a No. 3 Phillips bit.",
+   "differs_from_model": "Model: round plate, six even ears on a 40.8 mm radius. Photo: seven uneven ears about 47 mm out.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn0994, dscn1003, dscn1002",
+     "says": "cover, body and loose screws",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n933, section 1400",
+     "says": "cover drawn with six or seven ears",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg"
+   ]
+  },
+  {
+   "part": "oil_pump_relief_valve",
+   "shape": "Hollow plunger with a short smaller nose at the closed end, coil spring inside it, plain round washer as seat, cotter pin through a cross hole.",
+   "differs_from_model": "Seat is a plain washer in the photo; the model uses a stepped seat.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn0995, dscn1002",
+     "says": "plunger in the hand; washer being fitted",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "oil_pump_gasket",
+   "shape": "Narrow strip that follows the outer bolt line of the pump, eyes at the bolts, open loop at the arm end.",
+   "differs_from_model": "Model cuts it from the full arm outline, so it is a wide plate.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n933, section 1400, item 14-113",
+     "says": "gasket drawn beside the pump",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg"
+   ]
+  },
+  {
+   "part": "oil_pickup_strainer",
+   "shape": "Two-bolt flange with rounded ends, wide tube bending down and back, flat stay from flange to mid tube, round shallow pan. Under it a domed woven mesh in a rolled rim, held by a centre rivet.",
+   "differs_from_model": "Model has a flat mesh with a stamped cross and a stay to the baffle.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n933, section 1400, item 14-240",
+     "says": "pickup",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg"
+    },
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine2.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photo dscn0590",
+     "says": "real strainer from below; text says the strainer stay is fixed to the baffle",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg"
+   ]
+  },
+  {
+   "part": "oil_pan_bolts",
+   "shape": "Per side: six holes in line on the block rail and one set inward at the rear corner. Two more go into the pump flange. Together 16.",
+   "differs_from_model": "Model has eight in line per side plus two. The parts list says 18; the last two probably go into the rear seal housing (INFERRED, not seen).",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "bare pan rail",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "pan flange with two holes at each front corner",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg",
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "main_bearing_caps",
+   "shape": "Slim cap. Square bolt pads, narrower web between them. Seen from below the web edge is hollowed, and the front and rear faces carry a curved raised rim round the bearing. Small raised flat and cap number on the underside.",
+   "differs_from_model": "Model cap is 104 wide and one thickness; real one is about 94.5 wide with a 12 mm web between 19 mm pads.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "five caps in place",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n914, section 1030",
+     "says": "five equal caps",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg",
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w2400.jpg"
+   ]
+  },
+  {
+   "part": "pistons",
+   "shape": "Round dish about three quarters of the bore, sloping edge. Four crescent pockets cut the dish edge; inner edge of each pocket is a straight line. The two pockets on one side are clearly larger (intake). Pocket floors are tilted. Small round tool mark in the centre. Flat rectangular panel round each pin bore, notched skirt edge below it, ribbed oil ring.",
+   "differs_from_model": "Close to the model. Check the straight inner edges and the size difference of the pockets.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/137990366804",
+     "title": "eBay listing 137990366804 (already in parts.json)",
+     "where": "listing photos",
+     "says": "crowns and sides",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": []
+    },
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/000104/piston.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photo dscn0729",
+     "says": "standard crown",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "connecting_rods",
+   "shape": "Slender I-beam with raised edges. Big end has two round hollows on each side of each bolt boss, round bolt heads sunk in the shoulder, bolt pressed in from the beam side, nut below the cap. A round lump sits where the beam meets the big end.",
+   "differs_from_model": "Close to the model. Bolt heads in the photo are round; add the lump at the foot of the beam.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/137990366804",
+     "title": "eBay listing 137990366804 (already in parts.json)",
+     "where": "listing photos",
+     "says": "four rods from both sides",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": []
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "crank_pulley_plate",
+   "shape": "Flat disc: centre hole with one wide key notch, four bolt holes unevenly spaced (about 107 degrees across the key), two more holes lying between bolts on the left and right of the key.",
+   "differs_from_model": "Model has even spacing and four extra holes. Same fault in both guide plates, the pulley hub and the timing pulley.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "three discs",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n917, section 1100, items 11-408, 11-414, 11-404",
+     "says": "same hole pattern drawn",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w2400.jpg"
+    },
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn1687 (timing pulley from the front, belt on) and dscn1700 (bare crank nose)",
+     "says": "pulley face with two smaller holes",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": [
+    "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg",
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n917_w2400.jpg"
+   ]
+  },
+  {
+   "part": "crank_timing_pulley",
+   "shape": "23 rounded teeth, rear flange, raised centre boss with a key slot, and a wider raised lug on the boss at the key. Two smaller holes between the M6 holes. Letters YU7 cast on the face.",
+   "differs_from_model": "Model lacks the lug on the boss and the two small holes, and spaces the M6 holes evenly.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn1687 (timing pulley from the front, belt on) and dscn1700 (bare crank nose)",
+     "says": "front view",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    },
+    {
+     "url": "https://www.ebay.com/itm/900089545288",
+     "title": "eBay listing 900089545288 (already in parts.json)",
+     "where": "listing photos",
+     "says": "loose pulley",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+     ]
+    }
+   ],
+   "images": [
+    "https://i.ebayimg.com/images/g/bv0AAeSwBGFqxEf-/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VwQAAeSwI7ZqxEgE/s-l1600.jpg"
+   ]
+  },
+  {
+   "part": "crankshaft",
+   "shape": "Nose is a hollow stub with an open-ended key slot, stepping up to a flange-like shoulder.",
+   "differs_from_model": "Close to the model.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photos dscn1687 (timing pulley from the front, belt on) and dscn1700 (bare crank nose)",
+     "says": "bare nose",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "oil_jets",
+   "shape": "Flat eye under a hex bolt; a small square block brazed to the eye; one thin tube runs from it toward the cylinder centre, then bends sharply forward and up. Order: bolt, washer, eye, washer.",
+   "differs_from_model": "Model tube bends much less. Tip lies about 13 mm forward of the bolt.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "eBay listing 840032625932 (already in parts.json)",
+     "where": "listing photos",
+     "says": "four jets",
+     "checked": "2026-12-22",
+     "type": "other",
+     "access_note": "item page refuses automated reading (403); only the photos, already collected for this project, were looked at",
+     "images": [
+      "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+      "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg"
+     ]
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n914, section 1030",
+     "says": "exploded jet",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://i.ebayimg.com/images/g/YJsAAeSwcP1q1EJi/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/QsIAAeSwZ3Nq1EJb/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/hhMAAeSwtitq1EJi/s-l1600.jpg",
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w2400.jpg"
+   ]
+  },
+  {
+   "part": "oil_pan_baffle",
+   "shape": "Half tube with three broad raised bands; in each bay floor a rectangular pad with about four small holes; side flanges with bolt holes and scalloped edges.",
+   "differs_from_model": "Model has windows and long slots instead of the small perforated pads.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "baffle above the pan",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "oil_pan",
+   "shape": "Cast pan, shallow front, deep rear, vertical ribs outside. A raised loop-shaped weir and plate stand in the floor. Rear half-flange for the gearbox has boxed windows and two posts for long bolts. Drain plug on the side.",
+   "differs_from_model": "General form agrees. Model has a flat screwed plate there, not the raised loop.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "pan",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "tensioner_pulley",
+   "shape": "Roller on a pear-shaped plate that tapers to an arm with an eye; small forked tab opposite. Spring is close wound with a hook at each end.",
+   "differs_from_model": "Not compared with the model.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n920, section 1200",
+     "says": "tensioner, idler and spring",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n920_w2400.jpg"
+   ]
+  },
+  {
+   "part": "thrust_bearings",
+   "shape": "Plain half rings with two oil grooves on the face.",
+   "differs_from_model": "Model cuts three grooves.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine4.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "photo dscn0623",
+     "says": "thrust washers",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "timing_cover_upper",
+   "shape": "Two stepped D-shaped bulges over the cam pulleys, tall arch at the bottom centre with a raised frame, lugs at the sides, feet at the lower corners.",
+   "differs_from_model": "Same form in the model by its code; not compared on screen.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "cover from the front",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "rear_main_seal_housing",
+   "shape": "Thin ring with three ears round the top half and a small foot with a dowel at each lower side.",
+   "differs_from_model": "Model has two high and two low ears. Count of ears needs a photo.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "housing",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "flywheel_bolts",
+   "shape": "Short flange-hex bolts. The holes go right through the crank flange, so the threads need sealant.",
+   "differs_from_model": "None.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine2.html",
+     "title": "Owner's rebuild log of a 1990 Eunos Roadster NA6CE (B6-ZE)",
+     "where": "text",
+     "says": "bolt holes run through",
+     "checked": "2026-12-22",
+     "type": "other",
+     "applicability": "Japanese-market NA6CE, early B6-ZE; same block, pump and crank parts family. Partly modified engine."
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "timing_cover_middle",
+   "shape": "Small shield. A cone-shaped half shell with a fan of ribs closes round the water pump nose; one stub boss, one ear at the left, thick curved outer edge.",
+   "differs_from_model": "Model has a flat face with a raised ring; the ribbed cone is missing.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "middle cover",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "timing_cover_lower",
+   "shape": "Fan-ribbed half cup at the top for the water pump, arch below for the crank pulley, long leg on one side and short leg on the other.",
+   "differs_from_model": "Model has a flat face with swages; the ribbed cup is missing and its two legs end level.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "lower cover",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "timing_cover_gaskets",
+   "shape": "Separate strips: L-bent strip, straight strip and inverted U for the upper cover; C-shaped strip for the middle cover; W-shaped strip with two legs for the lower cover.",
+   "differs_from_model": "Same set of strips in the model by its code.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040, items 10-512, 513, 514, 522, 502B",
+     "says": "strips drawn apart",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "timing_seal_plate",
+   "shape": "Two half-round scallops with raised rims at the top, a ribbed bow-shaped embossing between them, two round holes, a T-shaped rib at each lower corner, deep arch at the bottom centre, folded side edge with lugs.",
+   "differs_from_model": "Not compared with the model.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "seal plate",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "engine_end_plate",
+   "shape": "Plate with a tall bolt lug at the top centre and sloping shoulders. Large D-shaped opening rising to a rectangular notch. One long three-cornered window on one side; starter hole on the other upper corner with its own small round cover plate. About ten bolt holes round the rim.",
+   "differs_from_model": "Model has the opening, window and starter hole; the small round cover plate 10-910 does not appear in the code read.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n915, section 1040",
+     "says": "end plate",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n915_w2400.jpg"
+   ]
+  },
+  {
+   "part": "dipstick",
+   "shape": "Loop handle, round stop with collar, rod, kink, then a flat blade. Tube has a flared rolled top, a bracket at the upper third held by an M6 nut, a bend of 30 to 40 degrees in the lower third and an O-ring groove at the foot.",
+   "differs_from_model": "Not compared with the model.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Miata workshop manual and parts catalogue, page images",
+     "where": "leaf n914, section 1030",
+     "says": "dipstick and tube",
+     "checked": "2026-12-22",
+     "type": "factory catalogue",
+     "image": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w2400.jpg"
+    }
+   ],
+   "images": [
+    "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n914_w2400.jpg"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "part": "oil_drain_plug",
+   "topic": "thread",
+   "a": "M14x1.5: Metzger and FA1 for B6S7-10-404A",
+   "b": "M18: parts.json and fasteners.json, inferred from the 18 mm washer hole",
+   "note": "Two makers outweigh the inference. Use M14x1.5 with an 18 mm shoulder."
+  },
+  {
+   "part": "oil_pump_cover_screws",
+   "topic": "count",
+   "a": "catalogue quantity 6; the drawing shows six ears clearly",
+   "b": "photo of a real pump: seven holes in the body and seven ears on the cover",
+   "note": "The photographed car is a Japanese 1990 NA6CE. Settle with a photo of a US pump cover."
+  },
+  {
+   "part": "pistons",
+   "topic": "height at top dead centre",
+   "a": "owner: 0.5 mm above the block",
+   "b": "model: about flush",
+   "note": "Needs either a lower deck or a taller crown; deck about 206.2 above the crank axis if rod 132.9, stroke 83.6 and height 32 are right."
+  },
+  {
+   "part": "oil_pump_relief_valve",
+   "topic": "free length of the spring",
+   "a": "factory manual: 45.5",
+   "b": "owner measured a new spare part at 47.5 and says the part changed later",
+   "note": "Keep 45.5 for 1990."
+  },
+  {
+   "part": "idler_pulley",
+   "topic": "hub bore",
+   "a": "10 (Febest 2288-SPOR)",
+   "b": "14 (Gates T42005)",
+   "note": "Unresolved."
+  },
+  {
+   "part": "crank_timing_pulley",
+   "topic": "bolt circle",
+   "a": "43.7 (parts.json)",
+   "b": "45.5 +/-1.5 from tooth tips",
+   "note": "If the pulley outside diameter 57.2 changes, all plate sizes here change in proportion."
+  },
+  {
+   "part": "flywheel_bolts",
+   "topic": "thread",
+   "a": "shops describe the ARP 251-2802 kit as M12x1.0",
+   "b": "model: M10",
+   "note": "Shop text only, no Mazda source."
+  }
+ ],
+ "not_found": [
+  "main cap bolt length and pitch",
+  "rod bolt pitch and length; rod nut size",
+  "rod bolt spacing: a photo reading gave 52-57 mm, which is too loose to replace 60; an M9 bolt beside a 48 mm bore needs about 57 or more",
+  "flywheel bolt thread and length from Mazda or a bolt maker page that opened",
+  "piston pin offset and pin length",
+  "ring radial width",
+  "pocket depth and tilt in degrees",
+  "main thrust washer outside diameter",
+  "oil jet hole size and valve opening pressure",
+  "sump depth, strainer diameter, pickup tube size",
+  "dipstick length",
+  "timing cover, seal plate and end plate sizes",
+  "relief plunger diameter: only that it is wider than the 11.5 mm spring",
+  "rear seal housing: true number of ears",
+  "flywheel thickness"
+ ],
+ "leads": [
+  {
+   "note": "miata.net garage page on crank noses is said to give the short-nose bolt shoulder as 1.128 in. Its robots.txt refuses this reader, so it was not opened.",
+   "url": "https://miata.net/garage/crankshaft.html"
+  },
+  {
+   "note": "Genuine oil sender about 1.5 in across and 3 in long, from a search result only."
+  },
+  {
+   "note": "Ring sizes 1.5 / 1.5 / 4.0, from search results only; agrees with the groove widths in the manual."
+  },
+  {
+   "note": "Supertech catalogue may list B6 piston and ring sizes.",
+   "url": "https://www.supertechperformance.com/Supertech-2027-Catalog.pdf"
+  },
+  {
+   "note": "Miki Press sample prints 437.5 for the crank length. Which nose it means was not settled.",
+   "url": "https://www.mikipress.com/wp/wp-content/uploads/2011/02/565.pdf"
+  },
+  {
+   "note": "Standard flywheel about 8.1 kg, worked out from an owner note that a 5.0 kg one is 38.3 % lighter.",
+   "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/cluch/cluch.html"
+  }
+ ]
+}

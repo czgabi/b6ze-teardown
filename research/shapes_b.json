@@ -1,0 +1,2840 @@
+{
+ "dimensions": [
+  {
+   "part": "cylinder_head",
+   "dimension": "included_valve_angle",
+   "value": 50,
+   "unit": "deg",
+   "of": "angle between inlet and exhaust valve axes (25 each side if symmetrical)",
+   "confidence": "INFERRED",
+   "method": "factory-submitted form, art. 321e. Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 10",
+     "says": "angle between inlet and exhaust valve axes 50 degrees",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "chamber_volume_min",
+   "value": 37.2,
+   "unit": "cm3",
+   "of": "combustion chamber in the head, minimum",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 3-10, engine articles",
+     "says": "minimum volume of combustion chamber in the head 37.2 cm3",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "cam_spacing",
+   "value": 152,
+   "unit": "mm",
+   "of": "distance between cam axes",
+   "confidence": "INFERRED",
+   "method": "19 belt teeth between the vertical marks of the two pulleys x 8 mm belt pitch",
+   "error_mm": 1,
+   "replaces": "152 INFERRED",
+   "sources": [
+    {
+     "url": "https://brscc.co.uk/wp-content/uploads/2026/03/Mazda-MX-5-Championship-and-Clubman-2026-Supplementary-Technical-File.pdf",
+     "title": "BRSCC MX-5 Championship 2026 Supplementary Technical File",
+     "where": "4.2 and image 6",
+     "says": "19 belt teeth between the marks",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "intake_port_at_face",
+   "value": [
+    45,
+    32
+   ],
+   "unit": "mm",
+   "of": "port opening square to the port axis, 5 mm in from the face: width x overall height including the top notch",
+   "confidence": "INFERRED",
+   "method": "dimensioned drawing, erratum 18-08ER. Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 60-61",
+     "says": "45 wide, 32 overall, top notch 6 high, radii 13 and 7",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "intake_port_on_face",
+   "value": [
+    45,
+    35
+   ],
+   "unit": "mm",
+   "of": "opening as cut by the sloping face: width x overall height; main oval 26 high, notch 19 wide at base and 9 high",
+   "confidence": "INFERRED",
+   "method": "dimensioned drawing. Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 14",
+     "says": "45 x 26 oval (19 flat + 2 x R13), notch to 35 overall",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "exhaust_port_at_face",
+   "value": [
+    43,
+    24
+   ],
+   "unit": "mm",
+   "of": "exhaust port opening in the head: width x height, oval with R12 ends",
+   "confidence": "INFERRED",
+   "method": "dimensioned drawing. Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 14",
+     "says": "43 x 24 oval (19 flat + 2 x R12)",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_camshaft",
+   "dimension": "base_circle",
+   "value": 33,
+   "unit": "mm",
+   "of": "cam base circle diameter",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over. Lobe height 40.9 also matches.",
+   "error_mm": 0.1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 95-98",
+     "says": "base circle 33.0 +/-0.1, height 40.9 +/-0.1",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "intake_camshaft",
+   "dimension": "base_circle",
+   "value": 33,
+   "unit": "mm",
+   "of": "cam base circle diameter",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over. Lobe height 40.9 also matches.",
+   "error_mm": 0.1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 95-98",
+     "says": "base circle 33.0 +/-0.1, height 40.9 +/-0.1",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "intake_valve_springs",
+   "dimension": "wire_diameter",
+   "value": 3.7,
+   "unit": "mm",
+   "of": "spring wire",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 0.1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 98",
+     "says": "wire 3.7",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "intake_valve_springs",
+   "dimension": "coils",
+   "value": 8,
+   "unit": "pcs",
+   "of": "total coils",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 98",
+     "says": "8 coils; outside diameter 26.1; 20 kg at 40.0 mm",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "intake_valve_springs",
+   "dimension": "outer_diameter",
+   "value": 26.1,
+   "unit": "mm",
+   "of": "outside of coil",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 0.2,
+   "replaces": "26.1 INFERRED",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 98",
+     "says": "26.1",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_valve_springs",
+   "dimension": "wire_diameter",
+   "value": 3.7,
+   "unit": "mm",
+   "of": "spring wire",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 0.1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 98",
+     "says": "wire 3.7",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_valve_springs",
+   "dimension": "coils",
+   "value": 8,
+   "unit": "pcs",
+   "of": "total coils",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 98",
+     "says": "8 coils; outside diameter 26.1; 20 kg at 40.0 mm",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_valve_springs",
+   "dimension": "outer_diameter",
+   "value": 26.1,
+   "unit": "mm",
+   "of": "outside of coil",
+   "confidence": "INFERRED",
+   "method": "Sister engine (B6 DOHC turbo). Same bore, stroke, rod length, head height, valve sizes and corrected valve lengths as the MX-5 factory figures, so carried over.",
+   "error_mm": 0.2,
+   "replaces": "26.1 INFERRED",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+     "title": "FIA homologation form N-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 98",
+     "says": "26.1",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "spring_seats_lower",
+   "dimension": "shim_thickness",
+   "value": 0.5,
+   "unit": "mm",
+   "of": "flat shim under each spring, one only",
+   "confidence": "SINGLE SOURCE",
+   "method": "race rule text for 1.6 B6 cars",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://brscc.co.uk/wp-content/uploads/2026/03/Mazda-MX-5-Championship-and-Clubman-2026-Supplementary-Technical-File.pdf",
+     "title": "BRSCC MX-5 Championship 2026 Supplementary Technical File",
+     "where": "3.6",
+     "says": "spring seat shim 0.5 mm thick, one only",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "hydraulic_lifters",
+   "dimension": "diameter",
+   "value": 30,
+   "unit": "mm",
+   "of": "body outside",
+   "confidence": "VERIFIED",
+   "method": "maker size, matched by Mazda number B660-12-101; agrees with the present two makers",
+   "error_mm": null,
+   "replaces": "30 VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febi-bilstein-rocker-tappet/17633",
+     "title": "Febi 17633",
+     "where": "size list on the product page",
+     "says": "outer diameter 30",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/swag-rocker-tappet/83-18-0001",
+     "title": "SWAG 83-18-0001 (same group as Febi)",
+     "where": "size list on the product page",
+     "says": "outer diameter 30",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "hydraulic_lifters",
+   "dimension": "height",
+   "value": 24,
+   "unit": "mm",
+   "of": "overall height of body",
+   "confidence": "VERIFIED",
+   "method": "two makers, matched by Mazda number",
+   "error_mm": null,
+   "replaces": "24 VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febi-bilstein-rocker-tappet/17633",
+     "title": "Febi 17633",
+     "where": "size list on the product page",
+     "says": "thickness 24",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/kolbenschmidt-tappet/50007664",
+     "title": "Kolbenschmidt 50007664",
+     "where": "size list on the product page",
+     "says": "height 24",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_valve_guides",
+   "dimension": "outer_diameter",
+   "value": 11.05,
+   "unit": "mm",
+   "of": "guide body outside",
+   "confidence": "VERIFIED",
+   "method": "two makers: 11.05 and 11.06.",
+   "error_mm": 0.02,
+   "replaces": "11 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "title": "Metelli 01-2546",
+     "where": "size list on the product page",
+     "says": "outer 11.05, inner 6.01, grey cast iron",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.maperformance.com/products/gsc-power-division-gsc-exhaust-valve-guides-mazda-miata-1-6l-1-8l-3059-001-1",
+     "title": "GSC Power-Division exhaust valve guides, Miata 1.6/1.8",
+     "where": "product text",
+     "says": "outer 11.06, length 45.09, 6 mm stem",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_valve_guides",
+   "dimension": "length",
+   "value": 48.6,
+   "unit": "mm",
+   "of": "overall length",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size; see conflict with GSC 45.09.",
+   "error_mm": 3.5,
+   "replaces": "40 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "title": "Metelli 01-2546",
+     "where": "size list on the product page",
+     "says": "length 48.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "intake_valve_guides",
+   "dimension": "outer_diameter",
+   "value": 11.05,
+   "unit": "mm",
+   "of": "guide body outside",
+   "confidence": "INFERRED",
+   "method": "two makers: 11.05 and 11.06. Number B6Z0-10-290 is the exhaust number; intake taken as alike.",
+   "error_mm": 0.02,
+   "replaces": "11 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "title": "Metelli 01-2546",
+     "where": "size list on the product page",
+     "says": "outer 11.05, inner 6.01, grey cast iron",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.maperformance.com/products/gsc-power-division-gsc-exhaust-valve-guides-mazda-miata-1-6l-1-8l-3059-001-1",
+     "title": "GSC Power-Division exhaust valve guides, Miata 1.6/1.8",
+     "where": "product text",
+     "says": "outer 11.06, length 45.09, 6 mm stem",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "intake_valve_guides",
+   "dimension": "length",
+   "value": 48.6,
+   "unit": "mm",
+   "of": "overall length",
+   "confidence": "INFERRED",
+   "method": "maker size; see conflict with GSC 45.09. Number B6Z0-10-290 is the exhaust number; intake taken as alike.",
+   "error_mm": 3.5,
+   "replaces": "40 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "title": "Metelli 01-2546",
+     "where": "size list on the product page",
+     "says": "length 48.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "valve_stem_seals",
+   "dimension": "outer_diameter",
+   "value": 13.6,
+   "unit": "mm",
+   "of": "largest outside, steel shell",
+   "confidence": "SINGLE SOURCE",
+   "method": "two brands with identical text, counted as one source",
+   "error_mm": null,
+   "replaces": "11.5 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+     "title": "Elring 707.180",
+     "where": "size list on the product page",
+     "says": "outer 13.6, inner 10.8, height 10.3, stem 6, green FPM",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dr-motor-automotive-seal-ring-valve-stem/drm01900",
+     "title": "DR Motor DRM01900",
+     "where": "size list on the product page",
+     "says": "same figures",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "valve_stem_seals",
+   "dimension": "height",
+   "value": 10.3,
+   "unit": "mm",
+   "of": "overall height",
+   "confidence": "VERIFIED",
+   "method": "Elring 10.3, Corteco 10.2, Ajusa 10",
+   "error_mm": 0.2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+     "title": "Elring 707.180",
+     "where": "size list on the product page",
+     "says": "10.3",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-seal-valve-stem/19018203",
+     "title": "Corteco 19018203",
+     "where": "size list on the product page",
+     "says": "10.2",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-seal-valve-stem/12007900",
+     "title": "Ajusa 12007900",
+     "where": "size list on the product page",
+     "says": "10",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "valve_stem_seals",
+   "dimension": "inner_diameter_on_guide",
+   "value": 10.8,
+   "unit": "mm",
+   "of": "bore gripping the 11 mm guide, unfitted",
+   "confidence": "VERIFIED",
+   "method": "Elring 10.8; Corteco lists guide 11",
+   "error_mm": 0.2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+     "title": "Elring 707.180",
+     "where": "size list on the product page",
+     "says": "10.8",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-seal-valve-stem/19018203",
+     "title": "Corteco 19018203",
+     "where": "size list on the product page",
+     "says": "11 / 6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "cam_seals",
+   "dimension": "inner_diameter",
+   "value": 34,
+   "unit": "mm",
+   "of": "lip, nominal shaft",
+   "confidence": "VERIFIED",
+   "method": "five makers, one Mazda number F801-10-602",
+   "error_mm": null,
+   "replaces": "34 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/022-170",
+     "title": "Elring 022.170",
+     "where": "size list on the product page",
+     "says": "34 x 48 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-shaft-seal-camshaft/19016671b",
+     "title": "Corteco 19016671B",
+     "where": "size list on the product page",
+     "says": "34 x 48 x 8",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-shaft-seal-camshaft/15012000",
+     "title": "Ajusa 15012000",
+     "where": "size list on the product page",
+     "says": "34 x 48 x 7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "cam_seals",
+   "dimension": "width",
+   "value": 7,
+   "unit": "mm",
+   "of": "axial width",
+   "confidence": "VERIFIED",
+   "method": "Ajusa, Elring, Payen, Reinz say 7; Corteco 8",
+   "error_mm": 1,
+   "replaces": "8 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-ring/022-170",
+     "title": "Elring 022.170",
+     "where": "size list on the product page",
+     "says": "7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/payen-shaft-seal-camshaft/nj324",
+     "title": "Payen NJ324",
+     "where": "size list on the product page",
+     "says": "7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-shaft-seal-camshaft/81-53243-00",
+     "title": "Reinz 81-53243-00",
+     "where": "size list on the product page",
+     "says": "7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "thickness",
+   "value": 1.2,
+   "unit": "mm",
+   "of": "tightened thickness",
+   "confidence": "INFERRED",
+   "method": "factory form 1.2 +/-0.1 tightened for the sister engine; Elring lists 1.26 for the MX-5 gasket",
+   "error_mm": 0.1,
+   "replaces": "1 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 3-10, engine articles",
+     "says": "thickness of tightened gasket 1.2 +/-0.1",
+     "checked": "2026-12-22",
+     "type": "other"
+    },
+    {
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "title": "Elring 016.590",
+     "where": "size list on the product page",
+     "says": "1.26, fibre composite",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "bore",
+   "value": 79.5,
+   "unit": "mm",
+   "of": "cylinder opening",
+   "confidence": "VERIFIED",
+   "method": "three makers",
+   "error_mm": 0.1,
+   "replaces": "80 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-cylinder-head/10083200",
+     "title": "Ajusa 10083200",
+     "where": "size list on the product page",
+     "says": "79.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "title": "Elring 016.590",
+     "where": "size list on the product page",
+     "says": "79.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-gasket-cylinder-head/61-52425-00",
+     "title": "Reinz 61-52425-00",
+     "where": "size list on the product page",
+     "says": "79.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "overall_length",
+   "value": 375,
+   "unit": "mm",
+   "of": "greatest length along the crank",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size; the Elring photo scaled on its own bore gives the same",
+   "error_mm": 1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-cylinder-head/10083200",
+     "title": "Ajusa 10083200",
+     "where": "size list on the product page",
+     "says": "length 375",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "overall_width",
+   "value": 155,
+   "unit": "mm",
+   "of": "greatest width across, tabs included",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size; photo reads 153",
+   "error_mm": 2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-cylinder-head/10083200",
+     "title": "Ajusa 10083200",
+     "where": "size list on the product page",
+     "says": "width 155",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "bolt_hole_centres_xz",
+   "value": [
+    [
+     -43.2,
+     43
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     129.1,
+     43
+    ],
+    [
+     215.3,
+     43
+    ],
+    [
+     301.8,
+     43
+    ],
+    [
+     -43.2,
+     -43
+    ],
+    [
+     43,
+     -43
+    ],
+    [
+     129.1,
+     -43
+    ],
+    [
+     215.3,
+     -43
+    ],
+    [
+     301.8,
+     -43
+    ]
+   ],
+   "unit": "mm",
+   "of": "ten head bolt holes, 14 dia; x from cylinder 1 centre, z + exhaust",
+   "confidence": "INFERRED",
+   "method": "measured on Elring 016.590 photo, 0.3898 mm per pixel from 375 mm length; the 79.5 bore agrees. Photo pitch is 86.1; rescale x to the model pitch",
+   "error_mm": 1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "title": "Elring 016.590",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "x_range",
+   "value": [
+    -59.5,
+    315.5
+   ],
+   "unit": "mm",
+   "of": "outline ends from cylinder 1 centre",
+   "confidence": "INFERRED",
+   "method": "same photo measurement",
+   "error_mm": 1,
+   "replaces": "[-58,317] INFERRED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "title": "Elring 016.590",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "head_bolts",
+   "dimension": "length",
+   "value": 122,
+   "unit": "mm",
+   "of": "under head, M11 x 1.5, male star head",
+   "confidence": "VERIFIED",
+   "method": "second maker lists the same size for the Mazda number",
+   "error_mm": null,
+   "replaces": "122 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-bolt-kit-cylinder-head/707-640",
+     "title": "Elring 707.640",
+     "where": "size list on the product page",
+     "says": "M11x1.5x122, male star, spanner 12, 10 bolts",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/amc-bolt-kit-cylinder-head/258161",
+     "title": "AMC 258161",
+     "where": "size list on the product page",
+     "says": "M11/150x122, 10 bolts, male star",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_filler_cap",
+   "dimension": "diameter",
+   "value": 62,
+   "unit": "mm",
+   "of": "knob outside",
+   "confidence": "SINGLE SOURCE",
+   "method": "the page says height 62 and outer 30; the photo proportions show the two labels are swapped",
+   "error_mm": null,
+   "replaces": "62 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/motorad-sealing-cap-oil-filler-neck/mo82",
+     "title": "Motorad MO82",
+     "where": "size list on the product page",
+     "says": "height 62, outer diameter 30 (labels taken as swapped)",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "oil_filler_cap",
+   "dimension": "height",
+   "value": 30,
+   "unit": "mm",
+   "of": "overall height including the threaded neck",
+   "confidence": "SINGLE SOURCE",
+   "method": "as above",
+   "error_mm": null,
+   "replaces": "22 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/motorad-sealing-cap-oil-filler-neck/mo82",
+     "title": "Motorad MO82",
+     "where": "size list on the product page",
+     "says": "see diameter",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_pump",
+   "dimension": "overall_height",
+   "value": 105,
+   "unit": "mm",
+   "of": "hub face to back of impeller (axial), as listed",
+   "confidence": "SINGLE SOURCE",
+   "method": "one Japanese catalogue under three brands",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ashika-water-pump/35-03-311",
+     "title": "Ashika 35-03-311",
+     "where": "size list on the product page",
+     "says": "overall height 105, 3 bores 36 apart",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_pump",
+   "dimension": "hub_bolt_spacing",
+   "value": 36,
+   "unit": "mm",
+   "of": "centre to centre of the three M6 hub holes (circle 41.6 dia)",
+   "confidence": "SINGLE SOURCE",
+   "method": "hole distance is one maker group, thread and flange another; the SKF photo reads 42 at plate depth, which fits 36 for a hub nearer the lens",
+   "error_mm": 0.5,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ashika-water-pump/35-03-311",
+     "title": "Ashika 35-03-311",
+     "where": "size list on the product page",
+     "says": "36",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+     "title": "Optimal AQ-1400",
+     "where": "size list on the product page",
+     "says": "three M6 threaded holes, flange 60",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_pump",
+   "dimension": "hub_flange_diameter",
+   "value": 60,
+   "unit": "mm",
+   "of": "circle over the three hub lobes",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+     "title": "Optimal AQ-1400",
+     "where": "size list on the product page",
+     "says": "flange diameter 60",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_pump",
+   "dimension": "mount_bolts_yz",
+   "value": [
+    [
+     191,
+     -32.5
+    ],
+    [
+     164,
+     48
+    ],
+    [
+     119.5,
+     -39.7
+    ],
+    [
+     88,
+     28.2
+    ]
+   ],
+   "unit": "mm",
+   "of": "four pump to block bolt centres, [y, z] in engine axes",
+   "confidence": "INFERRED",
+   "method": "SKF VKPC 94434 photo turned over and fitted to the block face in figure 05U0BX-203 (scale: crank to deck 206.6). Four bolts agree within 1.1 mm. Front view, z minus = intake",
+   "error_mm": 2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-67, figure 05U0BX-203",
+     "says": "block front face with pump opening and bolt holes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://spareto.com/products/skf-water-pump/vkpc-94434",
+     "title": "SKF VKPC 94434",
+     "where": "product photo",
+     "says": "front photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_pump",
+   "dimension": "chamber_centre_yz",
+   "value": [
+    153.7,
+    -1.3
+   ],
+   "unit": "mm",
+   "of": "centre of the pump opening in the block, radius about 40",
+   "confidence": "INFERRED",
+   "method": "scaled from the same figure",
+   "error_mm": 2,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-67, figure 05U0BX-203",
+     "says": "block front face with pump opening and bolt holes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "water_pump",
+   "dimension": "tensioner_and_idler_bolts_yz",
+   "value": [
+    [
+     174.3,
+     -71.9
+    ],
+    [
+     181.8,
+     70.4
+    ]
+   ],
+   "unit": "mm",
+   "of": "threaded holes in the two flat round pads; large pad about 56 dia on the intake side, small pad about 32 dia on the exhaust side",
+   "confidence": "INFERRED",
+   "method": "SKF VKPC 94434 photo turned over and fitted to the block face in figure 05U0BX-203 (scale: crank to deck 206.6). Four bolts agree within 1.1 mm. Front view, z minus = intake; pads stand nearer the lens, so slightly over-read",
+   "error_mm": 3,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-67, figure 05U0BX-203",
+     "says": "block front face with pump opening and bolt holes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://spareto.com/products/skf-water-pump/vkpc-94434",
+     "title": "SKF VKPC 94434",
+     "where": "product photo",
+     "says": "front photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_pump_gasket",
+   "dimension": "inlet_gasket_size",
+   "value": [
+    85,
+    54,
+    0.9
+   ],
+   "unit": "mm",
+   "of": "pump inlet (pipe) gasket B621-15-165: length, width, thickness",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-water-pump/01565800",
+     "title": "Ajusa 01565800",
+     "where": "size list on the product page",
+     "says": "85 x 54 x 0.9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_inlet_pipe",
+   "dimension": "flange_bolt_spacing",
+   "value": 67,
+   "unit": "mm",
+   "of": "two 9 mm holes at the pump inlet, on a slightly slanted line",
+   "confidence": "INFERRED",
+   "method": "photo scaled on 85 mm length; opening 44 x 41 with cut corners",
+   "error_mm": 1.5,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-water-pump/01565800",
+     "title": "Ajusa 01565800",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "thermostat",
+   "dimension": "flange_diameter",
+   "value": 52,
+   "unit": "mm",
+   "of": "flange outside",
+   "confidence": "VERIFIED",
+   "method": "many makers for 8AN1-15-171",
+   "error_mm": null,
+   "replaces": "52 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ashika-thermostat-coolant/22-034",
+     "title": "Ashika 22-034",
+     "where": "size list on the product page",
+     "says": "52",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/mahle-original-thermostat-coolant/tx-76-88d",
+     "title": "Mahle TX 76 88D",
+     "where": "size list on the product page",
+     "says": "52",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/herth-plus-buss-jakoparts-thermostat-coolant/j1533006",
+     "title": "Herth+Buss J1533006",
+     "where": "size list on the product page",
+     "says": "52",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "thermostat",
+   "dimension": "height",
+   "value": 46,
+   "unit": "mm",
+   "of": "overall height",
+   "confidence": "VERIFIED",
+   "method": "Ashika 46, Metalcaucho 45",
+   "error_mm": 1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ashika-thermostat-coolant/22-034",
+     "title": "Ashika 22-034",
+     "where": "size list on the product page",
+     "says": "height 46, depth below flange 22, inner 33",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/metalcaucho-thermostat-coolant/30866",
+     "title": "Metalcaucho 30866",
+     "where": "size list on the product page",
+     "says": "height 45",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "thermostat_gasket",
+   "dimension": "bolt_spacing",
+   "value": 64,
+   "unit": "mm",
+   "of": "between the two ear holes; bore about 50",
+   "confidence": "INFERRED",
+   "method": "photo ratio (bore 0.785 of spacing) with the hole taken as 8.6 mm; no printed size",
+   "error_mm": 4,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-thermostat/00324500",
+     "title": "Ajusa 00324500",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "coolant_temp_sensor",
+   "dimension": "thread",
+   "value": "M12 x 1.5",
+   "unit": null,
+   "of": "thread",
+   "confidence": "VERIFIED",
+   "method": "several makers for 8574-18-840",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/delphi-sensor-coolant-temperature/ts10364",
+     "title": "Delphi TS10364",
+     "where": "size list on the product page",
+     "says": "M12x1.5, 19 spanner, 2 pins",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/meat-and-doria-sensor-coolant-temperature/82079",
+     "title": "Meat & Doria 82079",
+     "where": "size list on the product page",
+     "says": "M12x1.5, 19, 2 pins",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "coolant_temp_sensor",
+   "dimension": "across_flats",
+   "value": 19,
+   "unit": "mm",
+   "of": "hex",
+   "confidence": "VERIFIED",
+   "method": "as above",
+   "error_mm": null,
+   "replaces": "19 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/delphi-sensor-coolant-temperature/ts10364",
+     "title": "Delphi TS10364",
+     "where": "size list on the product page",
+     "says": "19",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/facet-sensor-coolant-temperature/7-3211",
+     "title": "Facet 7.3211",
+     "where": "size list on the product page",
+     "says": "19",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_thermoswitch",
+   "dimension": "thread",
+   "value": "M16 x 1.5",
+   "unit": null,
+   "of": "thread",
+   "confidence": "VERIFIED",
+   "method": "several makers for N350-18-840",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/era-temperature-switch-radiator-fan/330192",
+     "title": "ERA 330192",
+     "where": "size list on the product page",
+     "says": "M16 x 1.5, 17, 1 pin",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/herth-plus-buss-jakoparts-temperature-switch-radiator-fan/j5653007",
+     "title": "Herth+Buss J5653007",
+     "where": "size list on the product page",
+     "says": "M16x1.5, 17, 1 connector",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "water_thermoswitch",
+   "dimension": "across_flats",
+   "value": 17,
+   "unit": "mm",
+   "of": "hex",
+   "confidence": "VERIFIED",
+   "method": "as above",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/era-temperature-switch-radiator-fan/330192",
+     "title": "ERA 330192",
+     "where": "size list on the product page",
+     "says": "17",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/facet-temperature-switch-radiator-fan/7-5189",
+     "title": "Facet 7.5189",
+     "where": "size list on the product page",
+     "says": "17",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "intake_manifold_gasket",
+   "dimension": "thickness",
+   "value": 0.5,
+   "unit": "mm",
+   "of": "sheet",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size",
+   "error_mm": null,
+   "replaces": "1 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+     "title": "Ajusa 13095100",
+     "where": "size list on the product page",
+     "says": "345 x 90 x 0.5",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "intake_manifold_gasket",
+   "dimension": "overall_size",
+   "value": [
+    345,
+    90
+   ],
+   "unit": "mm",
+   "of": "length x height",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+     "title": "Ajusa 13095100",
+     "where": "size list on the product page",
+     "says": "345 x 90",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "intake_manifold",
+   "dimension": "flange_length",
+   "value": 345,
+   "unit": "mm",
+   "of": "taken from the gasket length",
+   "confidence": "INFERRED",
+   "method": "flange assumed to follow its gasket",
+   "error_mm": 3,
+   "replaces": "340 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+     "title": "Ajusa 13095100",
+     "where": "size list on the product page",
+     "says": "345",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "injector_seals_upper",
+   "dimension": "outer_diameter",
+   "value": 11.6,
+   "unit": "mm",
+   "of": "O-ring outside; inside 7.8, section 1.9",
+   "confidence": "VERIFIED",
+   "method": "Ajusa 11.6/7.8/1.9; DR Motor inside 7.7",
+   "error_mm": 0.2,
+   "replaces": "15 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-seal-ring-injector/16096900",
+     "title": "Ajusa 16096900",
+     "where": "size list on the product page",
+     "says": "11.6 / 7.8 / 1.9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dr-motor-automotive-seal-ring-nozzle-holder-1/drm0485s",
+     "title": "DR Motor DRM0485S",
+     "where": "size list on the product page",
+     "says": "inner 7.7",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "injector_seals_lower",
+   "dimension": "inner_diameter",
+   "value": 9,
+   "unit": "mm",
+   "of": "bore on the injector nose",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker size for JE06-13-257",
+   "error_mm": null,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febest-seal-ring-nozzle-holder/tt-sjr",
+     "title": "Febest TT-SJR",
+     "where": "size list on the product page",
+     "says": "inner 9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "injector_seals_lower",
+   "dimension": "outer_diameter",
+   "value": 15,
+   "unit": "mm",
+   "of": "over the lobes",
+   "confidence": "INFERRED",
+   "method": "photo ratio 1.68 x the 9 mm bore",
+   "error_mm": 1,
+   "replaces": "15 INVENTED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-seal/00897300",
+     "title": "Ajusa 00897300",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "throttle_body",
+   "dimension": "flange_square",
+   "value": 85,
+   "unit": "mm",
+   "of": "engine side flange, about 83 wide x 88 high",
+   "confidence": "INFERRED",
+   "method": "scaled from two factory views using the 55 mm bore, each axis scaled apart because the view is slightly tilted",
+   "error_mm": 5,
+   "replaces": "85 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "throttle_body",
+   "dimension": "bolt_pattern",
+   "value": [
+    62,
+    70,
+    64
+   ],
+   "unit": "mm",
+   "of": "four flange bolts: top pair spacing, bottom pair spacing, height between pairs",
+   "confidence": "INFERRED",
+   "method": "scaled from two factory views using the 55 mm bore, each axis scaled apart because the view is slightly tilted; model 66 x 66 is the average, bottom pair is really wider",
+   "error_mm": 4,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "throttle_body",
+   "dimension": "water_pipe_outer_diameter",
+   "value": 8.6,
+   "unit": "mm",
+   "of": "the two coolant pipes on the lower body: straight stub and bent stub",
+   "confidence": "INFERRED",
+   "method": "scaled from two factory views using the 55 mm bore, each axis scaled apart because the view is slightly tilted; readings 7.9, 8.6, 9.2",
+   "error_mm": 1.5,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "throttle_position_sensor",
+   "dimension": "height",
+   "value": 70,
+   "unit": "mm",
+   "of": "long side of the box as drawn, about 26 deep along the shaft",
+   "confidence": "INFERRED",
+   "method": "scaled from two factory views using the 55 mm bore, each axis scaled apart because the view is slightly tilted. The manual does not say whether the box is the manual or the automatic gearbox type",
+   "error_mm": 8,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "throttle_water_hose",
+   "dimension": "bore",
+   "value": 8.5,
+   "unit": "mm",
+   "of": "hose inside, taken as the pipe it grips",
+   "confidence": "INFERRED",
+   "method": "follows the throttle body pipe reading; the air valve stubs are drawn in the same proportion",
+   "error_mm": 1.5,
+   "replaces": "14.5 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "throttle_water_hose",
+   "dimension": "hose_diameter",
+   "value": 15,
+   "unit": "mm",
+   "of": "hose outside",
+   "confidence": "INFERRED",
+   "method": "drawn hose is about 1.8 times its pipe",
+   "error_mm": 3,
+   "replaces": "19.6 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "air_valve_inlet_hose",
+   "dimension": "bore",
+   "value": 8.5,
+   "unit": "mm",
+   "of": "hose inside, taken as the pipe it grips",
+   "confidence": "INFERRED",
+   "method": "follows the throttle body pipe reading; the air valve stubs are drawn in the same proportion",
+   "error_mm": 1.5,
+   "replaces": "14.5 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "air_valve_inlet_hose",
+   "dimension": "hose_diameter",
+   "value": 15,
+   "unit": "mm",
+   "of": "hose outside",
+   "confidence": "INFERRED",
+   "method": "drawn hose is about 1.8 times its pipe",
+   "error_mm": 3,
+   "replaces": "19.6 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "air_valve_outlet_hose",
+   "dimension": "bore",
+   "value": 8.5,
+   "unit": "mm",
+   "of": "hose inside, taken as the pipe it grips",
+   "confidence": "INFERRED",
+   "method": "follows the throttle body pipe reading; the air valve stubs are drawn in the same proportion",
+   "error_mm": 1.5,
+   "replaces": "14.5 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "air_valve_outlet_hose",
+   "dimension": "hose_diameter",
+   "value": 15,
+   "unit": "mm",
+   "of": "hose outside",
+   "confidence": "INFERRED",
+   "method": "drawn hose is about 1.8 times its pipe",
+   "error_mm": 3,
+   "replaces": "19.6 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "fuel_rail",
+   "dimension": "length",
+   "value": 304,
+   "unit": "mm",
+   "of": "square bar end to end",
+   "confidence": "INFERRED",
+   "method": "end overhangs plus three injector pitches (86 taken); pitch in the drawing shrinks to the right, so each end was scaled locally",
+   "error_mm": 8,
+   "replaces": "330 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "fuel_rail",
+   "dimension": "section",
+   "value": 16,
+   "unit": "mm",
+   "of": "bar height",
+   "confidence": "INFERRED",
+   "method": "same figure",
+   "error_mm": 2,
+   "replaces": "16 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "fuel_injectors",
+   "dimension": "length",
+   "value": 75,
+   "unit": "mm",
+   "of": "top of filter end to nozzle tip",
+   "confidence": "INFERRED",
+   "method": "same figure; drawn injectors do not shrink with the pitch, so error is large. Agrees with the present filler but does not prove it",
+   "error_mm": 11,
+   "replaces": "75 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "fuel_pressure_regulator",
+   "dimension": "diameter",
+   "value": 38,
+   "unit": "mm",
+   "of": "can rim",
+   "confidence": "INFERRED",
+   "method": "same figure, scaled on the pitch nearest to it",
+   "error_mm": 6,
+   "replaces": "38 INVENTED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "water_bypass_pipe",
+   "dimension": "outer_diameter",
+   "value": 17.5,
+   "unit": "mm",
+   "of": "heater return pipe outside (11/16 in)",
+   "confidence": "SINGLE SOURCE",
+   "method": "one builder; engine size not stated",
+   "error_mm": 1,
+   "replaces": "no present entry",
+   "sources": [
+    {
+     "url": "https://too-many-parts.blogspot.com/2011/09/cooling-system-hoses-my-engine-came.html",
+     "title": "Too many parts: cooling system hoses",
+     "where": "post text, builder fitting a Miata engine to another car; 1.6 or 1.8 not stated in what was read",
+     "says": "Miata return tube 11/16 in; Miata side hose 31 mm (ish)",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "water_inlet_pipe",
+   "dimension": "tube_diameter",
+   "value": 31,
+   "unit": "mm",
+   "of": "lower radiator hose bore, so also the pipe outside",
+   "confidence": "SINGLE SOURCE",
+   "method": "one builder, \"31mm (ish)\"; which hose is taken from the context",
+   "error_mm": 2,
+   "replaces": "38 INVENTED",
+   "sources": [
+    {
+     "url": "https://too-many-parts.blogspot.com/2011/09/cooling-system-hoses-my-engine-came.html",
+     "title": "Too many parts: cooling system hoses",
+     "where": "post text, builder fitting a Miata engine to another car; 1.6 or 1.8 not stated in what was read",
+     "says": "Miata return tube 11/16 in; Miata side hose 31 mm (ish)",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "part": "head_gasket",
+   "shape": "Coordinates [x,z] from cylinder 1 centre, z + exhaust, photo pitch 86.1. Body z -60.5 to +60.4, x -59.5 to +315.5; four bores 79.5; bolt holes 14 dia (see dimensions). INTAKE edge: rounded bump to z -70 round a slanted oil slot 20 x 26.5 at [132.7,-49.6]; bump to z -76 round a slot 24 x 14.4 at [215.4,-62.3]; rear corner tab to z -77.6 round an oval slot split by a thin bar, 22 x 14.4, halves at [290.3,-63] and [302.6,-63]; five 3.5 holes at x -23.2, 63, 156.1, 235.2, 281.5, z about -48; 5.8 holes at x 43, 129.1, 215.2, z -27. EXHAUST edge: front corner tab and rear corner tab, both to z 75.2, each round a split oval slot about 23 x 15, halves at [-44.9,60.4] [-32.7,60.4] and [290.9,60.4] [303.3,60.4]; four 9.7 water holes at x -16.3, 63, 149.1, 235.4, z 47.5 (first 49.9); 6.6 holes at x 43, 129.1, 215.3, z 27; 7.0 at [303.6,24.3]; shallow lip to z 67 for x 11 to 50. FRONT edge: 5.5 holes at [-47.6,-18.6] and [-46.7,24.4], small notch z -5 to +10. Grey fibre with a folded metal ring at each bore.",
+   "differs_from_model": "Model is a plain rounded rectangle with two small tabs, holes repeated at centre -24.5 and +/-53.5, and alike slots at the corners. Real pattern is not symmetrical: there is no front intake corner slot.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "title": "Elring 016.590",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-gasket-cylinder-head/414211p",
+     "title": "Corteco 414211P",
+     "where": "product photo",
+     "says": "same pattern",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/payen-gasket-cylinder-head/bs940",
+     "title": "Payen BS940",
+     "where": "product photo",
+     "says": "same pattern",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/006/791/947/original/016-590-C5846779.webp",
+    "https://cdn.spareto.com/variants/images_webp/006/229/919/original/414211p-2DCE7579.webp",
+    "https://cdn.spareto.com/variants/images/000/335/003/original/converted-20230219-2693629-17d8xcl.jpg"
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "shape": "Deck openings follow the head gasket: water passes mainly through four 9.7 holes on the exhaust side and small holes between cylinders; oil returns are the split corner slots (front exhaust, rear exhaust, rear intake) and the two intake edge slots. Chamber about 76 along the crank by 59 across, round at the ends, with straight flat squish edges on the intake and exhaust sides, four valves, central plug. Intake port drops from the face at about 25 degrees, then turns at the bowl. Port mouth is an oval with a narrower notch on top for the injector.",
+   "differs_from_model": "Deck holes to be moved to the gasket pattern. The chamber form in the model already agrees.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+     "title": "FIA homologation form A-5286, Mazda Familia 4WD BFMR (sister B6 DOHC turbo), submitted by Mazda",
+     "where": "PDF page 12 and 14",
+     "says": "chamber photo and port drawings",
+     "checked": "2026-12-22",
+     "type": "other"
+    },
+    {
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "title": "Elring 016.590",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/006/791/947/original/016-590-C5846779.webp"
+   ]
+  },
+  {
+   "part": "hydraulic_lifters",
+   "shape": "Plain polished bucket, 30 x 24, flat closed top. One shallow oil groove runs round the skirt a little below mid height, with one small oil hole in it. Open end shows a thin wall and a central plunger about one third of the diameter carried on a web.",
+   "differs_from_model": "Groove, side hole and plunger are already modelled. No visible fault.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/febi-bilstein-rocker-tappet/17633",
+     "title": "Febi 17633",
+     "where": "product photo",
+     "says": "two photos",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/007/101/016/original/17633.webp",
+    "https://cdn.spareto.com/variants/images_webp/007/101/017/original/17633.webp"
+   ]
+  },
+  {
+   "part": "exhaust_valve_guides",
+   "shape": "Straight tube 11.05 x 48.6, bore 6. Narrow snap ring groove round the outside in the upper third; small step at the lower end; chamfered ends.",
+   "differs_from_model": "Model length 40 is short. The groove is already there, 16.2 below the top, which is a third of 48.6 and agrees.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "title": "Metelli 01-2546",
+     "where": "product drawing",
+     "says": "section drawing",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/000/401/884/original/01-2546-33AE0E96.webp"
+   ]
+  },
+  {
+   "part": "valve_guide_clips",
+   "shape": "Thin wire or strip snap ring sitting in the outside groove in the upper third of the guide, resting on the head when the guide is driven in to its 16.8 to 17.4 stand-out.",
+   "differs_from_model": "Place follows the groove; the ring section itself was not found.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "title": "Metelli 01-2546",
+     "where": "product drawing",
+     "says": "groove shown on the drawing",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/000/401/884/original/01-2546-33AE0E96.webp"
+   ]
+  },
+  {
+   "part": "valve_stem_seals",
+   "shape": "Straight steel sleeve over the guide, with a green rubber cap bonded on top that narrows to the lip. A fine coil spring ring sits round the lip.",
+   "differs_from_model": "Outside 13.6 against 12.2 in the model.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+     "title": "Elring 707.180",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/corteco-seal-valve-stem/19018203",
+     "title": "Corteco 19018203",
+     "where": "product drawing",
+     "says": "section drawing",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/005/650/040/original/707-180-39622558.webp",
+    "https://cdn.spareto.com/variants/images_webp/006/200/914/original/19018203-9AB379B0.webp"
+   ]
+  },
+  {
+   "part": "cam_cover_gasket",
+   "shape": "One black rubber moulding. Outer loop with eight bolt eyes, four each long side. Two large half-round arches at the front over the cams, one at the rear on the sensor side. A centre string joins four plug rings with short bars and carries three small bolt rings, one between plugs 2 and 3 and one beyond each end; the string joins the loop at both ends. Eleven bolt eyes in all.",
+   "differs_from_model": "Model bolt eyes, arches and plug rings agree. Missing: the bars that join the four plug rings and valley bolt rings into one string, and its ties to the loop at both ends. Model leaves them as loose rings.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/corteco-gasket-cylinder-head-cover/440209p",
+     "title": "Corteco 440209P",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/herth-plus-buss-jakoparts-gasket-cylinder-head-cover/j1223015",
+     "title": "Herth+Buss J1223015",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/006/219/030/original/440209p-04845466.webp",
+    "https://cdn.spareto.com/variants/images_webp/000/492/676/original/j1223015-B888F40A.webp"
+   ]
+  },
+  {
+   "part": "oil_filler_cap",
+   "shape": "Black plastic knob about 62 across with a low domed top and finger lobes round the rim (Japanparts 6 to 7 lobes, Motorad 5 raised ribs), an oil can mark, and a short threaded neck with an O-ring under the rim.",
+   "differs_from_model": "Lobe count of the Mazda original is not settled; owner photos in the project show a many-lobed scalloped knob.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/japanparts-sealing-cap-oil-filling-port/ko-019",
+     "title": "Japanparts KO-019",
+     "where": "product photo",
+     "says": "photo; page did not list the MX-5, matched by Mazda number",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/motorad-sealing-cap-oil-filler-neck/mo82",
+     "title": "Motorad MO82",
+     "where": "product photo",
+     "says": "photo; same limit",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/001/595/812/original/ko-019-37851361.webp",
+    "https://cdn.spareto.com/variants/images_webp/003/682/601/original/mo82-C0E6A987.webp"
+   ]
+  },
+  {
+   "part": "water_pump",
+   "shape": "Wide flat casting, seen from the front with the deck edge up. Straight machined top edge about 180 long carries a rubber strip seal. Raised wall follows the belt round both ends. Large flat round pad (about 56) with a threaded hole at the intake end, small one (about 32) at the exhaust end. Centre snout is a smooth tapered round tube with two or three thin ribs at its root; web round it has curved pockets split by ribs. Three bolts sit round the chamber and the fourth far below on the exhaust side. A round-backed channel runs from the chamber down between the lower bolts. The inlet arm slopes down to the exhaust side and ends in a flange turned 90 degrees, with a taller-than-wide rounded rectangular mouth and two tapped holes, top and bottom. Two small spring pins stand on the front. Hub is either a three-lobed plate (Optimal, SKF, Dolz) or a plain round disc (Aisin), three M6 holes, shaft end showing. Impeller from the rear is a flat disc with short vanes behind it.",
+   "differs_from_model": "Bolt pattern is wrong: model uses [y,z] 200,-42 / 200,36 / 120,-46 / 112,38. Impeller in the model has open spiral blades; the photos show a closed flat back plate. Inlet flange has holes above and below, as modelled.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-67, figure 05U0BX-203",
+     "says": "block front face with pump opening and bolt holes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://spareto.com/products/skf-water-pump/vkpc-94434",
+     "title": "SKF VKPC 94434",
+     "where": "product photo",
+     "says": "front photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/aisin-water-pump/wpz-003",
+     "title": "Aisin WPZ-003",
+     "where": "product photo",
+     "says": "side, port and front photos",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+     "title": "Optimal AQ-1400",
+     "where": "product photo",
+     "says": "front and rear photos",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/007/112/188/original/vkpc-94434.webp",
+    "https://cdn.spareto.com/variants/images_webp/002/000/107/large/wpz-003-0861F61E.webp",
+    "https://cdn.spareto.com/variants/images_webp/005/969/390/large/wpz-003-90DFBF92.webp",
+    "https://cdn.spareto.com/variants/images_webp/002/809/347/original/aq-1400-BEA0C572.webp",
+    "https://cdn.spareto.com/variants/images_webp/002/809/283/original/aq-1400-7DCEDC0A.webp"
+   ]
+  },
+  {
+   "part": "water_pump_gasket",
+   "shape": "Thin flat ring, bore about 80, with three small bolt ears close to the ring and a long triangular arm running to the fourth bolt, low on the exhaust side. A short narrow finger sticks out beside the lower intake ear to seal a small passage.",
+   "differs_from_model": "Model joins four alike ears to the ring. Needs the triangular arm, the finger and the new bolt places.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-67, figure 05U0BX-203",
+     "says": "matching raised face on the block",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+     "title": "Optimal AQ-1400",
+     "where": "product photo",
+     "says": "kit photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/aisin-water-pump/wpz-003",
+     "title": "Aisin WPZ-003",
+     "where": "product photo",
+     "says": "kit photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/002/809/347/original/aq-1400-BEA0C572.webp",
+    "https://cdn.spareto.com/variants/images_webp/005/969/390/large/wpz-003-90DFBF92.webp"
+   ]
+  },
+  {
+   "part": "water_inlet_pipe",
+   "shape": "Pump end has a two-bolt lozenge flange 85 x 54 with an opening about 44 x 41, a square with its corners cut at 45 degrees; the holes lie on a line tilted about 8 degrees to the long axis. The bypass pipe enters with an O-ring.",
+   "differs_from_model": "Model bolt holes are 56 apart and its opening is only 16 x 22; the gasket says about 67 apart and 44 x 41. Both too small.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-water-pump/01565800",
+     "title": "Ajusa 01565800",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n138_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "E-9, figure 05U0EX-021",
+     "says": "inlet pipe, gasket and O-ring",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/004/244/640/original/01565800-FEDF7F22.webp"
+   ]
+  },
+  {
+   "part": "thermostat",
+   "shape": "Flange 52 with a low domed bridge over the centre, main valve below it with a coil spring round a plain round wax capsule held in a two-legged frame. Beside the main valve stands a small second valve, its own cap above the flange and small capsule below. Full lift 8 main, 1.5 sub.",
+   "differs_from_model": "Model has a plain jiggle pin where the second, wax-driven valve should stand. Wrong for this two-stage thermostat.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "E-8, figures 05U0EX-018 and 05U0EX-019",
+     "says": "outside view and section",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://spareto.com/products/gates-thermostat-coolant/th30688g1",
+     "title": "Gates TH30688G1",
+     "where": "product drawing",
+     "says": "drawing",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/000/694/696/original/th30688g1-77EF52A5.webp",
+    "https://cdn.spareto.com/variants/images/000/402/336/original/converted-20230218-991433-1rv48sr.jpg"
+   ]
+  },
+  {
+   "part": "thermostat_housing",
+   "shape": "The part the manual calls the thermostat cover: low lopsided dome on an oval two-bolt flange, bolt holes at opposite ends with one boss raised round the bolt. A straight hose neck with a rolled bead leaves level from one side of the dome. A round upright post beside the neck root carries the fan switch.",
+   "differs_from_model": "No sizes found; form can be checked against E-8.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "E-8, figure 05U0EX-018",
+     "says": "exploded view",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "thermostat_case",
+   "shape": "Deep round cup with an oval two-bolt top flange. A short large round neck with ribs below runs from its side to a two-bolt round-ended flange on the head. The lower end carries a boss with two hose nipples close together, one pointing down and back, one down and to the front.",
+   "differs_from_model": "Form only; no sizes found.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "E-8, figure 05U0EX-018",
+     "says": "exploded view",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "thermostat_gasket",
+   "shape": "Round ring with two pointed ears, holes not quite opposite, and a red sealing bead round the bore. The printed green face goes to the thermostat.",
+   "differs_from_model": "Model has round ears and no sealing bead. Green face is already there.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-thermostat/00324500",
+     "title": "Ajusa 00324500",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "E-8",
+     "says": "gasket drawing and note",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/001/786/216/original/00324500-7DFAF14C.webp"
+   ]
+  },
+  {
+   "part": "coolant_temp_sensor",
+   "shape": "Brass body: narrow plain probe rod, M12 thread, 19 hex, then a rectangular two-pin plastic plug, green or black.",
+   "differs_from_model": "Set the thread to M12; the 19 hex agrees.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/facet-sensor-coolant-temperature/7-3211",
+     "title": "Facet 7.3211",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/001/148/014/original/7-3211-B2C9C068.webp"
+   ]
+  },
+  {
+   "part": "water_thermoswitch",
+   "shape": "Brass body with a stepped probe, M16 thread with a seal ring, 17 hex, and a small round one-pin plastic top.",
+   "differs_from_model": "Model has a 19 hex, a 13 mm shank and a two-pin rectangular plug. Should be 17 hex, M16 and one pin.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/facet-temperature-switch-radiator-fan/7-5189",
+     "title": "Facet 7.5189",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n137_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "E-8",
+     "says": "one wire drawn",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/001/071/652/original/7-5189-510A8428.webp"
+   ]
+  },
+  {
+   "part": "throttle_position_sensor",
+   "shape": "Manual gearbox type (B630-18-911) is a flat, roughly SQUARE black box with rounded corners on a metal plate. Two slotted ears stand on opposite sides; a rectangular three-pin plug leaves one side; the throttle shaft enters a centre hole. It holds two switches, idle and full throttle.",
+   "differs_from_model": "Model is a round disc: wrong for the 1.6 manual car.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/meat-and-doria-sensor-throttle-position/83089",
+     "title": "Meat & Doria 83089",
+     "where": "product photo",
+     "says": "photo; 3 pins, rectangular plug, 2 bores",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/facet-sensor-throttle-position/10-5066",
+     "title": "Facet 10.5066",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/006/302/164/original/83089-D126850F.webp",
+    "https://cdn.spareto.com/variants/images_webp/001/348/204/original/10-5066-3AD1E814.webp"
+   ]
+  },
+  {
+   "part": "intake_manifold_gasket",
+   "shape": "Thin sheet 345 x 90 x 0.5. From the left end and top edge of the Ajusa photo: port centres x 42.4, 128.8, 215.3, 302, each 44.6 wide x 45.2 high with a notch; upper holes 9.6 dia at x 7.9, 85.6, 172, 258.5, 336.2; lower holes at x 51.5, 133.3, 210.6, 293, about 70 lower; one round water hole 15 dia between ports 1 and 2 (x 85.7, 41 down); one slot 46 x 11 between ports 3 and 4 (x 258.7, 61 down).",
+   "differs_from_model": "Model hole and slot places already agree (round hole near x 43, slot near x 216). Slot is 46 x 11 against 41 x 9, sheet 0.5 against 1. Which face the photo shows is not stated.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+     "title": "Ajusa 13095100",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/reinz-gasket-intake-manifold-1/71-53512-00",
+     "title": "Reinz 71-53512-00",
+     "where": "product photo",
+     "says": "photo, mirrored view",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/001/249/357/original/13095100-E73F330E.webp",
+    "https://cdn.spareto.com/variants/images_webp/000/674/031/original/71-53512-00-9030CC2C.webp"
+   ]
+  },
+  {
+   "part": "injector_seals_lower",
+   "shape": "Thick black rubber ring with 12 to 14 rounded lobes round the outside, plain bore.",
+   "differs_from_model": "Model ring is plain, 20 outside and 12.7 bore; the part is lobed, about 15 outside with a 9 bore.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://spareto.com/products/ajusa-gasket-seal/00897300",
+     "title": "Ajusa 00897300",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/dr-motor-automotive-seal-ring-nozzle-holder-1/drm0487s",
+     "title": "DR Motor DRM0487S",
+     "where": "product photo",
+     "says": "photo",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://cdn.spareto.com/variants/images_webp/001/785/557/original/00897300-34B171F3.webp",
+    "https://cdn.spareto.com/variants/images_webp/002/830/220/original/drm0487s-C3D3D8BD.webp"
+   ]
+  },
+  {
+   "part": "throttle_body",
+   "shape": "Seen from the front: near square flange with a 55 bore a little above the middle, four bolt holes, bottom pair wider apart, and a fifth hole close above the lower right one. Below the bore lie a flat oval slot (about 18 x 7), a tall narrow slot at the left and a larger D-shaped opening at the right. A top strip plate is held on the upper edge. The cable wheel and its coil spring are on the right (outer) side with the dashpot standing above. The sensor box is on the left (engine) side. The idle valve body hangs under the flange with a visible joint line.",
+   "differs_from_model": "Compare the slots under the bore and the wider lower bolt pair; model bolts are a 66 mm square.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "throttle_body_gasket",
+   "shape": "Follows the flange outline above: square with a 55 hole, four bolt holes, and openings under the bore for the idle air slots.",
+   "differs_from_model": "Sheet thickness still unknown.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "idle_air_control_valve",
+   "shape": "Block bolted under the throttle body, about 50 high. Front face shows a round air inlet boss, 26 outside and 17 bore. A straight coolant stub leaves the upper left side and a stub bent downwards leaves the lower right. A fluted round adjuster or solenoid cap sits beside the inlet boss. Round solenoid body on the engine side.",
+   "differs_from_model": "Coolant stubs should be about 8.6 outside.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-94, figures 05U0FX-109 and -110",
+     "says": "throttle body drawn from the front with plate closed",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "air_valve",
+   "shape": "Horizontal round barrel in two diameters, larger end to the rear, bolted by lugs to a pad under the plenum. At the front end one straight stub points forward along the axis and a second stub leaves the underside and bends forward, both beaded coolant stubs. A short round capped boss stands on top. Its gasket has two round ports side by side and a four-bolt outline with rounded lobes.",
+   "differs_from_model": "Check that both coolant stubs are at the same end, one straight and one bent.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-97, figure 05U0FX-118",
+     "says": "air and coolant routes",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n241_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-98, figure 05U0FX-123",
+     "says": "air valve taken off the manifold",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "fuel_rail",
+   "shape": "Straight square bar with four round cups pointing down at injector pitch, first cup close to the front end. A steel feed pipe loops over the top at the front between cups 1 and 2, held by a small post. Two round mounting lugs hang under the bar, one just behind cup 1 and one at the rear. Regulator sits on top of the rear end.",
+   "differs_from_model": "Model rail (306 long) agrees with the figure; the parts.json value of 330 is too long.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "fuel_injectors",
+   "shape": "From the top: small O-ring, then a thick grommet below it, narrow neck, two-pin plug moulded at an angle, clip collar, wide ribbed body in two steps, then two smaller steps to a plain round nozzle. A lobed insulator ring sits on the nozzle shoulder.",
+   "differs_from_model": "Body has about four steps; widest just below the plug.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "injector_seals_upper",
+   "shape": "Two pieces for each injector: a thin brown O-ring in the rail cup and, below it, a separate thick black grommet with one groove round it.",
+   "differs_from_model": "Model draws one ring about 15 outside as the seal: O-ring should be 11.6 x 1.9 and the grommet separate.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://spareto.com/products/ajusa-seal-ring-injector/16096900",
+     "title": "Ajusa 16096900",
+     "where": "size list on the product page",
+     "says": "O-ring 11.6 / 7.8 / 1.9",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "fuel_pressure_regulator",
+   "shape": "Round can with a rolled rim in the middle, a smaller round top part above the rim holding the O-ring spigot, a flat two-ear plate at the rim, a small vacuum stub slanting out of the side and a return pipe bent 90 degrees at the far end. Two M6 flange bolts go through the ears into a matching two-ear plate on the rail.",
+   "differs_from_model": "Form can be checked against F-112.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n255_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-112, figure 05U0FX-168",
+     "says": "regulator taken off the pipe",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "F-113, figure 05U0FX-173",
+     "says": "fuel pipe, injectors and regulator from the side",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "spring_retainers_upper",
+   "shape": "Thick flat-topped washer with a tapered centre hole and a shorter, narrower hub below that locates inside the spring.",
+   "differs_from_model": "Model form agrees.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n66_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-40, figure 05U0BX-099",
+     "says": "exploded cylinder head",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "spring_seats_lower",
+   "shape": "Plain flat ring, separate from the stem seal. Its hole is large, nearly the spring inside diameter.",
+   "differs_from_model": "Model ring hole is 12.8; the drawn hole is wider, about 60 percent of the outside.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n66_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-40, figure 05U0BX-099",
+     "says": "exploded cylinder head",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "intake_valve_guides",
+   "shape": "As the exhaust guide, with the lower third tapering in towards the port. Two lines round the body mark the groove and the start of the taper.",
+   "differs_from_model": "Taper is already modelled. Which guide B-40 shows is not stated.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n66_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-40, figure 05U0BX-099",
+     "says": "exploded cylinder head",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "thermostat_housing_oring",
+   "shape": "One round O-ring between the round neck flange of the thermostat case and the head.",
+   "differs_from_model": "No size found.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n66_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata workshop manual",
+     "where": "B-40, figure 05U0BX-099",
+     "says": "exploded cylinder head",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  }
+ ],
+ "conflicts": [
+  {
+   "part": "cylinder_block",
+   "dimension": "bore_pitch",
+   "what": "Model 85.5. Elring gasket photo 86.1; Corteco 85.7 to 86.1; Reinz 85.2 to 86.1; Payen 84.9 to 86.4; intake gasket photo 86.5.",
+   "resolution": "Likely 86 +/-0.5 from photos only. No printed figure found; not my group, so reported and not claimed."
+  },
+  {
+   "part": "hydraulic_lifters",
+   "dimension": "diameter",
+   "what": "Kolbenschmidt lists 27; Febi, INA and Elgin 30.",
+   "resolution": "Keep 30. 27 may be an inner feature."
+  },
+  {
+   "part": "exhaust_valve_guides",
+   "dimension": "length",
+   "what": "Metelli 48.6, GSC 45.09.",
+   "resolution": "48.6 used: Metelli lists the Mazda number. Unsettled."
+  },
+  {
+   "part": "head_gasket",
+   "dimension": "thickness",
+   "what": "Tightened 1.2 +/-0.1 (sister engine), Elring 1.26, Ajusa 1.4, Corteco 1.5, Herth+Buss 1.6; model 1.0.",
+   "resolution": "1.2 for a fitted gasket. Higher figures are most likely before tightening."
+  },
+  {
+   "part": "water_pump",
+   "dimension": "impeller",
+   "what": "Factory and Graf/Metelli 75 mm with 6 vanes; Optimal 71 mm; Blue Print, Freccia, Herth+Buss 7 vanes.",
+   "resolution": "Keep the factory 75 and 6."
+  },
+  {
+   "part": "water_pump",
+   "dimension": "hub_shape",
+   "what": "Aisin round disc; SKF, Optimal, Dolz, Blue Print three-lobed plate.",
+   "resolution": "Maker differences. Original not seen new."
+  },
+  {
+   "part": "cam_seals",
+   "dimension": "width",
+   "what": "Four makers 7, Corteco 8.",
+   "resolution": "Use 7."
+  },
+  {
+   "part": "intake_valve_springs",
+   "dimension": "free_length",
+   "what": "Sister turbo engine 47.2 maximum; MX-5 manual 48.0 / 48.3.",
+   "resolution": "Keep the MX-5 figures. Shows springs may differ slightly, so wire and coils stay INFERRED."
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "chamber_volume",
+   "what": "Sister form 37.2 minimum. A tuner figure of 39 was seen only in a search result.",
+   "resolution": "37.2 with a 1.2 gasket leaves about 4.3 cm3 for the piston crown at 9.4:1."
+  },
+  {
+   "part": "throttle_water_hose",
+   "dimension": "bore",
+   "what": "Model 14.5 bore and 19.6 outside, read from engine bay photos. Factory views give coolant pipes of 8 to 9 outside and a hose of about 15.",
+   "resolution": "Use 8.5 / 15: two factory views with a known scale beat an unscaled photo."
+  },
+  {
+   "part": "fuel_injectors",
+   "dimension": "length",
+   "what": "Other sellers quote 62 to 75 for aftermarket Denso types, seen only in search results.",
+   "resolution": "75 +/-11 stays INFERRED."
+  },
+  {
+   "part": "throttle_position_sensor",
+   "dimension": "version",
+   "what": "Maker photos of the manual gearbox part show a squarish flat switch; F-94 shows a tall box with no gearbox named.",
+   "resolution": "Both are square-cornered, so the round disc is wrong either way. Exact size needs a measured part."
+  }
+ ],
+ "not_found": [
+  {
+   "part": "valve_keepers",
+   "what": "angle, length, groove form",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "spring_retainers_upper",
+   "what": "measured outside diameter and thickness",
+   "looked": "Supertech, GSC and shop listings give part codes only"
+  },
+  {
+   "part": "valve_guide_clips",
+   "what": "wire size and outside diameter",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "head_bolt_washers",
+   "what": "outside diameter and thickness",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "cam_bearing_caps",
+   "what": "width, height, bolt spacing in print",
+   "looked": "manual torque and exploded pages only show form"
+  },
+  {
+   "part": "cam_cover_baffles",
+   "what": "any size",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "pcv_valve",
+   "what": "length, stem sizes, grommet hole",
+   "looked": "search gives part numbers only; flyinmiata not fetched"
+  },
+  {
+   "part": "breather_hose",
+   "what": "bore and length",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "thermostat_housing",
+   "what": "any size of cover or hose neck",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "thermostat_case",
+   "what": "any size",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "thermostat_housing_oring",
+   "what": "size",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "rear_water_outlet_cover",
+   "what": "any size",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "water_pump_pulley",
+   "what": "printed outside diameter and offset",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "throttle_body_gasket",
+   "what": "thickness",
+   "looked": "no 1.6 listing with sizes"
+  },
+  {
+   "part": "idle_air_control_valve",
+   "what": "printed sizes",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "air_valve",
+   "what": "printed sizes",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "throttle_dashpot",
+   "what": "any size",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "fuel_pressure_regulator",
+   "what": "printed sizes",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "fuel_injectors",
+   "what": "printed length of Denso 195500-1970",
+   "looked": "listings give only the part number"
+  },
+  {
+   "part": "fuel_rail_insulators",
+   "what": "size",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "intake_manifold",
+   "what": "plenum volume, runner bore and length",
+   "looked": "spareto by Mazda number, factory manual, web search"
+  },
+  {
+   "part": "cylinder_head",
+   "what": "water jacket form and wall thickness; no sectioned B6 head or block picture found",
+   "looked": "two web searches; forums that refuse scripts not opened"
+  }
+ ],
+ "leads": [
+  {
+   "url": "https://hpsperformanceproducts.com/products/hps-silicone-ancillary-bypass-coolant-hose-kit-90-93-mazda-miata-na6-mx5-57-2155",
+   "about": "NA6 small coolant hose kit replacing B61P-13-681B, 682A, 691A and 15-261A. Page refused with 429, left alone.",
+   "note": "search result or unread page only; not evidence"
+  },
+  {
+   "url": "https://jdm-car-parts.com/products/kameari-bead-type-metal-head-gasket-for-mazda-b6-dohc-engine",
+   "about": "B6 DOHC gasket bore and thickness table. Refused with 429.",
+   "note": "search result or unread page only; not evidence"
+  },
+  {
+   "url": "https://www.cylinder-heads.com/product/mazda-miata-1-6-dohc-cylinder-head-1990-1995-casting-b660/",
+   "about": "B660 head photos. Certificate expired, not opened.",
+   "note": "search result or unread page only; not evidence"
+  },
+  {
+   "url": "https://autos.yahoo.com/watch-mazda-miata-engine-dismantled-141306027.html",
+   "about": "Film of a B6ZE being taken apart; may show ports and head inside. Not watched.",
+   "note": "search result or unread page only; not evidence"
+  },
+  {
+   "url": "https://archive.org/details/mazda-miata-na-6-service-manuals",
+   "about": "More NA6 manuals; may repeat sizes.",
+   "note": "search result or unread page only; not evidence"
+  },
+  {
+   "url": "https://www.vividracing.com/supertech-titanium-retainers-set-mini-r53-mazda-dohc-miata-toyota-3sgte-p-156392451.html",
+   "about": "Retainer RET-TS60/MA2 fits the B6 DOHC. A maker data sheet could give the outside diameter.",
+   "note": "search result or unread page only; not evidence"
+  }
+ ]
+}

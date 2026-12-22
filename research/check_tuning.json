@@ -1,0 +1,2497 @@
+{
+ "meta": {
+  "date": "2026-12-22",
+  "file_checked": "research/tuning.json",
+  "counts": {
+   "confirmed": 189,
+   "corrected": 19,
+   "overstated": 23,
+   "wrong": 9,
+   "could_not_open": 5,
+   "total": 245
+  },
+  "path_format": "mods/<mod id>/<field>[index]; myths[n], conflicts[n], not_found[n] index the top-level lists",
+  "method": "Each cited page was opened by script and read by the checker. A null correct_value means no change. rating_should_be is null where the record type has no rating (products, procedures, verdict text). \"confirmed\" means the source says it, not that the claim is proven; seller figures stay seller claims.",
+  "not_opened": [
+   "forums.comscc.org (403)",
+   "flyinmiata.com (429)",
+   "racingbeat.com pages (403)",
+   "YouTube speech (only titles and descriptions read)"
+  ],
+  "not_itemised": []
+ },
+ "items": [
+  {
+   "path": "mods/base_timing/procedure[0]",
+   "claim": "Warm the engine fully and switch every accessory off.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "Section B, tune-up: engine warmed up first, all accessories off.",
+   "note": "Read in the OCR text of the archive.org scan."
+  },
+  {
+   "path": "mods/base_timing/procedure[1]",
+   "claim": "Join TEN and GND in the diagnosis connector so the ECU holds base timing. Put the timing light on terminal IG-.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "Section B: timing light and tachometer go on terminal IG-; if the special tool is not used, TEN is bridged to GND. The manual also warns not to ground the separate blue 1-pin power connector (it blows the 20 A wiper fuse) and that a wrong connection at the plug causes a malfunction.",
+   "note": "Read in the OCR text of the archive.org scan."
+  },
+  {
+   "path": "mods/base_timing/procedure[2]",
+   "claim": "Check idle first, then read the yellow pulley mark against the lower belt cover scale.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "Section B: idle is checked first, then the yellow pulley mark against the lower belt cover.",
+   "note": "Read in the OCR text of the archive.org scan."
+  },
+  {
+   "path": "mods/base_timing/procedure[3]",
+   "claim": "Loosen the crank angle sensor lock bolt, turn the sensor, retighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "Section B: loosen lock bolt, turn sensor, tighten to 19-25 N·m.",
+   "note": "Read in the OCR text of the archive.org scan."
+  },
+  {
+   "path": "mods/base_timing/procedure[4]",
+   "claim": "Take the jumper out and check that timing advances as revs rise.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "Section B: remove tool or jumper, raise revs, check the timing advances.",
+   "note": "Read in the OCR text of the archive.org scan."
+  },
+  {
+   "path": "mods/base_timing/specs[0]",
+   "claim": "Factory base timing: 10 ± 1 ° BTDC",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "10° ± 1° BTDC, given in the pre-delivery list, tune-up section and fault-finding tables.",
+   "note": ""
+  },
+  {
+   "path": "mods/base_timing/specs[1]",
+   "claim": "Sensor lock bolt: 19-25 N·m",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "what_the_source_says": "19-25 N·m (14-19 ft-lb).",
+   "note": ""
+  },
+  {
+   "path": "mods/base_timing/specs[2]",
+   "claim": "Settings used by owners and shops: 14 ° BTDC",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://sccasupertouring.com/threads/mazda-miata-1-6l-dyno-results-two-cars.17925",
+   "what_the_source_says": "One car in the dyno thread was best at 14°, a tuner had a race 1.6 at 14° and a shop sets 14° in its header package.",
+   "note": ""
+  },
+  {
+   "path": "mods/base_timing/gain",
+   "claim": "Between a small loss and about 2 hp. One 1990 car lost power at 8, 12, 14 and 16° compared with 10°. The other was best at 14° and lost a couple of hp either side.",
+   "verdict": "corrected",
+   "correct_value": "Same numbers, but two worn race cars, not road cars; only car 43 had the cone filter. The 100 to 105 hp step came from leaning the air meter, not from timing. The 10° reference is implied, not stated.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://sccasupertouring.com/threads/mazda-miata-1-6l-dyno-results-two-cars.17925",
+   "what_the_source_says": "Both cars are Spec Miata race cars. Car 43 (192,000 miles, home-made kinked exhaust) had a cheap cone filter; car 39 (120,000 miles) had an intake ducted under the air meter. Car 43 only reached 105 hp after its air meter was leaned.",
+   "note": "Wheel figures (Dynojet)."
+  },
+  {
+   "path": "mods/base_timing/risks[0]",
+   "claim": "On boost, going from 10° to 12° gave more torque but not more power, and knock came back under long load, so the car went back to 10°.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/7/",
+   "what_the_source_says": "10° to 12° raised torque, not peak power; knock returned on long pulls and they went back to 10°.",
+   "note": "The same test also dropped boost by about 1 psi and exhaust temperature by over 30 °C."
+  },
+  {
+   "path": "mods/base_timing/verdict",
+   "claim": "Free and reversible, but the measured gain is small and not certain. The common \"9 bhp\" type of claim was not supported by any dyno sheet we opened. Do it on a dyno or not at all if the engine is boosted.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sccasupertouring.com/threads/mazda-miata-1-6l-dyno-results-two-cars.17925",
+   "what_the_source_says": "The dyno sheets in the thread show only small changes from timing.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/products[0]",
+   "claim": "Pipercross | Performance air intake kit | PK108 | NA 1.6 only, 1989-1997 | €144",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-16-pipercross-performance-air-intake-kit/",
+   "what_the_source_says": "1989-97 NA 1.6 only; PK108; €144.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/products[1]",
+   "claim": "Jackson Racing | Cold air induction (California exemption only, not a shop page) | 1994 and older Miata 1.6 and 1.8",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-344.pdf",
+   "what_the_source_says": "Order D-344: cold air induction for 1994 and older Miata, 1.6 and 1.8.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/procedure[0]",
+   "claim": "Replaces the factory air box and intake pipe. The factory air flow meter stays.",
+   "verdict": "corrected",
+   "correct_value": "Second sentence is an inference, not on the page.",
+   "rating_should_be": "INFERRED",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-16-pipercross-performance-air-intake-kit/",
+   "what_the_source_says": "The page says the kit replaces the air box and pipe. It does not say the air flow meter stays.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/specs[0]",
+   "claim": "Claimed extra flow: up to 100 CFM",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-16-pipercross-performance-air-intake-kit/",
+   "what_the_source_says": "Up to 100 CFM is seller text; no test shown.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/gain",
+   "claim": "No measured gain for the filter alone was found. A Japanese owner says header, muffler and cone filter together did little next to an ECU tune.",
+   "verdict": "corrected",
+   "correct_value": "Keep the claim, change the source to romtune/kouka.html.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/kouka.html",
+   "what_the_source_says": "The statement that header, muffler and cone filter did little beside a ROM tune is on kouka.html, not on the cited effect.html.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/legal",
+   "claim": "The Jackson cold-air kit has a California exemption for 1994 and older Miata 1.6 and 1.8.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-344.pdf",
+   "what_the_source_says": "Exempt for 1994 and older. The order is void if the engine is tuned away from factory settings.",
+   "note": ""
+  },
+  {
+   "path": "mods/afm_delete/products[0]",
+   "claim": "AMP Engine Management | MSPNP2 (can run without the AFM) | MM9093 | 1990-1993 1.6, manual gearbox",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "MM9093 for 1990-93 1.6, manual gearbox only. No price on the page.",
+   "note": ""
+  },
+  {
+   "path": "mods/afm_delete/procedure[1]",
+   "claim": "Fit an intake air temperature sensor and wire it to the old meter plug, pins 1 and 6 on this ECU.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "Open-element GM sensor on the old meter plug, pins 1 and 6.",
+   "note": ""
+  },
+  {
+   "path": "mods/afm_delete/procedure[2]",
+   "claim": "On a turbo car the sensor goes after the turbo and intercooler.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "Sensor after turbo and intercooler.",
+   "note": ""
+  },
+  {
+   "path": "mods/afm_delete/gain",
+   "claim": "3 to 5 hp",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "3-5 hp is the ECU maker's own statement, no test conditions.",
+   "note": ""
+  },
+  {
+   "path": "mods/afm_delete/risks[0]",
+   "claim": "The factory ECU measures air with this meter, so it cannot simply be left out.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "Removal is only described together with a replacement ECU. The inference is fair.",
+   "note": ""
+  },
+  {
+   "path": "mods/afm_delete/verdict",
+   "claim": "Worth doing once you already have a tunable ECU. A dyno test on a race 1.6 also showed a further gain without it, but gave no number in the text. Not worth buying an ECU for on its own.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://improvedtouring.com/posts/273189/",
+   "what_the_source_says": "The tuner says more was gained without the meter, no figure, tune unfinished.",
+   "note": ""
+  },
+  {
+   "path": "mods/header/products[0]",
+   "claim": "Racing Beat | Header, 304 stainless, 4-1 | 56005 | 1990-93 1.6, manual gearbox | $579.69",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Racing-Beat-Header-56005.html",
+   "what_the_source_says": "56005, 1990-93 1.6 manual, $579.69.",
+   "note": ""
+  },
+  {
+   "path": "mods/header/products[1]",
+   "claim": "SkidNation | Stainless exhaust manifold, 4-2-1 | PP-KW-010 | NA 1.6 only; page showed out of stock | €249",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-mk1-16-stainless-exhaust-manifold/",
+   "what_the_source_says": "NA 1.6 only, €249, out of stock.",
+   "note": ""
+  },
+  {
+   "path": "mods/header/products[2]",
+   "claim": "Jackson Racing | Header, ceramic coated (California exemption only) | 50HD9000 | 1.6; the 1.8 number is 50HD9094",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-344-1.pdf",
+   "what_the_source_says": "D-344-1 lists 50HD9000 for the 1.6 and 50HD9094 for the 1.8.",
+   "note": ""
+  },
+  {
+   "path": "mods/header/procedure[0]",
+   "claim": "Order two manifold gaskets with the Racing Beat part.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Racing-Beat-Header-56005.html",
+   "what_the_source_says": "Two gaskets are required.",
+   "note": ""
+  },
+  {
+   "path": "mods/header/specs[0]",
+   "claim": "Racing Beat primary / secondary tube: 1.5 / 2.0 in OD",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Racing-Beat-Header-56005.html",
+   "what_the_source_says": "1.5 in primaries, 2.0 in secondaries.",
+   "note": ""
+  },
+  {
+   "path": "mods/header/gain",
+   "claim": "About 10 hp together with 14° timing (115 to 125 PS)",
+   "verdict": "overstated",
+   "correct_value": "Shop figure is right and correctly labelled. Wrong: \"Gives no number\" for Racing Beat; its text says a 1.6 dyno result exists elsewhere.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-SG125/LTP-NA-16-SA-1M",
+   "what_the_source_says": "The Racing Beat text describes over 200 chassis-dyno runs, a final check on a 1990 Miata, and points to a dyno result page for the 1600 header. SG125: 115 PS engine to about 125 PS with 14°, only when SPS fits it.",
+   "note": "racingbeat.com returned 403, so the actual number is unread."
+  },
+  {
+   "path": "mods/header/legal",
+   "claim": "The Jackson 50HD9000 header has a California exemption for the 1990-95 Miata. The Racing Beat part keeps the emissions devices, but we saw no exemption number for it.",
+   "verdict": "wrong",
+   "correct_value": "Racing Beat has exemption D-450-2 for the 1990-93 1.6, listed for part numbers 56000 and 56010. 56005 is not listed there, so its status must be asked. The Jackson D-344-1 part is right.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-450-2.pdf",
+   "what_the_source_says": "CARB order D-450-2 (Sept 2000) exempts the Racing Beat header for the 1990-93 1.6 under part numbers 56000 (coated) and 56010 (stainless). 56005 is not in that table.",
+   "note": "Part numbers read from the page scan itself. Both orders lapse if timing is moved from factory, so a header plus 14° is not covered."
+  },
+  {
+   "path": "mods/header/verdict",
+   "claim": "A sound base for later work, but no before-and-after dyno run on a 1.6 was found. Expect single-digit gains until the ECU is tuned.",
+   "verdict": "overstated",
+   "correct_value": "A maker dyno test on a 1.6 exists but we could not open it. \"Single-digit gains until tuned\" has no source.",
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Racing-Beat-Header-56005.html",
+   "what_the_source_says": "The maker says it dyno-tested on a 1990 Miata and points to a result page.",
+   "note": ""
+  },
+  {
+   "path": "mods/exhaust_system/specs[0]",
+   "claim": "Exhaust bore the shop asks for with its packages: 55 or more mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-SG125/LTP-NA-16-SA-1M",
+   "what_the_source_says": "55 mm or more is asked for to reach full power.",
+   "note": ""
+  },
+  {
+   "path": "mods/exhaust_system/gain",
+   "claim": "137 to 155 rwhp on a turbo 1.6",
+   "verdict": "could_not_open",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://forums.comscc.org/viewtopic.php?p=6045",
+   "what_the_source_says": "forums.comscc.org answered HTTP 403 (refuses automated readers). Not retried.",
+   "note": "137 and 155 rwhp not checked."
+  },
+  {
+   "path": "mods/exhaust_system/verdict",
+   "claim": "Matters a lot on a turbo car. On a natural engine the only figures we found are unsourced estimates.",
+   "verdict": "could_not_open",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://forums.comscc.org/viewtopic.php?p=6045",
+   "what_the_source_says": "forums.comscc.org answered HTTP 403 (refuses automated readers). Not retried.",
+   "note": "\"Matters a lot on a turbo car\" rests only on that thread. MotoIQ is about intake pipe, not exhaust."
+  },
+  {
+   "path": "mods/ecu_rom/specs[0]",
+   "claim": "Stock fuel cut: 7200 rpm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "Stock ROM cuts at 7200 rpm.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_rom/gain",
+   "claim": "156 to 171 PS",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "156 PS on the stock ROM, 170.8 PS at 7170 tuned, same car.",
+   "note": "Add: chassis dyno, wheel or crank not stated; a 1991 car on premium fuel; the best of eight ROMs tried."
+  },
+  {
+   "path": "mods/ecu_rom/risks[0]",
+   "claim": "This owner fears lash adjuster trouble above 8000-8200 rpm and sets the limiter at 7900.",
+   "verdict": "corrected",
+   "correct_value": "Change the source to romtune/kouka.html.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/kouka.html",
+   "what_the_source_says": "The 7900 limiter and the fear of lash adjusters at 8000-8200 are on kouka.html, not effect.html.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_rom/verdict",
+   "claim": "Strong evidence that the stock map holds back a modified engine. It says little about an otherwise stock one, where the same owner only reports a better feel. No seller of a chip for the US 1990 ECU was confirmed.",
+   "verdict": "overstated",
+   "correct_value": "He claims a real high-rev gain on a stock 1.6, not just feel, but without a 1.6 dyno sheet.",
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/kouka.html",
+   "what_the_source_says": "The owner writes that on a fully stock NA6 the ROM alone removes the drop after 6500 rpm and makes 7800-8000 usable, and quotes two other owners. No dyno sheet of a stock 1.6 is shown; the only stock-engine ROM dyno on the site is a 1.8 automatic (106.3 to 117.4 PS).",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_standalone/products[0]",
+   "claim": "AMP Engine Management | MSPNP2 | MM9093 | 1990-1993 1.6, manual gearbox",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "1990-93 1.6, manual only.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_standalone/products[1]",
+   "claim": "Motorsport Electronics | ME221 plug-in ECU | 1.6 and 1.8, 1989-2005 | €939",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-me221-plug-in-ecu/",
+   "what_the_source_says": "€939; NA/NB 1989-2005, 1.6 and 1.8, version chosen by year.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_standalone/procedure[1]",
+   "claim": "Check base timing with a light before driving. Lock the ECU to 10° and set it with the sensor or the trigger angle.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "Timing check is mandatory; ECU fixed at 10° BTDC.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_standalone/specs[0]",
+   "claim": "1.6 throttle sensor: switch type",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-me221-plug-in-ecu/",
+   "what_the_source_says": "1.6 has a switch-type sensor; variable one advised.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_standalone/gain",
+   "claim": "About +6.6 whp and +5.5 lb-ft at the top, about +9 lb-ft low down",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "http://improvedtouring.com/posts/273189/",
+   "what_the_source_says": "+6.6 whp, +5.5 lb-ft at the top, about +9 lb-ft low, air meter kept, 14° base; the writer sells and tunes the unit.",
+   "note": ""
+  },
+  {
+   "path": "mods/ecu_standalone/risks[0]",
+   "claim": "A shipped base map can run lean on a modified engine. One race car was lean out of the box.",
+   "verdict": "corrected",
+   "correct_value": "Post 23, not 28; engine size not stated.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "http://improvedtouring.com/posts/273189/",
+   "what_the_source_says": "The remark is in post 23 by the owner of a \"pretty fully built\" ITA race car. That page does not say it is a 1.6.",
+   "note": "applies should be \"unclear\"."
+  },
+  {
+   "path": "mods/ecu_standalone/verdict",
+   "claim": "The best-supported power part on this list for a natural 1.6, and it is what makes cams, throttles or boost worth doing.",
+   "verdict": "overstated",
+   "correct_value": "One measured 1.6 test, by the person selling the ECU. \"Best-supported\" is relative; say so.",
+   "rating_should_be": null,
+   "source_url": "https://improvedtouring.com/posts/273189/",
+   "what_the_source_says": "The support is one tuner-seller's dyno test on a race 1.6 (+6.6 whp).",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_18/procedure[0]",
+   "claim": "The early 1.8 (NA8 Series 1) injectors are the same size with the same plug, so they swap directly.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/injector/injector.html",
+   "what_the_source_says": "NA8 Series 1 injectors, same size and plug, about 15 minutes.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_18/procedure[1]",
+   "claim": "Change the fuel constant in the ECU, or it runs very rich.",
+   "verdict": "overstated",
+   "correct_value": "Sources disagree. Recalibration is the safe advice.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/2/",
+   "what_the_source_says": "The Japanese owner says it runs very rich and needs recalibration. MotoIQ ran 1.8 injectors on the factory ECU: a little richer on boost, fine at part throttle, and left them in.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_18/specs[0]",
+   "claim": "Stock injector duty at 8000 rpm, about 170 PS: about 95 %",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/injector/injector.html",
+   "what_the_source_says": "14.2 of 15.0 ms at 8000 rpm, about 95%.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_18/specs[1]",
+   "claim": "Duty after the swap: about 80 %",
+   "verdict": "corrected",
+   "correct_value": "About 80% after swap AND recalibration.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/injector/injector.html",
+   "what_the_source_says": "About 80% was reached with the larger injectors after the ROM was recalibrated.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_18/gain",
+   "claim": "No power gain by itself",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/injector/injector.html",
+   "what_the_source_says": "No gain by itself in either test.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_18/verdict",
+   "claim": "A sensible cheap step when injector duty is the limit. It does nothing for a mild engine.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/injector/injector.html",
+   "what_the_source_says": "Useful when duty is the limit.",
+   "note": "Mod-level VERIFIED is generous; only the no-gain point has two sources."
+  },
+  {
+   "path": "mods/injectors_large/products[0]",
+   "claim": "DeatschWerks | Flow-matched injector set, 350 to 1000 cc/min | 1989-2005 NA and NB; 1.6 not tested separately on the page | €549-699",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-mk1-mk2-deatschwerks-fuel-injectors/",
+   "what_the_source_says": "1989-2005 NA/NB; €549-699; 1.6 not named separately.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_large/risks[0]",
+   "claim": "Injectors can cap a turbo 1.6 before the turbo does.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://targamiata.com/diary.php?UID=520",
+   "what_the_source_says": "Stock 110,000-mile 1.6 with Flyin' Miata kit and 2554 turbo, power limited by injectors.",
+   "note": ""
+  },
+  {
+   "path": "mods/fuel_pressure_rising/specs[0]",
+   "claim": "Fuel pressure rise used: about 10 per psi of boost psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/",
+   "what_the_source_says": "About 10 psi per psi of boost from a 43 psi base.",
+   "note": ""
+  },
+  {
+   "path": "mods/fuel_pressure_rising/legal",
+   "claim": "The Moss/Jackson supercharger kit was approved in California with its own regulator.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "D-453-1 lists a regulator as part of the kit.",
+   "note": ""
+  },
+  {
+   "path": "mods/fuel_pressure_rising/verdict",
+   "claim": "The old way to feed low boost. It worked on a 163 hp test engine. A programmable ECU does the job better.",
+   "verdict": "overstated",
+   "correct_value": "It ran, but with fuel pressure high enough to threaten pump and hoses. A fire and lean-out risk that the file omits.",
+   "rating_should_be": null,
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/",
+   "what_the_source_says": "The 100 psi gauge was pegged before 6 psi boost. They feared pump failure and burst lines, changed every fuel hose to 250 psi hose and turned the boost down.",
+   "note": "Safety omission."
+  },
+  {
+   "path": "mods/cam_mild/products[0]",
+   "claim": "Piper (SPS Motorsport) | NA 1.6 Stage 1 cams | MAZMX16BLANKS-3701204 (5209/5210) | NA 1.6; made to run on the original hydraulic lifters | €869",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/saugmotoren/1267/nockenwellen-na-1-6-sauger-stage-1",
+   "what_the_source_says": "€869; Stage 1 on original hydraulic lifters.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/products[1]",
+   "claim": "JUN Auto | B6-ZE cam, 256°, 9.0 mm | 1004M-Z001 intake / 1004M-Z101 exhaust | B6-ZE with hydraulic lifters | ¥48,000 each",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://junauto.co.jp/products/camshaft/b6.en.html",
+   "what_the_source_says": "256°, 9.0 mm, hydraulic lifters, ¥48,000 each.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/products[2]",
+   "claim": "Kelford | 203-A cam set | 203-A | 1989-97 MX-5 B6 per page | A$974.05",
+   "verdict": "wrong",
+   "correct_value": "Does not belong under \"mild cams on the hydraulic lifters\". Number, fitment and price are right.",
+   "rating_should_be": null,
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-a-camshaft-set-for-323-b6-na-256",
+   "what_the_source_says": "The page describes a hill climb/rally cam for well-built competition engines, 10:1 or more, with side drafts or runner injection. Nothing about hydraulic lifters or springs.",
+   "note": "A buyer with a stock 9.4:1 engine would be misled."
+  },
+  {
+   "path": "mods/cam_mild/products[3]",
+   "claim": "Web Cam | Grind 824 and 505/1397, hard-weld on your cores | 824; 505/1397 | 1.6; stock springs OK per the maker | $1165 per set",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+   "what_the_source_says": "$1165 per set, stock springs fine, needs programmable injection, not for pollution-controlled cars. Price list effective Dec 2026.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/procedure[0]",
+   "claim": "Check that the lobes clear the head all the way round before fitting the belt.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://junauto.co.jp/products/camshaft/b6.en.html",
+   "what_the_source_says": "JUN: head may need trimming. SPS: at least 0.6 mm on Stage 2.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/procedure[1]",
+   "claim": "Set base timing again after any work on the cam that drives the angle sensor.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "http://www.oocities.org/race_miata/mymod/camgears.htm",
+   "what_the_source_says": "On the 1.6 the intake cam drives the angle sensor, so ignition moves with it.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/specs[0]",
+   "claim": "Kelford 203-A: 256 / 250 advertised, 8.60 / 8.60 lift °, mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-a-camshaft-set-for-323-b6-na-256",
+   "what_the_source_says": "256/250, 8.60/8.60 mm, 216/210° at 1 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/specs[1]",
+   "claim": "JUN 256/264/272: 9.0 lift on all three mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://junauto.co.jp/products/camshaft/b6.en.html",
+   "what_the_source_says": "9.0 mm on all three.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/specs[2]",
+   "claim": "Web 824: 0.309 / 0.309 lift, 220 / 226 advertised in, °",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+   "what_the_source_says": "0.309 in, 220/226 advertised.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/gain",
+   "claim": "About +12 PS over header and ECU (133 to up to 145 PS)",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-SG133/LTP-NA-16-SA-2M",
+   "what_the_source_says": "SG133 is 133 PS; SG145 is up to 145 PS with cams of unnamed grade.",
+   "note": "Seller package figures."
+  },
+  {
+   "path": "mods/cam_mild/risks[0]",
+   "claim": "Web Cam says its grinds are not for cars with emissions controls and need programmable injection.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+   "what_the_source_says": "Maker notes say this.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/legal",
+   "claim": "Web Cam states its grinds are not meant for pollution-controlled vehicles.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+   "what_the_source_says": "Maker note.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_mild/verdict",
+   "claim": "Works, but only after exhaust and ECU. An experienced NA6 owner calls stock cams best if the engine keeps its 7200 rpm limit.",
+   "verdict": "overstated",
+   "correct_value": "\"Only after exhaust and ECU\" holds for Web Cam, not for the Piper Stage 1 as sold.",
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/saugmotoren/1267/nockenwellen-na-1-6-sauger-stage-1",
+   "what_the_source_says": "Piper Stage 1 page: suited to tame builds where a changed ECU is not necessarily fitted. The Japanese owner does call stock cams best at a 7200 limit.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/products[0]",
+   "claim": "Kelford | 203-C cam set | 203-C | 1989-97 MX-5 B6 per page; needs the KVS25NEO spring kit",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-c-camshaft-set-for-323-b6-na-272",
+   "what_the_source_says": "272/264; must use KVS25NEO springs.",
+   "note": "The page also shows A$974.05, which the file leaves out."
+  },
+  {
+   "path": "mods/cam_hot/products[1]",
+   "claim": "Kelford | 203-B cam set | 203-B | 1989-97 MX-5 B6 per page | A$974.05",
+   "verdict": "corrected",
+   "correct_value": "Numbers and price right; it is a street cam, milder in purpose than 203-A as the maker describes them.",
+   "rating_should_be": null,
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-b-camshaft-set-for-323-b6-na-264",
+   "what_the_source_says": "Described as a stage 2 high-performance street cam. No spring kit is named.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/products[2]",
+   "claim": "Piper (SPS Motorsport) | NA 1.6 Stage 2 cams with 16 springs | NW-NA-16-SA-S2 | NA 1.6 natural engines | €1,459",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/saugmotoren/1268/nockenwellenset-na-1-6-sauger-stage-2",
+   "what_the_source_says": "€1,459, 16 springs, NA 1.6.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/products[3]",
+   "claim": "Piper (SPS Motorsport) | NA 1.6 Turbo Stage 2 cams with 16 springs | NW-NA-16-TU-S2 | NA 1.6 turbo | €1,459",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/turbomotoren/1283/nockenwellenset-na-1-6-turbo-stage-2",
+   "what_the_source_says": "€1,459, 16 springs, NA 1.6 turbo.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/products[4]",
+   "claim": "SPS Motorsport | Stage 3 set with springs and buckets | NW-NAB-16-SATU-S3 | NA and NB 1.6, natural or turbo | €1,933.38",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/Camshaft-set-MX-5-NA-NB-1-6L-naturally-aspirated-Turbo-Stage-3/NW-NAB-16-SATU-S3",
+   "what_the_source_says": "€1,933.38, springs and buckets included.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/procedure[0]",
+   "claim": "Fit the springs named for the cam. They are not optional here.",
+   "verdict": "overstated",
+   "correct_value": "True for 203-C and Piper Stage 2; not stated for 203-B.",
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/saugmotoren/1268/nockenwellenset-na-1-6-sauger-stage-2",
+   "what_the_source_says": "Springs are required for 203-C and the Piper Stage 2 set. The 203-B page says nothing on springs.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/procedure[1]",
+   "claim": "Turn the cam by hand and check at least 0.6 mm to the head everywhere.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/saugmotoren/1268/nockenwellenset-na-1-6-sauger-stage-2",
+   "what_the_source_says": "0.6 mm minimum, otherwise damage.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/specs[0]",
+   "claim": "Kelford 203-B: 264 / 256, 9.00 / 9.00 lift °, mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-b-camshaft-set-for-323-b6-na-264",
+   "what_the_source_says": "264/256, 9.00/9.00, 222/216°.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/specs[1]",
+   "claim": "Kelford 203-C: 272 / 264, 10.00 / 9.00 lift °, mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-c-camshaft-set-for-323-b6-na-272",
+   "what_the_source_says": "272/264, 10.00/9.00, 230/222°.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/specs[2]",
+   "claim": "Factory duration for comparison: 236 / 248 °",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/cam/cam.html",
+   "what_the_source_says": "236 intake, 248 exhaust.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/gain",
+   "claim": "183.8 PS at 7805 rpm",
+   "verdict": "corrected",
+   "correct_value": "Add \"high-compression pistons\" to the conditions.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "183.8 PS at 7805, 19.6 kgm, four throttles, high-compression pistons.",
+   "note": "Chassis dyno in PS; wheel or crank not stated."
+  },
+  {
+   "path": "mods/cam_hot/risks[0]",
+   "claim": "Idle can turn rough.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/nockenwellen/saugmotoren/1268/nockenwellenset-na-1-6-sauger-stage-2",
+   "what_the_source_says": "Slightly uneven idle possible.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_hot/risks[1]",
+   "claim": "Big cams without more revs and a tuned ECU are wasted, in this owner's view.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/gas.html",
+   "what_the_source_says": "Owner opinion, as labelled.",
+   "note": ""
+  },
+  {
+   "path": "mods/valve_springs/products[0]",
+   "claim": "Piper (SPS Motorsport) | Valve spring set, 16 pieces | VSSMAZ16 | NA/NB/NBFL 1.6 and non-VVT 1.8 | €360",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/ventilfedern/4523/piper-ventilfederset-mx-5-na/nb/nbfl-b6-1-6l/1-8l-bp-non-vvt",
+   "what_the_source_says": "€360, 16 pieces, NA/NB/NBFL 1.6.",
+   "note": ""
+  },
+  {
+   "path": "mods/valve_springs/specs[0]",
+   "claim": "Piper installed height: 37.2 mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/ventilfedern/4523/piper-ventilfederset-mx-5-na/nb/nbfl-b6-1-6l/1-8l-bp-non-vvt",
+   "what_the_source_says": "37.2 mm",
+   "note": ""
+  },
+  {
+   "path": "mods/valve_springs/specs[1]",
+   "claim": "Piper solid height: 23.5 mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/ventilfedern/4523/piper-ventilfederset-mx-5-na/nb/nbfl-b6-1-6l/1-8l-bp-non-vvt",
+   "what_the_source_says": "23.5 mm",
+   "note": ""
+  },
+  {
+   "path": "mods/valve_springs/specs[2]",
+   "claim": "Piper rate: 42 N/mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/ventiltrieb/ventilfedern/4523/piper-ventilfederset-mx-5-na/nb/nbfl-b6-1-6l/1-8l-bp-non-vvt",
+   "what_the_source_says": "42 N/mm",
+   "note": ""
+  },
+  {
+   "path": "mods/valve_springs/specs[3]",
+   "claim": "Kibblewhite dual spring lift limit: 0.450 in",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+   "what_the_source_says": "OK to 0.450 in lift",
+   "note": ""
+  },
+  {
+   "path": "mods/valve_springs/verdict",
+   "claim": "Not a power part. Web Cam says its two mild grinds are fine on stock springs; the hotter cams above need these.",
+   "verdict": "overstated",
+   "correct_value": "\"The hotter cams above need these\" is only shown for 203-C, Piper Stage 2 and SPS Stage 3.",
+   "rating_should_be": null,
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-b-camshaft-set-for-323-b6-na-264",
+   "what_the_source_says": "203-B does not name a spring requirement; Web Cam accepts stock springs on its two mild grinds.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_b5_swap/procedure[0]",
+   "claim": "Turn the angle sensor 180°, because the cam slot does not line up.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/cam/cam.html",
+   "what_the_source_says": "Sensor turned 180°.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_b5_swap/procedure[1]",
+   "claim": "Slot the sensor mount if 10° cannot be reached.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/cam/cam.html",
+   "what_the_source_says": "Slotting gave 6° more.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_b5_swap/specs[0]",
+   "claim": "Duration, B5 cam against stock intake: 250 against 236 °",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/cam/cam.html",
+   "what_the_source_says": "250° against 236°.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_b5_swap/gain",
+   "claim": "Stronger above 5000 rpm, weaker low down and at idle",
+   "verdict": "overstated",
+   "correct_value": "The two pages differ on low-rev loss; the later one had a matched ignition map.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/gas.html",
+   "what_the_source_says": "Cam page: impression as stated, from a friend's car. In gas.html the site owner later says a 250° cam with a re-written map was better over the whole range, low revs included.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_b5_swap/verdict",
+   "claim": "A clever junkyard trick from Japan, where the B5 twin-cam was sold. One owner, no measured result.",
+   "verdict": "wrong",
+   "correct_value": "More than one owner, and a measured result exists for a combined build (165.2 PS). The cam alone is not isolated.",
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "Dyno table car G: 1.6, stock bottom end, head work and B5 cam, about 10.3:1, regular fuel: 165.2 PS at 7427, 18.2 kgm.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_gears/products[0]",
+   "claim": "HKS | Slide cam pulley | 22004-AZ001 | B6-ZE and BP-ZE, NA6CE and NA8C",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.hks-power.co.jp/en/product_db/engine/db/34104",
+   "what_the_source_says": "22004-AZ001, B6-ZE and BP-ZE.",
+   "note": "No price on the page."
+  },
+  {
+   "path": "mods/cam_gears/procedure[0]",
+   "claim": "Set the pulleys to zero before tensioning the belt, then move them.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "http://www.oocities.org/race_miata/mymod/camgears.htm",
+   "what_the_source_says": "Zero before tensioning.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_gears/procedure[1]",
+   "claim": "Reset ignition timing if you moved the cam that drives the angle sensor.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "http://www.oocities.org/race_miata/mymod/camgears.htm",
+   "what_the_source_says": "Ignition shifts with the intake cam.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_gears/specs[0]",
+   "claim": "HKS range: ±20, one mark is 2° crank °",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.hks-power.co.jp/en/product_db/engine/db/34104",
+   "what_the_source_says": "±20°, 2° crank per mark.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_gears/gain",
+   "claim": "One owner settled at 0° intake and about 6° exhaust retard by feel",
+   "verdict": "wrong",
+   "correct_value": "1° intake advance / 1° exhaust retard, or 0° / 2° retard, by feel.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "http://www.oocities.org/race_miata/mymod/camgears.htm",
+   "what_the_source_says": "A January 1999 update on the same page withdraws 0/6: the owner no longer knows how they got it and it made the engine run rough. They settled on 1° intake advance and 1° exhaust retard, or 0 and 2 retard.",
+   "note": "The page also warns factory timing leaves little room to move."
+  },
+  {
+   "path": "mods/cam_gears/risks[0]",
+   "claim": "One owner had to enlarge the keyway in the pulley to fit it.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "http://www.oocities.org/race_miata/mymod/camgears.htm",
+   "what_the_source_says": "Keyway opened up slightly.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_porting/procedure[0]",
+   "claim": "One owner smoothed and polished both sets of ports by hand.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/engine/poto.html",
+   "what_the_source_says": "Hand smoothing, slight enlarging, no flow figures.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_porting/gain",
+   "claim": "170.8 PS with port work, skim, 256° cam and ROM together",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "170.8 PS combined result.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_skim/procedure[0]",
+   "claim": "Take about 1.0 mm off the head face.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/engine/gaiyou.html",
+   "what_the_source_says": "1.0 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_skim/procedure[1]",
+   "claim": "Correct the cam timing at adjustable pulleys. The skim retards it by about 2°.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/engine/gaiyou.html",
+   "what_the_source_says": "About 2° late.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_skim/specs[0]",
+   "claim": "Compression after 1.0 mm: about 10.2-10.3 to 1",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/engine/gaiyou.html",
+   "what_the_source_says": "10.2-10.3; 10.22 on the other page.",
+   "note": "The chamber was also polished, which affects the figure."
+  },
+  {
+   "path": "mods/head_skim/specs[1]",
+   "claim": "Practical limit with stock cams: about 11.0 to 1",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/gas.html",
+   "what_the_source_says": "\"Probably\" about 11.0, owner's view.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_skim/risks[0]",
+   "claim": "Raises knock risk and is the wrong direction for boost.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.motorsportmagazine.com/archive/article/april-1991/50/insight-brodie-brittain-racing/",
+   "what_the_source_says": "BBR lowered compression for its 230 bhp version. Fair inference.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_skim/verdict",
+   "claim": "Cheap when the head is already off, for a natural engine only.",
+   "verdict": "overstated",
+   "correct_value": "Add the fuel cost: premium fuel with stock cams.",
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/gas.html",
+   "what_the_source_says": "With stock cams at 10.22:1 this owner needed premium fuel.",
+   "note": "No source gives valve-to-piston clearance after the skim."
+  },
+  {
+   "path": "mods/forged_pistons/products[0]",
+   "claim": "Wiseco | Forged piston set | K554M785 / K554M79 / K554M795 | 1.6 NA and NB; 78.5, 79.0 and 79.5 mm | €859",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "€859, 78.5/79.0/79.5 mm, 1.6 NA and NB.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/products[1]",
+   "claim": "Wiseco | Forged piston set | K554M785 / K554M79 / K554M795 | MX-5 1.6 16V B6 | €665",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.ddesignmotorsport.com/en/mazda-mx-5-16l-16v-b6-forged-pistons-wiseco",
+   "what_the_source_says": "€665, 1.6 16V B6.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/procedure[0]",
+   "claim": "Every size is over the 78.0 mm factory bore, so the block must be bored and honed.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "Manual: bore 78.0 mm. Smallest piston is 78.5 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/specs[0]",
+   "claim": "Compression ratio with these pistons: 8.5 to 1",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "8.5:1 with 36 cc head and 1.1 mm gasket.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/specs[1]",
+   "claim": "Dish volume: 13 cc",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "Both shops show the number.",
+   "note": "Two shops copying Wiseco data count as one source."
+  },
+  {
+   "path": "mods/forged_pistons/specs[2]",
+   "claim": "Compression height: 31.95 mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "Both shops show the number.",
+   "note": "Two shops copying Wiseco data count as one source."
+  },
+  {
+   "path": "mods/forged_pistons/specs[3]",
+   "claim": "Weight, 78.5 mm: 275 g",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "275 g.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/specs[4]",
+   "claim": "Alloy: 2618",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ddesignmotorsport.com/en/mazda-mx-5-16l-16v-b6-forged-pistons-wiseco",
+   "what_the_source_says": "2618.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/risks[0]",
+   "claim": "8.5:1 is lower than the factory 9.4:1. It suits boost and would cost power on a natural engine.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "8.5:1 on the page; the power loss is a fair inference.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_pistons/verdict",
+   "claim": "The right part for serious boost. Two shops list the same numbers.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-1-6-wiseco-forged-pistons/",
+   "what_the_source_says": "Two shops list the same numbers.",
+   "note": "Mod-level VERIFIED is too high."
+  },
+  {
+   "path": "mods/forged_rods/products[0]",
+   "claim": "MaXpeedingRods | 4340 H-beam rods with ARP 2000 bolts | MX5FCRNAB (shop number) | All B6 and BP engines per page | €399",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-forged-connecting-rods/",
+   "what_the_source_says": "€399, all B6/BP.",
+   "note": "The page calls the steel both 3430 and 4340."
+  },
+  {
+   "path": "mods/forged_rods/specs[0]",
+   "claim": "Length: 133 mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-forged-connecting-rods/",
+   "what_the_source_says": "133 mm.",
+   "note": "Both cited pages are the same shop."
+  },
+  {
+   "path": "mods/forged_rods/specs[1]",
+   "claim": "Big end / small end: 48 / 20 mm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-forged-connecting-rods/",
+   "what_the_source_says": "48 and 20 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_rods/specs[2]",
+   "claim": "Weight: 518 average g",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-forged-connecting-rods/",
+   "what_the_source_says": "518 g.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_rods/specs[3]",
+   "claim": "Bolt torque for this rod: 35 N·m",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-forged-connecting-rods/",
+   "what_the_source_says": "35 N·m.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_rods/risks[0]",
+   "claim": "The page advertises \"max 800 hp\". No test is shown.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-mk1-mk2-forged-connecting-rods/",
+   "what_the_source_says": "Seller text, no test.",
+   "note": ""
+  },
+  {
+   "path": "mods/forged_rods/verdict",
+   "claim": "Rods for the 1.6 and 1.8 are sold as the same part. Do them with pistons, not alone. SPS also uses H-beam rods in every turbo build.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/SPS-engine-configurator-for-turbo-engines-NA-NB-NBFL-NC/TKMREV-NA-16-TU-S1",
+   "what_the_source_says": "The SPS turbo configurator has H-beam rods in every NA-NBFL block level.",
+   "note": ""
+  },
+  {
+   "path": "mods/arp_bottom/products[0]",
+   "claim": "ARP | Rod bolt kit | 118-6401 | 1989-2005 1.6 B6 and 1994-2005 1.8 BP | €139",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-arp-rod-bolt-kit/",
+   "what_the_source_says": "118-6401, €139, 1.6 B6 and 1.8 BP.",
+   "note": "The page text calls this same number a main stud kit in one line. The title says rod bolts. No main stud product is listed although the mod is named for them."
+  },
+  {
+   "path": "mods/arp_bottom/specs[0]",
+   "claim": "Rod bolt strength: 190,000 psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-arp-rod-bolt-kit/",
+   "what_the_source_says": "190,000 psi.",
+   "note": ""
+  },
+  {
+   "path": "mods/arp_bottom/specs[1]",
+   "claim": "When SPS fits main studs: above 1.0 bar boost",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/blog/MX-5-Complete-Engines-Which-Stage-Fits-Your-Build-SPS-Motorsport",
+   "what_the_source_says": "Configurator: main studs in the level meant for more than 1 bar.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_studs/products[0]",
+   "claim": "ARP | Head stud kit, 12-point nuts | 218-4701 | 1989-2005 1.6 B6 and 1994-2005 1.8 BP | €229",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mazda-mx5-arp-head-stud-kit/",
+   "what_the_source_says": "218-4701, €229.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_studs/products[1]",
+   "claim": "ARP / SPS Motorsport | Custom Age 625+ head studs | ATP5.500-10LUB | NA/NB 1.6 and 1.8 | €990",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/stehbolzen/2661/arp-high-performance-stehbolzenkit-zylinderkopf-custom-b6/bp",
+   "what_the_source_says": "ATP5.500-10LUB, €990.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_studs/specs[0]",
+   "claim": "Standard kit strength: 190,000 psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-arp-head-stud-kit/",
+   "what_the_source_says": "8740 steel, 190,000 psi on both.",
+   "note": "Two shops copying ARP data."
+  },
+  {
+   "path": "mods/head_studs/specs[1]",
+   "claim": "Custom stud torque: 115 N·m",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/stehbolzen/2661/arp-high-performance-stehbolzenkit-zylinderkopf-custom-b6/bp",
+   "what_the_source_says": "115 N·m.",
+   "note": "For the SPS custom stud only. Never use it for 218-4701."
+  },
+  {
+   "path": "mods/head_studs/specs[2]",
+   "claim": "Threads, block / nut: M11x1.5 / 7/16-20",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/stehbolzen/2661/arp-high-performance-stehbolzenkit-zylinderkopf-custom-b6/bp",
+   "what_the_source_says": "M11x1.5 and 7/16-20.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_studs/risks[0]",
+   "claim": "SPS says the head can still lift on the standard ARP kit from 1.5 bar.",
+   "verdict": "corrected",
+   "correct_value": "SPS advises the standard kit up to 1.1 bar; lift possible from 1.5 bar.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/stehbolzen/641/arp-standard-stehbolzen-kit-zylinderkopf-na/nb-b6-bp",
+   "what_the_source_says": "The SPS page for the standard ARP kit recommends it only up to 1.1 bar. The 1.5 bar lift figure is on the page selling the dearer studs.",
+   "note": "Leaving out 1.1 bar invites a reader to run 1.4 bar."
+  },
+  {
+   "path": "mods/head_studs/verdict",
+   "claim": "Good practice on a boosted engine, pointless on a stock one. No torque figure for kit 218-4701 was found on a page that opened; use the sheet in the box.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/stehbolzen/641/arp-standard-stehbolzen-kit-zylinderkopf-na/nb-b6-bp",
+   "what_the_source_says": "No torque for 218-4701 on either page.",
+   "note": "Mod-level VERIFIED is too high."
+  },
+  {
+   "path": "mods/head_gasket_boost/specs[0]",
+   "claim": "Cometic 1.6 gasket: 80 bore, 0.040 thick mm, in",
+   "verdict": "could_not_open",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://flyinmiata.com/products/1-6-cometic-head-gasket",
+   "what_the_source_says": "flyinmiata.com answered HTTP 429. Not retried.",
+   "note": ""
+  },
+  {
+   "path": "mods/head_gasket_boost/risks[0]",
+   "claim": "Two home-built turbo 1.6 engines blew a head gasket at first use.",
+   "verdict": "overstated",
+   "correct_value": "Both were worn or badly built engines, so neither shows a weakness of the stock gasket.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/7/",
+   "what_the_source_says": "MotoIQ: a $50, 146,000-mile replacement engine blew its gasket at its race debut. Carthrottle: a previous owner had badly resurfaced the head, with mixed pistons and worn rings.",
+   "note": "Two separate anecdotes, each a single source."
+  },
+  {
+   "path": "mods/head_gasket_boost/verdict",
+   "claim": "Head gaskets are the failure we saw reported most on boosted 1.6 engines. The reports do not say which gasket was fitted.",
+   "verdict": "overstated",
+   "correct_value": "Two anecdotes, both with other causes present.",
+   "rating_should_be": null,
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/7/",
+   "what_the_source_says": "Two cars in total.",
+   "note": ""
+  },
+  {
+   "path": "mods/oil_pump_billet/products[0]",
+   "claim": "Boundary | Stage 2 pump, short-nose crank | BP-S2-SNC | Only 1989-92 1.6 with the short-nose crank | €549.99",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/oelpumpen/824/boundary-pump-stage-2-short-nose-crank-high-flow-oelpumpe-na-1.6-89-92",
+   "what_the_source_says": "Only 1989-92 short nose; €549.99.",
+   "note": ""
+  },
+  {
+   "path": "mods/oil_pump_billet/products[1]",
+   "claim": "Boundary | Gear set only | BP-OPG-NON-VVT | Does NOT fit the 1989-92 short-nose 1.6 | €299.99",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/Boundary-B6-BP-oil-pump-gears/BP-OPG-NON-VVT",
+   "what_the_source_says": "Page says it does not fit the 1989-92 short-nose 1.6; €299.99.",
+   "note": ""
+  },
+  {
+   "path": "mods/oil_pump_billet/specs[0]",
+   "claim": "Hot pressure setting: 70, up from 60 psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/oelpumpen/824/boundary-pump-stage-2-short-nose-crank-high-flow-oelpumpe-na-1.6-89-92",
+   "what_the_source_says": "60 to 70 psi.",
+   "note": ""
+  },
+  {
+   "path": "mods/oil_pump_billet/risks[0]",
+   "claim": "Ordering the common gear set for a 1990 engine is a mistake: it is for the later crank.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Boundary-B6-BP-oil-pump-gears/BP-OPG-NON-VVT",
+   "what_the_source_says": "SPS states it outright; the Boundary catalogue lists the short-nose engine under the complete pump.",
+   "note": "Maker and its dealer are one origin. The fitment advice is sound."
+  },
+  {
+   "path": "mods/oil_pump_billet/verdict",
+   "claim": "For this 1990 engine only the complete short-nose pump fits. Sensible in a high-rev or boosted rebuild, not on a stock car.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/motor/1-6-liter/oelpumpen/824/boundary-pump-stage-2-short-nose-crank-high-flow-oelpumpe-na-1.6-89-92",
+   "what_the_source_says": "Complete SNC pump only.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_nose_repair/procedure[0]",
+   "claim": "Compare true top dead centre with the pulley mark, then look at the key and slot.",
+   "verdict": "corrected",
+   "correct_value": "The top-dead-centre check is our inference.",
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+   "what_the_source_says": "The page shows a spread keyway and very late cam timing on a 1990 engine. It gives no test method.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_nose_repair/procedure[1]",
+   "claim": "Clean the slot, fill the gap with Loctite 660 and let it cure fully.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.youtube.com/watch?v=YUcX1dZoW4U",
+   "what_the_source_says": "The video description describes a Loctite 660 repair with activator. Even 48 hours may not have cured it.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_nose_repair/procedure[2]",
+   "claim": "If the gap is too wide for the compound, it will not hold.",
+   "verdict": "could_not_open",
+   "correct_value": "Written reason: compound not fully cured, or oil from a leaking seal dissolving it.",
+   "rating_should_be": null,
+   "source_url": "https://www.youtube.com/watch?v=0w1zSqx9UAM",
+   "what_the_source_says": "The page opened but the spoken content did not. The 2020 text under the first video blames incomplete cure or oil from the front seal, not gap width.",
+   "note": "The file cites 1:06 although its own not_found says no transcript was available."
+  },
+  {
+   "path": "mods/crank_nose_repair/risks[0]",
+   "claim": "The glue repair failed after about 1,000 miles on one car. It was redone with metal pieces in the gap and was still running in May 2022.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.youtube.com/watch?v=YUcX1dZoW4U",
+   "what_the_source_says": "Marks had moved after about 1,000 miles; redone with paper clip wire in the gap; note dated 05/11/2022 says still running, on 7 psi boost.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_nose_repair/risks[1]",
+   "claim": "More power adds load on the nose. An early 1.6 test engine had its key walk.",
+   "verdict": "wrong",
+   "correct_value": "Early noses suffer from high-rpm abuse. The source does not say power loads the nose; its turbo engine was fine.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/6/",
+   "what_the_source_says": "MotoIQ blames high-rpm abuse on early 1.6 noses. The damaged nose was on a separate $50 donor engine with 146,000 miles. Their own turbo engine still had a good nose after ten races.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_nose_repair/verdict",
+   "claim": "Check this before spending anything on power. A glued slot is a stopgap; a later large-nose crank is the proper cure. That last point is our judgement. More sources are in the crankshaft failure notes of this project.",
+   "verdict": "overstated",
+   "correct_value": "The large-nose \"proper cure\" is labelled as judgement, which is right. Missing: it also happens on gently driven cars.",
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+   "what_the_source_says": "The Japanese page suspects shock from the A/C clutch and says gently driven cars get it too.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_damper/products[0]",
+   "claim": "ATI | Super Damper | 918522BG | Listed for the 1.8, 1994-2005 only | $494.75-508.50",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://atiracing.com/products/dampers/charts/dam-mazda.htm",
+   "what_the_source_says": "918522BG, 1.8, 1994-2005, price as given.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_damper/specs[0]",
+   "claim": "ATI size and weight: 5.67 in, 6.20 lb",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://atiracing.com/products/dampers/charts/dam-mazda.htm",
+   "what_the_source_says": "5.67 in, 6.20 lb.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_damper/risks[0]",
+   "claim": "The ATI part includes the crank timing gear and hub, so it will not go on the small early nose.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://atiracing.com/products/dampers/charts/dam-mazda.htm",
+   "what_the_source_says": "Timing gear and hub are built in. Fair inference.",
+   "note": ""
+  },
+  {
+   "path": "mods/crank_damper/verdict",
+   "claim": "We found no damper confirmed for the 1990 short-nose 1.6. Do not order the 1.8 part.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://atiracing.com/products/dampers/charts/dam-mazda.htm",
+   "what_the_source_says": "The ATI table lists no 1.6.",
+   "note": "Other shops appear in search results with dampers for the long-nose 1.6; those pages could not be opened. Nothing found for the short nose."
+  },
+  {
+   "path": "mods/light_flywheel/products[0]",
+   "claim": "Xtreme Clutch | Cr-Mo steel flywheel, 4.82 kg | FMZ001C | 1.6 NA, NB and NBFL | €455",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/antriebsstrang/schwungrad/1653/xtreme-clutch-schwungrad-1-6-na/nb/nbfl",
+   "what_the_source_says": "FMZ001C, 4.82 kg, €455.",
+   "note": ""
+  },
+  {
+   "path": "mods/light_flywheel/products[1]",
+   "claim": "ClutchMax | Stage 1 clutch with 4.9 kg flywheel | 1989-2005; choose the engine size | €469-479",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-na-nb-clutchmax-stage-1-clutch-lightweight-flywheel/",
+   "what_the_source_says": "Stage 1 set, engine size chosen, €469-479.",
+   "note": ""
+  },
+  {
+   "path": "mods/light_flywheel/specs[0]",
+   "claim": "Xtreme weight: 4.82 kg",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/antriebsstrang/schwungrad/1653/xtreme-clutch-schwungrad-1-6-na/nb/nbfl",
+   "what_the_source_says": "4.82 kg.",
+   "note": ""
+  },
+  {
+   "path": "mods/light_flywheel/specs[1]",
+   "claim": "ClutchMax weight: 4.9 (44% lighter than stock per seller) kg",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mx5-na-nb-clutchmax-stage-1-clutch-lightweight-flywheel/",
+   "what_the_source_says": "10.8 lb / 4.9 kg; 44% is seller text.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/products[0]",
+   "claim": "Exedy | Stage 1 organic, 200 mm | 10804 | 1990-93 1.6 | $439.40",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Exedy-Stage-1-Clutch-Kit-10804.html",
+   "what_the_source_says": "$439.40, 1990-93 1.6.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/products[1]",
+   "claim": "Exedy | Stage 1 organic, 200 mm | 10804 | Miata 200 mm clutch | $525.19",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.phoenixfriction.com/p-23943-10804-exedy-stage-1-organic-racing-clutch-kit-mazda-miata-200mm.aspx",
+   "what_the_source_says": "$525.19, 200 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/products[2]",
+   "claim": "Competition Clutch | Stage 2, 200 mm | 10036-2100 | 1.6 NA and NB | €649",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-mk1-mk2-16-stage-2-competition-clutch-kit/",
+   "what_the_source_says": "€649, NA/NB 1.6, 200 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/procedure[0]",
+   "claim": "Drive gently at first. Competition Clutch asks for about 500 km.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-mk1-mk2-16-stage-2-competition-clutch-kit/",
+   "what_the_source_says": "300 miles / 500 km.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/specs[0]",
+   "claim": "Exedy 10804 capacity: 131 lb-ft at the wheels",
+   "verdict": "corrected",
+   "correct_value": "131 lb-ft wheel torque, which another seller states as 160 lb-ft engine torque.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.phoenixfriction.com/p-23943-10804-exedy-stage-1-organic-racing-clutch-kit-mazda-miata-200mm.aspx",
+   "what_the_source_says": "Atkins: 131 lb-ft at the wheels. Phoenix, for the same 10804: 160 lb-ft engine torque, 210 hp.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/specs[1]",
+   "claim": "Competition Stage 2 capacity: 150 lb-ft",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mx5-mk1-mk2-16-stage-2-competition-clutch-kit/",
+   "what_the_source_says": "150 lb-ft / 203 N·m.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/specs[2]",
+   "claim": "Standard-type Exedy kit: 105 lb-ft",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.phoenixfriction.com/p-23943-10804-exedy-stage-1-organic-racing-clutch-kit-mazda-miata-200mm.aspx",
+   "what_the_source_says": "105 lb-ft, 120 hp.",
+   "note": ""
+  },
+  {
+   "path": "mods/clutch_upgrade/verdict",
+   "claim": "Needed with boost, not with bolt-ons. The BBR turbo made 154 lb-ft, more than either 200 mm kit is rated for, so check the rating before buying.",
+   "verdict": "wrong",
+   "correct_value": "Exedy 10804 (160 lb-ft at the engine) is just above BBR's 154. Competition Stage 2 (150) is just below. Little margin in either case.",
+   "rating_should_be": null,
+   "source_url": "https://www.phoenixfriction.com/p-23943-10804-exedy-stage-1-organic-racing-clutch-kit-mazda-miata-200mm.aspx",
+   "what_the_source_says": "The cited Phoenix page rates Exedy 10804 at 160 lb-ft engine torque and 210 hp. The file compared BBR's crank figure with a wheel figure.",
+   "note": ""
+  },
+  {
+   "path": "mods/itb/products[0]",
+   "claim": "Jenvey / SPS Motorsport | T42 throttle kit with 270 cc injectors, air box, small radiator | EKIT-NA-16-NOECU-NORR | NA 1.6; not for cars with air conditioning | €3,990",
+   "verdict": "corrected",
+   "correct_value": "€3,990 without ECU, harness or reroute.",
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/leistungssteigerung/1.6-liter-kits/einzeldrosselkits/410/jenvey-einzeldrosselkit-t42-mx-5-na-1.6",
+   "what_the_source_says": "€3,990 is the page default: product number NOECU-NORR, i.e. without ECU and without reroute. No A/C cars.",
+   "note": ""
+  },
+  {
+   "path": "mods/itb/procedure[0]",
+   "claim": "Do cams and the full exhaust first or at the same time. The shop calls this a last step.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/leistungssteigerung/1.6-liter-kits/einzeldrosselkits/410/jenvey-einzeldrosselkit-t42-mx-5-na-1.6",
+   "what_the_source_says": "Called a last step; cams and full exhaust first or together.",
+   "note": ""
+  },
+  {
+   "path": "mods/itb/procedure[1]",
+   "claim": "Run it on a programmable ECU.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/leistungssteigerung/1.6-liter-kits/einzeldrosselkits/410/jenvey-einzeldrosselkit-t42-mx-5-na-1.6",
+   "what_the_source_says": "MS3 Mini for road, MS3 for track.",
+   "note": ""
+  },
+  {
+   "path": "mods/itb/gain",
+   "claim": "Up to 160 PS with cams, exhaust and ECU; up to 165 or 180 PS in bigger packages",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/leistungssteigerung/1.6-liter-kits/einzeldrosselkits/410/jenvey-einzeldrosselkit-t42-mx-5-na-1.6",
+   "what_the_source_says": "160 PS with cams, exhaust, header; packages 165 and 180 PS.",
+   "note": "Seller figures."
+  },
+  {
+   "path": "mods/itb/risks[0]",
+   "claim": "One NA6 owner doubted quad throttles would gain anything and thought the stock intake may give better torque.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/engine/4ren.html",
+   "what_the_source_says": "Owner opinion while planning.",
+   "note": ""
+  },
+  {
+   "path": "mods/itb/legal",
+   "claim": "In Germany the kit can be registered only with certain exhausts from the same shop.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/leistungssteigerung/1.6-liter-kits/einzeldrosselkits/410/jenvey-einzeldrosselkit-t42-mx-5-na-1.6",
+   "what_the_source_says": "Only with the SPS header with cat and two named exhausts; others on request.",
+   "note": ""
+  },
+  {
+   "path": "mods/itb/verdict",
+   "claim": "Poor value for power: a single-throttle 1.6 made 171 PS on a Japanese dyno. Buy it for sound and response.",
+   "verdict": "overstated",
+   "correct_value": "Show both cars: 171 PS single throttle, 184 PS quad throttle, the second with more engine work. Throttles are not isolated.",
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "On the same dyno page a four-throttle 1.6 made 183.8 PS and was ahead across the range. It also had bigger cams, 10.67:1 and other pistons.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_low/products[0]",
+   "claim": "SPS Motorsport | Budget turbo kit, GBC17-250 | BUTKIT-NA-16-GBC17-250 | NA, NB and NBFL; 1.6 option | from €5,299",
+   "verdict": "corrected",
+   "correct_value": "From €5,299 WITHOUT ECU or catch can; does not fit cars with A/C.",
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/SPS-Motorsport-Budget-Turbo-Kit-NA-NB-NBFL/BUTKIT-NA-16-GBC17-250-SLLK-MMS38998M",
+   "what_the_source_says": "€5,299 is the variant whose product number ends in NOECU. ECU, harness and catch can are chosen separately; gasket, oil, heat shielding and mounting kit are not included. Not for cars with air conditioning.",
+   "note": "A real budget trap: the ECU is mandatory in practice, the catch can is needed for German registration."
+  },
+  {
+   "path": "mods/turbo_low/products[1]",
+   "claim": "SkidNation | Cast T3 turbo manifold | MX5T3TEM16 | All NA and NB 1.6 | €219",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-16-cast-iron-t3-turbo-exhaust-manifold/",
+   "what_the_source_says": "All 1.6 NA/NB/NBFL, €219, gasket included.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_low/procedure[1]",
+   "claim": "Sort out fuel and spark control before adding boost.",
+   "verdict": "corrected",
+   "correct_value": "ECU is an extra-cost option.",
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/SPS-Motorsport-Budget-Turbo-Kit-NA-NB-NBFL/BUTKIT-NA-16-GBC17-250-SLLK-MMS38998M",
+   "what_the_source_says": "The page says the kit is matched to a pre-set MS3 only if an ECU is chosen.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_low/procedure[2]",
+   "claim": "Keep base timing at 10° until it is tuned.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/7/",
+   "what_the_source_says": "12° brought knock back.",
+   "note": "One race engine."
+  },
+  {
+   "path": "mods/turbo_low/specs[0]",
+   "claim": "BBR 1991 kit: 151 bhp, 154 lb-ft at 0.5 bar",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.motorsportmagazine.com/archive/article/april-1991/50/insight-brodie-brittain-racing/",
+   "what_the_source_says": "114 to 151 bhp, 100 to 154 lb-ft, 0.5 bar, internals and 9.4:1 unchanged.",
+   "note": "Maker figures (crank)."
+  },
+  {
+   "path": "mods/turbo_low/specs[1]",
+   "claim": "BBR later kit, tuner figure: 221 bhp at 6900, 175 lb-ft at 5100",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.evo.co.uk/mazda/mx-5/11464/tuned-mazda-mx-5s-revealed",
+   "what_the_source_says": "221 bhp at 6900, 175 lb-ft at 5100, £4,995.",
+   "note": "Article of November 2010, not a current price."
+  },
+  {
+   "path": "mods/turbo_low/gain",
+   "claim": "100 to 137 rwhp (kit only), 155 with exhaust, 182 at 10 psi, 200 at 12 psi",
+   "verdict": "could_not_open",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://forums.comscc.org/viewtopic.php?p=6045",
+   "what_the_source_says": "forums.comscc.org answered HTTP 403 (refuses automated readers). Not retried.",
+   "note": "100/137/155/182/200 rwhp not checked. This is the only measured gain for the mod, so do not print it as checked."
+  },
+  {
+   "path": "mods/turbo_low/risks[0]",
+   "claim": "No failure data for a stock 1.6 bottom end was found. Known stock-engine cars: 200 rwhp from an owner, 220 PS sold by a shop.",
+   "verdict": "corrected",
+   "correct_value": "Move the citation to the budget kit page. The 200 rwhp half could not be opened.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/SPS-Motorsport-Budget-Turbo-Kit-NA-NB-NBFL/BUTKIT-NA-16-GBC17-250-SLLK-MMS38998M",
+   "what_the_source_says": "The TC220 page never says stock engine. The SPS budget kit page does: 220 PS minimum on a healthy standard engine with the needed extra parts.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_low/risks[1]",
+   "claim": "More boost on a worn, oil-burning engine led to knock.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/4/",
+   "what_the_source_says": "Pinging as boost rose. That oil burning caused it is the author's theory.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_low/legal",
+   "claim": "In Germany the SPS kit can be registered with its certificate at a detuned 140 PS; the full 220 PS only at the shop itself.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/SPS-Motorsport-Budget-Turbo-Kit-NA-NB-NBFL/BUTKIT-NA-16-GBC17-250-SLLK-MMS38998M",
+   "what_the_source_says": "140 PS with the part certificate; full 220 PS only at SPS. The catch can kit is required.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_low/verdict",
+   "claim": "By far the most power for the money. The factory-approved BBR car shows 150 bhp is a gentle level for a healthy engine. About 200 at the wheels has been done on stock internals, but by few documented cars.",
+   "verdict": "overstated",
+   "correct_value": "Mazda UK approved, not the factory; the article treats 150 bhp as the warranty ceiling, not as gentle. The 200 rwhp claim is unchecked.",
+   "rating_should_be": null,
+   "source_url": "https://www.motorsportmagazine.com/archive/article/april-1991/50/insight-brodie-brittain-racing/",
+   "what_the_source_says": "Motor Sport: the conversion was commissioned by Mazda UK with a three-year warranty; compression limited it and 150 bhp was the limit for keeping the warranty.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_high/products[0]",
+   "claim": "SPS Motorsport | Engine parts for turbo builds | TKMREV-NA-16-TU-S1 | Has a 1.6 NA option | €4,087.52",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/SPS-engine-configurator-for-turbo-engines-NA-NB-NBFL-NC/TKMREV-NA-16-TU-S1",
+   "what_the_source_says": "€4,087.52, 1.6 NA option, parts only.",
+   "note": ""
+  },
+  {
+   "path": "mods/turbo_high/specs[0]",
+   "claim": "Parts SPS puts in its turbo engines: forged pistons, H-beam rods, race bearings, Boundary Stage 2 pump, coolant reroute, damper",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/blog/MX-5-Complete-Engines-Which-Stage-Fits-Your-Build-SPS-Motorsport",
+   "what_the_source_says": "Blog stage list and configurator together list these.",
+   "note": "The configurator puts the damper only in the Race block. Dampers for the short nose are not addressed on the page."
+  },
+  {
+   "path": "mods/turbo_high/gain",
+   "claim": "Up to 300 PS",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-TC300/LTP-NA-16-TU-2M",
+   "what_the_source_says": "300 PS, needs their Stage 1 turbo engine.",
+   "note": "Seller figure."
+  },
+  {
+   "path": "mods/turbo_high/risks[0]",
+   "claim": "BBR's own 230 bhp version needed lower compression and a rebuilt engine.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.motorsportmagazine.com/archive/article/april-1991/50/insight-brodie-brittain-racing/",
+   "what_the_source_says": "Lower compression, balanced and rebuilt, bigger intercooler, new injectors and management.",
+   "note": "In development at the time of the article."
+  },
+  {
+   "path": "mods/turbo_high/verdict",
+   "claim": "Works, but every example we opened had forged pistons and rods. At this cost many owners would choose a 1.8 instead; that is our judgement.",
+   "verdict": "overstated",
+   "correct_value": "The SPS builds have forged pistons and rods; BBR Phase 2 is only described as rebuilt with lower compression.",
+   "rating_should_be": null,
+   "source_url": "https://www.motorsportmagazine.com/archive/article/april-1991/50/insight-brodie-brittain-racing/",
+   "what_the_source_says": "The BBR article does not mention forged parts.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/products[0]",
+   "claim": "Moss / Jackson Racing | Mazda Supercharger Kit, Eaton (exemption only, old kit) | All 1990-99 Miata; 1990-93 pulleys listed",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "D-453-1 covers 1990-99, with 1990-93 pulleys.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/products[1]",
+   "claim": "Fast Forward | TVS900 kit (exemption only) | FFS-9093-TVS-CA | 1990-93 1.6",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-617-2.pdf",
+   "what_the_source_says": "D-617-2, FFS-9093-TVS-CA, 1990-93 1.6.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/procedure[0]",
+   "claim": "The Jackson kit moves the throttle, adds a fuel pressure regulator and retards ignition by 4°.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "4° retard, regulator, moved throttle.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/specs[0]",
+   "claim": "Jackson kit boost: 6 maximum psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "6 psi in both orders.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/specs[1]",
+   "claim": "Jackson 1990-93 pulleys, crank / blower: 5.12 / 2.88 in",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "5.12 and about 2.88-2.9 in; scan is rough.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/specs[2]",
+   "claim": "Fast Forward TVS boost: 10 maximum psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-617-2.pdf",
+   "what_the_source_says": "10 psi, 65 and 115 mm.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/gain",
+   "claim": "160-170 whp at 10 psi on 91 octane (MP62)",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://drifted.com/miata-supercharger",
+   "what_the_source_says": "160-170 whp, 10 psi, 91 octane, guide site.",
+   "note": "Not a measurement."
+  },
+  {
+   "path": "mods/supercharger_roots/risks[0]",
+   "claim": "The California approval for the Jackson kit is tied to 92 octane fuel.",
+   "verdict": "overstated",
+   "correct_value": "92 octane is recommended by the kit maker; the approval is not conditional on it.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "The order says the kit maker recommends 92 octane only.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/legal",
+   "claim": "Both kits have California exemptions that cover the 1990-93 1.6.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-453-1.pdf",
+   "what_the_source_says": "Both orders cover 1990-93.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_roots/verdict",
+   "claim": "Good torque and, rare for boost, California-legal. The Jackson kit is an old, used-market item. No measured before-and-after run on a 1.6 was found.",
+   "verdict": "overstated",
+   "correct_value": "The Jackson kit being used-market only has no source, and a kit described as currently sold is not mentioned.",
+   "rating_should_be": null,
+   "source_url": "https://drifted.com/miata-supercharger",
+   "what_the_source_says": "drifted.com lists a Fast Forward MP62 or TVS900 kit for the 1.6 as on sale and California-approved.",
+   "note": "Guide site; stock not confirmed."
+  },
+  {
+   "path": "mods/supercharger_rotrex/products[0]",
+   "claim": "SPS Motorsport | SC220 package, Rotrex C30-74 | LTP-NA-16-KO-1M | NA 1.6, 115 PS | from €9,990",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-SC220/LTP-NA-16-KO-1M",
+   "what_the_source_says": "€9,990, 115 PS NA 1.6, C30-74.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_rotrex/products[1]",
+   "claim": "Jackson Racing | Rotrex C30-74 kit (exemption only) | 1989-2005 Miata",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-700-4.pdf",
+   "what_the_source_says": "D-700-4, 1989-2005.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_rotrex/specs[0]",
+   "claim": "Jackson boost: 6.0 psi",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-700-4.pdf",
+   "what_the_source_says": "6.0 psi, 88 and 130 mm, factory meter kept.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_rotrex/gain",
+   "claim": "Up to 220 PS",
+   "verdict": "corrected",
+   "correct_value": "\"Stock engine\" is inferred from the parts list.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-SC220/LTP-NA-16-KO-1M",
+   "what_the_source_says": "Up to 220 PS; the page does not say \"stock engine\". The package adds header, aluminium radiator, oil cooler and clutch.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_rotrex/legal",
+   "claim": "The Jackson kit has California exemption D-700-4 for 1989-2005 cars.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://ww2.arb.ca.gov/sites/default/files/aftermarket/devices/eo/d-700-4.pdf",
+   "what_the_source_says": "As stated.",
+   "note": ""
+  },
+  {
+   "path": "mods/supercharger_rotrex/verdict",
+   "claim": "Same claimed power as the turbo from the same shop for more money.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/Performance-Package-1.6-NA-SC220/LTP-NA-16-KO-1M",
+   "what_the_source_says": "€9,990 against €8,290 for TC220, both up to 220 PS.",
+   "note": ""
+  },
+  {
+   "path": "mods/coolant_reroute/products[0]",
+   "claim": "SkidNation | Standard reroute kit | MX5CRKS | 1989-2005; engine chosen on the page | €199",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-miata-coolant-reroute-kit/",
+   "what_the_source_says": "€199, all 1989-2005.",
+   "note": ""
+  },
+  {
+   "path": "mods/coolant_reroute/products[1]",
+   "claim": "SkidNation | Premium reroute kit | MX5CRKP | NA and NB; engine chosen on the page | €209",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-premium-coolant-reroute-kit/",
+   "what_the_source_says": "€209, all 1989-2005.",
+   "note": ""
+  },
+  {
+   "path": "mods/coolant_reroute/products[2]",
+   "claim": "I.L. Motorsport (Moss) | Coolant reroute kit | 910-640 | 1990-93 1.6 | $278",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://mossmiata.com/910-640-coolant-reroute-kit-by-i-l-motorsports",
+   "what_the_source_says": "910-640, $278, 1990-93 1.6.",
+   "note": ""
+  },
+  {
+   "path": "mods/coolant_reroute/procedure[0]",
+   "claim": "Fit it with a new thermostat. The engine stays in.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-premium-coolant-reroute-kit/",
+   "what_the_source_says": "A few hours, engine stays in.",
+   "note": ""
+  },
+  {
+   "path": "mods/coolant_reroute/procedure[1]",
+   "claim": "Move or remove the charcoal canister on the standard kit.",
+   "verdict": "corrected",
+   "correct_value": "Applies to the premium kit as well.",
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-premium-coolant-reroute-kit/",
+   "what_the_source_says": "Both product pages say the canister must be moved or removed.",
+   "note": "The 1.6 also needs the threaded blank for the fan switch."
+  },
+  {
+   "path": "mods/coolant_reroute/procedure[2]",
+   "claim": "Keep the old parts: the change can be undone.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-premium-coolant-reroute-kit/",
+   "what_the_source_says": "Fully reversible.",
+   "note": ""
+  },
+  {
+   "path": "mods/coolant_reroute/verdict",
+   "claim": "The reasoning is sound: Mazda moved the outlet from the back of the head to the front for this car. Two sellers say the rear cylinders run hotter, but no temperature measurement was found. Do it for boost or track use, not for a stock road car.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://mossmiata.com/910-640-coolant-reroute-kit-by-i-l-motorsports",
+   "what_the_source_says": "Both sellers state it; no temperatures shown.",
+   "note": ""
+  },
+  {
+   "path": "mods/oil_cooler/verdict",
+   "claim": "SPS includes one in its 165 PS natural and 220 PS turbo packages, which suggests where it starts to matter. No measured oil temperatures and no stand-alone 1.6 kit page were confirmed.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/en/performance-packages/performance-parts-packages/mx-5-na/na-1.6/90-hp/naturally-aspirated-packages/1843/performance-parts-package-1.6-na-sg165",
+   "what_the_source_says": "Oil cooler is in SG165 and TC220.",
+   "note": "SG180, TC300 and SC220 include it as well."
+  },
+  {
+   "path": "mods/baffled_sump/products[0]",
+   "claim": "SkidNation | Oil pan baffle: Standard, Advanced or Racing | All NA, NB and NBFL | €29-79",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-miata-oil-pan-baffle/",
+   "what_the_source_says": "All NA/NB/NBFL, €29-79.",
+   "note": ""
+  },
+  {
+   "path": "mods/baffled_sump/procedure[0]",
+   "claim": "The plate replaces the factory baffle and may need light trimming.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-miata-oil-pan-baffle/",
+   "what_the_source_says": "Minor trimming possible.",
+   "note": ""
+  },
+  {
+   "path": "mods/baffled_sump/procedure[1]",
+   "claim": "Fit new half-moon gaskets and sealant when the pan goes back.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-miata-oil-pan-baffle/",
+   "what_the_source_says": "Half-moon gaskets listed as needed.",
+   "note": ""
+  },
+  {
+   "path": "mods/baffled_sump/specs[0]",
+   "claim": "Material: 304 stainless",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://skidnation.com/shop/mx5-miata-oil-pan-baffle/",
+   "what_the_source_says": "304 stainless.",
+   "note": ""
+  },
+  {
+   "path": "mods/rev_limit/specs[0]",
+   "claim": "Limits seen on dynoed 1.6 cars: 8000 to 8500 rpm",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "8000 on the stock bottom end, 8500 on the balanced engine.",
+   "note": ""
+  },
+  {
+   "path": "mods/rev_limit/risks[0]",
+   "claim": "The owner avoids more than about 8000 rpm on hydraulic lifters.",
+   "verdict": "corrected",
+   "correct_value": "Change the source to romtune/kouka.html.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/kouka.html",
+   "what_the_source_says": "On kouka.html, not effect.html.",
+   "note": ""
+  },
+  {
+   "path": "mods/rev_limit/verdict",
+   "claim": "No gain on a stock engine tuned like stock: power falls off above about 6500 rpm. It pays only with cams and an ECU.",
+   "verdict": "overstated",
+   "correct_value": "Disputed by the file's own source, though without a dyno sheet of a stock 1.6.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/kouka.html",
+   "what_the_source_says": "The same owner says a stock NA6 with only a ROM tune pulls usefully to 7800-8000.",
+   "note": ""
+  },
+  {
+   "path": "mods/intake_filter/verdict",
+   "claim": "Mostly sound. Poor value if you want power.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/kouka.html",
+   "what_the_source_says": "The owner found bolt-ons small beside a ROM tune; no filter-only test.",
+   "note": ""
+  },
+  {
+   "path": "mods/injectors_large/verdict",
+   "claim": "Needed for boost, useless without an ECU that can use them.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://targamiata.com/diary.php?UID=520",
+   "what_the_source_says": "Flow rates of 350-1000 cc need a matching ECU; fair judgement.",
+   "note": "Judgement, no page says it in these words."
+  },
+  {
+   "path": "mods/cam_hot/verdict",
+   "claim": "Only for a full build. Poor value on an otherwise stock engine.",
+   "verdict": "overstated",
+   "correct_value": "True for 203-C and Stage 3. For 203-B and Piper Stage 2 it is our judgement.",
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.cj-motor.com/kelford-cams-203-b-camshaft-set-for-323-b6-na-264",
+   "what_the_source_says": "203-B is described as a high-performance street cam; the Piper Stage 2 set is not limited to full builds on its page.",
+   "note": ""
+  },
+  {
+   "path": "mods/cam_gears/verdict",
+   "claim": "Useful after a head skim or a cam change. On a stock engine it is mostly decoration.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "http://www.oocities.org/race_miata/mymod/camgears.htm",
+   "what_the_source_says": "Owner text and the skim page support use after a cam or head change.",
+   "note": "\"Mostly decoration\" is judgement; the page only says factory timing leaves little room."
+  },
+  {
+   "path": "mods/head_porting/verdict",
+   "claim": "Part of every strong natural 1.6 we found, but nobody published flow figures or an isolated test.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/pcheck/pcheck.html",
+   "what_the_source_says": "No flow figures or isolated test on any opened page.",
+   "note": ""
+  },
+  {
+   "path": "mods/arp_bottom/risks[0]",
+   "claim": "New rod bolts can change the big-end bore, so the rods should be measured and resized.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-arp-rod-bolt-kit/",
+   "what_the_source_says": "The page has no fitting notes.",
+   "note": "Correctly labelled INFERRED."
+  },
+  {
+   "path": "mods/arp_bottom/verdict",
+   "claim": "Cheap insurance while the engine is apart. Not worth taking it apart for.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://skidnation.com/shop/mazda-mx5-arp-rod-bolt-kit/",
+   "what_the_source_says": "Judgement, no source.",
+   "note": ""
+  },
+  {
+   "path": "mods/light_flywheel/verdict",
+   "claim": "Adds no power. It changes how the car feels. Worth it only when the gearbox is already out for a clutch.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://sps-motorsportshop.com/teileshop/performance-teileshop/mazda-mx-5-na-1989-1998/antriebsstrang/schwungrad/1653/xtreme-clutch-schwungrad-1-6-na/nb/nbfl",
+   "what_the_source_says": "No page claims power.",
+   "note": "Judgement. SPS advises its aluminium version only for tame natural engines because of cracking; the listed part is steel."
+  },
+  {
+   "path": "mods/baffled_sump/verdict",
+   "claim": "Cheap, but the pan has to come off, so do it during a rebuild. No oil pressure test was shown.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": null,
+   "source_url": "https://skidnation.com/shop/mx5-miata-oil-pan-baffle/",
+   "what_the_source_says": "No pressure test on the page; the pan must come off.",
+   "note": ""
+  },
+  {
+   "path": "myths[0]",
+   "claim": "\"14° base timing is worth 9 or 10 hp.\" -> Two 1990 1.6 cars on the same dyno: one lost power at every setting other than 10°, the other gained only a couple of hp at 14°.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sccasupertouring.com/threads/mazda-miata-1-6l-dyno-results-two-cars.17925",
+   "what_the_source_says": "Two cars, small changes.",
+   "note": "Wheel figures; two race cars."
+  },
+  {
+   "path": "myths[1]",
+   "claim": "\"The air flow meter chokes the 1.6.\" -> It costs a little. The maker of the replacement ECU claims only 3-5 hp for removing it, and engines that kept it have made 171 and 184 PS.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://ampenginemanagement.com/blogs/mspnp2-documentation/mspnp2-mm9093-v2-installation",
+   "what_the_source_says": "3-5 hp from the ECU maker; 170.8 and 183.8 PS with the meter kept.",
+   "note": "The 3-5 hp is a seller claim."
+  },
+  {
+   "path": "myths[2]",
+   "claim": "\"Bigger injectors make power.\" -> Not by themselves. They only help when the old ones run out.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/injector/injector.html",
+   "what_the_source_says": "No gain by itself in either test.",
+   "note": ""
+  },
+  {
+   "path": "myths[3]",
+   "claim": "\"1.8 injectors just plug in.\" -> They fit and connect, but the engine runs very rich until the ECU is recalibrated.",
+   "verdict": "overstated",
+   "correct_value": "Sources disagree; it depends on the engine and load.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/2/",
+   "what_the_source_says": "MotoIQ ran them on the factory ECU, a little richer on boost, with no trouble.",
+   "note": ""
+  },
+  {
+   "path": "myths[4]",
+   "claim": "\"Filter, header and muffler transform the engine.\" -> No measured 1.6 test supports it. A Japanese NA6 owner found them small next to an ECU tune.",
+   "verdict": "wrong",
+   "correct_value": "A maker dyno test of a 1.6 header exists but was not opened. The claim that no measured test exists must go.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Racing-Beat-Header-56005.html",
+   "what_the_source_says": "Racing Beat points to a dyno result for its 1.6 header, final test on a 1990 Miata. The owner's remark is on kouka.html.",
+   "note": ""
+  },
+  {
+   "path": "myths[5]",
+   "claim": "\"A wider intake pipe adds power.\" -> 3 in against 2¼ in made no difference on a 144 hp turbo 1.6.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/3/",
+   "what_the_source_says": "No difference at 144 hp.",
+   "note": "Turbo engine, one test."
+  },
+  {
+   "path": "myths[6]",
+   "claim": "\"Billet oil pump gears fit every Miata.\" -> The gear set does not fit the 1989-92 short-nose 1.6. That engine needs the complete BP-S2-SNC pump.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://sps-motorsportshop.com/en/Boundary-B6-BP-oil-pump-gears/BP-OPG-NON-VVT",
+   "what_the_source_says": "Gear set does not fit; SNC pump is separate.",
+   "note": "Maker and dealer are one origin."
+  },
+  {
+   "path": "myths[7]",
+   "claim": "\"There is an ATI damper for the 1.6.\" -> ATI lists it for the 1994-2005 1.8 only.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://atiracing.com/products/dampers/charts/dam-mazda.htm",
+   "what_the_source_says": "1994-2005 1.8 only.",
+   "note": ""
+  },
+  {
+   "path": "myths[8]",
+   "claim": "\"Everybody knows the stock 1.6 power limit.\" -> No opened source gives a tested limit. One seller says over 250 whp, a shop sells 220 PS, one owner made 200 rwhp. None shows failure data.",
+   "verdict": "corrected",
+   "correct_value": "Finding stands; change the 220 PS source and mark 200 rwhp as unchecked.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://sps-motorsportshop.com/SPS-Motorsport-Budget-Turbo-Kit-NA-NB-NBFL/BUTKIT-NA-16-GBC17-250-SLLK-MMS38998M",
+   "what_the_source_says": "Wiseco text is seller copy. The 220 PS on a stock engine is on the SPS budget kit page, not TC220. comscc could not be opened.",
+   "note": ""
+  },
+  {
+   "path": "myths[9]",
+   "claim": "\"Porting the wastegate or any part always helps.\" -> A ported wastegate cost 20 hp on the MotoIQ 1.6.",
+   "verdict": "wrong",
+   "correct_value": "Not evidence that porting hurts. Remove or rewrite.",
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/2/",
+   "what_the_source_says": "They enlarged the wastegate on purpose to bring boost under 5 psi. It worked; the 20 hp loss was the wanted result.",
+   "note": ""
+  },
+  {
+   "path": "myths[10]",
+   "claim": "\"Higher-octane fuel adds power.\" -> Only if timing or compression uses it. This is one tuner-owner's opinion.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/romtune/gas.html",
+   "what_the_source_says": "Owner opinion, labelled as such.",
+   "note": ""
+  },
+  {
+   "path": "myths[11]",
+   "claim": "\"A signal piggyback on the air meter is a safe cheap tune.\" -> Leaning the signal also advances ignition and invites knock. Tested on a Toyota AE86, so for the Mazda it is only a warning.",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/afctest.html",
+   "what_the_source_says": "AE86 test, labelled as such.",
+   "note": ""
+  },
+  {
+   "path": "conflicts[0]",
+   "claim": "Best base timing: 10° (car 43; also the boosted MotoIQ engine) / 14° (car 39, SPS package, a Spec Miata)",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://sccasupertouring.com/threads/mazda-miata-1-6l-dyno-results-two-cars.17925",
+   "what_the_source_says": "As stated in the opened pages.",
+   "note": ""
+  },
+  {
+   "path": "conflicts[1]",
+   "claim": "Wheel power of a stock 1.6: 100 rwhp / 108-110 whp",
+   "verdict": "overstated",
+   "correct_value": "Usable instead: the SCCA thread, 100 hp running rich, 105 after leaning, 114 for the freer car, and 105-110 as typical for high mileage.",
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://motoiq.com/frankenmiata-dyno-secrets-revealed/",
+   "what_the_source_says": "MotoIQ's 101 hp engine was assembled from four blown engines. The comscc page refused access.",
+   "note": "Both positions depend mainly on an unopened page."
+  },
+  {
+   "path": "conflicts[2]",
+   "claim": "Size of the ECU gain: about 7 whp / about 15 PS",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "CONTESTED",
+   "source_url": "http://improvedtouring.com/posts/273189/",
+   "what_the_source_says": "+6.6 whp against 156 to 171 PS.",
+   "note": ""
+  },
+  {
+   "path": "conflicts[3]",
+   "claim": "Short-nose cut-off when ordering pumps: 1989 to mid-1991 / 1989-1992",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://images.carid.com/boundary-pumps/info/pdf/boundary-catalog.pdf",
+   "what_the_source_says": "89-91.5 against 89-92.",
+   "note": ""
+  },
+  {
+   "path": "conflicts[4]",
+   "claim": "Price of the same Wiseco pistons: €665 / €859",
+   "verdict": "confirmed",
+   "correct_value": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://www.ddesignmotorsport.com/en/mazda-mx-5-16l-16v-b6-forged-pistons-wiseco",
+   "what_the_source_says": "€665 and €859.",
+   "note": ""
+  },
+  {
+   "path": "not_found[0]",
+   "claim": "A measured before-and-after dyno run of a header alone on a 1.6.",
+   "verdict": "wrong",
+   "correct_value": "Exists according to the maker; page not opened (racingbeat.com 403).",
+   "rating_should_be": null,
+   "source_url": "https://www.atkinsrotary.com/90-93-Miata-Racing-Beat-Header-56005.html",
+   "what_the_source_says": "Racing Beat's text points to a dyno result for the 1600 header.",
+   "note": ""
+  }
+ ],
+ "missing": [
+  "SAFETY - rising-rate regulator: MotoIQ pegged a 100 psi gauge below 6 psi boost, replaced every fuel hose and feared pump failure and burst lines. Not in the file.",
+  "SAFETY - head studs: SPS recommends the standard ARP kit only up to 1.1 bar.",
+  "SAFETY - MSPNP2: the maker says to remove the ST SIGN fuse and never run with it, and that a wrong start-up map can damage the engine. The file only covers the timing check.",
+  "SAFETY - SPS MS3: fitting the 2-plug ECU to a 3-plug car destroys it, per SPS. The file never tells the reader to count the plugs.",
+  "MONEY - SPS turbo (€5,299) and throttle (€3,990) prices are both for the versions without ECU, and neither kit fits a car with air conditioning (only the throttle entry says so).",
+  "MONEY - no product record has a price date. Prices were seen on 2026-12-22; Web Cam's list is effective December 2026; the BBR price is from 2010.",
+  "MONEY - the 220 PS packages also include clutch, aluminium radiator and oil cooler, and ask for a bigger exhaust. The turbo_low entry does not list radiator or oil cooler.",
+  "DRIVELINE - SPS gives a limit of 250 PS and 300 N·m for the 5-speed gearbox on the page the file cites. Gearbox and differential limits are not mentioned anywhere.",
+  "Air flow meter adjustment: leaning the meter on a rich car gave +5 hp and +4 lb-ft (SCCA thread). A nearly free step that is not listed as a mod.",
+  "Second measured ECU result by the same tuner: another 1.6 ITA car gained +5.3 whp peak and up to +10.2 whp near 6800-6900 rpm (improvedtouring thread).",
+  "High-rev ROM claim for a fully stock NA6 (usable to 7800-8000 rpm) by the file's own main Japanese source is missing, along with the fact that no 1.6 dyno sheet backs it.",
+  "A 1.8 clutch and flywheel set (215 mm) fits the 1.6 and raises capacity, per SkidNation.",
+  "SPS warns against aluminium flywheels on tuned or turbo engines because of cracking.",
+  "Head skim: premium fuel was needed with stock cams at 10.22:1, and no source covers valve-to-piston clearance after a skim or with hotter cams.",
+  "Crank nose: the Japanese source says it also happens on gently driven cars and suspects the A/C clutch. How to recognise the short nose is not explained in the mod entries.",
+  "California: the exemptions opened are void if the engine is tuned away from approved settings, so a legal header plus 14° timing is no longer covered.",
+  "Stock 110,000-mile 1.6 with a Flyin' Miata turbo kit (targamiata) is used only for injectors, not as a stock-engine turbo example.",
+  "Drifted lists a TDR Rotrex kit claiming over 200 rwhp on a stock 1.6; seller claim, not mentioned.",
+  "Rebuilding or checking the stock engine first (compression, leaks, base timing, mixture) is only a one-line note under turbo_low, although several measured gains came from putting a poorly running car right.",
+  "Two product groups have no buyable page behind them (California order only): Jackson header, Jackson intake, Jackson/Moss and Fast Forward superchargers, Jackson Rotrex. A reader may take them as on sale."
+ ]
+}

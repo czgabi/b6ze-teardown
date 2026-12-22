@@ -1,0 +1,2423 @@
+{
+ "dimensions": [
+  {
+   "part": "alternator",
+   "dimension": "total_length",
+   "value": 156,
+   "unit": "mm",
+   "of": "front end of pulley/nut to rear cover (catalogue letter R)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "length 130 INVENTED",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "pulley_diameter",
+   "value": 74,
+   "unit": "mm",
+   "of": "outside diameter of the V pulley, one groove (letter H)",
+   "confidence": "VERIFIED",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "model pulley radius 34 (68 mm), no record",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://carparts247.co.uk/hella-121283507.html",
+     "title": "HELLA 8EL 011 712-071 alternator",
+     "where": "specification",
+     "says": "pulley 74 mm",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "pulley_distance",
+   "value": 43,
+   "unit": "mm",
+   "of": "from the REAR face of the front lower ear to the centre of the groove, along the axis (letter A)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "front_ear_width",
+   "value": 13,
+   "unit": "mm",
+   "of": "thickness of the front lower ear, along the axis (letter B)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "ear_gap",
+   "value": 66,
+   "unit": "mm",
+   "of": "clear gap between the front and rear lower ears (letter C)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded; model has one lug block 26 mm long",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "ear_hole_diameter",
+   "value": 10.5,
+   "unit": "mm",
+   "of": "holes through both lower ears (letters D, F)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "adjuster_ear_thread",
+   "value": "M8",
+   "unit": null,
+   "of": "tapped hole in the upper ear (letter G)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "axis_to_pivot",
+   "value": 90,
+   "unit": "mm",
+   "of": "rotor axis to lower ear hole, centre to centre (J1)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "75.2 mm in the model (axis y 78 z -176, pivot y 10 z -144)",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "axis_to_adjuster_ear",
+   "value": 85,
+   "unit": "mm",
+   "of": "rotor axis to the M8 hole in the upper ear, centre to centre (J2)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "b_plus_stud",
+   "value": "M6",
+   "unit": null,
+   "of": "output stud, at 8 o'clock seen from the rear per catalogue",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table, letter read on the drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "body_diameter",
+   "value": 131,
+   "unit": "mm",
+   "of": "largest round diameter over the finned end covers",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo: the two ear holes, 318 px apart, are 90+85=175 mm apart",
+   "error_mm": 4,
+   "replaces": "diameter 125 INVENTED",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "flange_spigot",
+   "value": 74,
+   "unit": "mm",
+   "of": "locating spigot on the mounting flange (A)",
+   "confidence": "VERIFIED",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "spigot 74 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/era-starter/220118",
+     "title": "ERA starter 220118",
+     "where": "specification",
+     "says": "flange 74 mm, 8 teeth, 3 mounting bores, 13 mm pinion rest position, 4.179 kg",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "teeth",
+   "value": 8,
+   "unit": "pcs",
+   "of": "pinion teeth",
+   "confidence": "VERIFIED",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "teeth 8 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/era-starter/220118",
+     "title": "ERA starter 220118",
+     "where": "specification",
+     "says": "flange 74 mm, 8 teeth, 3 mounting bores, 13 mm pinion rest position, 4.179 kg",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "mounting_holes",
+   "value": 3,
+   "unit": "pcs",
+   "of": "holes in the flange, two of them tapped",
+   "confidence": "VERIFIED",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://spareto.com/products/era-starter/220118",
+     "title": "ERA starter 220118",
+     "where": "specification",
+     "says": "flange 74 mm, 8 teeth, 3 mounting bores, 13 mm pinion rest position, 4.179 kg",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "body_behind_flange",
+   "value": 148,
+   "unit": "mm",
+   "of": "mounting face to rear end (F)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "nose_ahead_of_flange",
+   "value": 53,
+   "unit": "mm",
+   "of": "mounting face to tip of nose (G)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "hole_distance_E1_E2",
+   "value": 85.3,
+   "unit": "mm",
+   "of": "flange holes, centre to centre (O1)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "hole_distance_E2_E3",
+   "value": 111.6,
+   "unit": "mm",
+   "of": "flange holes, centre to centre (O2)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "hole_distance_E1_E3",
+   "value": 67.9,
+   "unit": "mm",
+   "of": "flange holes, centre to centre (O3)",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "b_plus_stud",
+   "value": "M8",
+   "unit": null,
+   "of": "battery stud on the solenoid",
+   "confidence": "SINGLE SOURCE",
+   "method": "maker catalogue table and drawing",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "bracket_ear_hole_spacing",
+   "value": 146,
+   "unit": "mm",
+   "of": "two upper bracket bolts, centre to centre, across the engine",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 5,
+   "replaces": "bracket bolts at z 127.6 and 64 in the model",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "bracket_shield_width",
+   "value": 182,
+   "unit": "mm",
+   "of": "widest part of the pressed shield, across the engine",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 13,
+   "replaces": "coil_pack width_z 150 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "bracket_height",
+   "value": 130,
+   "unit": "mm",
+   "of": "top lip to bottom of the foot",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 10,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_pack",
+   "dimension": "tower_diameter",
+   "value": 14,
+   "unit": "mm",
+   "of": "outside of a high-tension tower",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 2,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_pack",
+   "dimension": "tower_visible_length",
+   "value": 63,
+   "unit": "mm",
+   "of": "tower length above the coil body",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 6,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_pack",
+   "dimension": "tower_pitch",
+   "value": [
+    25,
+    38,
+    25
+   ],
+   "unit": "mm",
+   "of": "centre distances of the four towers, left to right",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 4,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_pack",
+   "dimension": "coil_body_width",
+   "value": 42,
+   "unit": "mm",
+   "of": "one moulded coil, across the engine",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 4,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "foot_width",
+   "value": 39,
+   "unit": "mm",
+   "of": "lower foot of the bracket",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 4,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "foot_hole_diameter",
+   "value": 19,
+   "unit": "mm",
+   "of": "round opening in the foot",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 2,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "foot_hole_below_ears",
+   "value": 87,
+   "unit": "mm",
+   "of": "foot hole centre below the line of the ear holes",
+   "confidence": "INFERRED",
+   "method": "scaled in the front photo of the coil pack: the two bracket ear holes, 580 px apart, taken as 146 mm, the distance of the two cam cover mounting points measured in the cover photo from the 85.5 mm plug pitch",
+   "error_mm": 7,
+   "replaces": "model has the third bolt at y 300, 84 mm below the first",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "dimension": "upper_mount_points",
+   "value": {
+    "intake_side_lug_xz": [
+     323,
+     -23
+    ],
+    "exhaust_side_arm_xz": [
+     332,
+     122.5
+    ]
+   },
+   "unit": "mm",
+   "of": "centres of the two cam cover points that carry the bracket, model axes",
+   "confidence": "INFERRED",
+   "method": "measured in a straight-down photo of a bare cam cover kept from an earlier session (one of the eBay listings cited for cam_cover in parts.json; which one was not recorded), scale 0.3268 mm/px from the plug-hole pitch. The sources here only confirm the mounting",
+   "error_mm": 5,
+   "replaces": "(342, z 127.6) and (329.5, z 64)",
+   "sources": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+     "title": "1992 Eunos Roadster V Special engine",
+     "where": "full-size photo",
+     "says": "1.6 engine bay seen from above and in front",
+     "checked": "2026-12-22",
+     "type": "other"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n304_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-21, leaf 304",
+     "says": "figures 048-050 show the pack hung on the cam cover rear edge",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "coil_pack",
+   "dimension": "coils",
+   "value": 2,
+   "unit": "pcs",
+   "of": "moulded coils side by side",
+   "confidence": "VERIFIED",
+   "method": "counted",
+   "error_mm": null,
+   "replaces": "coils 2 INFERRED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n304_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-21, leaf 304",
+     "says": "two coils drawn",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "flange_length",
+   "value": 340,
+   "unit": "mm",
+   "of": "head flange, end to end along the engine (x -40 to +300)",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 3,
+   "replaces": "335 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "flange_height",
+   "value": 78,
+   "unit": "mm",
+   "of": "head flange, straight lower edge (y about 201) to the tips of the upper points (y about 278)",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 3,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "runner_outer_diameter",
+   "value": 42,
+   "unit": "mm",
+   "of": "bent tube, outside",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 3,
+   "replaces": "42 INFERRED +/-4",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "collector_diameter",
+   "value": 73,
+   "unit": "mm",
+   "of": "wide end of the collector cone, where the four tubes enter",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 5,
+   "replaces": "75 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_bore",
+   "value": 51,
+   "unit": "mm",
+   "of": "hole in the outlet flange",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 3,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_pipe_inner",
+   "value": 43,
+   "unit": "mm",
+   "of": "inside of the cone end visible in the outlet hole",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 3,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_stud_triangle",
+   "value": [
+    82,
+    83,
+    58
+   ],
+   "unit": "mm",
+   "of": "distances between the three outlet studs, centre to centre; the short side is between the two front studs",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 4,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_stud_to_bore_centre",
+   "value": [
+    48,
+    42,
+    42
+   ],
+   "unit": "mm",
+   "of": "rear stud, then the two front studs, to the centre of the outlet hole",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 4,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_centre",
+   "value": {
+    "x": 249,
+    "y": 41,
+    "outward_from_head_flange_outer_face": 107
+   },
+   "unit": "mm",
+   "of": "centre of the outlet flange outer face; x and y in model axes, the third number is measured outward from the outer face of the head flange",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 10,
+   "replaces": "near x 269, y 28; outlet_offset_from_flange 76 +/-20",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_axis",
+   "value": [
+    0.67,
+    -0.66,
+    0.34
+   ],
+   "unit": null,
+   "of": "direction out of the outlet: rearward, down and also outward",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": null,
+   "replaces": "about 45 degrees rearward and down, no outward lean recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "outlet_stud_protrusion",
+   "value": 30,
+   "unit": "mm",
+   "of": "outlet stud, flange face to tip",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 4,
+   "replaces": "stud length not found",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold",
+   "dimension": "shield_clip_positions",
+   "value": {
+    "runner_1_near_head": [
+     9,
+     251,
+     90
+    ],
+    "runner_1_middle": [
+     113,
+     177,
+     146
+    ],
+    "runner_4_near_head": [
+     236,
+     252,
+     80
+    ],
+    "collector": [
+     185,
+     107,
+     149
+    ]
+   },
+   "unit": "mm",
+   "of": "centres of the four threaded holes that take the heat shield bolts: x, y in model axes, third number outward from the outer face of the head flange",
+   "confidence": "INFERRED",
+   "method": "three photos of the genuine part solved as cameras (bundle fit) on the nine recorded stud positions; residual 3 px at 1280 px width. Depth is relative to the head flange, so it does not depend on where the model puts the head face",
+   "error_mm": 7,
+   "replaces": "four clips recorded without positions",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold_gasket",
+   "dimension": "length",
+   "value": 335,
+   "unit": "mm",
+   "of": "end to end",
+   "confidence": "INFERRED",
+   "method": "plane solved on nine recorded stud positions, residual 0.6 mm; ends at x -39 and +295",
+   "error_mm": 3,
+   "replaces": "335 INVENTED (confirmed)",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+     "title": "MX-5 Exhaust Manifold Gasket 1.6, genuine B695-13-460A",
+     "where": "photo",
+     "says": "genuine gasket for Mk1, Mk2 and Mk2.5 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold_gasket",
+   "dimension": "bolt_holes",
+   "value": 11,
+   "unit": "pcs",
+   "of": "round holes",
+   "confidence": "SINGLE SOURCE",
+   "method": "counted in the photo",
+   "error_mm": null,
+   "replaces": "nine drawn",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+     "title": "MX-5 Exhaust Manifold Gasket 1.6, genuine B695-13-460A",
+     "where": "photo",
+     "says": "genuine gasket for Mk1, Mk2 and Mk2.5 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold_gasket",
+   "dimension": "extra_holes_xy",
+   "value": [
+    [
+     0,
+     267
+    ],
+    [
+     257,
+     266
+    ]
+   ],
+   "unit": "mm",
+   "of": "two holes that have no stud on the nine-stud head, above ports 1 and 4",
+   "confidence": "INFERRED",
+   "method": "same plane solution",
+   "error_mm": 2,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+     "title": "MX-5 Exhaust Manifold Gasket 1.6, genuine B695-13-460A",
+     "where": "photo",
+     "says": "genuine gasket for Mk1, Mk2 and Mk2.5 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold_gasket",
+   "dimension": "port_opening",
+   "value": [
+    46,
+    26
+   ],
+   "unit": "mm",
+   "of": "oval opening, width x height",
+   "confidence": "VERIFIED",
+   "method": "photo gives 45-47 x 25-28; Cometic, already on record, gives 45 x 26",
+   "error_mm": 2,
+   "replaces": "45x26 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+     "title": "MX-5 Exhaust Manifold Gasket 1.6, genuine B695-13-460A",
+     "where": "photo",
+     "says": "genuine gasket for Mk1, Mk2 and Mk2.5 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "cam_angle_sensor_oring",
+   "dimension": "section",
+   "value": 3.5,
+   "unit": "mm",
+   "of": "thickness of the rubber",
+   "confidence": "INFERRED",
+   "method": "AS568-222 fitted by an owner on a 1.8 car; the 1.6 is said to share the O-ring",
+   "error_mm": 0.3,
+   "replaces": "3 INVENTED",
+   "sources": [
+    {
+     "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+     "title": "CAS O-ring oil leak",
+     "where": "text and photos (1.8 car)",
+     "says": "owner fitted an AS568-222 O-ring, listed as 1/8 x 1-1/2 x 1-3/4 in; lock bolt head 12 mm",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "cam_angle_sensor",
+   "dimension": "spigot_diameter",
+   "value": 44,
+   "unit": "mm",
+   "of": "spigot in the head bore",
+   "confidence": "INFERRED",
+   "method": "outside diameter of the O-ring above (1-3/4 in = 44.5 mm)",
+   "error_mm": 1.5,
+   "replaces": "47 INVENTED",
+   "sources": [
+    {
+     "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+     "title": "CAS O-ring oil leak",
+     "where": "text and photos (1.8 car)",
+     "says": "owner fitted an AS568-222 O-ring, listed as 1/8 x 1-1/2 x 1-3/4 in; lock bolt head 12 mm",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "alternator_belt",
+   "dimension": "outside_length",
+   "value": [
+    911,
+    921
+   ],
+   "unit": "mm",
+   "of": "outer circumference (Gates 35.88 in, Dayco 36.27 in)",
+   "confidence": "SINGLE SOURCE",
+   "method": "two makers, quoted on one shop page, for the 1990 Miata",
+   "error_mm": 5,
+   "replaces": "no length recorded",
+   "sources": [
+    {
+     "url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+     "title": "1990 Mazda Miata V-Belts",
+     "where": "three product tables",
+     "says": "Dayco top cog: effective length 914.4 mm, outside 921.3 mm, top width 0.53 in, 36 deg; Gates 9355: effective 35.5 in, outside 35.88 in, top width 12 mm, 36 deg; Bando 3345: effective 908 mm, top width 0.5 in",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "alternator_belt",
+   "dimension": "effective_length",
+   "value": [
+    902,
+    914
+   ],
+   "unit": "mm",
+   "of": "effective length: Gates 902, Bando 908, Dayco 914",
+   "confidence": "SINGLE SOURCE",
+   "method": "three makers, quoted on one shop page,",
+   "error_mm": 6,
+   "replaces": "no length recorded",
+   "sources": [
+    {
+     "url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+     "title": "1990 Mazda Miata V-Belts",
+     "where": "three product tables",
+     "says": "Dayco top cog: effective length 914.4 mm, outside 921.3 mm, top width 0.53 in, 36 deg; Gates 9355: effective 35.5 in, outside 35.88 in, top width 12 mm, 36 deg; Bando 3345: effective 908 mm, top width 0.5 in",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "alternator_belt",
+   "dimension": "top_width",
+   "value": [
+    12,
+    13.5
+   ],
+   "unit": "mm",
+   "of": "width at the outer face: Gates 12, Bando 12.7, Dayco 13.5",
+   "confidence": "SINGLE SOURCE",
+   "method": "three makers, quoted on one shop page,",
+   "error_mm": 0.8,
+   "replaces": "no section recorded",
+   "sources": [
+    {
+     "url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+     "title": "1990 Mazda Miata V-Belts",
+     "where": "three product tables",
+     "says": "Dayco top cog: effective length 914.4 mm, outside 921.3 mm, top width 0.53 in, 36 deg; Gates 9355: effective 35.5 in, outside 35.88 in, top width 12 mm, 36 deg; Bando 3345: effective 908 mm, top width 0.5 in",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "alternator_belt",
+   "dimension": "v_angle",
+   "value": 36,
+   "unit": "deg",
+   "of": "included angle of the flanks",
+   "confidence": "SINGLE SOURCE",
+   "method": "two makers, quoted on one shop page,",
+   "error_mm": null,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+     "title": "1990 Mazda Miata V-Belts",
+     "where": "three product tables",
+     "says": "Dayco top cog: effective length 914.4 mm, outside 921.3 mm, top width 0.53 in, 36 deg; Gates 9355: effective 35.5 in, outside 35.88 in, top width 12 mm, 36 deg; Bando 3345: effective 908 mm, top width 0.5 in",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ]
+  },
+  {
+   "part": "cylinder_head",
+   "dimension": "exhaust_port_face_z",
+   "value": 78,
+   "unit": "mm",
+   "of": "plane of the exhaust port face, distance from the crank axis plane",
+   "confidence": "INFERRED",
+   "method": "genuine head photographed from below, camera solved on the ten head bolt holes (x pitch 85.5, z +/-42.5); residual 0.7 px. The face runs right to the deck edge, and that edge lies at z 74-80",
+   "error_mm": 4,
+   "replaces": "z +98 in the model (MODEL.md); parts.json head gasket z_range is -76..75, which agrees with 78",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "title": "MX-5 Cylinder head MK1 1.6, genuine B61P-10-100H",
+     "where": "photos 1-4",
+     "says": "new genuine head with studs, several numbers including B61P-10-100A",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold_studs",
+   "dimension": "protrusion",
+   "value": 27,
+   "unit": "mm",
+   "of": "bare stud, head face to tip",
+   "confidence": "INFERRED",
+   "method": "genuine head photographed from below, camera solved on the ten head bolt holes (x pitch 85.5, z +/-42.5); residual 0.7 px; tips of five studs lie at z 104 +/-1, face at 78. The close-up photo agrees: about 27/10 of the stud diameter",
+   "error_mm": 4,
+   "replaces": "40 mm total length INFERRED, 22 mm of it outside the head in the model",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "title": "MX-5 Cylinder head MK1 1.6, genuine B61P-10-100H",
+     "where": "photos 1-4",
+     "says": "new genuine head with studs, several numbers including B61P-10-100A",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "cas_housing_cap",
+   "dimension": "sensor_bore_diameter",
+   "value": 45,
+   "unit": "mm",
+   "of": "bore at the rear of the intake cam that takes the sensor spigot",
+   "confidence": "INFERRED",
+   "method": "genuine head photographed from below, camera solved on the ten head bolt holes (x pitch 85.5, z +/-42.5); residual 0.7 px; circle fitted to the rim where the bore centre agrees with the recorded cam axis",
+   "error_mm": 1.5,
+   "replaces": "bore radius 23.5 (47 mm) in the model",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "title": "MX-5 Cylinder head MK1 1.6, genuine B61P-10-100H",
+     "where": "photos 1-4",
+     "says": "new genuine head with studs, several numbers including B61P-10-100A",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "cas_housing_cap",
+   "dimension": "rear_face_x",
+   "value": 345,
+   "unit": "mm",
+   "of": "rear face of the sensor bore, model axes",
+   "confidence": "INFERRED",
+   "method": "genuine head photographed from below, camera solved on the ten head bolt holes (x pitch 85.5, z +/-42.5); residual 0.7 px; found where the fitted centre meets the recorded cam axis (z 76, y 342)",
+   "error_mm": 5,
+   "replaces": "338 in the model",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "title": "MX-5 Cylinder head MK1 1.6, genuine B61P-10-100H",
+     "where": "photos 1-4",
+     "says": "new genuine head with studs, several numbers including B61P-10-100A",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "cam_angle_sensor",
+   "dimension": "body_diameter",
+   "value": 77,
+   "unit": "mm",
+   "of": "largest round part, at the joint with the cap",
+   "confidence": "INFERRED",
+   "method": "photo: ratio to the spigot (44.5 mm), corrected for depth",
+   "error_mm": 8,
+   "replaces": "60 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-camshaft-position-sensor-16-1420",
+     "title": "MX-5 Camshaft Position Sensor 1.6, genuine B61P-18-230A",
+     "where": "photo",
+     "says": "genuine 1.6 sensor; 0.35 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "dimension": "studs",
+   "value": 2,
+   "unit": "pcs",
+   "of": "one stud on each side, both sides threaded",
+   "confidence": "SINGLE SOURCE",
+   "method": "counted, three photos",
+   "error_mm": null,
+   "replaces": "\"with one stud\"",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+     "title": "MX-5 Rubber, Engine Mounting, genuine NA01-39-040A",
+     "where": "photos 1-3",
+     "says": "all Mk1 front mounts; 0.6 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "dimension": "plate_length",
+   "value": 88,
+   "unit": "mm",
+   "of": "flat steel plate, long side",
+   "confidence": "INFERRED",
+   "method": "ratio to the stud, assuming the stud is M10",
+   "error_mm": 9,
+   "replaces": "about 79 mm wide",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+     "title": "MX-5 Rubber, Engine Mounting, genuine NA01-39-040A",
+     "where": "photos 1-3",
+     "says": "all Mk1 front mounts; 0.6 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "dimension": "overall_length",
+   "value": 108,
+   "unit": "mm",
+   "of": "rubber body with its two end buffers",
+   "confidence": "INFERRED",
+   "method": "ratio to the stud, assuming the stud is M10",
+   "error_mm": 11,
+   "replaces": "about 79 mm wide",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+     "title": "MX-5 Rubber, Engine Mounting, genuine NA01-39-040A",
+     "where": "photos 1-3",
+     "says": "all Mk1 front mounts; 0.6 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "dimension": "plate_width",
+   "value": 48,
+   "unit": "mm",
+   "of": "flat steel plate, short side",
+   "confidence": "INFERRED",
+   "method": "ratio to the plate length (350 to 640 px)",
+   "error_mm": 7,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+     "title": "MX-5 Rubber, Engine Mounting, genuine NA01-39-040A",
+     "where": "photos 1-3",
+     "says": "all Mk1 front mounts; 0.6 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "oxygen_sensor",
+   "dimension": "length",
+   "value": 85,
+   "unit": "mm",
+   "of": "tip of the slotted cage to the cable end of the metal body",
+   "confidence": "INFERRED",
+   "method": "ratio to the hexagon, taken as 22 mm across flats (25.4 across corners); that hexagon is general knowledge",
+   "error_mm": 8,
+   "replaces": "75 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+     "title": "MX-5 Oxygen Sensor, genuine B61R-18-861A",
+     "where": "photos",
+     "says": "1.6 115 hp; 0.12 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "oxygen_sensor",
+   "dimension": "cage_diameter",
+   "value": 11.5,
+   "unit": "mm",
+   "of": "slotted protection tube",
+   "confidence": "INFERRED",
+   "method": "same scale",
+   "error_mm": 1.5,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+     "title": "MX-5 Oxygen Sensor, genuine B61R-18-861A",
+     "where": "photos",
+     "says": "1.6 115 hp; 0.12 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "oxygen_sensor",
+   "dimension": "wires",
+   "value": 1,
+   "unit": "pcs",
+   "of": "single black wire in a braided sleeve",
+   "confidence": "VERIFIED",
+   "method": "photo; Denso 234-1024 page says 1 wire, not heated",
+   "error_mm": null,
+   "replaces": "one wire (confirmed)",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+     "title": "MX-5 Oxygen Sensor, genuine B61R-18-861A",
+     "where": "photos",
+     "says": "1.6 115 hp; 0.12 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://highskyautomotive.com/denso-oxygen-sensor-2341024-234-1024",
+     "title": "Denso oxygen sensor 234-1024",
+     "where": "product text",
+     "says": "1 wire, non-heated",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ]
+  },
+  {
+   "part": "plug_wires",
+   "dimension": "diameter",
+   "value": 6,
+   "unit": "mm",
+   "of": "NGK set, outside of the cable",
+   "confidence": "SINGLE SOURCE",
+   "method": "stated in the title; the genuine lead was not measured",
+   "error_mm": null,
+   "replaces": "7 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-ngk-ignition-lead-set-6mm-blue-199",
+     "title": "MX-5 NGK Ignition Lead Set 6mm Blue",
+     "where": "title and photo",
+     "says": "6 mm leads, four lengths",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "plug_wires",
+   "dimension": "relative_lengths",
+   "value": [
+    1,
+    0.7,
+    0.47,
+    0.36
+   ],
+   "unit": null,
+   "of": "visible cable between the boots, longest (farthest cylinder) = 1",
+   "confidence": "INFERRED",
+   "method": "measured along the curves in the photo",
+   "error_mm": 0.1,
+   "replaces": "not recorded",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-ngk-ignition-lead-set-6mm-blue-199",
+     "title": "MX-5 NGK Ignition Lead Set 6mm Blue",
+     "where": "title and photo",
+     "says": "6 mm leads, four lengths",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "dimension": "body_diameter",
+   "value": 75,
+   "unit": "mm",
+   "of": "black steel yoke tube",
+   "confidence": "INFERRED",
+   "method": "photo: ratio to the 74 mm spigot, corrected for depth",
+   "error_mm": 6,
+   "replaces": "80 INVENTED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-starter-motor-1166",
+     "title": "MX-5 Starter Motor (aftermarket)",
+     "where": "photos 1-3",
+     "says": "replacement starter for all Mk1",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "alternator_adjuster",
+   "dimension": "bolt FE38-15-966",
+   "value": "M8, length 95, threaded 95",
+   "unit": "mm",
+   "of": "long jack bolt that sets the belt: small hexagon head, no loose washer, threaded over the whole length",
+   "confidence": "SINGLE SOURCE",
+   "method": "seller's caption or text beside the Mazda number",
+   "error_mm": null,
+   "replaces": "M8, no length. The caption gives pitch 1.5; the Mazda standard for M8 is 1.25, so keep the pitch open",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-screw-top-4919",
+     "title": "MX-5 Alternator Tensioner Screw Top",
+     "where": "photo caption / text",
+     "says": "M8, length 95, threaded 95",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "alternator",
+   "dimension": "bolt 99800-10105",
+   "value": "M10x1.25, length 105, threaded 32",
+   "unit": "mm",
+   "of": "lower pivot bolt, flanged hexagon head, plain shank",
+   "confidence": "VERIFIED",
+   "method": "seller's caption or text beside the Mazda number",
+   "error_mm": null,
+   "replaces": "M10x105 INFERRED from the number; now confirmed",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-lower-alternator-bolt-4920",
+     "title": "MX-5 Lower Alternator Bolt (99800-10105)",
+     "where": "photo caption / text",
+     "says": "M10x1.25, length 105, threaded 32",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "alternator_adjuster",
+   "dimension": "bolt 90794-0825",
+   "value": "M8x1.25, length 25",
+   "unit": "mm",
+   "of": "holds the adjuster block to the bracket, 1.6 only",
+   "confidence": "SINGLE SOURCE",
+   "method": "seller's caption or text beside the Mazda number",
+   "error_mm": null,
+   "replaces": "M8x25 SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-bolt-5653",
+     "title": "MX-5 Bolt 90794-0825",
+     "where": "photo caption / text",
+     "says": "M8x1.25, length 25",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "alternator_adjuster",
+   "dimension": "bolt 99794-1260",
+   "value": "M12x1.5, length 60",
+   "unit": "mm",
+   "of": "bolts the bracket to the engine; on the 1.6 it also carries a harness bracket",
+   "confidence": "SINGLE SOURCE",
+   "method": "seller's caption or text beside the Mazda number",
+   "error_mm": null,
+   "replaces": "no such row found in parts.json",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-bracket-bolt-5654",
+     "title": "MX-5 Alternator Tensioner Bracket Bolt 99794-1260",
+     "where": "photo caption / text",
+     "says": "M12x1.5, length 60",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_small_bolts",
+   "dimension": "bolt B631-11-405",
+   "value": "M6x1.0, length 22, threaded 18, plain pilot point",
+   "unit": "mm",
+   "of": "four bolts, flanged hexagon head; 1.6 up to VIN 110004, US cars up to 209446",
+   "confidence": "SINGLE SOURCE",
+   "method": "seller's caption or text beside the Mazda number",
+   "error_mm": null,
+   "replaces": "length 22 INVENTED (now sourced)",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-pulley-screw-small-crankshaft-5273",
+     "title": "MX-5 Pulley Screw Small Crankshaft B631-11-405",
+     "where": "photo caption / text",
+     "says": "M6x1.0, length 22, threaded 18, plain pilot point",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  },
+  {
+   "part": "all_fasteners",
+   "dimension": "number_code_rule",
+   "value": "99xxx-DDLL means M(DD) x (LL)",
+   "unit": null,
+   "of": "standard bolts",
+   "confidence": "SINGLE SOURCE",
+   "method": "five seller pages give a measured size beside such a number and all agree: 99794-0845 M8x45, 99794-0835 M8x35, 99796-1020 M10x20, 99724-1000 M10x100, 99794-1260 M12x60",
+   "error_mm": null,
+   "replaces": "sizes rated INFERRED because they were decoded from the number",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-bolt-rear-alternator-adjuster-block-5677",
+     "title": "99794-0845",
+     "where": "caption",
+     "says": "M8x1.25, L 45, b 40",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-bolt-nr94-5655",
+     "title": "99794-0835",
+     "where": "text",
+     "says": "M8x1.25, 35 mm",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-bracket-bolt-5654",
+     "title": "99794-1260",
+     "where": "text",
+     "says": "M12x1.5, 6 cm",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "part": "alternator",
+   "shape": "Two finned aluminium end covers clamp a black laminated stator ring that is almost flush with them. The front cover is a diamond: round body with two opposed ears, the lower one plain-drilled for the pivot, the upper one tapped M8 for the adjuster. Four through screws. A second lower ear stands on the rear cover, 66 mm behind the first; the engine-side lug sits between the two. The long pivot bolt enters from the front and its nut is at the rear. V pulley with one groove, hex nut and split washer.",
+   "differs_from_model": "Pivot 75 mm from the axis instead of 90; body 26 mm too short; one short lug instead of two ears 66 mm apart. With the groove at x -122 the front ear should lie at x -92 to -79 and the gap at -79 to -13.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+     "title": "HC-Cargo F032111342 alternator",
+     "where": "specification table",
+     "says": "replaces Mazda B61P-18-300/E/F and Mitsubishi A5T01577/01977; lists the MX-5 NA",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+     "title": "Alternator replacing A005T01577 ...",
+     "where": "lettered dimension drawing and photos",
+     "says": "same HC 111342 unit, drawing defines the letters",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-alternator-mk1-16l-1989-1998-1151",
+     "title": "MX-5 Alternator MK1 1.6l 1989-1998",
+     "where": "photos 1-4",
+     "says": "photos of the 1.6 alternator",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n295_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-12, leaf 295",
+     "says": "figures 023, 026",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n296_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-13, leaf 296",
+     "says": "exploded view",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": [
+    "https://wagendass.com/42500-large_default/alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.jpg"
+   ]
+  },
+  {
+   "part": "starter_brackets",
+   "shape": "Two plates. The main one is an arched, L-shaped stay: it is held at the rear end cap by the starter through bolts and sweeps down to a foot with one hole that is bolted to the block.",
+   "differs_from_model": "Compare with the figure before modelling; no sizes known.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n307_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-24, leaf 307",
+     "says": "figure 058",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "coil_pack",
+   "shape": "Two moulded coils side by side. Each has two long, slim, vertical round towers, open at the top and stepped about half way, so four parallel tubes stand in a row. Each coil is held by gold cross-head screws at its top and bottom corners. A short harness leaves the lower side to a grey 3-pin connector at one upper corner, plus a white and a black single plug.",
+   "differs_from_model": "Model has squat coils on a flat tray with short boots. Towers should be long and vertical; the leads meet them with right-angle caps.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.fridayparts.com/ignition-coil-pack-with-3-pin-88921428-for-mazda-miata-mx-5-1990-1993-l4-1-6l",
+     "title": "Ignition coil pack, Miata 1990-1993 1.6",
+     "where": "photo",
+     "says": "same form, replacement part",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n304_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-21, leaf 304",
+     "says": "figures 048-050",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-70182/1/1280/1280/MX-5-Coil-Pack-1.jpg"
+   ]
+  },
+  {
+   "part": "coil_bracket",
+   "shape": "One black pressed-steel plate standing upright behind the coils. The top is a wide shield with a rolled lip and swept wings. A horizontal ear at each end takes one vertical bolt into the cam cover. Below the coils the plate narrows in a V to a single foot with a round opening whose neck is open at the bottom; an oval hole sits above it.",
+   "differs_from_model": "Model has no shield, no V and no foot, and the mounting points are about 40-60 mm off across the engine.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+     "title": "MX-5 Coil Pack (B61P-18-10XC/XD)",
+     "where": "photo",
+     "says": "front view of coil pack on its bracket",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n304_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page G-21, leaf 304",
+     "says": "figures 048-050",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+     "title": "1992 Eunos Roadster V Special engine",
+     "where": "full-size photo",
+     "says": "1.6 engine bay seen from above and in front",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-70182/1/1280/1280/MX-5-Coil-Pack-1.jpg"
+   ]
+  },
+  {
+   "part": "plug_wire_protectors",
+   "shape": "Two black plastic combs in the cam cover valley, each held by one screw with washer at about x 134 and x 218, z +16. Each comb has four open hooks sized for one lead.",
+   "differs_from_model": "Model has no sizes; positions are scaled from the same straight-down cam cover photo as the coil mount points, about +/-5 mm.",
+   "confidence": "INFERRED",
+   "sources": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+     "title": "1992 Eunos Roadster V Special engine",
+     "where": "full-size photo",
+     "says": "1.6 engine bay seen from above and in front",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "exhaust_manifold",
+   "shape": "Head flange: one flat plate, straight along the LOWER edge, with cut corners. The upper edge is cut into Vs between the ports: full height at both ends, a point above port 2 and above port 3 with one stud hole each, and shallow valleys (y about 250) between ports 1-2, 2-3 and 3-4. Oval tube ends welded in from the head side. Tubes 1 and 4 leave outward, rise and loop over on the outside; tubes 2 and 3 are short and run underneath. Tubes 1 and 2 come from the front, 3 and 4 double back, and all four enter a round cone. The cone narrows to a thick three-cornered flange with rounded corners. The sensor boss is welded to the rear side of the cone near its wide end. Four U-shaped sheet clips with a threaded top carry the heat shield.",
+   "differs_from_model": "Outlet stands about 107 mm outside the head flange and leans outward; valleys on the flange top edge; clip positions now measured. The photos show 450B, the successor (450A is the US 1990 number): the difference is not known.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+     "title": "MX-5 Exhaust Manifold, genuine B61P-13-450B",
+     "where": "photos 1-3, text",
+     "says": "genuine Mazda manifold for all 1.6 cars 1989-1998; 4.4 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701312/1/1280/1280/MX-5-Exhaust-Manifold-1.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701312/2/1280/1280/MX-5-Exhaust-Manifold-2.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701312/3/1280/1280/MX-5-Exhaust-Manifold-3.jpg"
+   ]
+  },
+  {
+   "part": "exhaust_manifold_gasket",
+   "shape": "Thin plate. Straight-ish lower edge with a small rectangular tab beside each of the two outer lower holes (near x 20 and x 236); every hole sits in its own round ear; edges scallop between ears.",
+   "differs_from_model": "Add the two tabs and the two extra holes above ports 1 and 4 (460A only; the earlier 460 was not seen).",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+     "title": "MX-5 Exhaust Manifold Gasket 1.6, genuine B695-13-460A",
+     "where": "photo",
+     "says": "genuine gasket for Mk1, Mk2 and Mk2.5 1.6",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NAB-7008/1/1280/1280/MX-5-Exhaust-Manifold-Gasket-16-Genuine-Mazda-1.jpg"
+   ]
+  },
+  {
+   "part": "exhaust_manifold_heat_shield",
+   "shape": "One pressing in the form of a triangle or T: a long straight upper edge with a narrow folded lip, a roof that bulges out over the pipes, and a tapering tongue over the collector. Raised hand symbol with the word HOT near the middle of the long edge. Four small round bolt holes, each in a shallow dimple: one near the point of the front end, one at the opposite end, two on the tongue. Edges plain cut on the lower side. Matches the four clips on the manifold.",
+   "differs_from_model": "Form in the model is right. The part shown is 380D, a later number.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-heat-shield-na-16-2620/2576",
+     "title": "MX-5 Exhaust Manifold Heat Shield NA 1.6, genuine B61P-13-380D",
+     "where": "photo, text",
+     "says": "genuine shield; weight 0.74 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://www.mecatechnic.com/en-GB/p/mazda-mx-5-na-heat-shield_MX10198",
+     "title": "Mazda MX-5 NA heat shield",
+     "where": "photo",
+     "says": "same pressing",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n108_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page B-82, leaf 108",
+     "says": "figure 251",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701344/2/1280/1280/MX-5-Exhaust-Manifold-Heat-Shield-NA-16-2.jpg"
+   ]
+  },
+  {
+   "part": "cylinder_block",
+   "shape": "Four core plugs in one row below the deck. Round machined oil filter pad with a threaded stub. Two bosses near the deck at the front for the alternator bracket. A small capped elbow or sender low in the front middle. Several bosses along the pan rail. Triangular ribs run into the bellhousing flange. Lower corners stepped at front and rear.",
+   "differs_from_model": "General layout is present in the model; missing are the small bosses and gussets.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "Bare 1.6 block (listing photos already on record in this project)",
+     "where": "photos kept from an earlier session; page not reopened",
+     "says": "bare 1.6 block from several sides",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "images": [],
+   "region": "block_exterior_intake_side"
+  },
+  {
+   "part": "cylinder_block",
+   "shape": "Four core plugs, one lower at the front under a boss and a larger one beside a rounded coolant bulge. Vertical cast ribs between the cylinders. A raised casting mark below the deck between plugs 3 and 4. Two threaded bosses one above the other at the front corner. Six or seven bosses along the pan rail. Hex plug at the rear. Triangular rib at the bellhousing.",
+   "differs_from_model": "As above.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ebay.com/itm/840032625932",
+     "title": "Bare 1.6 block (listing photos already on record in this project)",
+     "where": "photos kept from an earlier session; page not reopened",
+     "says": "bare 1.6 block from several sides",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "images": [],
+   "region": "block_exterior_exhaust_side"
+  },
+  {
+   "part": "cam_cover",
+   "shape": "In the two photographs looked at closely the letters look RECESSED: the wall on the side towards the light is dark and the far wall is bright, the reverse of nearby raised features.",
+   "differs_from_model": "Only an observation; the owner says raised.",
+   "confidence": "CONTESTED",
+   "sources": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+     "title": "1992 Eunos Roadster V Special engine",
+     "where": "full-size photo",
+     "says": "1.6 engine bay seen from above and in front",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "images": [],
+   "region": "cam_cover_lettering"
+  },
+  {
+   "part": "exhaust_manifold_nuts",
+   "shape": "Hexagon nut with a wide round flange, bright finish; the hexagon is only the upper part; locking type. Nine per engine.",
+   "differs_from_model": "Model has plain hexagon nuts.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-lock-nut-1353",
+     "title": "MX-5 Exhaust Manifold Lock Nut B6S7-13-465",
+     "where": "photo, text",
+     "says": "nine per engine",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "exhaust_manifold",
+   "shape": "Plain dark hexagon nuts without flange, three; the seller names 8134-40-355 for the 1.6. A flanged nut with a raised collar (JE10-40-355) is the alternative.",
+   "differs_from_model": "Check the outlet nuts.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-to-front-pipe-1195",
+     "title": "MX-5 Exhaust Manifold To Front Pipe nut",
+     "where": "photo, text",
+     "says": "3 nuts, all 1.6 115 hp",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [],
+   "region": "exhaust_manifold_outlet_nuts"
+  },
+  {
+   "part": "oil_drain_plug",
+   "shape": "One-piece flanged hexagon plug: tall hexagon with a shallow dished top, round flange as wide as the corners, short fine thread about 2/3 as long as it is wide.",
+   "differs_from_model": "Compare the flange.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-oil-drain-screw-1238",
+     "title": "MX-5 Oil Drain Screw B6S7-10-404A",
+     "where": "photos",
+     "says": "genuine",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "exhaust_manifold_studs",
+   "shape": "Threaded at both ends with a plain collar of the same diameter between them, about 1/6 of the length outside the head; flat tip with a centre mark.",
+   "differs_from_model": "Model stud has no plain collar.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "title": "MX-5 Cylinder head MK1 1.6, genuine B61P-10-100H",
+     "where": "photos 1-4",
+     "says": "new genuine head with studs, several numbers including B61P-10-100A",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": []
+  },
+  {
+   "part": "cylinder_head",
+   "shape": "Exhaust side: the port face is one flat machined plane that runs right down to the deck; ports are ovals with bulging middles; two plain threaded holes (no stud) above ports 1 and 4; between the ports the casting is stepped back with ragged raw edges at the deck. Side walls above carry a fine diamond mesh pattern from the mould. Rear: a round-triangular water outlet flange low on the exhaust side of centre with one stud and one threaded hole, a short steel hose stub beside it pointing rearward, and the raised casting mark \"B660\" in between. The sensor bore stands out at the rear of the intake cam with a separate bolted cap (two bright flanged bolts) and three threaded lugs around it.",
+   "differs_from_model": "The exhaust port face is about 20 mm too far out in the model (z 98 against 78); mesh pattern and B660 mark missing.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "title": "MX-5 Cylinder head MK1 1.6, genuine B61P-10-100H",
+     "where": "photos 1-4",
+     "says": "new genuine head with studs, several numbers including B61P-10-100A",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NAB-7010137/1/1280/1280/MX-5-Cylinder-head-MK1-16-MK2MK25-16-1.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NAB-7010137/2/1280/1280/MX-5-Cylinder-head-MK1-16-MK2MK25-16-2.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NAB-7010137/3/1280/1280/MX-5-Cylinder-head-MK1-16-MK2MK25-16-3.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NAB-7010137/4/1280/1280/MX-5-Cylinder-head-MK1-16-MK2MK25-16-4.jpg"
+   ],
+   "region": "cylinder_head_rear_and_exhaust"
+  },
+  {
+   "part": "alternator_adjuster",
+   "shape": "Black welded assembly, not a strap. A vertical plate and a broad twisted plate meet at one end in a V; two thick spacer tubes, each about 1.7 times as long as wide and about 4.7 tube diameters apart, are welded on for the two bolts to the engine. The far end of the broad plate carries a short arm bent down with a straight adjusting slot; its tip is folded over with an open U notch for the jack bolt. A small curved strap with one hole at the top of the vertical plate holds the harness.",
+   "differs_from_model": "Model shape is a thin bar; the whole part should be rebuilt. The photo is 360A, the number for later cars; 360 up to VIN 126490 was not seen.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-bracket-strap-5649",
+     "title": "MX-5 Alternator Tensioner Bracket / Strap, genuine B61P-18-360A",
+     "where": "photos 1-2",
+     "says": "all 1.6 cars; 0.8 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701815/1/1280/1280/MX-5-Alternator-Tensioner-Bracket-Strap-1.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701815/2/1280/1280/MX-5-Alternator-Tensioner-Bracket-Strap-2.jpg"
+   ],
+   "region": "alternator_adjusting_bracket"
+  },
+  {
+   "part": "alternator_adjuster",
+   "shape": "Small bright metal block: square foot, rounded top half narrower than the foot. A threaded hole through the rounded part, front to back; a plain round hole through the foot at right angles to it.",
+   "differs_from_model": "Compare.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-adjuster-block-alternator-power-steering-5651",
+     "title": "MX-5 Adjuster Block, genuine FP02-18-363",
+     "where": "photo",
+     "says": "1.6 alternator and power steering",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701817/1/1280/1280/MX-5-Adjuster-Block-Alternator-Power-Steering-1.jpg"
+   ],
+   "region": "alternator_adjuster_block"
+  },
+  {
+   "part": "cam_angle_sensor",
+   "shape": "Grey die-cast housing. Large round body with the cap joint at its widest point; the cap is held by screws in lugs on the rim. A stepped cone leads to a turned spigot. The spigot face is open: radial ribs around a central hub, and a drive dog with two rectangular lugs across the shaft, not exactly opposite each other. One big triangular ear on one side, with two weight-saving pockets and one long kidney slot for the single lock bolt. A black rectangular connector stands out of the side wall next to the ear.",
+   "differs_from_model": "Model body too small (60 against about 77), spigot too large (47 against 44-45); ear, ribs and dog need the photo.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-camshaft-position-sensor-16-1420",
+     "title": "MX-5 Camshaft Position Sensor 1.6, genuine B61P-18-230A",
+     "where": "photo",
+     "says": "genuine 1.6 sensor; 0.35 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n277_w1600.jpg",
+     "title": "1990 Mazda MX-5 Miata Workshop Manual",
+     "where": "printed page F-134, leaf 277",
+     "says": "figures 203-205: 1.6 cam angle sensor removal and fitting",
+     "checked": "2026-12-22",
+     "type": "factory manual"
+    },
+    {
+     "url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+     "title": "CAS O-ring oil leak",
+     "where": "text and photos (1.8 car)",
+     "says": "owner fitted an AS568-222 O-ring, listed as 1/8 x 1-1/2 x 1-3/4 in; lock bolt head 12 mm",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-706644/1/1280/1280/MX-5-Camshaft-Position-Sensor-16-1.jpg"
+   ]
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "shape": "A flat rectangular steel plate with a central stud stands above a shallow steel cup, also with a central stud, on the other side; the studs are in line. Between them a waisted rubber block. At both ends of the cup thick rubber buffers with rounded outer corners rise like horns beside the block and overhang the plate by about a tenth of the length. Two rubber nibs poke through the plate edges.",
+   "differs_from_model": "Model has a block in a cup with one stud.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+     "title": "MX-5 Rubber, Engine Mounting, genuine NA01-39-040A",
+     "where": "photos 1-3",
+     "says": "all Mk1 front mounts; 0.6 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-703902/1/1280/1280/MX-5-Rubber-Engine-Mounting-1.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-703902/2/1280/1280/MX-5-Rubber-Engine-Mounting-2.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-703902/3/1280/1280/MX-5-Rubber-Engine-Mounting-3.jpg"
+   ]
+  },
+  {
+   "part": "oxygen_sensor",
+   "shape": "From the tip: domed cage with two rows of rectangular slots, threaded part (hidden by a cap in the photo), large brown hexagon with a gasket, short brass-coloured collar stamped with the number, plain dark tube, bright crimped sleeve in three steps. One black wire, then a braided sleeve to a grey-black one-pin plug with a push-in clip.",
+   "differs_from_model": "Add cage slots, collar and stepped sleeve.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+     "title": "MX-5 Oxygen Sensor, genuine B61R-18-861A",
+     "where": "photos",
+     "says": "1.6 115 hp; 0.12 kg",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA1-706646/2/1280/1280/MX-5-Oxygen-Sensor-2.jpg"
+   ]
+  },
+  {
+   "part": "plug_wires",
+   "shape": "Each lead: coil end is a rubber elbow of about 110 degrees with a wide round mouth. Plug end: small elbow, a flat round sealing flange, a thick ribbed rubber neck, then a slim black tube ending in a thicker rubber plug boot. Neck, tube and boot take about 1/4, 1/2 and 1/4 of the length below the flange. Four different lengths.",
+   "differs_from_model": "Model leads lack the long plug-well extension if it is not drawn.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-ngk-ignition-lead-set-6mm-blue-199",
+     "title": "MX-5 NGK Ignition Lead Set 6mm Blue",
+     "where": "title and photo",
+     "says": "6 mm leads, four lengths",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+     "title": "1992 Eunos Roadster V Special engine",
+     "where": "full-size photo",
+     "says": "1.6 engine bay seen from above and in front",
+     "checked": "2026-12-22",
+     "type": "other"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NAB-5150/1/1280/1280/MX-5-NGK-Ignition-Lead-Set-6mm-Blue-1.jpg"
+   ]
+  },
+  {
+   "part": "starter_motor",
+   "shape": "Three-part body: cast nose housing, black yoke tube with two round pole screws visible, bright pressed end cap with two through-bolt studs. The nose has a triangular flange with ears at top and bottom (upper ear threaded, lower plain), a round spigot, and a wide window that shows the pinion; the shaft end sits in a round boss at one side. The solenoid lies parallel at the side, about 2/3 of the body length, with a black cap and two copper M8 studs with nuts.",
+   "differs_from_model": "Compare flange ears and window.",
+   "confidence": "SINGLE SOURCE",
+   "sources": [
+    {
+     "url": "https://www.ilmotorsport.de/en/mx-5-starter-motor-1166",
+     "title": "MX-5 Starter Motor (aftermarket)",
+     "where": "photos 1-3",
+     "says": "replacement starter for all Mk1",
+     "checked": "2026-12-22",
+     "type": "specialist"
+    },
+    {
+     "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+     "title": "Starter replacing Mitsubishi M3T48181",
+     "where": "specification and lettered drawing",
+     "says": "replaces Mazda B61R-18-400/A, MX-5 1.6",
+     "checked": "2026-12-22",
+     "type": "parts maker"
+    }
+   ],
+   "images": [
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701810/5/1280/1280/MX-5-Starter-Motor-5.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701810/6/1280/1280/MX-5-Starter-Motor-6.jpg",
+    "https://www.ilmotorsport.de/shop/xxlpics/NA0-701810/7/1280/1280/MX-5-Starter-Motor-7.jpg"
+   ],
+   "region": "starter"
+  }
+ ],
+ "conflicts": [
+  {
+   "part": "cam_cover",
+   "topic": "letters raised or recessed",
+   "a": "owner of the project: raised",
+   "b": "V-Special photo and cover close-ups: light and shade read as recessed",
+   "note": "Settle with a fingernail on a real cover or a raking-light close-up."
+  },
+  {
+   "part": "alternator",
+   "topic": "pulley diameter",
+   "a": "74 mm (HC-Cargo, HELLA)",
+   "b": "48 mm and length 163 on an autotruck42.com page for A2T35177/A5T03677",
+   "note": "74 used: two makers agree; the other page mixes several units."
+  },
+  {
+   "part": "exhaust_manifold",
+   "topic": "outlet position",
+   "a": "present record: x 269, y 28, z 186, 76 mm outside the flange (factory side view, +/-20)",
+   "b": "three photos of the genuine 450B: x 249, y 41, 107 mm outside the flange (+/-10)",
+   "note": "If the head face moves to z 78 as measured (see cylinder_head), the flange outer face lies near z 90 and the outlet near z 197, which agrees with the recorded 186."
+  },
+  {
+   "part": "cylinder_head",
+   "topic": "exhaust port face",
+   "a": "model: z +98",
+   "b": "genuine head photo: z 78 (+/-4); head gasket record -76..75",
+   "note": "Everything bolted to that face (gaskets, manifold, shield) would move inward with it. Another agent may own the head."
+  },
+  {
+   "part": "alternator_adjuster",
+   "topic": "pitch of FE38-15-966",
+   "a": "seller caption: M8 x 1.5",
+   "b": "Mazda standard pitch for M8: 1.25",
+   "note": "Probably a slip in the caption."
+  }
+ ],
+ "not_found": [
+  "Size of the drain plug, coil bolts, cam angle sensor bolt and fuel rail bolts beyond the thread",
+  "Photo or sizes of the engine hangers and of the two mount brackets (NA01-39-020/030)",
+  "Full set of photos of an early 1.6 engine out of the car",
+  "Oxygen sensor hexagon and thread from a page that states them",
+  "Engine overall length, width, height (two searches)",
+  "Exhaust manifold stud TOTAL length (protrusion was measured); IL Motorsport shows one identical photo for the head stud and the outlet stud, so that photo cannot size either",
+  "Which heat shield form belongs to 380A and which to 380B",
+  "Difference between exhaust manifold 450, 450A and 450B",
+  "Alternator: exact body diameter from a drawing"
+ ],
+ "leads": [
+  {
+   "note": "Oxygen sensor M18x1.5, wire 555 mm: search results only"
+  },
+  {
+   "note": "Plug leads 7 mm: search results only"
+  },
+  {
+   "note": "NGK BKR5E-11: search results agree on M14x1.25, reach 19 mm, hexagon 16 mm; the two shop pages refused the script, so not evidence yet"
+  },
+  {
+   "note": "mazdapartsnow.com and coxmazdaparts.com list NA01-39-020 and 030 with exploded drawings; partrequest.com refused. Engine hanger numbers in one search result: B660-10-561 (front), BPE8-10-566 (rear); not opened"
+  },
+  {
+   "note": "IL Motorsport prints bolt sizes inside its photos; the lists \"Screws & bolts\" (l/889) and \"Nuts\" (l/891) hold more engine fasteners"
+  }
+ ]
+}

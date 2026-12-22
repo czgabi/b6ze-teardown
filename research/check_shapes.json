@@ -1,0 +1,2717 @@
+{
+ "meta": {
+  "date": "2026-12-22",
+  "notes": [
+   "eBay and the ARP document server refuse automated readers. Those photos were measured from copies saved in an earlier session; the ARP sheets were not read.",
+   "X positions from photos were scaled on a bore pitch of 85.5.",
+   "Axes: X rearward, Y up, Z to the exhaust side, origin on the crank axis under cylinder 1."
+  ],
+  "counts": {
+   "total": 224,
+   "confirmed": 196,
+   "overstated": 19,
+   "could_not_open": 1,
+   "wrong": 3,
+   "corrected": 5
+  },
+  "counts_per_file": {
+   "a": {
+    "confirmed": 53,
+    "overstated": 4,
+    "could_not_open": 1,
+    "wrong": 3,
+    "corrected": 2
+   },
+   "b": {
+    "confirmed": 69,
+    "corrected": 2,
+    "overstated": 9
+   },
+   "c": {
+    "confirmed": 74,
+    "corrected": 1,
+    "overstated": 6
+   }
+  }
+ },
+ "items": [
+  {
+   "file": "shapes_a.json",
+   "path": "front_main_seal/inner_diameter",
+   "claim": "30 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 30,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-seal-ring/022-160",
+   "how": "Opened the Elring, Reinz and Ajusa pages: 30 x 44 x 7, listed for B630-10-602 and the MX-5. The remark that the cam seals share this number is wrong for this engine: they are F801-10-602, 34 x 48 x 7."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "front_main_seal/width",
+   "claim": "7 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 7,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-seal-ring/022-160",
+   "how": "Opened the Elring, Reinz and Ajusa pages: 30 x 44 x 7, listed for B630-10-602 and the MX-5. The remark that the cam seals share this number is wrong for this engine: they are F801-10-602, 34 x 48 x 7."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crankshaft/front_seal_land_diameter",
+   "claim": "30 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 30,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-seal-ring/022-160",
+   "how": "Opened the Elring, Reinz and Ajusa pages: 30 x 44 x 7, listed for B630-10-602 and the MX-5. The remark that the cam seals share this number is wrong for this engine: they are F801-10-602, 34 x 48 x 7."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "rear_main_seal/inner_diameter",
+   "claim": "83 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 83,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/corteco-shaft-seal-crankshaft/19016503b",
+   "how": "83 x 100 x 9 on the pages of four makers for B630-11-312 / BP05-11-312."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "rear_main_seal/width",
+   "claim": "9 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 9,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/corteco-shaft-seal-crankshaft/19016503b",
+   "how": "83 x 100 x 9 on the pages of four makers for B630-11-312 / BP05-11-312."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pilot_bearing/outer_diameter",
+   "claim": "35 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 35,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+   "how": "6202 bearing, 15 x 35 x 11, on the Febest page (F801-11-303) and on a second shop page."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pilot_bearing/inner_diameter",
+   "claim": "15 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 15,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+   "how": "6202 bearing, 15 x 35 x 11, on the Febest page (F801-11-303) and on a second shop page."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pilot_bearing/width",
+   "claim": "11 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 11,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/febest-bearing/as-6202-2rs",
+   "how": "6202 bearing, 15 x 35 x 11, on the Febest page (F801-11-303) and on a second shop page."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "rod_bearings/width",
+   "claim": "17 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 17,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ipsa-big-end-bearings/cr039000",
+   "how": "IPSA page prints 17; it lists B6Y1-11-SE0 but its MX-5 entry starts in 1993."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "main_bearings_upper/wall_thickness",
+   "claim": "2 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 2.01,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ipsa-crankshaft-bearing-set/mb069100",
+   "how": "IPSA prints wall 2.01 and housing 54.02. I did not read the table in the second source, so I can vouch for one maker only."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "timing_belt/tooth_form",
+   "claim": "curvilinear, HTD type, 8 mm pitch, 145 teeth, pitch length 1160 mm, 22 mm wide (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "curvilinear, HTD type, 8 mm pitch, 145 teeth, pitch length 1160 mm, 22 mm wide",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/dayco-timing-belt/94206",
+   "how": "Continental prints 8 mm pitch, 1160 long, 22 wide; Dayco prints 145 teeth."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "tensioner_pulley/outer_diameter",
+   "claim": "52 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 52,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+   "how": "Several makers print 52 x 25 (25.1 at one)."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "tensioner_pulley/face_width",
+   "claim": "25 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 25,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+   "how": "Several makers print 52 x 25 (25.1 at one)."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "tensioner_pulley/overall_width",
+   "claim": "31 mm (VERIFIED)",
+   "verdict": "overstated",
+   "value": 31,
+   "error": 1,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/hutchinson-tensioner-pulley-timing-belt/htg-173",
+   "how": "Only Dayco prints 31.0. Febi prints 32 and the Gates page gives width 25, not an overall figure, so the claimed agreement is not there."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "idler_pulley/face_width",
+   "claim": "25 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 25,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/blue-print-deflection-guide-pulley-timing-belt/adm57614",
+   "how": "52 x 25 on the opened pages; Dayco gives 31.4 overall."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_drain_plug/thread",
+   "claim": "M14x1.5 (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "M14x1.5",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+   "how": "Metzger and FA1 both list B6S7-10-404A with M14x1.5, 19 across flats, thread 16.5-17, total 28. The M18 now in the model is wrong."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_drain_plug/across_flats",
+   "claim": "19 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 19,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+   "how": "Metzger and FA1 both list B6S7-10-404A with M14x1.5, 19 across flats, thread 16.5-17, total 28. The M18 now in the model is wrong."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_drain_plug/thread_length",
+   "claim": "17 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 17,
+   "error": 0.5,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+   "how": "Metzger and FA1 both list B6S7-10-404A with M14x1.5, 19 across flats, thread 16.5-17, total 28. The M18 now in the model is wrong."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_drain_washer/outer_diameter",
+   "claim": "24 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 24,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/reinz-seal-oil-drain-plug/41-70168-00",
+   "how": "18 x 24 x 1.3-1.5 on the maker pages for 9956-41-800."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_filter_joint/thread",
+   "claim": "M20x1.5 (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "M20x1.5",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+   "how": "M20x1.5; gasket 54-55 / 62-63; body 65-69 on the opened filter pages."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_filter/thread",
+   "claim": "M20x1.5 (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "M20x1.5",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+   "how": "M20x1.5; gasket 54-55 / 62-63; body 65-69 on the opened filter pages."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_filter/gasket_diameters",
+   "claim": "54 inside, 62 outside mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "54 inside, 62 outside",
+   "error": 1,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+   "how": "M20x1.5; gasket 54-55 / 62-63; body 65-69 on the opened filter pages."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_filter/outer_diameter",
+   "claim": "65-69 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "65-69",
+   "error": 1,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/mann-filter-oil-filter/w-67-1",
+   "how": "M20x1.5; gasket 54-55 / 62-63; body 65-69 on the opened filter pages."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pressure_sender/thread",
+   "claim": "1/8 BSPT (28 threads per inch) (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "1/8 BSPT (28 threads per inch)",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/herth-plus-buss-jakoparts-oil-pressure-switch/j5614001",
+   "how": "1/8 taper thread for B61P-18-501 at one maker; a second page lists a later number, 0222-18-501A. An owner page mentions a 1/8-28 adapter."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pump_rotor_inner/lobes",
+   "claim": "10 pcs (INFERRED)",
+   "verdict": "confirmed",
+   "value": 10,
+   "error": 0,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+   "how": "Counted again on the pump photo: 10 lobes inside, 11 spaces outside. The 9/10 in the model is wrong. One pump, one photo."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pump_rotor_outer/lobes",
+   "claim": "11 pcs (INFERRED)",
+   "verdict": "confirmed",
+   "value": 11,
+   "error": 0,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+   "how": "Counted again on the pump photo: 10 lobes inside, 11 spaces outside. The 9/10 in the model is wrong. One pump, one photo."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pump_cover_screws/hole_radius",
+   "claim": "47 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": "7-ear cover, holes [y,z] from the crank axis, z minus = intake: [29,37.4] [40,-17.4] [15.9,-40.7] [-17.2,-39.9] [-42.8,-13.7] [-43.8,28.5] [-3.4,50.5]; for the 1990 US engine use SIX ears, merging the 3rd and 4th hole into one near [0,-44]",
+   "error": 2,
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+   "how": "Seven ears are real on the photographed pump, but that is a Japanese car. The US factory catalogue page prints quantity 6 and draws six ears. No single radius fits: 43.5 to 52 from the crank axis. The merged position is my estimate, not measured."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pump_relief_valve/spring_outer_diameter",
+   "claim": "11.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 11.6,
+   "error": 0.4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+   "how": "Read against the steel rule in the photo: 11.6 wide; the same reading gives 45.6 free length, factory 45.5."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pan_bolts/rail_hole_positions_x",
+   "claim": "[-16, 42.5, 100.5, 153, 211.3, 266] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    -16.5,
+    43,
+    101.5,
+    155,
+    213,
+    268
+   ],
+   "error": 2.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own camera fit on the bearing cap pattern: -17, 43, 102.6, 156.5, 215, 270.5. Six in line per side is certain; eight in the model is wrong. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pan_bolts/rail_hole_offset_z",
+   "claim": "102.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 103.5,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit 103.5-105. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pan_bolts/rear_corner_holes",
+   "claim": "X 301, Z +81 and -81 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": "X 303, Z +81.5 and -81.5",
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit X 305.5, Z 82. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pan/rail_outer_half_width",
+   "claim": "113 exhaust side, 111 intake side; inner edge about 90 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": "114 exhaust, 110 intake; inner edge 93 / 87",
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit, same camera. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "main_bearing_caps/width_z",
+   "claim": "94.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 95.5,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit 95-97. The 104 in the model is too wide. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "main_bearing_caps/thickness_x",
+   "claim": "19 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": "19.5 at the pads, web about 11",
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "main_bearing_caps/bolt_spacing_z",
+   "claim": "76 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 75.5,
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit 75.3. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "main_bearing_cap_bolts/thread",
+   "claim": "M10 (SINGLE SOURCE)",
+   "verdict": "could_not_open",
+   "value": "M10 (keep, unproven)",
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://cdn.arp-bolts.com/instructions/218-5401.pdf",
+   "how": "The ARP server refuses automated readers. The shop page I could open names a kit for the 1.6/1.8 but no cap bolt thread."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "main_bearing_cap_bolts/across_flats",
+   "claim": "14 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 14,
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Head circle 13.1-13.4, flange 18-18.5. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "rod_bolts/thread",
+   "claim": "M9 (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M9",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://cdn.arp-bolts.com/instructions/118-6401.pdf",
+   "how": "The Pegasus page says eight M9 bolts with 12-point nuts for B6 and BP. The cited ARP sheet itself refused me."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pistons/compression_height",
+   "claim": "32 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 32,
+   "error": 0.2,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.nsbconcept.com/en/16l-16v-b6/158876-pistons-forged-1-6l-16v-b6-mazda.html",
+   "how": "Seller prints original pin height 32.00, pin 20, bore 78.00, 9.4:1. The sister engine form gives 31.8 +/-0.1; 31.8 to 32 fits a flush piston."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pistons/height_above_deck",
+   "claim": "0.5 mm (SINGLE SOURCE)",
+   "verdict": "wrong",
+   "value": 0,
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "The quoted 0.5 comes from an engine bored to 78.25, so not the original pistons. The 1986 homologation form for the sister B6 twin-cam gives the crown level with the block, 0 +/-0.1, and 31.8 from pin to crown. With stroke 83.6 and rod 132.9 that puts the deck at 206.5, as in the model."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pistons/crown_volume",
+   "claim": "3.5 cc (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 3.5,
+   "error": 0.5,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/valve2/capasity.html",
+   "how": "Printed as a reference value; the volumes on the page add up to 9.41:1."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_timing_pulley/bolt_circle",
+   "claim": "45.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 45.5,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+   "how": "Three own scales: tooth tips 45.2-46.1, plates 45-46, bolt length 46-48. The 57.2 outside diameter behind it is sound: 23 teeth counted, and the 8 mm belt form gives 57.20. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_timing_pulley/bolt_hole_angles",
+   "claim": "[54, 134, -54, -134] deg (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    52,
+    132,
+    -56,
+    -133
+   ],
+   "error": 6,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+   "how": "Plate homography gives 49-55, 126-133, -54 to -61, -131 to -140 from the key; two poses of the pulley photo scatter more. About 108 across the key, 95 opposite, 78 at the sides. Even 90 degree spacing in the model is wrong."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_pulley_small_bolts/thread",
+   "claim": "M6 (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M6",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+   "how": "Owner page states it; a specialist caption prints M6x1.0 for B631-11-405."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_pulley_small_bolts/length",
+   "claim": "20 mm (INFERRED)",
+   "verdict": "corrected",
+   "value": 22,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-pulley-screw-small-crankshaft-5273",
+   "how": "The specialist photo caption for B631-11-405 prints M6x1.0, length 22, thread 18. The photo estimate of 20 was short."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_pulley_bolt/thread",
+   "claim": "M12x1.75 (INFERRED)",
+   "verdict": "confirmed",
+   "value": "M12x1.75",
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Thread pitch is 1.83 times that of the M6 bolts beside it, so 1.75. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_pulley_bolt/length_under_head",
+   "claim": "41 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 41,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Own reading 40.8-43. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_pulley_bolt/across_flats",
+   "claim": "21 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 21,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Own reading 21; flange 30-32. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_pulley_plate/outer_diameter",
+   "claim": "63 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 63,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Common camera fit on the bolt pattern: 63.1-64.0; centre hole about 31. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "timing_belt_outer_plate/outer_diameter",
+   "claim": "65.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 65,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Common fit 63.6-65.0. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "timing_belt_guide_plate/outer_diameter",
+   "claim": "99 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 99,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Common fit 97-101. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "timing_belt_guide_plate/plate_diameter",
+   "claim": "75 mm (INFERRED)",
+   "verdict": "corrected",
+   "value": 78,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Common fit 76.4-79.5; ratio to the rubber edge 1.27. The claimed 75 is at the low end. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_accessory_pulley/outer_diameter",
+   "claim": "148 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 151,
+   "error": 7,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "My camera fit gives 154-158 in several set-ups, the claim is 148. The method cannot hold 3 mm: the pulley stands well above the plates that carry the scale. Belt length allows either. 151 covers both. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_accessory_pulley/front_rim_diameter",
+   "claim": "134 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 138,
+   "error": 6,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/900089545288",
+   "how": "Own fit 138-143 against 134 claimed; same weakness. The front rim is 13-16 smaller than the grooved rim, that part is certain. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_jets/bolt_position",
+   "claim": "21 behind each cylinder centre, 55.5 to the intake side mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": "21 behind each cylinder centre, 56 to the intake side",
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own fit 20.5-21.5 and 56-57. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_jet_valves/across_flats",
+   "claim": "12 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 12,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Own reading 13 +/-1.5; eye and washer about 19. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pistons/dish_diameter",
+   "claim": "58 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 58,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/137990366804",
+   "how": "Own ratio on one crown, height of the dish against the crown ellipse: 57.6. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "pistons/dish_depth",
+   "claim": "1.6 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 1.6,
+   "error": 0.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/valve2/capasity.html",
+   "how": "Arithmetic, not a measurement: the crown volume spread over a 58 dish, with the pockets allowed for, gives 1.3-2.2."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crankshaft/pump_drive_diameter (new finding)",
+   "claim": "model: 33, flats 30",
+   "verdict": "wrong",
+   "value": "39 round, two flats 36 apart",
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/oilp/oilp.html",
+   "how": "Read on the inner rotor in the pump photo, scaled on the pump body. The seal land of 30 ahead of it and the 50 journal behind it leave room."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_pump_gasket/shape",
+   "claim": "narrow strip, model has a wide plate",
+   "verdict": "confirmed",
+   "value": "narrow strip with eyes at the bolts",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n933_w2400.jpg",
+   "how": "Seen in the US factory catalogue drawing. One source, so not VERIFIED."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "crank_timing_pulley/lug_and_small_holes",
+   "claim": "raised lug at the key and two small holes missing in the model",
+   "verdict": "confirmed",
+   "value": "add both",
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.asahi-net.or.jp/~vs6n-mrym/zatu/b6/b6.html",
+   "how": "Visible in two separate photos."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "oil_jets/shape",
+   "claim": "tube bends sharply forward and up",
+   "verdict": "confirmed",
+   "value": "tip 6-13 ahead of the bolt, about 18.5 to the intake side",
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ebay.com/itm/840032625932",
+   "how": "Seen in the underside photo. eBay refuses my reader, so I measured the copy of the photo saved in an earlier session and did not open the listing."
+  },
+  {
+   "file": "shapes_a.json",
+   "path": "rear_main_seal_housing/ears",
+   "claim": "three ears; model has two high and two low",
+   "verdict": "wrong",
+   "value": "four: two high, two low, plus one flat foot each side",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+   "how": "Factory page B-67 draws four bolt ears in two separate figures. The model is right; do not change it."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/total_length",
+   "claim": "156 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 156,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/pulley_diameter",
+   "claim": "74 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 74,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page. HELLA also prints 74."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/pulley_distance",
+   "claim": "43 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 43,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/front_ear_width",
+   "claim": "13 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 13,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/ear_gap",
+   "claim": "66 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 66,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/ear_hole_diameter",
+   "claim": "10.5 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 10.5,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/adjuster_ear_thread",
+   "claim": "M8 (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M8",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/axis_to_pivot",
+   "claim": "90 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 90,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/axis_to_adjuster_ear",
+   "claim": "85 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 85,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/b_plus_stud",
+   "claim": "M6 (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M6",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Read on the HC-Cargo page, which lists B61P-18-300 and the MX-5 I. The letters match the drawing on the second page."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/body_diameter",
+   "claim": "131 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 132,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+   "how": "Own ratio in the front photo: 133."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/flange_spigot",
+   "claim": "74 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 74,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 74; ERA prints 74 too."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/teeth",
+   "claim": "8 pcs (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 8,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 8; ERA prints 8 too."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/mounting_holes",
+   "claim": "3 pcs (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 3,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 3 (two tapped); ERA prints 3 too."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/body_behind_flange",
+   "claim": "148 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 148,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 148."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/nose_ahead_of_flange",
+   "claim": "53 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 53,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 53."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/hole_distance_E1_E2",
+   "claim": "85.3 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 85.3,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 85.3."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/hole_distance_E2_E3",
+   "claim": "111.6 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 111.6,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 111.6."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/hole_distance_E1_E3",
+   "claim": "67.9 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 67.9,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: 67.9."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/b_plus_stud",
+   "claim": "M8 (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M8",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+   "how": "Seller table for B61R-18-400, MX-5 1.6 named: M8."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/bracket_ear_hole_spacing",
+   "claim": "146 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 146,
+   "error": 5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 580 px between the ears, as claimed; the 146 itself comes from the cover photo, where I read 147. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/bracket_shield_width",
+   "claim": "182 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 182,
+   "error": 13,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 182. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/bracket_height",
+   "claim": "130 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 130,
+   "error": 10,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 130. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_pack/tower_diameter",
+   "claim": "14 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 14,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 12.5-14. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_pack/tower_visible_length",
+   "claim": "63 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 63,
+   "error": 6,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: about 63. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_pack/tower_pitch",
+   "claim": "[25, 38, 25] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    25,
+    38,
+    25
+   ],
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 24.9 / 38.9 / 25.1. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_pack/coil_body_width",
+   "claim": "42 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 42,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 42.5. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/foot_width",
+   "claim": "39 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 39,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 38.9. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/foot_hole_diameter",
+   "claim": "19 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 19,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 18.7. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/foot_hole_below_ears",
+   "claim": "87 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 87,
+   "error": 7,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Own reading in the same photo: 87. All depend on the 146."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_bracket/upper_mount_points",
+   "claim": "{\"intake_side_lug_xz\": [323, -23], \"exhaust_side_arm_xz\": [332, 122.5]} mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": {
+    "intake_side_lug_xz": [
+     323,
+     -23
+    ],
+    "exhaust_side_arm_xz": [
+     332,
+     122.5
+    ]
+   },
+   "error": 5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+   "how": "Own reading of the cover photo: intake lug [322.6, -23], exhaust arm [330, 124]. Origin of the saved photo is not recorded."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_pack/coils",
+   "claim": "2 pcs (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 2,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Counted. One photo, so not VERIFIED."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/flange_length",
+   "claim": "340 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 339,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: -42 to +297. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/flange_height",
+   "claim": "78 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 75,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: lower edge y 204, points y 279. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/runner_outer_diameter",
+   "claim": "42 mm (INFERRED)",
+   "verdict": "corrected",
+   "value": 38,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 34.8, 37.2 and 39.6 on three tubes; the claim and the model at 42 are too thick. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/collector_diameter",
+   "claim": "73 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 74,
+   "error": 5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 69, 74, 78 in the three views. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_bore",
+   "claim": "51 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 50,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 47-51. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_pipe_inner",
+   "claim": "43 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 42,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 38-46. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_stud_triangle",
+   "claim": "[82, 83, 58] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    83,
+    84,
+    56
+   ],
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 82/83/56 at the tips, 85/86/56 at the feet. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_stud_to_bore_centre",
+   "claim": "[48, 42, 42] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    49,
+    42,
+    42
+   ],
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 50/41/42. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_centre",
+   "claim": "{\"x\": 249, \"y\": 41, \"outward_from_head_flange_outer_face\": 107} mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": {
+    "x": 248,
+    "y": 41,
+    "outward_from_head_flange_outer_face": 105
+   },
+   "error": 6,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 247, 41, 104. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_axis",
+   "claim": "[0.67, -0.66, 0.34] (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    0.66,
+    -0.67,
+    0.34
+   ],
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 0.65, -0.67, 0.35. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/outlet_stud_protrusion",
+   "claim": "30 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 29,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: 28.4-29.0. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/shield_clip_positions",
+   "claim": "{\"runner_1_near_head\": [9, 251, 90], \"runner_1_middle\": [113, 177, 146], \"runner_4_near_head\": [236, 252, 80], \"collector\": [185, 107, 149]} mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": {
+    "runner_1_near_head": [
+     8,
+     253,
+     86
+    ],
+    "runner_1_middle": [
+     111,
+     179,
+     142
+    ],
+    "runner_4_near_head": [
+     236,
+     252,
+     79
+    ],
+    "collector": [
+     183,
+     108,
+     146
+    ]
+   },
+   "error": 7,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Own three-camera fit on the stud pattern, 3 px residual: within 2-9 of the claim. The part shown is B61P-13-450B; the US 1990 number is 450A."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold_gasket/length",
+   "claim": "335 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 336,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+   "how": "Own plane fit, 0.5 residual: -40 to +296.6."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold_gasket/bolt_holes",
+   "claim": "11 pcs (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 11,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+   "how": "Counted 11; the reman head photo shows the two extra threaded holes as well."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold_gasket/extra_holes_xy",
+   "claim": "[[0, 267], [257, 266]] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    [
+     0,
+     267
+    ],
+    [
+     257,
+     266
+    ]
+   ],
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+   "how": "Own fit: [-0.2, 266.9] and [257.2, 265.7]."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold_gasket/port_opening",
+   "claim": "[46, 26] mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": [
+    46,
+    26
+   ],
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-gasket-16-genuine-mazda-1026",
+   "how": "Own fit: 45.6 wide. The height I did not measure. Cometic is not cited here, so not VERIFIED."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cam_angle_sensor_oring/section",
+   "claim": "3.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 3.5,
+   "error": 0.3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+   "how": "The page describes a 1.8 car and an AS-222 ring, 38 x 3.5. The Mazda number ending 03801 fits the metric P38 ring, also 3.5."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cam_angle_sensor/spigot_diameter",
+   "claim": "44 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 44,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://rallyways.com/6415/cas-o-ring-miata-oil-leak/",
+   "how": "A P38 ring belongs in a 44 bore. No page states it for this sensor."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_belt/outside_length",
+   "claim": "[911, 921] mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": [
+    911,
+    921
+   ],
+   "error": 5,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+   "how": "All makers are quoted on one shop page for the 1990 Miata. The page asks for more vehicle details and does not say which belt is meant."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_belt/effective_length",
+   "claim": "[902, 914] mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": [
+    902,
+    914
+   ],
+   "error": 6,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+   "how": "All makers are quoted on one shop page for the 1990 Miata. The page asks for more vehicle details and does not say which belt is meant."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_belt/top_width",
+   "claim": "[12, 13.5] mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": [
+    12,
+    13.5
+   ],
+   "error": 0.8,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+   "how": "All makers are quoted on one shop page for the 1990 Miata. The page asks for more vehicle details and does not say which belt is meant."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_belt/v_angle",
+   "claim": "36 deg (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 36,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+   "how": "All makers are quoted on one shop page for the 1990 Miata. The page asks for more vehicle details and does not say which belt is meant."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cylinder_head/exhaust_port_face_z",
+   "claim": "78 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 80,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+   "how": "Independent photo of a rebuilt 1.6 head from below, solved on the ten bolt holes (0.2 mm residual): port lands at 79.5-80, deck edge between them 74.5. The 155 wide head gasket agrees. The 98 in the model is wrong by about 18."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold_studs/protrusion",
+   "claim": "27 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 27,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+   "how": "Close-up: bare stud about 2.6 to 2.7 times its diameter."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cas_housing_cap/sensor_bore_diameter",
+   "claim": "45 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 44.5,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+   "how": "I did not remeasure the bore. It must fit the 44 spigot, so 44 to 45; the claim adds nothing firmer."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cas_housing_cap/rear_face_x",
+   "claim": "345 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 346,
+   "error": 6,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+   "how": "Top photo of the rebuilt head gives about 350, slightly over-read for height."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cam_angle_sensor/body_diameter",
+   "claim": "77 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 76,
+   "error": 8,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-camshaft-position-sensor-16-1420",
+   "how": "Own ratio 70-77. The 60 in the model is too small."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "engine_mount_rubbers/studs",
+   "claim": "2 pcs (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 2,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+   "how": "Two studs, clear in three photos of NA01-39-040. The one-stud model is wrong."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "engine_mount_rubbers/plate_length",
+   "claim": "88 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 88,
+   "error": 9,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+   "how": "Scale hangs on the stud being M10. Pitch cannot tell M10 from M12, but the washer number is coded 10, the 0.6 kg weight fits, and so does the factory view. If M12, all sizes grow by a fifth."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "engine_mount_rubbers/overall_length",
+   "claim": "108 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 108,
+   "error": 11,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+   "how": "Scale hangs on the stud being M10. Pitch cannot tell M10 from M12, but the washer number is coded 10, the 0.6 kg weight fits, and so does the factory view. If M12, all sizes grow by a fifth."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "engine_mount_rubbers/plate_width",
+   "claim": "48 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 48,
+   "error": 7,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+   "how": "Scale hangs on the stud being M10. Pitch cannot tell M10 from M12, but the washer number is coded 10, the 0.6 kg weight fits, and so does the factory view. If M12, all sizes grow by a fifth."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "oxygen_sensor/length",
+   "claim": "85 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 88,
+   "error": 10,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+   "how": "Own reading 83-96: the part is tilted in the photo and the 22 mm hexagon is assumed."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "oxygen_sensor/cage_diameter",
+   "claim": "11.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 11.5,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+   "how": "Own reading 10.6-12.2, same assumed hexagon."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "oxygen_sensor/wires",
+   "claim": "1 pcs (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 1,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-oxygen-sensor-1422",
+   "how": "Photo and a Denso listing: one wire, not heated, 1990-93."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "plug_wires/diameter",
+   "claim": "6 mm (SINGLE SOURCE)",
+   "verdict": "overstated",
+   "value": 7,
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-ngk-ignition-lead-set-6mm-blue-199",
+   "how": "6 mm is the blue NGK tuning set by its title, not the Mazda lead. It does not disprove 7."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "plug_wires/relative_lengths",
+   "claim": "[1, 0.7, 0.47, 0.36] (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    1,
+    0.7,
+    0.47,
+    0.36
+   ],
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-ngk-ignition-lead-set-6mm-blue-199",
+   "how": "Own reading 1 / 0.71 / 0.47 / 0.38."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "starter_motor/body_diameter",
+   "claim": "75 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 79,
+   "error": 7,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-starter-motor-1166",
+   "how": "Own ratio gives about 83, theirs 75. The photo cannot settle it; the present 80 may stay."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_adjuster/bolt FE38-15-966",
+   "claim": "M8, length 95, threaded 95 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M8x1.5, length 95, threaded 95",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-screw-top-4919",
+   "how": "Caption read. Thread pitch in the photo is 0.18 of the diameter, which means 1.5. The note calling it a slip is wrong."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/bolt 99800-10105",
+   "claim": "M10x1.25, length 105, threaded 32 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "M10x1.25, length 105, threaded 32",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-lower-alternator-bolt-4920",
+   "how": "Caption read: M10x1.25, 105, threaded 32. One seller plus a number code is not two sources."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_adjuster/bolt 90794-0825",
+   "claim": "M8x1.25, length 25 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M8x1.25, length 25",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-bolt-5653",
+   "how": "Caption read; threaded 20, wide washer flange."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_adjuster/bolt 99794-1260",
+   "claim": "M12x1.5, length 60 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M12x1.5, length 60",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-bracket-bolt-5654",
+   "how": "Caption read; threaded 42, dog point."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "crank_pulley_small_bolts/bolt B631-11-405",
+   "claim": "M6x1.0, length 22, threaded 18, plain pilot point mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "M6x1.0, length 22, threaded 18, plain pilot point",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-pulley-screw-small-crankshaft-5273",
+   "how": "Caption read: M6x1.0, 22, threaded 18."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "all_fasteners/number_code_rule",
+   "claim": "99xxx-DDLL means M(DD) x (LL) (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": "99xxx-DDLL means M(DD) x (LL)",
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-bolt-rear-alternator-adjuster-block-5677",
+   "how": "Holds for the captions I read. A rule drawn from a few samples is an inference."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator/shape",
+   "claim": "two lower ears 66 apart, pivot 90 from the axis; model has one lug and 75",
+   "verdict": "confirmed",
+   "value": "front ear x -92 to -79, gap -79 to -13, rear ear behind; pivot 90, adjuster ear 85 opposite",
+   "error": 3,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+   "how": "Drawing and table agree. The 105 long pivot bolt fits 13 + 66 + a rear ear."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "coil_pack+coil_bracket/shape",
+   "claim": "two coils with long upright towers on a wide shield with one foot",
+   "verdict": "confirmed",
+   "value": "as described",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-coil-pack-1140",
+   "how": "Clear in the photo. The catalogue has a change of coil assembly at VIN 152930; which one is shown is not stated."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold/shape",
+   "claim": "flange straight below, cut into Vs above",
+   "verdict": "confirmed",
+   "value": "valleys near y 250, points y 279",
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-1700/2571",
+   "how": "Seen in all three photos."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "exhaust_manifold_nuts/shape",
+   "claim": "flanged lock nuts, model has plain nuts",
+   "verdict": "overstated",
+   "value": "flanged nut, 14 across flats",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-exhaust-manifold-lock-nut-1353",
+   "how": "The saved photo shows a flanged nut. That US 1990 cars left the factory with it is not shown."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "alternator_adjuster/shape",
+   "claim": "welded bracket with two spacer tubes, model is a thin bar",
+   "verdict": "overstated",
+   "value": "welded bracket for later cars; early form open",
+   "error": null,
+   "rating_should_be": "CONTESTED",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-alternator-tensioner-screw-top-4919",
+   "how": "The photo is clear, but it is the number for later cars. The early one (to VIN 126490) was not seen."
+  },
+  {
+   "file": "shapes_c.json",
+   "path": "cam_angle_sensor/shape",
+   "claim": "body too small, spigot too large in the model",
+   "verdict": "confirmed",
+   "value": "body 76, spigot 44, slotted ear, ribs, two-lug dog",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://www.ilmotorsport.de/en/mx-5-camshaft-position-sensor-16-1420",
+   "how": "Clear in the photo of the 1.6 part."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_head/included_valve_angle",
+   "claim": "50 deg (INFERRED)",
+   "verdict": "confirmed",
+   "value": 50,
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+   "how": "Form prints 50 degrees. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_head/chamber_volume_min",
+   "claim": "37.2 cm3 (INFERRED)",
+   "verdict": "confirmed",
+   "value": 37.2,
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+   "how": "Form prints 37.2 as a minimum; a normal head is a little larger, about 38. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_head/cam_spacing",
+   "claim": "152 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 152,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://brscc.co.uk/wp-content/uploads/2026/03/Mazda-MX-5-Championship-and-Clubman-2026-Supplementary-Technical-File.pdf",
+   "how": "The race rule picture shows 19 belt teeth between marks that sit on pulley teeth: 19 x 8. The seal bores in the photo of a rebuilt head give 149-152.5."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_head/intake_port_at_face",
+   "claim": "[45, 32] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    45,
+    32
+   ],
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+   "how": "Drawing: 19 plus two radii of 13 = 45, height 32, notch 6. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_head/intake_port_on_face",
+   "claim": "[45, 35] mm (INFERRED)",
+   "verdict": "corrected",
+   "value": [
+    45,
+    35
+   ],
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+   "how": "The numbers are right, the part is not: this drawing is the intake MANIFOLD port at the head side. Put it on the manifold; the head has only the 45 x 32 section."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_head/exhaust_port_at_face",
+   "claim": "[43, 24] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    43,
+    24
+   ],
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+   "how": "Drawing: 19 plus two radii of 12 = 43 x 24, 5 mm in from the face. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "exhaust_camshaft/base_circle",
+   "claim": "33 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 33,
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 33.0 and lobe height 40.9. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_camshaft/base_circle",
+   "claim": "33 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 33,
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 33.0 and lobe height 40.9. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_valve_springs/wire_diameter",
+   "claim": "3.7 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 3.7,
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 3.7. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "exhaust_valve_springs/wire_diameter",
+   "claim": "3.7 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 3.7,
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 3.7. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_valve_springs/coils",
+   "claim": "8 pcs (INFERRED)",
+   "verdict": "confirmed",
+   "value": 8,
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 8, read clearly on the exhaust side; the intake entry is faint. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "exhaust_valve_springs/coils",
+   "claim": "8 pcs (INFERRED)",
+   "verdict": "confirmed",
+   "value": 8,
+   "error": null,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 8, read clearly on the exhaust side; the intake entry is faint. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_valve_springs/outer_diameter",
+   "claim": "26.1 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 26.1,
+   "error": 0.2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 26.1. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "exhaust_valve_springs/outer_diameter",
+   "claim": "26.1 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 26.1,
+   "error": 0.2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_n.pdf",
+   "how": "Form prints 26.1. Sister engine (1986 turbo), so INFERRED is right."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "spring_seats_lower/shim_thickness",
+   "claim": "0.5 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 0.5,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://brscc.co.uk/wp-content/uploads/2026/03/Mazda-MX-5-Championship-and-Clubman-2026-Supplementary-Technical-File.pdf",
+   "how": "Race rules: one shim, 0.5 thick."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "hydraulic_lifters/diameter",
+   "claim": "30 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 30,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/febi-bilstein-rocker-tappet/17633",
+   "how": "30 at Febi and Swag; Kolbenschmidt prints 27. Febi and Swag are one group, so the second source is the one already in parts.json."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "hydraulic_lifters/height",
+   "claim": "24 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 24,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/febi-bilstein-rocker-tappet/17633",
+   "how": "24 at Febi and Kolbenschmidt."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "exhaust_valve_guides/outer_diameter",
+   "claim": "11.05 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 11.05,
+   "error": 0.02,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+   "how": "Metelli prints 11.05 and lists B6Z0-10-290. The second page (GSC) refused my reader."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_valve_guides/outer_diameter",
+   "claim": "11.05 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 11.05,
+   "error": 0.02,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+   "how": "Metelli prints 11.05 and lists B6Z0-10-290. The second page (GSC) refused my reader."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "exhaust_valve_guides/length",
+   "claim": "48.6 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 48.6,
+   "error": 3.5,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+   "how": "Metelli prints 48.6 for B6Z0-10-290. The rival 45.09 could not be opened."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_valve_guides/length",
+   "claim": "48.6 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 48.6,
+   "error": 3.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+   "how": "Metelli prints 48.6 for B6Z0-10-290. The rival 45.09 could not be opened."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "valve_stem_seals/outer_diameter",
+   "claim": "13.6 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 13.6,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+   "how": "Elring prints 13.6. Ajusa prints 10.8 and Corteco 11, probably measured on the rubber."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "valve_stem_seals/height",
+   "claim": "10.3 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 10.3,
+   "error": 0.2,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+   "how": "10.3, 10.2 and 10 on three pages."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "valve_stem_seals/inner_diameter_on_guide",
+   "claim": "10.8 mm (VERIFIED)",
+   "verdict": "overstated",
+   "value": 10.8,
+   "error": 0.2,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+   "how": "Only Elring gives 10.8 as the inside. Corteco gives 6 inside and 11 outside."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cam_seals/inner_diameter",
+   "claim": "34 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 34,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-seal-ring/022-170",
+   "how": "34 x 48 x 7 on four maker pages; Corteco 8 wide."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cam_seals/width",
+   "claim": "7 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 7,
+   "error": 1,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-seal-ring/022-170",
+   "how": "34 x 48 x 7 on four maker pages; Corteco 8 wide."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/thickness",
+   "claim": "1.2 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 1.2,
+   "error": 0.1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://historicdb.fia.com/sites/default/files/car_attachment/1601060401/homologation_form_number_5286_group_a.pdf",
+   "how": "Form prints 1.2 +/-0.1 tightened; Elring 1.26."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/bore",
+   "claim": "79.5 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 79.5,
+   "error": 0.1,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/ajusa-gasket-cylinder-head/10083200",
+   "how": "79.5 on three maker pages."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/overall_length",
+   "claim": "375 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 375,
+   "error": 1,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ajusa-gasket-cylinder-head/10083200",
+   "how": "Ajusa prints 375."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/overall_width",
+   "claim": "155 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 154,
+   "error": 2,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ajusa-gasket-cylinder-head/10083200",
+   "how": "Ajusa prints 155; the Elring photo gives 153."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/bolt_hole_centres_xz",
+   "claim": "[[-43.2, 43], [43, 43], [129.1, 43], [215.3, 43], [301.8, 43], [-43.2, -43], [43, -43], [129.1, -43], [215.3, -43], [301.8, -43]] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": "own x grid; z +42.7 and -42.7",
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+   "how": "Own reading z 42.7, pitch 86.0. The Z of 42.5 in the model may stay."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/x_range",
+   "claim": "[-59.5, 315.5] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    -59.5,
+    315.5
+   ],
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+   "how": "Follows from 375 and the bore centres; own reading agrees within 1."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_bolts/length",
+   "claim": "122 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 122,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/elring-bolt-kit-cylinder-head/707-640",
+   "how": "M11x1.5x122 at Elring and AMC for B660-10-135A."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "oil_filler_cap/diameter",
+   "claim": "62 mm (SINGLE SOURCE)",
+   "verdict": "overstated",
+   "value": 62,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/motorad-sealing-cap-oil-filler-neck/mo82",
+   "how": "The page prints height 62 and outer 30; swapping them is plausible but a reading of ours. It lists the Mazda number, yet no MX-5."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "oil_filler_cap/height",
+   "claim": "30 mm (SINGLE SOURCE)",
+   "verdict": "overstated",
+   "value": 30,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/motorad-sealing-cap-oil-filler-neck/mo82",
+   "how": "See diameter."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/overall_height",
+   "claim": "105 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 105,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ashika-water-pump/35-03-311",
+   "how": "105 printed; what it spans is not stated."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/hub_bolt_spacing",
+   "claim": "36 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 36,
+   "error": 0.5,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ashika-water-pump/35-03-311",
+   "how": "36 printed. SKF photo gives 43 at plate depth, less for a raised hub."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/hub_flange_diameter",
+   "claim": "60 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 60,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+   "how": "60 printed by Optimal."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/mount_bolts_yz",
+   "claim": "[[191, -32.5], [164, 48], [119.5, -39.7], [88, 28.2]] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    [
+     192,
+     -35
+    ],
+    [
+     164.5,
+     47.5
+    ],
+    [
+     119,
+     -41.5
+    ],
+    [
+     87,
+     27.7
+    ]
+   ],
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+   "how": "Own reading of the factory figure (crank to deck as scale) and own fit of the SKF photo, 1-1.5 residual. The bolt places in the model are wrong by up to 37."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/chamber_centre_yz",
+   "claim": "[153.7, -1.3] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    155.5,
+    -2
+   ],
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+   "how": "Own reading: pump shaft 156.2 / 0, opening in the figure about 157 / -5."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/tensioner_and_idler_bolts_yz",
+   "claim": "[[174.3, -71.9], [181.8, 70.4]] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    [
+     175,
+     -74
+    ],
+    [
+     182.5,
+     70
+    ]
+   ],
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+   "how": "Own fit: [175, -77] and [183.7, 70.1]."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump_gasket/inlet_gasket_size",
+   "claim": "[85, 54, 0.9] mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": [
+    85,
+    54,
+    0.9
+   ],
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ajusa-gasket-water-pump/01565800",
+   "how": "Ajusa prints 85 x 54 x 0.9 for B621-15-165; vehicles listed are Kia, but the number is in the US catalogue."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_inlet_pipe/flange_bolt_spacing",
+   "claim": "67 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 67.5,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/ajusa-gasket-water-pump/01565800",
+   "how": "Own ratio 67.5; opening 44 wide."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "thermostat/flange_diameter",
+   "claim": "52 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 52,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/ashika-thermostat-coolant/22-034",
+   "how": "52 at four makers."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "thermostat/height",
+   "claim": "46 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 46,
+   "error": 1,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/ashika-thermostat-coolant/22-034",
+   "how": "46 and 45."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "thermostat_gasket/bolt_spacing",
+   "claim": "64 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 64,
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/ajusa-gasket-thermostat/00324500",
+   "how": "Own ratio 64, hangs on an assumed hole of 8.6."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "coolant_temp_sensor/thread",
+   "claim": "M12 x 1.5 (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "M12 x 1.5",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/delphi-sensor-coolant-temperature/ts10364",
+   "how": "M12x1.5, 19 at three makers."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "coolant_temp_sensor/across_flats",
+   "claim": "19 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 19,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/delphi-sensor-coolant-temperature/ts10364",
+   "how": "M12x1.5, 19 at three makers."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_thermoswitch/thread",
+   "claim": "M16 x 1.5 (VERIFIED)",
+   "verdict": "confirmed",
+   "value": "M16 x 1.5",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/era-temperature-switch-radiator-fan/330192",
+   "how": "M16x1.5, 17 at three makers; one pin."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_thermoswitch/across_flats",
+   "claim": "17 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 17,
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/era-temperature-switch-radiator-fan/330192",
+   "how": "M16x1.5, 17 at three makers; one pin."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_manifold_gasket/thickness",
+   "claim": "0.5 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 0.5,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+   "how": "Ajusa prints 345 x 90 x 0.5."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_manifold_gasket/overall_size",
+   "claim": "[345, 90] mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": [
+    345,
+    90
+   ],
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+   "how": "Ajusa prints 345 x 90 x 0.5."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "intake_manifold/flange_length",
+   "claim": "345 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 345,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/ajusa-gasket-intake-manifold/13095100",
+   "how": "Assumes the flange follows the gasket."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "injector_seals_upper/outer_diameter",
+   "claim": "11.6 mm (VERIFIED)",
+   "verdict": "confirmed",
+   "value": 11.6,
+   "error": 0.2,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/ajusa-seal-ring-injector/16096900",
+   "how": "Ajusa 11.6 / 7.8 / 1.9; DR Motor 7.7 inside."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "injector_seals_lower/inner_diameter",
+   "claim": "9 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 9,
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/febest-seal-ring-nozzle-holder/tt-sjr",
+   "how": "Febest prints 9, lists JE06-13-257, no MX-5 on the page."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "injector_seals_lower/outer_diameter",
+   "claim": "15 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 15,
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/ajusa-gasket-seal/00897300",
+   "how": "Own ratio 1.68. Twelve lobes."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_body/flange_square",
+   "claim": "85 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 86,
+   "error": 5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Own reading of figure 05U0FX-110, scaled on the 55 bore: 88 wide, 89 high."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_body/bolt_pattern",
+   "claim": "[62, 70, 64] mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": [
+    62,
+    71,
+    63
+   ],
+   "error": 4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Own reading of figure 05U0FX-110, scaled on the 55 bore: 61 / 71 / 63."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_body/water_pipe_outer_diameter",
+   "claim": "8.6 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 8.6,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Own reading of figure 05U0FX-110, scaled on the 55 bore: about 8."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_position_sensor/height",
+   "claim": "70 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 70,
+   "error": 8,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Own reading of figure 05U0FX-110, scaled on the 55 bore: about 70."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_water_hose/bore",
+   "claim": "8.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 8.5,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Follows from the pipe reading; not measured on a hose. 14.5 in the model is clearly too large."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "air_valve_inlet_hose/bore",
+   "claim": "8.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 8.5,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Follows from the pipe reading; not measured on a hose. 14.5 in the model is clearly too large."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "air_valve_outlet_hose/bore",
+   "claim": "8.5 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 8.5,
+   "error": 1.5,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Follows from the pipe reading; not measured on a hose. 14.5 in the model is clearly too large."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_water_hose/hose_diameter",
+   "claim": "15 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 15,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+   "how": "A line drawing ratio of hose to pipe; I did not find a firmer basis. Use as a filler."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "air_valve_inlet_hose/hose_diameter",
+   "claim": "15 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 15,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+   "how": "A line drawing ratio of hose to pipe; I did not find a firmer basis. Use as a filler."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "air_valve_outlet_hose/hose_diameter",
+   "claim": "15 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 15,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n240_w1600.jpg",
+   "how": "A line drawing ratio of hose to pipe; I did not find a firmer basis. Use as a filler."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "fuel_rail/length",
+   "claim": "304 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 304,
+   "error": 8,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+   "how": "Own local scaling of figure 05U0FX-173: 305."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "fuel_rail/section",
+   "claim": "16 mm (INFERRED)",
+   "verdict": "confirmed",
+   "value": 16,
+   "error": 2,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+   "how": "Own reading 16."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "fuel_injectors/length",
+   "claim": "75 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 75,
+   "error": 11,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+   "how": "The drawing cannot size it; the figure is a filler with a wide margin."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "fuel_pressure_regulator/diameter",
+   "claim": "38 mm (INFERRED)",
+   "verdict": "overstated",
+   "value": 38,
+   "error": 6,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n256_w1600.jpg",
+   "how": "Same drawing, same limit."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_bypass_pipe/outer_diameter",
+   "claim": "17.5 mm (SINGLE SOURCE)",
+   "verdict": "confirmed",
+   "value": 17.5,
+   "error": 1,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://too-many-parts.blogspot.com/2011/09/cooling-system-hoses-my-engine-came.html",
+   "how": "Blog says 11/16 in for the heater return tube."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_inlet_pipe/tube_diameter",
+   "claim": "31 mm (SINGLE SOURCE)",
+   "verdict": "overstated",
+   "value": 31,
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://too-many-parts.blogspot.com/2011/09/cooling-system-hoses-my-engine-came.html",
+   "how": "The blog gives about 31 for a thermostat-end hose while adapting another housing; that this is the pump inlet pipe is a guess."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "cylinder_block/bore_pitch (conflict)",
+   "claim": "model 85.5, photos about 86",
+   "verdict": "corrected",
+   "value": 86,
+   "error": 0.4,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+   "how": "Own readings: Elring 86.0-86.2, Reinz 85.8-85.9, intake gasket 86.3 on its 345 length, exhaust stud holes 86.0 apart. Cylinders at 0, 86, 172, 258. It shifts the whole engine by up to 1.5, so change it in one step or not at all. All my photo figures along X used 85.5 and would grow by 0.6 percent."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "head_gasket/shape",
+   "claim": "not symmetrical, no front intake corner slot",
+   "verdict": "confirmed",
+   "value": "use the listed hole pattern",
+   "error": 1,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+   "how": "Plain to see in the Elring photo."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump/bolt_pattern",
+   "claim": "model bolts in the wrong place",
+   "verdict": "confirmed",
+   "value": "see mount_bolts_yz",
+   "error": 3,
+   "rating_should_be": "INFERRED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+   "how": "Factory figure and photo agree, model does not."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_thermoswitch/shape",
+   "claim": "one pin, 17 hex, M16; model has two pins and 19",
+   "verdict": "confirmed",
+   "value": "one pin, 17, M16",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/facet-temperature-switch-radiator-fan/7-5189",
+   "how": "Three maker pages."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "injector_seals_lower/shape",
+   "claim": "lobed ring 15 outside, 9 bore; model plain, 20 / 12.7",
+   "verdict": "confirmed",
+   "value": "12 lobes, 15 / 9",
+   "error": 1,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/ajusa-gasket-seal/00897300",
+   "how": "Seen in the Ajusa photo and in the factory figure."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "throttle_position_sensor/shape",
+   "claim": "square box, model is a round disc",
+   "verdict": "confirmed",
+   "value": "flat square box, two slotted metal ears, three-pin plug",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n237_w1600.jpg",
+   "how": "Clear in the photos of two makers (Meat & Doria, Facet); the factory figure also draws a box."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "thermostat/shape",
+   "claim": "second small wax valve beside the main one; model has a jiggle pin",
+   "verdict": "confirmed",
+   "value": "two valves on a 52 flange",
+   "error": null,
+   "rating_should_be": "VERIFIED",
+   "source_url": "https://spareto.com/products/gates-thermostat-coolant/th30688g1",
+   "how": "Clear in the Gates drawing; the factory section page is cited for the same."
+  },
+  {
+   "file": "shapes_b.json",
+   "path": "water_pump_gasket/shape",
+   "claim": "ring with one long arm and a short finger; model has four alike ears",
+   "verdict": "confirmed",
+   "value": "as described",
+   "error": null,
+   "rating_should_be": "SINGLE SOURCE",
+   "source_url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+   "how": "Seen in the Optimal kit photo; the block face in the factory figure matches."
+  }
+ ],
+ "order_of_work": [
+  {
+   "part": "cylinder_head",
+   "use": "Exhaust port face z 80 +/-2 instead of 98; deck edge between ports 74.5"
+  },
+  {
+   "part": "exhaust_manifold, both exhaust gaskets, studs, heat shield",
+   "use": "Move in with the face, about 18. Tubes 38, collector 74, outlet centre x 248 y 41 and 105 outside the flange face, axis [0.66,-0.67,0.34], stud triangle 83/84/56"
+  },
+  {
+   "part": "coil_pack",
+   "use": "Two coils, four upright towers 14 thick and 63 long, pitch 25/38/25"
+  },
+  {
+   "part": "coil_bracket",
+   "use": "Shield 182 wide, 130 high, foot 39; mounts [x,z] [323,-23] and [331,123]"
+  },
+  {
+   "part": "alternator",
+   "use": "Length 156, pulley 74, two lower ears with a 66 gap, pivot 90 and adjuster ear 85 from the axis, body 132"
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "use": "Two studs in line, plate 88 x 48, overall 108"
+  },
+  {
+   "part": "cam_angle_sensor",
+   "use": "Body 76, spigot 44, slotted ear, ribs and two-lug dog"
+  },
+  {
+   "part": "water_pump",
+   "use": "Bolts [y,z] [192,-35] [164.5,47.5] [119,-41.5] [87,27.7]; tensioner [175,-74], idler [182.5,70]; gasket with one long arm"
+  },
+  {
+   "part": "oil_pan_bolts, oil_pan",
+   "use": "Six in line per side at x -16.5, 43, 101.5, 155, 213, 268, z 103.5; rear corner x 303, z 81.5; rail 114 exhaust, 110 intake"
+  },
+  {
+   "part": "main_bearing_caps",
+   "use": "95.5 wide, pads 19.5, web 11, bolts 75.5 apart"
+  },
+  {
+   "part": "oil_pump_rotor_inner, oil_pump_rotor_outer, crankshaft",
+   "use": "10 and 11 lobes; pump drive 39 with flats 36"
+  },
+  {
+   "part": "oil_pump_cover",
+   "use": "Six uneven ears for the US engine, no common radius, positions in items"
+  },
+  {
+   "part": "crank_timing_pulley and plates",
+   "use": "Holes on 45.5 at about 52, 132, -56, -133 degrees from the key; plates 63, 65, 99"
+  },
+  {
+   "part": "crank_accessory_pulley",
+   "use": "151 +/-7 at the grooved rim, 138 +/-6 at the front rim"
+  },
+  {
+   "part": "head_gasket",
+   "use": "375 x 154, bores 79.5, 1.2 thick, real hole pattern"
+  },
+  {
+   "part": "water_thermoswitch, injector_seals_lower, throttle_position_sensor",
+   "use": "One pin and 17 hex; lobed ring 15/9; square box"
+  },
+  {
+   "part": "oil_drain_plug",
+   "use": "M14x1.5, 19 hex, thread 17"
+  },
+  {
+   "part": "bore pitch (whole engine)",
+   "use": "86 instead of 85.5: decide before rebuilding, since every X position follows it"
+  }
+ ]
+}
