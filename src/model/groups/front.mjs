@@ -15,33 +15,35 @@ export default function ({ D, L, add, timing, parts }) {
 
   // ---------------- crank nose ----------------
   // lip seal: steel shell with a bonded lip and garter spring, flush with the pump body
-  { const N = 72; const shell = fin(ringX([[-84, 16.6], [-84, 21.2], [-83.2, 22], [-76.6, 22], [-76, 21.4], [-76, 20.4], [-82.4, 20.4], [-82.4, 16.6]], N), 'steel');
-    const lip = fin(ringX([[-82.4, 20.4], [-76.8, 20.4], [-76.8, 19.6], [-80.6, 19.2], [-80.8, 17.4], [-76.4, 17], [-76.4, 15.3], [-78.4, 14.5], [-80.4, 15.6], [-82.6, 15.9], [-83.6, 14.55], [-84, 14.7], [-83.6, 16.6], [-82.4, 16.6]], N), 'rubber');
-    add('front_main_seal', [U(shell, lip), fin(L.toX(L.Manifold.revolve(circ(.55, 17.7, 0, 8), N)).translate([-78, 0, 0]), 'steel')]); }
-  // the four M6 holes sit at 45 degrees; the key notch points up
-  const A4 = [45, 135, 225, 315].map(a => a * RAD), onR = (r, a) => [r * cos(a), r * sin(a)]; // [y, z]
-  const holes = (r, R, list) => u2(list.map(a => { const [y, z] = onR(R, a); return circ(r, z, y, 16); }));
-  const key = rect(-2.7, 0, 2.7, 17.9), hub2 = r => circ(r, 0, 0, 72).subtract(u2(circ(15.75, 0, 0, 64), key, holes(3.15, 21.85, A4)));
-  const spare = holes(2.6, 21.85, [0, 90, 180, 270].map(a => (a + 22) * RAD));
-  // inner guide plate: flat centre, dished edge carrying a rubber ring
-  { const mid = exX(hub2(33.5).subtract(spare), -110.5, -109, .15), rim = ringX([[-110.5, 33], [-109, 33], [-109, 35], [-107.9, 37.2], [-107.9, 41], [-109.2, 41], [-109.2, 37.6], [-110.5, 35.4]], 60);
-    const rub = ringX([[-110.6, 38.6], [-109.2, 38.2], [-109.2, 41], [-107.9, 41], [-107.9, 38.4], [-107.5, 38.6], [-107.3, 42], [-107.9, 43.2], [-109, 43.5], [-110.3, 43], [-110.8, 41.6]], 60);
+  // 30 x 44 x 7 (Elring 022.160, Reinz, Ajusa)
+  { const N = 72; const shell = fin(ringX([[-84, 17], [-84, 21.2], [-83.2, 22], [-77.6, 22], [-77, 21.4], [-77, 20.4], [-82.4, 20.4], [-82.4, 17]], N), 'steel');
+    const lip = fin(ringX([[-82.4, 20.4], [-77.6, 20.4], [-77.6, 19.6], [-80.8, 19.2], [-81, 17.6], [-77.3, 17.3], [-77.3, 15.8], [-79, 14.95], [-80.8, 16], [-82.6, 16.3], [-83.6, 15.02], [-84, 15.2], [-83.6, 17], [-82.4, 17]], N), 'rubber');
+    add('front_main_seal', [U(shell, lip), fin(L.toX(L.Manifold.revolve(circ(.55, 17.95, 0, 8), N)).translate([-78.8, 0, 0]), 'steel')]); }
+  // four M6 holes on a 45.5 circle at uneven angles, so the stack fits one way only; the key notch points up. Angles from the key, positive to the exhaust side.
+  // Two more plain holes sit left and right of the key on the same circle (seen in the plates and in the timing pulley).
+  const A4 = [52, 132, -56, -133].map(a => a * RAD), HC = 22.75, onR = (r, a) => [r * cos(a), r * sin(a)]; // [y, z]
+  const holes = (r, R, list) => u2(list.map(a => { const [y, z] = onR(R, a); return circ(r, z, y, 20); }));
+  const key = rect(-2.7, 0, 2.7, 17.9), hub2 = r => circ(r, 0, 0, 80).subtract(u2(circ(15.75, 0, 0, 64), key, holes(3.2, HC, A4)));
+  const spare = holes(2.8, HC, [99 * RAD, -109 * RAD]);
+  // inner guide plate: bright pressed plate with a swage, a wide rubber ring bonded to its edge
+  { const mid = exX(hub2(31).subtract(spare), -110.5, -109, .15), rim = ringX([[-110.5, 30.8], [-109, 30.8], [-109, 32], [-108.4, 33.4], [-108.4, 36.4], [-109, 37.6], [-109, 41.6], [-110.4, 41.6], [-110.4, 37.2], [-109.8, 36], [-109.8, 34], [-110.5, 32.6]], 72);
+    const rub = ringX([[-111, 39.4], [-110.4, 39], [-110.4, 41.4], [-109, 41.4], [-109, 39], [-108.2, 39.4], [-107.7, 41], [-107.7, 47.6], [-108.2, 49], [-109.2, 49.5], [-110.2, 49], [-111, 47.4]], 80);
     add('timing_belt_guide_plate', { geo: U(fin(U(mid, rim), 'zinc'), fin(rub, 'rubber')), mot: crank }); }
-  add('timing_belt_outer_plate', { geo: fin(exX(hub2(32).subtract(spare), -112, -110.5, .2), 'zinc'), mot: crank });
-  { const p = fin(exX(hub2(29).subtract(spare), -116.5, -115, .25), 'phosphate'); const rings = fin(U(A4.map(a => { const [y, z] = onR(21.85, a); return T(ringX([[-117, 5.2], [-117, 6], [-116.3, 6], [-116.3, 5.2]], 20), 0, y, z); })), 'zincYellow'); void rings; add('crank_pulley_plate', { geo: p, mot: crank }); }
-  { const b = bolt({ d: 6, L: 22, af: 10, flange: 14, finish: 'zincYellow' }); add('crank_pulley_small_bolts', A4.map(a => { const [y, z] = onR(21.85, a); return { geo: b, at: boltAt(-116.5, y, z), mot: crank }; })); }
+  add('timing_belt_outer_plate', { geo: fin(exX(hub2(32.5).subtract(spare), -112, -110.5, .2), 'zinc'), mot: crank });
+  add('crank_pulley_plate', { geo: fin(exX(hub2(31.5).subtract(spare), -116.5, -115, .25), 'phosphate'), mot: crank });
+  { const b = bolt({ d: 6, L: 22, af: 10, flange: 14, finish: 'zincYellow' }); add('crank_pulley_small_bolts', A4.map(a => { const [y, z] = onR(HC, a); return { geo: b, at: boltAt(-116.5, y, z), mot: crank }; })); }
   // short-nose damper pulley: deep cup, slotted front rim with the ribbed track, rubber ring, V ring at the back
-  { const N = 80, ribs = [], x0 = -157.2, p = 3.56; ribs.push([-160, 62.6], [-159.4, 65], [x0 - .8, 65]); for (let i = 0; i < 4; i++) { const x = x0 + i * p; ribs.push([x, 64.8], [x + 1.45, 61.9], [x + 2.1, 61.9], [x + p, 64.8]); } const xe = x0 + 4 * p; ribs.push([xe + .8, 65], [xe + 2.2, 65], [xe + 2.8, 64.4]);
-    const hubP = [...ribs, [-139.6, 60.4], [-138, 58.6], [-138, 55.2], [-116.6, 55.2], [-116, 54.6], [-116, 51.4], [-116.6, 50.8], [-134.5, 50.8], [-137, 48.4], [-137, 44], [-134, 40.2], [-117.6, 38.4], [-113.6, 36.4], [-112, 33.4], [-112, 20], [-115, 20], [-115, 31.4], [-116.6, 33.4], [-120, 34.6], [-138, 36.2], [-141, 38.6], [-143, 41.6], [-157, 43.2], [-159.2, 44], [-160, 45.6]];
+  { const N = 80, ribs = [], x0 = -157.2, p = 3.56; ribs.push([-160, 66.6], [-159.4, 69], [x0 - .8, 69]); for (let i = 0; i < 4; i++) { const x = x0 + i * p; ribs.push([x, 68.8], [x + 1.45, 65.9], [x + 2.1, 65.9], [x + p, 68.8]); } const xe = x0 + 4 * p; ribs.push([xe + .8, 69], [xe + 2.2, 69], [xe + 2.8, 68.4]);
+    const hubP = [...ribs, [-139.6, 62.4], [-138, 59.6], [-138, 55.2], [-116.6, 55.2], [-116, 54.6], [-116, 51.4], [-116.6, 50.8], [-134.5, 50.8], [-137, 48.4], [-137, 44], [-134, 40.2], [-117.6, 38.4], [-113.6, 36.4], [-112, 33.4], [-112, 20], [-115, 20], [-115, 31.4], [-116.6, 33.4], [-120, 34.6], [-138, 36.2], [-141, 38.6], [-143, 41.6], [-157, 43.2], [-159.2, 44], [-160, 45.6]];
     let hub = fin(U(ringX(hubP, N), exX(hub2(22), -115, -112, .3)), 'blackPaint');
     // the front rim is a hollow drum: the ribbed track is a thin wall behind the slotted face
-    hub = cut(hub, fin(ringX([[-156.6, 47.4], [-156.6, 57.6], [-155.6, 58.8], [-141.4, 58.8], [-141.4, 47.4], [-143, 45.6], [-155, 46.4]], N), 'phosphate'));
-    const sl = []; for (let k = 0; k < 4; k++) { const c = k * 90 + 40, seg = []; for (let j = 0; j <= 10; j++) { const a = (c - 23 + 46 * j / 10) * RAD; seg.push(circ(3.7, 53.4 * sin(a), 53.4 * cos(a), 14)); } sl.push(...seg.slice(1).map((s, j) => h2(seg[j], s))); }
-    hub = cut(hub, fin(exX(u2(sl), -161, -156.5), 'phosphate'), fin(U(A4.map(a => { const [y, z] = onR(21.85, a); return cylX(-120, -110, 3.15, y, z, 16); }), cylX(-120, -110, 15.75, 0, 0, 64)), 'machIron'));
+    hub = cut(hub, fin(ringX([[-156.6, 47.4], [-156.6, 61.6], [-155.6, 62.8], [-141.4, 62.8], [-141.4, 47.4], [-143, 45.6], [-155, 46.4]], N), 'phosphate'));
+    const sl = []; for (let k = 0; k < 4; k++) { const c = k * 90 + 40, seg = []; for (let j = 0; j <= 10; j++) { const a = (c - 23 + 46 * j / 10) * RAD; seg.push(circ(4, 55.6 * sin(a), 55.6 * cos(a), 16)); } sl.push(...seg.slice(1).map((s, j) => h2(seg[j], s))); }
+    hub = cut(hub, fin(exX(u2(sl), -161, -156.5), 'phosphate'), fin(U(A4.map(a => { const [y, z] = onR(HC, a); return cylX(-120, -110, 3.2, y, z, 16); }), cylX(-120, -110, 15.75, 0, 0, 64)), 'machIron'));
     const rub = fin(ringX([[-134.4, 55.2], [-133.6, 58.9], [-115.6, 58.9], [-115, 55.2]], N), 'rubber');
-    const vx = -122; const ring = fin(ringX([[-134, 58.9], [-134, 67.4], [-133.2, 68.4], [-129.4, 68.4], [-128.4, 71], [vx - 5.1, 71], [vx - 2.5, 61.6], [vx + 2.5, 61.6], [vx + 5.1, 71], [-115.4, 71], [-114.5, 70.1], [-114.5, 58.9]], N), 'castIron');
+    const vx = -122; const ring = fin(ringX([[-134, 58.9], [-134, 70.4], [-133.2, 71.4], [-130.8, 71.6], [-129.9, PULC], [vx - GW, PULC], [vx - GW + GD * .325, PULC - GD], [vx + GW - GD * .325, PULC - GD], [vx + GW, PULC], [-114.6, PULC], [-114.2, PULC - .5], [-114.2, 58.9]], N), 'castIron');
     // timing notch across the rear rim, picked out in white and yellow
-    const n = fin(U(cylZ(-3, 3, .01)), 'machIron'); void n; const notch = a => T(exX(poly([[-1.3, 72], [0, 69], [1.3, 72]]), -117.4, -114), 0, 0, 0).rotate([a, 0, 0]);
+    const n = fin(U(cylZ(-3, 3, .01)), 'machIron'); void n; const notch = a => T(exX(poly([[-1.3, PULC + 1], [0, PULC - 2], [1.3, PULC + 1]]), -117.4, -114), 0, 0, 0).rotate([a, 0, 0]);
     add('crank_accessory_pulley', { geo: U(hub, rub, cut(ring, fin(notch(-10), 'yellow'), fin(notch(0), 'grey'))), mot: crank }); }
 
   // ---------------- timing covers ----------------
