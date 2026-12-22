@@ -74,8 +74,8 @@ export default function ({ D, V, L, add }) {
   
   // Head joint: bolts M8x30 (99794-0830) and studs with flange nuts (99940-0801). The catalogue gives no count per kind: studs at the two outer top places are INFERRED, stud length too.
   // Throttle joint: bolts M8x60 (99794-0860) and studs with the same nut; two and two is INFERRED. The studs stay in the plenum flange.
-  const ENDS = [TOPB[0], TOPB[4]], sd8 = L0 => fin(U(cylY(0, 1, 3.4, 0, 0, 16), cylY(1, L0 - 14, 3.98, 0, 0, 16), T(stud(8, 15), 0, L0 - 15, 0)), 'zinc'), s40 = sd8(40), s70 = sd8(70), atF = ([x, y]) => frameY([x, y, BACK + .6], [0, 0, -1]);
-  add('intake_manifold', [man, ...FB.filter(b => !ENDS.includes(b)).map(b => ({ geo: fb(8, 30), at: atF(b) })), ...ENDS.flatMap(b => [{ geo: nut8, at: atF(b) }, { geo: s40, at: frameY([...b, -83], [0, 0, -1]) }]),
+  const ENDS = [TOPB[0], TOPB[4]], sd8 = L0 => fin(U(cylY(0, 1, 3.4, 0, 0, 16), cylY(1, L0 - 14, 3.98, 0, 0, 16), T(stud(8, 15), 0, L0 - 15, 0)), 'zinc'), s70 = sd8(70), atF = ([x, y]) => frameY([x, y, BACK + .6], [0, 0, -1]);
+  add('intake_manifold', [man, ...FB.filter(b => !ENDS.includes(b)).map(b => ({ geo: fb(8, 30), at: atF(b) })), ...ENDS.map(b => ({ geo: nut8, at: atF(b) })),
     ...[-33, 33].map(b => ({ geo: s70, at: frameY([-55, TBY - 33, TBZ + b], [-1, 0, 0]) }))]);
 
   // ---------------- head gasket ----------------

@@ -1407,7 +1407,8 @@
      "checked": "2026-12-22"
     }
    ],
-   "qty_note": "Quantity is not stated in the catalogue."
+   "qty_note": "Quantity is not stated in the catalogue.",
+   "not_modelled": "Its place in the head is not clear from the catalogue drawing, so it is left out of the model."
   },
   {
    "what": "Engine hangers to cylinder head",

@@ -40,6 +40,10 @@ const sizeBasis = g => { const D = Object.values(g.dimensions || {}).filter(Bool
   return D.some(d => /by eye/.test(d.method || '')) ? 'by eye from a figure or photo' : 'filler'; };
 // Dimensions changed after Phase 1, each with its reason.
 for (const [id, set] of Object.entries(ov.dims || {})) { if (!order.some(o => o[0] === id)) throw new Error('dims override for unknown part ' + id); let g = pick(G, id); if (!g.id) g = G[id] = { id, geom_confidence: 'INFERRED' }; g.dimensions ||= {}; Object.assign(g.dimensions, set); for (const k of ov.dims_drop?.[id] || []) delete g.dimensions[k]; }
+// a bolt, nut or stud that is a part of its own: filler sizes give way to the researched fastener record
+for (const [id] of order) if (/(bolts?|nuts?|studs?)$/.test(id)) { const h = hardware(id), g = pick(G, id), one = k => new Set(h.map(e => e[k])).size === 1 && h[0][k] != null; if (!h.length || !g?.dimensions) continue;
+  const put = (key, value, e) => { const o = g.dimensions[key]; if (!o || norm(o.confidence) !== 'INVENTED') return; g.dimensions[key] = { value, unit: 'mm', confidence: e.confidence, method: e.reasoning || e.what, error: null }; g.from_hardware = true; };
+  const row = one('size') && one('kind') && hw.standards.find(r => r.use_for_engine && r.size === h[0].size && r.kind === h[0].kind); if (one('size')) put('thread', h[0].pitch ? `${h[0].size} x ${h[0].pitch}` : h[0].size, h[0]); if (one('length')) put('length', h[0].length, h[0]); for (const k of ['head_across_flats', 'across_flats']) if (h[0].s != null || row) put(k, h[0].s ?? row.s, h[0].s != null ? h[0] : { confidence: 'INFERRED', reasoning: `Standard head for ${h[0].size}: ${row.standard || 'JIS'}` }); }
 for (const [id, { replace: [from, to] }] of Object.entries(ov.geometry_text || {})) { const g = pick(G, id); if (!g.description?.includes(from)) throw new Error('text override no longer matches: ' + id); g.description = g.description.replace(from, to); }
 const parts = [], excluded = [];
 for (const [id, group] of order) {

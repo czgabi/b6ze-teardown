@@ -23,19 +23,19 @@
    "geometry": {
     "VERIFIED": 0,
     "SINGLE SOURCE": 0,
-    "INFERRED": 62,
-    "INVENTED": 96,
+    "INFERRED": 68,
+    "INVENTED": 90,
     "NOT FOUND": 0
    },
    "dimensions": {
     "VERIFIED": 124,
-    "INFERRED": 149,
-    "INVENTED": 149,
-    "SINGLE SOURCE": 25
+    "INFERRED": 155,
+    "INVENTED": 140,
+    "SINGLE SOURCE": 28
    },
    "invented_geometry_basis": {
     "by eye from a figure or photo": 33,
-    "filler": 63
+    "filler": 57
    }
   }
  },
@@ -8028,7 +8028,8 @@
       "checked": "2026-12-22"
      }
     ],
-    "qty_note": "Quantity is not stated in the catalogue."
+    "qty_note": "Quantity is not stated in the catalogue.",
+    "not_modelled": "Its place in the head is not clear from the catalogue drawing, so it is left out of the model."
    },
    {
     "what": "Engine hangers to cylinder head",
@@ -34160,7 +34161,8 @@
        "checked": "2026-12-22"
       }
      ],
-     "qty_note": "Quantity is not stated in the catalogue."
+     "qty_note": "Quantity is not stated in the catalogue.",
+     "not_modelled": "Its place in the head is not clear from the catalogue drawing, so it is left out of the model."
     },
     {
      "what": "Cam seal plate",
@@ -34724,7 +34726,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -34737,25 +34739,25 @@
       "error": null
      },
      "length": {
-      "value": 100,
+      "value": 122,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "SINGLE SOURCE",
+      "method": "The Mazda number carries no size. The size is that of the Elring 707.640 replacement set, which lists this Mazda number. Two other brands on the same shop (Ajusa 81066300 and Herth+Buss J1283008, listed as equivalents) also state M11 and pitch 1.5, but no length.",
+      "error": null
      },
      "thread": {
-      "value": "M10",
+      "value": "M11 x 1.5",
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "SINGLE SOURCE",
+      "method": "The Mazda number carries no size. The size is that of the Elring 707.640 replacement set, which lists this Mazda number. Two other brands on the same shop (Ajusa 81066300 and Herth+Buss J1283008, listed as equivalents) also state M11 and pitch 1.5, but no length.",
+      "error": null
      }
     },
     "position": "X = -43, 43, 129, 213.5, 299; Z = +/-42.5. Heads sit in wells under the cams' inner side.",
     "description": "Long hex-head bolts, two rows of five.",
     "finish": "Dark phosphate steel",
     "reasoning": "Positions scaled from the gasket; length is filler.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -37943,7 +37945,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -37958,23 +37960,23 @@
      "head_across_flats": {
       "value": 10,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Standard head for M6: JIS B 1189 class 2 (1977)",
+      "error": null
      },
      "thread": {
-      "value": "M6",
+      "value": "M6 x 1",
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "The specialist sells a 43 mm bolt for all NA and NB engines, with alternative number 9982-60-643, which decodes to M6x43. That it replaces B660-10-244 on this engine is not stated.",
+      "error": null
      }
     },
     "position": "Intake side X=-60, 72, 183, 283; exhaust side X=-65, 70, 185, 290; valley X=-34, 128, 287; front lip at Z=0 and Z=+118.",
     "description": "Small flange bolts on raised round bosses. The two at the front lip also hold clips for the metal breather pipe.",
     "finish": "Zinc-plated steel",
     "reasoning": "Eleven go through the main flange into the head and two through the front lip. Whether the front two count as cover bolts in Mazda's catalogue was not checked.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -39887,7 +39889,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -39895,16 +39897,16 @@
      "across_flats": {
       "value": 14,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Standard head for M10: JIS B 1189 class 2 (1977)",
+      "error": null
      }
     },
     "position": "Through the tensioner plate.",
     "description": "Hex flange bolt.",
     "finish": "Plated steel",
     "reasoning": "Form only.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -40156,7 +40158,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": "Same number as the tensioner bolt.",
    "geometry": {
@@ -40164,16 +40166,16 @@
      "across_flats": {
       "value": 14,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Standard head for M10: JIS B 1189 class 2 (1977)",
+      "error": null
      }
     },
     "position": "Idler centre.",
     "description": "Hex flange bolt.",
     "finish": "Plated steel",
     "reasoning": "Form only.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -44491,7 +44493,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -44506,16 +44508,16 @@
      "across_flats": {
       "value": 10,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Standard head for M6: JIS B 1189 class 2 (1977)",
+      "error": null
      }
     },
     "position": "Round the pump hub.",
     "description": "Small flange bolts.",
     "finish": "Plated steel",
     "reasoning": "Count from thumbnails and the three-lug hub in the figure.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -48029,11 +48031,11 @@
       "error": null
      },
      "thread": {
-      "value": "M10",
+      "value": "M10 x 1.25",
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Must match the thread of the exhaust manifold nut. No length was found.",
+      "error": null
      },
      "stud_positions_xy": {
       "value": [
@@ -48215,7 +48217,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": null,
    "geometry": {
@@ -48230,16 +48232,16 @@
      "across_flats": {
       "value": 14,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "SINGLE SOURCE",
+      "method": "The thread and 14 mm hexagon come second-hand from a forum. The equivalent Mazda number is coded 10, which supports the diameter.",
+      "error": null
      }
     },
     "position": "On the studs.",
     "description": "Hex nuts.",
     "finish": "Rusty steel",
     "reasoning": "As studs.",
-    "size_basis": "filler"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
