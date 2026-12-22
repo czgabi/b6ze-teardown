@@ -1,0 +1,6257 @@
+{
+ "meta": {
+  "variant": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+  "primary_source": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+  "leaf_offsets": "B-n = leaf n+26; D-n = n+116; E-n = n+130; F-n = n+143; G-n = n+283; TD-n = n+785",
+  "midpoints": "Where tolerance_or_range gives a range, value is its midpoint for modelling; the range is what the source states",
+  "checked": "2026-12-22"
+ },
+ "specs": [
+  {
+   "id": "displacement",
+   "value": 1597,
+   "unit": "cc",
+   "tolerance_or_range": null,
+   "conditions": "Computed from bore and stroke: 1597.88 cc",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives displacement: 1597 cc",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives displacement: 1597 cc",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "bore_nominal",
+   "value": 78.0,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives bore nominal: 78.0 mm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives bore nominal: 78.0 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "stroke",
+   "value": 83.6,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": "Crank throw 41.8 mm (derived)",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives stroke: 83.6 mm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives stroke: 83.6 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "layout",
+   "value": "In-line 4, DOHC 16 valve, pentroof chamber, belt-driven cams",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives layout: In-line 4, DOHC 16 valve, pentroof chamber, belt-driven cams ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives layout: In-line 4, DOHC 16 valve, pentroof chamber, belt-driven cams ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_actuation",
+   "value": "Direct acting hydraulic lash adjusters; valve clearance 0 (maintenance free)",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives valve actuation: Direct acting hydraulic lash adjusters; valve clearance 0 (maintenance free) ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives valve actuation: Direct acting hydraulic lash adjusters; valve clearance 0 (maintenance free) ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "firing_order",
+   "value": "1-3-4-2",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": "Cylinder 1 at the front (timing belt end)",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives firing order: 1-3-4-2 ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives firing order: 1-3-4-2 ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "compression_ratio",
+   "value": 9.4,
+   "unit": ":1",
+   "tolerance_or_range": null,
+   "conditions": "5MT",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives compression ratio: 9.4 :1",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives compression ratio: 9.4 :1",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "A 1991 Mitchell article lists 9.4 for manual and 9.0 for automatic cars; use 9.4."
+   ]
+  },
+  {
+   "id": "compression_pressure",
+   "value": 1324,
+   "unit": "kPa",
+   "tolerance_or_range": "min 932; max difference 196",
+   "conditions": "300 rpm",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives compression pressure: 1324 kPa (min 932; max difference 196)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "idle_speed",
+   "value": 850,
+   "unit": "rpm",
+   "tolerance_or_range": "+/-50",
+   "conditions": "SST at SELF TEST / TEN grounded",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives idle speed: 850 rpm (+/-50)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-19",
+     "leaf": 302,
+     "says": "Page gives idle speed: 850 rpm (+/-50)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ignition_timing",
+   "value": 10,
+   "unit": "deg BTDC",
+   "tolerance_or_range": "+/-1",
+   "conditions": "At idle",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives ignition timing: 10 deg BTDC (+/-1)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-19",
+     "leaf": 302,
+     "says": "Page gives ignition timing: 10 deg BTDC (+/-1)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "power",
+   "value": 116,
+   "unit": "hp @ 6500 rpm",
+   "tolerance_or_range": null,
+   "conditions": "SAE net",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Two publishers agree. The factory workshop manual does not state power.",
+   "sources": [
+    {
+     "url": "https://mossmiata.com/miata-1990",
+     "page": null,
+     "leaf": null,
+     "says": "Lists 116 at 6,500 rpm, SAE net, for the 1990 Miata",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file '1.6L four cyl'",
+     "leaf": 20,
+     "says": "General table: manual transmission 116 @ 6500",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Wikipedia (Mazda B engine) says 115 hp for US/Europe 1990-93, probably rounding or a different standard."
+   ]
+  },
+  {
+   "id": "torque_output",
+   "value": 100,
+   "unit": "lb-ft (136 N m) @ 5500 rpm",
+   "tolerance_or_range": null,
+   "conditions": "SAE net",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Two sites agree. Not in the workshop manual.",
+   "sources": [
+    {
+     "url": "https://mossmiata.com/miata-1990",
+     "page": null,
+     "leaf": null,
+     "says": "Lists 100 lb-ft at 5,500 rpm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mazda_B_engine",
+     "page": null,
+     "leaf": null,
+     "says": "136 N m at 5,500 rpm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "The Mitchell table prints '10 @ 5500' for manual cars, an obvious typo for 100."
+   ]
+  },
+  {
+   "id": "rev_limit",
+   "value": 7200,
+   "unit": "rpm",
+   "tolerance_or_range": null,
+   "conditions": "Described as redline",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "Both pages are Wikipedia, so one source. The factory manual gives no redline or fuel-cut speed. Treat redline and fuel cut as separate and unconfirmed.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mazda_B_engine",
+     "page": null,
+     "leaf": null,
+     "says": "Says redline 7,200 rpm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)",
+     "page": null,
+     "leaf": null,
+     "says": "Says redline 7,200 rpm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crank_rotation",
+   "value": "Clockwise viewed from the front (timing belt end)",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Direct instruction in the belt procedure.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-13",
+     "leaf": 39,
+     "says": "Belt procedure turns the crank clockwise and warns against turning it counterclockwise",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-14",
+     "leaf": 40,
+     "says": "Belt procedure turns the crank clockwise and warns against turning it counterclockwise",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rod_length",
+   "value": 132.9,
+   "unit": "mm",
+   "tolerance_or_range": "132.85-132.95",
+   "conditions": "Centre to centre",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-57",
+     "leaf": 83,
+     "says": "Page gives rod length: 132.9 mm (132.85-132.95)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives rod length: 132.9 mm (132.85-132.95)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rod_small_end_bush_id",
+   "value": 20.0085,
+   "unit": "mm",
+   "tolerance_or_range": "20.003-20.014",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives rod small end bush id: 20.0085 mm (20.003-20.014)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-57",
+     "leaf": 83,
+     "says": "Page gives rod small end bush id: 20.0085 mm (20.003-20.014)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rod_big_end_bore",
+   "value": 48.008,
+   "unit": "mm",
+   "tolerance_or_range": "48.000-48.016",
+   "conditions": "Housing bore, without bearing",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives rod big end bore: 48.008 mm (48.000-48.016)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rod_big_end_width",
+   "value": 21.864,
+   "unit": "mm",
+   "tolerance_or_range": "21.838-21.890",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives rod big end width: 21.864 mm (21.838-21.890)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rod_side_clearance",
+   "value": 0.186,
+   "unit": "mm",
+   "tolerance_or_range": "0.110-0.262; max 0.30",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives rod side clearance: 0.186 mm (0.110-0.262; max 0.30)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rod_pin_clearance",
+   "value": 0.0185,
+   "unit": "mm",
+   "tolerance_or_range": "0.010-0.027",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives rod pin clearance: 0.0185 mm (0.010-0.027)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "main_journal_diameter",
+   "value": 49.947,
+   "unit": "mm",
+   "tolerance_or_range": "49.938-49.956; min 49.904",
+   "conditions": "Five journals",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives main journal diameter: 49.947 mm (49.938-49.956; min 49.904)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-58",
+     "leaf": 84,
+     "says": "Page gives main journal diameter: 49.947 mm (49.938-49.956; min 49.904)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crankpin_diameter",
+   "value": 44.948,
+   "unit": "mm",
+   "tolerance_or_range": "44.940-44.956; min 44.908",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives crankpin diameter: 44.948 mm (44.940-44.956; min 44.908)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-58",
+     "leaf": 84,
+     "says": "Page gives crankpin diameter: 44.948 mm (44.940-44.956; min 44.908)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "journal_fillet_radius",
+   "value": 1.5,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-58",
+     "leaf": 84,
+     "says": "Page gives journal fillet radius: 1.5 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "main_oil_clearance",
+   "value": 0.027,
+   "unit": "mm",
+   "tolerance_or_range": "0.018-0.036; max 0.10",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives main oil clearance: 0.027 mm (0.018-0.036; max 0.10)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crankpin_oil_clearance",
+   "value": 0.048,
+   "unit": "mm",
+   "tolerance_or_range": "0.028-0.068; max 0.10",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives crankpin oil clearance: 0.048 mm (0.028-0.068; max 0.10)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crank_end_play",
+   "value": 0.181,
+   "unit": "mm",
+   "tolerance_or_range": "0.080-0.282; max 0.30",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives crank end play: 0.181 mm (0.080-0.282; max 0.30)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crank_runout_max",
+   "value": 0.04,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": "Centre journal",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-58",
+     "leaf": 84,
+     "says": "Page gives crank runout max: 0.04 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "thrust_bearing_width",
+   "value": 2.525,
+   "unit": "mm",
+   "tolerance_or_range": "2.500-2.550",
+   "conditions": "Standard",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives thrust bearing width: 2.525 mm (2.500-2.550)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cylinder_bore_actual",
+   "value": 78.0095,
+   "unit": "mm",
+   "tolerance_or_range": "78.006-78.013",
+   "conditions": "Standard; taper/out-of-round max 0.019",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives cylinder bore actual: 78.0095 mm (78.006-78.013)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-55",
+     "leaf": 81,
+     "says": "Page gives cylinder bore actual: 78.0095 mm (78.006-78.013)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "piston_pin_diameter",
+   "value": 19.99,
+   "unit": "mm",
+   "tolerance_or_range": "19.987-19.993",
+   "conditions": "Floating, two clips",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives piston pin diameter: 19.99 mm (19.987-19.993)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-57",
+     "leaf": 83,
+     "says": "Page gives piston pin diameter: 19.99 mm (19.987-19.993)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "piston_pin_hole",
+   "value": 19.994,
+   "unit": "mm",
+   "tolerance_or_range": "19.988-20.000",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-57",
+     "leaf": 83,
+     "says": "Page gives piston pin hole: 19.994 mm (19.988-20.000)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "piston_to_bore_clearance",
+   "value": 0.0455,
+   "unit": "mm",
+   "tolerance_or_range": "0.039-0.052; max 0.15",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives piston to bore clearance: 0.0455 mm (0.039-0.052; max 0.15)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-56",
+     "leaf": 82,
+     "says": "Page gives piston to bore clearance: 0.0455 mm (0.039-0.052; max 0.15)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_thickness_top_second",
+   "value": 1.48,
+   "unit": "mm",
+   "tolerance_or_range": "1.47-1.49",
+   "conditions": "Same for both compression rings",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring thickness top second: 1.48 mm (1.47-1.49)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_groove_top_second",
+   "value": 1.53,
+   "unit": "mm",
+   "tolerance_or_range": "1.52-1.54",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring groove top second: 1.53 mm (1.52-1.54)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_groove_oil",
+   "value": 4.03,
+   "unit": "mm",
+   "tolerance_or_range": "4.02-4.04",
+   "conditions": "Three-piece oil ring",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring groove oil: 4.03 mm (4.02-4.04)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_gap_top",
+   "value": 0.225,
+   "unit": "mm",
+   "tolerance_or_range": "0.15-0.30; max 1.0",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring gap top: 0.225 mm (0.15-0.30; max 1.0)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_gap_oil_rail",
+   "value": 0.45,
+   "unit": "mm",
+   "tolerance_or_range": "0.20-0.70; max 1.0",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring gap oil rail: 0.45 mm (0.20-0.70; max 1.0)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_side_clearance",
+   "value": 0.05,
+   "unit": "mm",
+   "tolerance_or_range": "0.03-0.07; max 0.15",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring side clearance: 0.05 mm (0.03-0.07; max 0.15)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_gap_orientation",
+   "value": "Top and second gaps 30 deg either side of the pin axis at one end; oil rails 30 deg either side at the other; spacer on the pin axis",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "Page gives ring gap orientation: Top and second gaps 30 deg either side of the pin axis at one end; oil rails 30 deg either side at the other; spacer on the pin axis ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "rear_main_seal_od",
+   "value": 100,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-67",
+     "leaf": 93,
+     "says": "Page gives rear main seal od: 100 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "front_main_seal_od",
+   "value": 44,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": "Pressed flush with pump body",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-13",
+     "leaf": 129,
+     "says": "Page gives front main seal od: 44 mm",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-67",
+     "leaf": 93,
+     "says": "Page gives front main seal od: 44 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_jet_count",
+   "value": 4,
+   "unit": "pcs",
+   "tolerance_or_range": null,
+   "conditions": "One per cylinder, with check ball",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-55",
+     "leaf": 81,
+     "says": "Page gives oil jet count: 4 pcs",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "Page gives oil jet count: 4 pcs",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "main_bearing_count",
+   "value": 5,
+   "unit": "journals",
+   "tolerance_or_range": null,
+   "conditions": "Grooved shells in the block, plain shells in the caps",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-45",
+     "leaf": 71,
+     "says": "Page gives main bearing count: 5 journals",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-58",
+     "leaf": 84,
+     "says": "Page gives main bearing count: 5 journals",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "Page gives main bearing count: 5 journals",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ring_gap_second",
+   "value": 0.225,
+   "unit": "mm",
+   "tolerance_or_range": "0.15-0.30; max 1.0",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives ring gap second: 0.225 mm (0.15-0.30; max 1.0)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "1991 Mitchell article gives 0.30-0.45 mm. Use the 1990 factory value."
+   ]
+  },
+  {
+   "id": "piston_diameter",
+   "value": 77.964,
+   "unit": "mm",
+   "tolerance_or_range": "77.954-77.974",
+   "conditions": "90 deg to pin, 16.5 mm below oil ring groove",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives piston diameter: 77.964 mm (77.954-77.974)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-56",
+     "leaf": 82,
+     "says": "Page gives piston diameter: 77.964 mm (77.954-77.974)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Bore minus this range gives 0.032-0.059 mm, wider than the stated 0.039-0.052 clearance; pistons are evidently selected to fit."
+   ]
+  },
+  {
+   "id": "thrust_bearing_position",
+   "value": 4,
+   "unit": "main journal, counted from the front",
+   "tolerance_or_range": null,
+   "conditions": "Two half-washers, block side only",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from two factory drawings; the text does not name the journal. The B-45 exploded view is offset and ambiguous.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "Fig 05U0BX-184 (block seen from the rear) shows the washers at the second saddle from the rear; fig 05U0BX-167 shows them flanking one shell next to an end",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-58",
+     "leaf": 84,
+     "says": "Fig 05U0BX-184 (block seen from the rear) shows the washers at the second saddle from the rear; fig 05U0BX-167 shows them flanking one shell next to an end",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "block_height",
+   "value": 221.5,
+   "unit": "mm",
+   "tolerance_or_range": "grinding limit 0.20; distortion 0.15",
+   "conditions": "Labelled only 'Height'",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "The number is factory. What it is measured from is not stated.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Height 221.5 mm, no datum shown",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-54",
+     "leaf": 80,
+     "says": "Height 221.5 mm, no datum shown",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file '1.6L four cyl'",
+     "leaf": 22,
+     "says": "Lists 'Deck Height' standard 221.5, minimum 221.3",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "If this were crank centreline to deck, compression height would have to be 46.8 mm. Aftermarket pistons for this engine are about 31.9 mm. See crank_centre_to_deck."
+   ]
+  },
+  {
+   "id": "piston_compression_height",
+   "value": 31.9,
+   "unit": "mm",
+   "tolerance_or_range": "31.90-31.95",
+   "conditions": "Aftermarket pistons",
+   "applicability": "Aftermarket parts for B6ZE; not a Mazda dimension",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "One replacement piston maker for the exact engine; a second maker is within 0.05 mm but makes a modified low-compression piston. No factory figure found.",
+   "sources": [
+    {
+     "url": "https://totalengines.com.au/Part/Mazda/MX-5/NA/Piston-and-pin-set/nason/1324250/Piston-and-pin-set.aspx",
+     "page": null,
+     "leaf": null,
+     "says": "Nason standard-size cast piston for B6ZE NA6C 10/1989-11/1993 manual: bore 78.00, pin 20.00 x 57.00, height 31.90 (listed with -2.60), overall length 62.40, dished with 4 valve reliefs",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://www.ddesignmotorsport.com/en/mazda-16l-16v-b6-forged-pistons-wiseco-7850mm",
+     "page": null,
+     "leaf": null,
+     "says": "Wiseco B6 forged piston: 31.95 mm, 0.787 in pin, -13 cc dish",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "piston_crown_shape",
+   "value": "Shallow dish with 4 valve reliefs; figure of 2.60 mm is probably dish depth",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "Relief depth and dish volume were not found.",
+   "sources": [
+    {
+     "url": "https://totalengines.com.au/Part/Mazda/MX-5/NA/Piston-and-pin-set/nason/1324250/Piston-and-pin-set.aspx",
+     "page": null,
+     "leaf": null,
+     "says": "Dish top with 4 valve reliefs; height written as 31.90 - 2.60",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-45",
+     "leaf": 71,
+     "says": "Exploded view shows recesses in the crown",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crank_centre_to_deck",
+   "value": 206.6,
+   "unit": "mm",
+   "tolerance_or_range": "+/-1.0",
+   "conditions": "Assumes piston flush with the deck at TDC",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "41.8 throw + 132.9 rod + 31.9 compression height = 206.6. This is the number to model with. The remaining 14.9 mm to 221.5 matches a sump rail about 10-13 mm below the crank centre when scaled from fig 05U0BX-030 (B-76), so 221.5 is probably deck to sump face.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Stroke and rod length",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Stroke and rod length",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Mitchell calls 221.5 'Deck Height'. Actual piston-to-deck clearance not found."
+   ]
+  },
+  {
+   "id": "bore_spacing",
+   "value": 87,
+   "unit": "mm",
+   "tolerance_or_range": "+/-1.5",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Scaled from the drawing using the 78 mm bores: 86.8 mm from bore centres, 87.3 mm from head-bolt spacing. No published figure found.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-54",
+     "leaf": 80,
+     "says": "Deck plan view fig 05U0BX-147",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "clearance_volume",
+   "value": 47.6,
+   "unit": "cc",
+   "tolerance_or_range": null,
+   "conditions": "Per cylinder",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "399.47 cc swept / (9.4 - 1).",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "CR 9.4, bore and stroke",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cylinder_head_height",
+   "value": 133.9,
+   "unit": "mm",
+   "tolerance_or_range": "133.8-134.0; distortion max 0.15",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives cylinder head height: 133.9 mm (133.8-134.0; distortion max 0.15)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-48",
+     "leaf": 74,
+     "says": "Page gives cylinder head height: 133.9 mm (133.8-134.0; distortion max 0.15)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "intake_valve_head_diameter",
+   "value": 31.0,
+   "unit": "mm",
+   "tolerance_or_range": "30.9-31.1",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives intake valve head diameter: 31.0 mm (30.9-31.1)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "exhaust_valve_head_diameter",
+   "value": 26.2,
+   "unit": "mm",
+   "tolerance_or_range": "26.1-26.3",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives exhaust valve head diameter: 26.2 mm (26.1-26.3)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "intake_valve_length",
+   "value": 105.29,
+   "unit": "mm",
+   "tolerance_or_range": "min 104.79",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives intake valve length: 105.29 mm (min 104.79)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "exhaust_valve_length",
+   "value": 105.39,
+   "unit": "mm",
+   "tolerance_or_range": "min 104.89",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives exhaust valve length: 105.39 mm (min 104.89)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "intake_valve_stem_diameter",
+   "value": 5.9775,
+   "unit": "mm",
+   "tolerance_or_range": "5.970-5.985",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives intake valve stem diameter: 5.9775 mm (5.970-5.985)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "exhaust_valve_stem_diameter",
+   "value": 5.9725,
+   "unit": "mm",
+   "tolerance_or_range": "5.965-5.980",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives exhaust valve stem diameter: 5.9725 mm (5.965-5.980)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_face_and_seat_angle",
+   "value": 45,
+   "unit": "deg",
+   "tolerance_or_range": null,
+   "conditions": "Intake and exhaust",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives valve face and seat angle: 45 deg",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_seat_contact_width",
+   "value": 1.1,
+   "unit": "mm",
+   "tolerance_or_range": "0.8-1.4",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives valve seat contact width: 1.1 mm (0.8-1.4)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-51",
+     "leaf": 77,
+     "says": "Page gives valve seat contact width: 1.1 mm (0.8-1.4)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_guide_id",
+   "value": 6.02,
+   "unit": "mm",
+   "tolerance_or_range": "6.01-6.03",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives valve guide id: 6.02 mm (6.01-6.03)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_guide_projection",
+   "value": 17.1,
+   "unit": "mm",
+   "tolerance_or_range": "16.8-17.4",
+   "conditions": "Above spring seat",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives valve guide projection: 17.1 mm (16.8-17.4)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-50",
+     "leaf": 76,
+     "says": "Page gives valve guide projection: 17.1 mm (16.8-17.4)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_stem_protrusion",
+   "value": 43.5,
+   "unit": "mm",
+   "tolerance_or_range": "max 45.0",
+   "conditions": "Installed stem height above spring seat; 43.5-44.0 fine, 44.1-45.0 shim, 45.1+ replace head",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives valve stem protrusion: 43.5 mm (max 45.0)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-52",
+     "leaf": 78,
+     "says": "Page gives valve stem protrusion: 43.5 mm (max 45.0)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "valve_seal_depth",
+   "value": 18.4,
+   "unit": "mm",
+   "tolerance_or_range": "18.3-18.5",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-71",
+     "leaf": 97,
+     "says": "Page gives valve seal depth: 18.4 mm (18.3-18.5)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "exhaust_spring_free_length",
+   "value": 48.3,
+   "unit": "mm",
+   "tolerance_or_range": "min 47.3",
+   "conditions": "174-196 N at 40.0 mm",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives exhaust spring free length: 48.3 mm (min 47.3)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-52",
+     "leaf": 78,
+     "says": "Page gives exhaust spring free length: 48.3 mm (min 47.3)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_lobe_height_intake",
+   "value": 40.888,
+   "unit": "mm",
+   "tolerance_or_range": "min 40.688",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives cam lobe height intake: 40.888 mm (min 40.688)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-52",
+     "leaf": 78,
+     "says": "Page gives cam lobe height intake: 40.888 mm (min 40.688)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_lobe_height_exhaust",
+   "value": 40.889,
+   "unit": "mm",
+   "tolerance_or_range": "min 40.689",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives cam lobe height exhaust: 40.889 mm (min 40.689)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-52",
+     "leaf": 78,
+     "says": "Page gives cam lobe height exhaust: 40.889 mm (min 40.689)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_journal_diameter",
+   "value": 25.9525,
+   "unit": "mm",
+   "tolerance_or_range": "25.940-25.965",
+   "conditions": "All five journals",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives cam journal diameter: 25.9525 mm (25.940-25.965)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_journal_oil_clearance",
+   "value": 0.058,
+   "unit": "mm",
+   "tolerance_or_range": "0.035-0.081; max 0.15",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives cam journal oil clearance: 0.058 mm (0.035-0.081; max 0.15)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_end_play",
+   "value": 0.13,
+   "unit": "mm",
+   "tolerance_or_range": "0.07-0.19; max 0.20",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives cam end play: 0.13 mm (0.07-0.19; max 0.20)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_seal_od",
+   "value": 48,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-73",
+     "leaf": 99,
+     "says": "Page gives cam seal od: 48 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "hla_to_head_clearance",
+   "value": 0.0455,
+   "unit": "mm",
+   "tolerance_or_range": "0.025-0.066; max 0.18",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives hla to head clearance: 0.0455 mm (0.025-0.066; max 0.18)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "intake_valve_opens",
+   "value": 5,
+   "unit": "deg BTDC",
+   "tolerance_or_range": null,
+   "conditions": "No reference lift is stated",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives intake valve opens: 5 deg BTDC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives intake valve opens: 5 deg BTDC",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "intake_valve_closes",
+   "value": 51,
+   "unit": "deg ABDC",
+   "tolerance_or_range": null,
+   "conditions": "No reference lift is stated",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives intake valve closes: 51 deg ABDC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives intake valve closes: 51 deg ABDC",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "exhaust_valve_opens",
+   "value": 53,
+   "unit": "deg BBDC",
+   "tolerance_or_range": null,
+   "conditions": "No reference lift is stated",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives exhaust valve opens: 53 deg BBDC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives exhaust valve opens: 53 deg BBDC",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "exhaust_valve_closes",
+   "value": 15,
+   "unit": "deg ATDC",
+   "tolerance_or_range": null,
+   "conditions": "No reference lift is stated",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Page gives exhaust valve closes: 15 deg ATDC",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Page gives exhaust valve closes: 15 deg ATDC",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "intake_spring_free_length",
+   "value": 48.0,
+   "unit": "mm",
+   "tolerance_or_range": "min 47.0",
+   "conditions": "217-246 N at 40.0 mm",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Page gives intake spring free length: 48.0 mm (min 47.0)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-52",
+     "leaf": 78,
+     "says": "Page gives intake spring free length: 48.0 mm (min 47.0)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "1991 Mitchell article lists 48.10 mm standard."
+   ]
+  },
+  {
+   "id": "derived_cam_events",
+   "value": "Intake duration 236, exhaust duration 248, overlap 20, intake centreline 113 ATDC, exhaust centreline 109 BTDC",
+   "unit": "crank deg",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Arithmetic from the four factory events: 5+180+51, 53+180+15, 5+15. Centrelines assume symmetric lobes.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-3",
+     "leaf": 29,
+     "says": "Valve timing",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-2",
+     "leaf": 787,
+     "says": "Valve timing",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Web Cam lists its stock-lift regrind as 220/226 advertised and 200/206 at 0.050 in. That is a regrind with a different measuring lift."
+   ]
+  },
+  {
+   "id": "valve_lift",
+   "value": 7.85,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": "Intake and exhaust",
+   "applicability": "Aftermarket cam maker, Miata 1.6L DOHC 16v",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "0.309 in = 7.85 mm. No factory lift figure exists in the manual.",
+   "sources": [
+    {
+     "url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+     "page": null,
+     "leaf": null,
+     "says": "Miata 1.6 DOHC 16v grind 37-041, 0.309/0.309 in, described as stock lift for class rules",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_base_circle_diameter",
+   "value": 33.04,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Lobe height 40.888 minus lift 7.85 (direct-acting bucket). Only as good as the lift figure.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-3",
+     "leaf": 788,
+     "says": "Lobe height 40.888",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://webcamshafts.com/pages_vehicles/automobile/mazda/89.html",
+     "page": null,
+     "leaf": null,
+     "says": "Stock lift 0.309 in",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "hla_diameter",
+   "value": 30,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Placeholder. Seen only in search-result text for Melling and Stark listings; none of those pages would open, so there is no usable source. Height: not found.",
+   "sources": [],
+   "conflicts": []
+  },
+  {
+   "id": "included_valve_angle",
+   "value": 50,
+   "unit": "deg",
+   "tolerance_or_range": "38-54",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Weak estimate. Cam centres +/-76 mm from the bore axis at 133.9 mm above deck with valve heads about +/-17 mm out gives about 25 deg per side.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-48",
+     "leaf": 74,
+     "says": "Head plan, valve section and front view drawings",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-50",
+     "leaf": 76,
+     "says": "Head plan, valve section and front view drawings",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-51",
+     "leaf": 77,
+     "says": "Head plan, valve section and front view drawings",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-52",
+     "leaf": 78,
+     "says": "Head plan, valve section and front view drawings",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Head plan, valve section and front view drawings",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "Section drawings show different tilts: about 19 deg (B-51), 21 deg (B-52) and 26 deg (B-50) per side. They may be schematic. No published figure found."
+   ]
+  },
+  {
+   "id": "belt_deflection",
+   "value": 10.25,
+   "unit": "mm",
+   "tolerance_or_range": "9.0-11.5",
+   "conditions": "98 N, midway between cam pulleys",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-14",
+     "leaf": 40,
+     "says": "Page gives belt deflection: 10.25 mm (9.0-11.5)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Page gives belt deflection: 10.25 mm (9.0-11.5)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "tensioner_spring_free_length",
+   "value": 58.8,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-59",
+     "leaf": 85,
+     "says": "Page gives tensioner spring free length: 58.8 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "belt_min_bend_diameter",
+   "value": 25,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-59",
+     "leaf": 85,
+     "says": "Page gives belt min bend diameter: 25 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "timing_marks",
+   "value": "Intake pulley: I at top, E mark aligns with seal plate. Exhaust pulley: E at top, I mark aligns with seal plate. Crank pulley notch aligns with the pointer on the oil pump at 12 o'clock",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": "Both cam pulleys carry both letters",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Factory figures.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-13",
+     "leaf": 39,
+     "says": "Figures and text for belt installation",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "Figures and text for belt installation",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Figures and text for belt installation",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "tension_procedure",
+   "value": "Fit belt, turn crank 2 turns clockwise, check marks, turn 1 5/6 turns to the tension mark, loosen tensioner bolt so the spring sets tension, tighten, turn 2 1/6 turns clockwise, recheck marks and deflection",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Factory procedure, reworded.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-14",
+     "leaf": 40,
+     "says": "Belt tensioning steps",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Belt tensioning steps",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "belt_tooth_count",
+   "value": 145,
+   "unit": "teeth",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "One openable page. Seller snippets for Gates T179 agree but were blocked.",
+   "sources": [
+    {
+     "url": "https://cararac.com/timing-belts/mazda/mx5.html",
+     "page": null,
+     "leaf": null,
+     "says": "Lists the 1.6 B6-ZE 1990-1994 belt with 145 teeth, 22 mm wide",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "belt_width",
+   "value": 22,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "SINGLE SOURCE",
+   "reasoning": "One openable page.",
+   "sources": [
+    {
+     "url": "https://cararac.com/timing-belts/mazda/mx5.html",
+     "page": null,
+     "leaf": null,
+     "says": "22 mm width for the 1.6 B6-ZE",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "belt_pitch",
+   "value": 8,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": "Length would be 1160 mm; rounded tooth form",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "8 mm / 1160 mm appears only in search results (seller pages blocked). It is consistent with the geometry check in belt_closure_check.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Drawing of the belt run",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_pulley_teeth",
+   "value": 46,
+   "unit": "teeth",
+   "tolerance_or_range": "drawing count 46-47",
+   "conditions": "Both cams",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Counted 46-47 teeth after unwrapping a factory drawing. 46 also appears in search results for forums that blocked access. 2:1 forces the count to be even if the crank pulley count is whole.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-14",
+     "leaf": 40,
+     "says": "Pulley drawings; the manual states no count",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Pulley drawings; the manual states no count",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "crank_pulley_teeth",
+   "value": 23,
+   "unit": "teeth",
+   "tolerance_or_range": "drawing count 23-24",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Half of 46; the drawing count is 23-24. Pitch diameters at 8 mm: 117.14 mm cam, 58.57 mm crank.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-59",
+     "leaf": 85,
+     "says": "Crank pulley drawings; the manual states no count",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "Crank pulley drawings; the manual states no count",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "belt_closure_check",
+   "value": 145.06,
+   "unit": "teeth needed",
+   "tolerance_or_range": null,
+   "conditions": "46/46/23 at 8 mm pitch, 152 mm cam spacing",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Belt path computed from scaled drawing positions. 44T would need 143.3 and 48T 146.9 at the same spacing. The same scale puts the cams 342.8 mm above the crank, against 341.7 from deck 206.6 + gasket ~1.2 + head 133.9. The cam spacing was chosen to fit, so this supports 46/23 but does not prove it.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Fig 05U0BX-030 front view",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "timing_drive_layout",
+   "value": {
+    "origin": "crank centre, viewed from front, x right, y up",
+    "intake_cam": [
+     -76,
+     342
+    ],
+    "exhaust_cam": [
+     76,
+     342
+    ],
+    "tensioner": [
+     -78,
+     173
+    ],
+    "idler": [
+     77,
+     181
+    ],
+    "water_pump": [
+     4,
+     152
+    ]
+   },
+   "unit": "mm",
+   "tolerance_or_range": "+/-6",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Scaled from a line drawing; cams made symmetric. Tensioner on the intake (left) side, idler on the exhaust (right) side.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Fig 05U0BX-030",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_spacing",
+   "value": 152,
+   "unit": "mm",
+   "tolerance_or_range": "+/-3",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "See belt_closure_check.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Front view",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "tensioner_and_idler_diameter",
+   "value": 49,
+   "unit": "mm",
+   "tolerance_or_range": "+/-3",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "INFERRED",
+   "reasoning": "Scaled from the drawing. A search result for SKF VKM 74201 showed 52 x 25 mm but the page was blocked.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "Front view",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "nose_identification",
+   "value": "Small-bolt accessory pulley on a separate timing pulley with one centre lock bolt at 108-118 N m",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Factory 1990 manual.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-74",
+     "leaf": 100,
+     "says": "Lock bolt torque 108-118 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "Lock bolt torque 108-118 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "The 1991 Mitchell article gives 157-167 N m for the same bolt. That may reflect the later crank or a revision; the source does not say. Do not mix them."
+   ]
+  },
+  {
+   "id": "oil_relief_pressure",
+   "value": 392,
+   "unit": "kPa",
+   "tolerance_or_range": "343-441",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives oil relief pressure: 392 kPa (343-441)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-3",
+     "leaf": 119,
+     "says": "Page gives oil relief pressure: 392 kPa (343-441)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_pressure_1000rpm",
+   "value": 245,
+   "unit": "kPa",
+   "tolerance_or_range": "196-294",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-4",
+     "leaf": 120,
+     "says": "Page gives oil pressure 1000rpm: 245 kPa (196-294)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives oil pressure 1000rpm: 245 kPa (196-294)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_pressure_3000rpm",
+   "value": 343,
+   "unit": "kPa",
+   "tolerance_or_range": "294-392",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-4",
+     "leaf": 120,
+     "says": "Page gives oil pressure 3000rpm: 343 kPa (294-392)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives oil pressure 3000rpm: 343 kPa (294-392)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_pump_type",
+   "value": "Trochoid, on the crank nose",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-4",
+     "leaf": 789,
+     "says": "Page gives oil pump type: Trochoid, on the crank nose ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-3",
+     "leaf": 119,
+     "says": "Page gives oil pump type: Trochoid, on the crank nose ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_pump_tip_clearance_max",
+   "value": 0.2,
+   "unit": "mm",
+   "tolerance_or_range": "std 0.02-0.16",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-12",
+     "leaf": 128,
+     "says": "Page gives oil pump tip clearance max: 0.2 mm (std 0.02-0.16)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-5",
+     "leaf": 790,
+     "says": "Page gives oil pump tip clearance max: 0.2 mm (std 0.02-0.16)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_pump_body_clearance_max",
+   "value": 0.22,
+   "unit": "mm",
+   "tolerance_or_range": "std 0.09-0.18",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-12",
+     "leaf": 128,
+     "says": "Page gives oil pump body clearance max: 0.22 mm (std 0.09-0.18)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-5",
+     "leaf": 790,
+     "says": "Page gives oil pump body clearance max: 0.22 mm (std 0.09-0.18)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_pump_side_clearance_max",
+   "value": 0.14,
+   "unit": "mm",
+   "tolerance_or_range": "std 0.03-0.11",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-12",
+     "leaf": 128,
+     "says": "Page gives oil pump side clearance max: 0.14 mm (std 0.03-0.11)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-5",
+     "leaf": 790,
+     "says": "Page gives oil pump side clearance max: 0.14 mm (std 0.03-0.11)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "relief_spring_free_length",
+   "value": 45.5,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-12",
+     "leaf": 128,
+     "says": "Page gives relief spring free length: 45.5 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_filter_bypass",
+   "value": 98,
+   "unit": "kPa",
+   "tolerance_or_range": "78-118",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-5",
+     "leaf": 790,
+     "says": "Page gives oil filter bypass: 98 kPa (78-118)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "oil_capacity_total",
+   "value": 3.6,
+   "unit": "L",
+   "tolerance_or_range": "pan 3.2, filter 0.17",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-2",
+     "leaf": 118,
+     "says": "Page gives oil capacity total: 3.6 L (pan 3.2, filter 0.17)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-5",
+     "leaf": 121,
+     "says": "Page gives oil capacity total: 3.6 L (pan 3.2, filter 0.17)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "dipstick_L_to_F",
+   "value": 0.8,
+   "unit": "L",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-5",
+     "leaf": 121,
+     "says": "Page gives dipstick L to F: 0.8 L",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "coolant_capacity",
+   "value": 6.0,
+   "unit": "L",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-3",
+     "leaf": 133,
+     "says": "Page gives coolant capacity: 6.0 L",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-5",
+     "leaf": 135,
+     "says": "Page gives coolant capacity: 6.0 L",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "water_pump",
+   "value": "Centrifugal, V-belt driven, 75 mm impeller, 6 blades, ratio 1:1.05",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": "Driven by the alternator belt, not the timing belt",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-5",
+     "leaf": 790,
+     "says": "Page gives water pump: Centrifugal, V-belt driven, 75 mm impeller, 6 blades, ratio 1:1.05 ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-2",
+     "leaf": 28,
+     "says": "Page gives water pump: Centrifugal, V-belt driven, 75 mm impeller, 6 blades, ratio 1:1.05 ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "thermostat_main_opening",
+   "value": 88,
+   "unit": "C",
+   "tolerance_or_range": "86.5-89.5",
+   "conditions": "Lift 8.0 mm min at 100 C",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-3",
+     "leaf": 133,
+     "says": "Page gives thermostat main opening: 88 C (86.5-89.5)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-8",
+     "leaf": 138,
+     "says": "Page gives thermostat main opening: 88 C (86.5-89.5)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "thermostat_sub_opening",
+   "value": 85,
+   "unit": "C",
+   "tolerance_or_range": "83.5-86.5",
+   "conditions": "Lift 1.5 mm min",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-3",
+     "leaf": 133,
+     "says": "Page gives thermostat sub opening: 85 C (83.5-86.5)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-8",
+     "leaf": 138,
+     "says": "Page gives thermostat sub opening: 85 C (83.5-86.5)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "thermostat_full_open",
+   "value": 100,
+   "unit": "C",
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-3",
+     "leaf": 133,
+     "says": "Page gives thermostat full open: 100 C",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-8",
+     "leaf": 138,
+     "says": "Page gives thermostat full open: 100 C",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "radiator_cap_pressure",
+   "value": 88.5,
+   "unit": "kPa",
+   "tolerance_or_range": "74-103",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-3",
+     "leaf": 133,
+     "says": "Page gives radiator cap pressure: 88.5 kPa (74-103)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-6",
+     "leaf": 136,
+     "says": "Page gives radiator cap pressure: 88.5 kPa (74-103)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "fan_switch_on",
+   "value": 97,
+   "unit": "C",
+   "tolerance_or_range": "off below 90",
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-11",
+     "leaf": 141,
+     "says": "Page gives fan switch on: 97 C (off below 90)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-13",
+     "leaf": 143,
+     "says": "Page gives fan switch on: 97 C (off below 90)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "fuel_pressure_regulated",
+   "value": 289.5,
+   "unit": "kPa",
+   "tolerance_or_range": "265-314",
+   "conditions": "Vacuum hose disconnected",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-6",
+     "leaf": 791,
+     "says": "Page gives fuel pressure regulated: 289.5 kPa (265-314)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "fuel_pump_output",
+   "value": 515,
+   "unit": "kPa",
+   "tolerance_or_range": "441-589",
+   "conditions": "In-tank",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-6",
+     "leaf": 791,
+     "says": "Page gives fuel pump output: 515 kPa (441-589)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "throttle_bore",
+   "value": 55,
+   "unit": "mm",
+   "tolerance_or_range": null,
+   "conditions": "Horizontal draft",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-6",
+     "leaf": 791,
+     "says": "Page gives throttle bore: 55 mm",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "injector_count_and_type",
+   "value": "4 port injectors, high-ohmic 12-16 ohm, voltage drive",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-95",
+     "leaf": 238,
+     "says": "Page gives injector count and type: 4 port injectors, high-ohmic 12-16 ohm, voltage drive ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-112",
+     "leaf": 255,
+     "says": "Page gives injector count and type: 4 port injectors, high-ohmic 12-16 ohm, voltage drive ",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-6",
+     "leaf": 791,
+     "says": "Page gives injector count and type: 4 port injectors, high-ohmic 12-16 ohm, voltage drive ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "injection_mode",
+   "value": "Two-group; all cylinders on each Ne signal while cranking",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-14",
+     "leaf": 157,
+     "says": "Page gives injection mode: Two-group; all cylinders on each Ne signal while cranking ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "coil_primary_resistance",
+   "value": 0.86,
+   "unit": "ohm",
+   "tolerance_or_range": "0.78-0.94",
+   "conditions": "20 C",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-21",
+     "leaf": 304,
+     "says": "Page gives coil primary resistance: 0.86 ohm (0.78-0.94)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "TD-7 prints kilo-ohm; G-21 shows ohm, which is physically sensible."
+   ]
+  },
+  {
+   "id": "coil_secondary_resistance",
+   "value": 13.2,
+   "unit": "kohm",
+   "tolerance_or_range": "11.2-15.2",
+   "conditions": "20 C",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-21",
+     "leaf": 304,
+     "says": "Page gives coil secondary resistance: 13.2 kohm (11.2-15.2)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives coil secondary resistance: 13.2 kohm (11.2-15.2)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "spark_plug_gap",
+   "value": 1.05,
+   "unit": "mm",
+   "tolerance_or_range": "1.0-1.1",
+   "conditions": "NGK BKR5E-11, BKR6E-11 or BKR7E-11",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-20",
+     "leaf": 303,
+     "says": "Page gives spark plug gap: 1.05 mm (1.0-1.1)",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives spark plug gap: 1.05 mm (1.0-1.1)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "alternator",
+   "value": "12 V 60 A, regulated 14.1-14.7 V",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives alternator: 12 V 60 A, regulated 14.1-14.7 V ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "starter",
+   "value": "12 V 0.95 kW",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": null,
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-7",
+     "leaf": 792,
+     "says": "Page gives starter: 12 V 0.95 kW ",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "drive_belt_deflection_new",
+   "value": 8.5,
+   "unit": "mm",
+   "tolerance_or_range": "8.0-9.0; used 9.0-10.0",
+   "conditions": "Alternator belt also drives the water pump",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Read from the factory page image.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-2",
+     "leaf": 28,
+     "says": "Page gives drive belt deflection new: 8.5 mm (8.0-9.0; used 9.0-10.0)",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ignition_pairing",
+   "value": "Two coils, wasted spark: coil for 1 and 4, coil for 2 and 3",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": "Each pair fires every crank turn",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Three sources agree on two wasted-spark coils; the pairs are named in the Mitchell theory article.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-17",
+     "leaf": 300,
+     "says": "Circuit shows two double-ended coils and an external igniter; cylinders are not labelled",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file 'E theory operation'",
+     "leaf": null,
+     "says": "Miata: two coils serve cylinders 1 and 4, and 2 and 3",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://support.haltech.com/portal/en/kb/articles/na6-89-93-1-6l-b6-ze",
+     "page": null,
+     "leaf": null,
+     "says": "Dual-post coils in wasted spark, two igniter channels, order 1-3-4-2",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "cam_angle_sensor",
+   "value": "Optical sensor at the rear of the intake camshaft, driven by a slot in the cam end; held by one bolt",
+   "unit": null,
+   "tolerance_or_range": null,
+   "conditions": "Rotating it sets ignition timing",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "confidence": "VERIFIED",
+   "reasoning": "Factory plus Mitchell.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-73",
+     "leaf": 99,
+     "says": "Slot in intake cam, sensor O-ring and blade, timing adjustment by turning",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-134",
+     "leaf": 277,
+     "says": "Slot in intake cam, sensor O-ring and blade, timing adjustment by turning",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-19",
+     "leaf": 302,
+     "says": "Slot in intake cam, sensor O-ring and blade, timing adjustment by turning",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "TD-6",
+     "leaf": 791,
+     "says": "Slot in intake cam, sensor O-ring and blade, timing adjustment by turning",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file 'E theory operation'",
+     "leaf": null,
+     "says": "Mounted on rear of intake camshaft",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "torques": [
+  {
+   "fastener": "head_bolts",
+   "min": 76,
+   "max": 81,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "Oil threads and seats; two or three steps. Mitchell gives step 1 as 47-54.",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-16",
+     "leaf": 42,
+     "says": "76-81 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-19",
+     "leaf": 45,
+     "says": "76-81 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-72",
+     "leaf": 98,
+     "says": "76-81 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file '1.6L four cyl'",
+     "leaf": 20,
+     "says": "Step 1 47-54, final 76-81",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "main_bearing_cap_bolts",
+   "min": 54,
+   "max": 59,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "Two or three steps",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-61",
+     "leaf": 87,
+     "says": "54-59 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "54-59 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file '1.6L four cyl'",
+     "leaf": 20,
+     "says": "Step 1 30-37, final 54-58",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "rod_nuts",
+   "min": 50,
+   "max": 54,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-61",
+     "leaf": 87,
+     "says": "50-54 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-66",
+     "leaf": 92,
+     "says": "50-54 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil_jets",
+   "min": 12,
+   "max": 18,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-61",
+     "leaf": 87,
+     "says": "12-18 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "12-18 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "cam_cap_bolts",
+   "min": 11.3,
+   "max": 14.2,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-20",
+     "leaf": 46,
+     "says": "11.3-14.2 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-73",
+     "leaf": 99,
+     "says": "11.3-14.2 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "cam_pulley_bolts",
+   "min": 49,
+   "max": 61,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "Hold the cam hexagon",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-20",
+     "leaf": 46,
+     "says": "49-61 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-74",
+     "leaf": 100,
+     "says": "49-61 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "crank_pulley_bolt",
+   "min": 108,
+   "max": 118,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "Short-nose timing pulley lock bolt",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-74",
+     "leaf": 100,
+     "says": "108-118 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "108-118 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-10",
+     "leaf": 126,
+     "says": "108-118 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file '1.6L four cyl'",
+     "leaf": 20,
+     "says": "Crankshaft/timing sprocket bolt 157-167",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "1991 Mitchell article: 157-167 N m (116-123 ft-lb)."
+   ]
+  },
+  {
+   "fastener": "crank_pulley_small_bolts",
+   "min": 12,
+   "max": 17,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "12-17 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "12-17 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "The same Mitchell table lists crank pulley bolts twice: 12-18 and 12-17."
+   ]
+  },
+  {
+   "fastener": "tensioner_lock_bolt",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-76",
+     "leaf": 102,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "idler_bolt",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "timing_cover_bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "water_pump_pulley_bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "cam_cover_bolts",
+   "min": 4.9,
+   "max": 8.8,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "4.9-8.8 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "4.9-8.8 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "cam_seal_plate bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-70",
+     "leaf": 96,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-72",
+     "leaf": 98,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "thermostat_housing bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-72",
+     "leaf": 98,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-8",
+     "leaf": 138,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "water_pump bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-68",
+     "leaf": 94,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-9",
+     "leaf": 139,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "water_inlet_pipe bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-9",
+     "leaf": 139,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil_pump_assembly bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-67",
+     "leaf": 93,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-9",
+     "leaf": 125,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil pump cover screws",
+   "min": 5.9,
+   "max": 8.8,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-11",
+     "leaf": 127,
+     "says": "5.9-8.8 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "rear_main_seal_housing bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-67",
+     "leaf": 93,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil_pickup_strainer fasteners",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-68",
+     "leaf": 94,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-6",
+     "leaf": 122,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil_pan_bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-69",
+     "leaf": 95,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-8",
+     "leaf": 124,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil pan to transmission bolts",
+   "min": 64,
+   "max": 89,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-8",
+     "leaf": 124,
+     "says": "64-89 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil_drain_plug",
+   "min": 29,
+   "max": 41,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-5",
+     "leaf": 121,
+     "says": "29-41 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "engine_end_plate bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-69",
+     "leaf": 95,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "clutch cover bolts",
+   "min": 18,
+   "max": 26,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-70",
+     "leaf": 96,
+     "says": "18-26 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "spark_plugs",
+   "min": 15,
+   "max": 23,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "15-23 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-20",
+     "leaf": 303,
+     "says": "15-23 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "coil_pack bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-21",
+     "leaf": 304,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "intake_manifold fasteners",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-80",
+     "leaf": 106,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-95",
+     "leaf": 238,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "fuel_rail bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-95",
+     "leaf": 238,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "fuel_pressure_regulator bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-112",
+     "leaf": 255,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "throttle_body fasteners",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-94",
+     "leaf": 237,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "throttle_position_sensor screws",
+   "min": 1.6,
+   "max": 2.4,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-137",
+     "leaf": 280,
+     "says": "1.6-2.4 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "exhaust_manifold_nuts",
+   "min": 38,
+   "max": 46,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-16",
+     "leaf": 42,
+     "says": "38-46 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "38-46 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "exhaust_manifold_heat_shield bolts",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-16",
+     "leaf": 42,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "front exhaust pipe flange nuts",
+   "min": 31,
+   "max": 46,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-16",
+     "leaf": 42,
+     "says": "31-46 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "water bypass pipe nut",
+   "min": 38,
+   "max": 46,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-16",
+     "leaf": 42,
+     "says": "38-46 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-82",
+     "leaf": 108,
+     "says": "38-46 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oxygen_sensor",
+   "min": 29,
+   "max": 49,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-139",
+     "leaf": 282,
+     "says": "29-49 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "coolant_temp_sensor",
+   "min": 25,
+   "max": 29,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-136",
+     "leaf": 279,
+     "says": "25-29 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "water thermoswitch (fan)",
+   "min": 5.9,
+   "max": 8.8,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-13",
+     "leaf": 143,
+     "says": "5.9-8.8 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "rear_water_outlet_cover bolts",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-79",
+     "leaf": 105,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "oil_pressure_sender",
+   "min": 12,
+   "max": 18,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-79",
+     "leaf": 105,
+     "says": "12-18 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-4",
+     "leaf": 120,
+     "says": "12-18 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "engine_hanger bolts",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-78",
+     "leaf": 104,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "engine_mount_bracket_right bolts",
+   "min": 36,
+   "max": 54,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-80",
+     "leaf": 106,
+     "says": "36-54 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "engine_mount_bracket_left bolts",
+   "min": 36,
+   "max": 54,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-82",
+     "leaf": 108,
+     "says": "36-54 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "engine mount nuts",
+   "min": 57,
+   "max": 78,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-86",
+     "leaf": 112,
+     "says": "57-78 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-6",
+     "leaf": 122,
+     "says": "57-78 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "alternator lower bolt",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-16",
+     "leaf": 299,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-78",
+     "leaf": 104,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "alternator_adjuster bolt",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-16",
+     "leaf": 299,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "alternator pulley nut",
+   "min": 59,
+   "max": 98,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-13",
+     "leaf": 296,
+     "says": "59-98 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "starter_motor bolts",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-84",
+     "leaf": 110,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "transmission to engine bolts",
+   "min": 64,
+   "max": 89,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-84",
+     "leaf": 110,
+     "says": "64-89 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "dipstick_tube nut",
+   "min": 7.8,
+   "max": 11,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-79",
+     "leaf": 105,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-6",
+     "leaf": 122,
+     "says": "7.8-11 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "P/S pump bracket bolts",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "A/C idler bolts",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "flywheel_bolts",
+   "min": 96,
+   "max": 103,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "Sealant on reused bolts, none on new bolts; two or three steps, star order",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-69",
+     "leaf": 95,
+     "says": "96-103 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "intake_manifold_support bolts",
+   "min": 36,
+   "max": 54,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-16",
+     "leaf": 42,
+     "says": "36-54 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-80",
+     "leaf": 106,
+     "says": "36-54 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/mx-5-service-1990_202607",
+     "page": "file '1.6L four cyl'",
+     "leaf": 20,
+     "says": "Intake manifold support bracket 19-26",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "1991 Mitchell article: 19-26 N m."
+   ]
+  },
+  {
+   "fastener": "alternator_bracket bolts",
+   "min": 36,
+   "max": 54,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "The B-78 figure labels one bolt at this bracket 19-25",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-78",
+     "leaf": 104,
+     "says": "36-54 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-80",
+     "leaf": 106,
+     "says": "36-54 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "fastener": "cam_angle_sensor bolt",
+   "min": 19,
+   "max": 25,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": null,
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "G-19",
+     "leaf": 302,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-20",
+     "leaf": 46,
+     "says": "19-25 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": [
+    "F-134 prints 19-27 N m for the same bolt; its metric and ft-lb figures (1.9-2.6 m-kg) match 19-25."
+   ]
+  },
+  {
+   "fastener": "A/C compressor bracket bolts",
+   "min": 37,
+   "max": 52,
+   "unit": "N m",
+   "thread": "not shown on page",
+   "note": "Four large bolts 37-52, one small bolt 19-25",
+   "confidence": "VERIFIED",
+   "applicability": "1990 US Miata B6ZE(RS), 5MT, short-nose (factory 1990 manual, Form 1193-10-89C)",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "37-52 N m",
+     "checked": "2026-12-22"
+    }
+   ],
+   "conflicts": []
+  }
+ ],
+ "tightening_sequences": {
+  "view": "Viewed from above (caps from below), front of engine at left; rows listed left to right",
+  "head_bolts_tighten": {
+   "intake_row": [
+    8,
+    4,
+    1,
+    5,
+    9
+   ],
+   "exhaust_row": [
+    7,
+    3,
+    2,
+    6,
+    10
+   ],
+   "page": "B-72"
+  },
+  "head_bolts_loosen": {
+   "intake_row": [
+    3,
+    7,
+    10,
+    6,
+    2
+   ],
+   "exhaust_row": [
+    4,
+    8,
+    9,
+    5,
+    1
+   ],
+   "page": "B-41"
+  },
+  "main_caps_tighten": {
+   "upper_row": [
+    10,
+    6,
+    2,
+    3,
+    7
+   ],
+   "lower_row": [
+    9,
+    5,
+    1,
+    4,
+    8
+   ],
+   "page": "B-63"
+  },
+  "main_caps_loosen": {
+   "upper_row": [
+    1,
+    5,
+    9,
+    8,
+    4
+   ],
+   "lower_row": [
+    2,
+    6,
+    10,
+    7,
+    3
+   ],
+   "page": "B-47"
+  },
+  "cam_caps_tighten": {
+   "intake_outer": [
+    18,
+    14,
+    11,
+    15,
+    19
+   ],
+   "intake_inner": [
+    17,
+    13,
+    12,
+    16,
+    20
+   ],
+   "exhaust_inner": [
+    8,
+    4,
+    1,
+    5,
+    9
+   ],
+   "exhaust_outer": [
+    7,
+    3,
+    2,
+    6,
+    10
+   ],
+   "page": "B-73"
+  },
+  "cam_caps_loosen": {
+   "intake_outer": [
+    3,
+    7,
+    10,
+    6,
+    2
+   ],
+   "intake_inner": [
+    4,
+    8,
+    9,
+    5,
+    1
+   ],
+   "exhaust_inner": [
+    13,
+    17,
+    20,
+    16,
+    12
+   ],
+   "exhaust_outer": [
+    14,
+    18,
+    19,
+    15,
+    11
+   ],
+   "page": "B-41"
+  },
+  "flywheel_tighten": "1 top, 2 bottom, 3 upper left, 4 lower right, 5 lower left, 6 upper right (B-69)",
+  "manifolds": "No sequence in the factory manual; Mitchell advises centre outwards, alternating",
+  "oil_pan": "No sequence found",
+  "confidence": "VERIFIED",
+  "source": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411"
+ },
+ "standard_bolt_table": {
+  "source": {
+   "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+   "page": "TD-12",
+   "leaf": 797,
+   "says": "Standard bolt torque table",
+   "checked": "2026-12-22"
+  },
+  "rows_N_m": {
+   "M6x1.0": {
+    "4T": "4.2-6.2",
+    "6T": "6.9-9.8",
+    "8T": "7.8-11.8"
+   },
+   "M8x1.25": {
+    "4T": "9.8-14.7",
+    "6T": "16-23",
+    "8T": "18-26"
+   },
+   "M10x1.25": {
+    "4T": "20-28",
+    "6T": "31-46",
+    "8T": "36-54"
+   },
+   "M12x1.5": {
+    "4T": "34-50",
+    "6T": "55-80",
+    "8T": "63-93"
+   }
+  },
+  "use": "Suggests thread size where a page shows none: 7.8-11 is likely M6, 19-25 M8, 36-54 M10. Any size taken this way is INFERRED."
+ },
+ "disassembly_sequence": {
+  "note": "Order follows the factory numbering, reworded. Directions marked (inferred) are not stated by the manual and come from how the part is mounted.",
+  "confidence": "VERIFIED for order; INFERRED where direction says so",
+  "sources": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-28",
+    "leaf": 54,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-31",
+    "leaf": 57,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-32",
+    "leaf": 58,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-34",
+    "leaf": 60,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-37",
+    "leaf": 63,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-38",
+    "leaf": 64,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-39",
+    "leaf": 65,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-40",
+    "leaf": 66,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-41",
+    "leaf": 67,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-42",
+    "leaf": 68,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-43",
+    "leaf": 69,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-44",
+    "leaf": 70,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-45",
+    "leaf": 71,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-46",
+    "leaf": 72,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-47",
+    "leaf": 73,
+    "says": "Numbered teardown figures",
+    "checked": "2026-12-22"
+   }
+  ],
+  "A_engine_removal": [
+   "Battery, coolant, under cover",
+   "Air cleaner, throttle cable, hoses, radiator and fans, belts, P/S pump, A/C compressor (B-28)",
+   "Electrical connectors (B-29)",
+   "Hoses (B-30)",
+   "Exhaust, clutch release cylinder, driveshaft, power plant frame, mount nuts; lift engine and transmission together (B-31)",
+   "Starter, transmission bolts, transmission off the engine (B-32)"
+  ],
+  "B_stand_mounting_B34": [
+   {
+    "step": 1,
+    "parts": [
+     "exhaust_manifold_heat_shield"
+    ],
+    "released_by": "bolts",
+    "direction": "outward, exhaust side (inferred)",
+    "note": null
+   },
+   {
+    "step": 2,
+    "parts": [
+     "exhaust_manifold",
+     "exhaust_manifold_gasket"
+    ],
+    "released_by": "exhaust_manifold_nuts",
+    "direction": "outward off the studs (inferred)",
+    "note": null
+   },
+   {
+    "step": 3,
+    "parts": [
+     "water_bypass_pipe"
+    ],
+    "released_by": "fastener shared with a manifold stud",
+    "direction": "rearward out of its O-ring (inferred)",
+    "note": null
+   },
+   {
+    "step": 4,
+    "parts": [
+     "ac_compressor_bracket"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 5,
+    "parts": [
+     "water_inlet_pipe"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 6,
+    "parts": [
+     "ps_pump_bracket"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 7,
+    "parts": [
+     "ac_belt_idler"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 8,
+    "parts": [
+     "engine_mount_bracket_left"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   }
+  ],
+  "C_auxiliary_B37": [
+   {
+    "step": 1,
+    "parts": [
+     "coil_pack",
+     "plug_wires"
+    ],
+    "released_by": "bolts; pull boots, not wires",
+    "direction": "up and rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 2,
+    "parts": [
+     "cam_angle_sensor"
+    ],
+    "released_by": "1 bolt",
+    "direction": "rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 3,
+    "parts": [
+     "intake_manifold_support"
+    ],
+    "released_by": "bolts",
+    "direction": "down (inferred)",
+    "note": null
+   },
+   {
+    "step": 4,
+    "parts": [
+     "intake_manifold",
+     "throttle_body",
+     "fuel_rail",
+     "fuel_injectors"
+    ],
+    "released_by": "manifold fasteners",
+    "direction": "outward, intake side (inferred)",
+    "note": null
+   },
+   {
+    "step": 5,
+    "parts": [
+     "alternator"
+    ],
+    "released_by": "pivot and adjuster bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 6,
+    "parts": [
+     "alternator_bracket"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 7,
+    "parts": [
+     "engine_mount_bracket_right"
+    ],
+    "released_by": "bolts",
+    "direction": "outward (inferred)",
+    "note": null
+   },
+   {
+    "step": 8,
+    "parts": [
+     "oil_filter"
+    ],
+    "released_by": "unscrew",
+    "direction": "along its thread axis (inferred)",
+    "note": null
+   },
+   {
+    "step": 9,
+    "parts": [
+     "oil_pressure_sender"
+    ],
+    "released_by": "unscrew",
+    "direction": "along its thread axis (inferred)",
+    "note": null
+   },
+   {
+    "step": 10,
+    "parts": [
+     "rear_water_outlet_cover"
+    ],
+    "released_by": "bolts",
+    "direction": "rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 11,
+    "parts": [
+     "spark_plugs"
+    ],
+    "released_by": "unscrew",
+    "direction": "up through the plug wells (inferred)",
+    "note": null
+   },
+   {
+    "step": 12,
+    "parts": [
+     "dipstick",
+     "dipstick_tube"
+    ],
+    "released_by": "nut",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 13,
+    "parts": [
+     "engine_hanger_front",
+     "engine_hanger_rear"
+    ],
+    "released_by": "bolts",
+    "direction": "not stated",
+    "note": null
+   }
+  ],
+  "D_timing_belt_B38": [
+   {
+    "step": 1,
+    "parts": [
+     "water_pump_pulley"
+    ],
+    "released_by": "3 bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 2,
+    "parts": [
+     "crank_pulley_plate",
+     "crank_accessory_pulley",
+     "timing_belt_guide_plate"
+    ],
+    "released_by": "4 small bolts, flywheel held",
+    "direction": "forward (inferred)",
+    "note": "Order: plate, pulley, outer guide plate, inner guide plate"
+   },
+   {
+    "step": 3,
+    "parts": [
+     "cam_cover",
+     "cam_cover_gasket"
+    ],
+    "released_by": "cam_cover_bolts",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 4,
+    "parts": [
+     "timing_cover_upper"
+    ],
+    "released_by": "bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 5,
+    "parts": [
+     "timing_cover_middle"
+    ],
+    "released_by": "bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 6,
+    "parts": [
+     "timing_cover_lower"
+    ],
+    "released_by": "bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 7,
+    "parts": [
+     "timing_belt"
+    ],
+    "released_by": "tensioner bolt loosened, tensioner held back with spring extended",
+    "direction": "forward (inferred)",
+    "note": "Align marks and mark belt direction first"
+   },
+   {
+    "step": 8,
+    "parts": [
+     "tensioner_pulley",
+     "tensioner_spring"
+    ],
+    "released_by": "1 bolt",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 9,
+    "parts": [
+     "idler_pulley"
+    ],
+    "released_by": "1 bolt",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 10,
+    "parts": [
+     "crank_timing_pulley",
+     "crank_woodruff_key"
+    ],
+    "released_by": "centre lock bolt, flywheel held",
+    "direction": "forward, puller if tight",
+    "note": "Key comes out after the pulley"
+   }
+  ],
+  "E_cylinder_head_B40": [
+   {
+    "step": 1,
+    "parts": [
+     "intake_cam_pulley",
+     "exhaust_cam_pulley"
+    ],
+    "released_by": "1 bolt each, cam held by its hexagon",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 2,
+    "parts": [
+     "cam_bearing_caps",
+     "intake_camshaft",
+     "exhaust_camshaft",
+     "cam_seals"
+    ],
+    "released_by": "20 cap bolts in loosening order",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 3,
+    "parts": [
+     "hydraulic_lifters"
+    ],
+    "released_by": "free once cams are out",
+    "direction": "up out of the bores",
+    "note": "Mark positions"
+   },
+   {
+    "step": 4,
+    "parts": [
+     "cam_seal_plate"
+    ],
+    "released_by": "bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 5,
+    "parts": [
+     "thermostat_housing"
+    ],
+    "released_by": "2 bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 6,
+    "parts": [
+     "head_bolts",
+     "head_bolt_washers"
+    ],
+    "released_by": "10 bolts in loosening order",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 7,
+    "parts": [
+     "cylinder_head"
+    ],
+    "released_by": "head bolts",
+    "direction": "up",
+    "note": null
+   },
+   {
+    "step": 8,
+    "parts": [
+     "head_gasket"
+    ],
+    "released_by": "free",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 9,
+    "parts": [
+     "valve_keepers"
+    ],
+    "released_by": "spring compressor",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 10,
+    "parts": [
+     "spring_retainers_upper"
+    ],
+    "released_by": "free",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 11,
+    "parts": [
+     "intake_valve_springs",
+     "exhaust_valve_springs"
+    ],
+    "released_by": "free",
+    "direction": "up (inferred)",
+    "note": "Closer coils face the head on refit"
+   },
+   {
+    "step": 12,
+    "parts": [
+     "spring_seats_lower"
+    ],
+    "released_by": "free",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 13,
+    "parts": [
+     "intake_valves",
+     "exhaust_valves"
+    ],
+    "released_by": "free",
+    "direction": "down through the chamber",
+    "note": null
+   },
+   {
+    "step": 14,
+    "parts": [
+     "valve_stem_seals"
+    ],
+    "released_by": "pull off guide",
+    "direction": "up (inferred)",
+    "note": null
+   },
+   {
+    "step": 15,
+    "parts": [
+     "intake_valve_guides",
+     "exhaust_valve_guides"
+    ],
+    "released_by": "driven out with tool 49 B012 005",
+    "direction": "down into the chamber, struck from the cam side",
+    "note": "B-50; Mitchell agrees"
+   }
+  ],
+  "F_block_external_B43": [
+   {
+    "step": 1,
+    "parts": [
+     "clutch_cover",
+     "clutch_disc"
+    ],
+    "released_by": "bolts",
+    "direction": "rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 2,
+    "parts": [
+     "flywheel"
+    ],
+    "released_by": "6 bolts",
+    "direction": "rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 3,
+    "parts": [
+     "engine_end_plate"
+    ],
+    "released_by": "bolt",
+    "direction": "rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 4,
+    "parts": [
+     "oil_pan"
+    ],
+    "released_by": "pan bolts; pry only at the marked points",
+    "direction": "down (inferred)",
+    "note": "End gaskets at pump and rear cover"
+   },
+   {
+    "step": 5,
+    "parts": [
+     "oil_pickup_strainer"
+    ],
+    "released_by": "bolts and nut",
+    "direction": "down (inferred)",
+    "note": null
+   },
+   {
+    "step": 6,
+    "parts": [
+     "oil_pan_baffle"
+    ],
+    "released_by": "sealant",
+    "direction": "down (inferred)",
+    "note": null
+   },
+   {
+    "step": 7,
+    "parts": [
+     "water_pump",
+     "water_pump_gasket"
+    ],
+    "released_by": "bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 8,
+    "parts": [
+     "oil_pump_assembly"
+    ],
+    "released_by": "bolts",
+    "direction": "forward (inferred)",
+    "note": null
+   },
+   {
+    "step": 9,
+    "parts": [
+     "front_main_seal"
+    ],
+    "released_by": "press out of the pump body",
+    "direction": "out of the pump",
+    "note": null
+   },
+   {
+    "step": 10,
+    "parts": [
+     "rear_main_seal_housing"
+    ],
+    "released_by": "bolts",
+    "direction": "rearward (inferred)",
+    "note": null
+   },
+   {
+    "step": 11,
+    "parts": [
+     "rear_main_seal"
+    ],
+    "released_by": "press out of the cover",
+    "direction": "out of the cover",
+    "note": null
+   }
+  ],
+  "G_block_internal_B45": [
+   {
+    "step": 1,
+    "parts": [
+     "rod_caps",
+     "rod_nuts"
+    ],
+    "released_by": "2 nuts per rod",
+    "direction": "down (inferred)",
+    "note": "Check side clearance first"
+   },
+   {
+    "step": 2,
+    "parts": [
+     "connecting_rods",
+     "pistons"
+    ],
+    "released_by": "free",
+    "direction": "up through the top of the bore",
+    "note": null
+   },
+   {
+    "step": 3,
+    "parts": [
+     "rod_bearings"
+    ],
+    "released_by": "free",
+    "direction": "not stated",
+    "note": null
+   },
+   {
+    "step": 4,
+    "parts": [
+     "piston_ring_top",
+     "piston_ring_second",
+     "piston_ring_oil"
+    ],
+    "released_by": "spread off",
+    "direction": "up over the crown (inferred)",
+    "note": null
+   },
+   {
+    "step": 5,
+    "parts": [
+     "piston_pin_clips"
+    ],
+    "released_by": "pick out",
+    "direction": "not stated",
+    "note": "2 per piston"
+   },
+   {
+    "step": 6,
+    "parts": [
+     "piston_pins"
+    ],
+    "released_by": "tool 49 0221 061A",
+    "direction": "along the pin axis",
+    "note": null
+   },
+   {
+    "step": 7,
+    "parts": [
+     "pistons"
+    ],
+    "released_by": "free of rod",
+    "direction": "not stated",
+    "note": null
+   },
+   {
+    "step": 8,
+    "parts": [
+     "main_bearing_caps"
+    ],
+    "released_by": "10 bolts in loosening order",
+    "direction": "down (inferred)",
+    "note": "Check end play first"
+   },
+   {
+    "step": 9,
+    "parts": [
+     "crankshaft"
+    ],
+    "released_by": "caps",
+    "direction": "down (inferred)",
+    "note": null
+   },
+   {
+    "step": 10,
+    "parts": [
+     "main_bearings_upper",
+     "main_bearings_lower"
+    ],
+    "released_by": "free",
+    "direction": "not stated",
+    "note": null
+   },
+   {
+    "step": 11,
+    "parts": [
+     "thrust_bearings"
+    ],
+    "released_by": "free",
+    "direction": "not stated",
+    "note": null
+   },
+   {
+    "step": 12,
+    "parts": [
+     "oil_jets"
+    ],
+    "released_by": "1 bolt each",
+    "direction": "down (inferred)",
+    "note": null
+   },
+   {
+    "step": 13,
+    "parts": [
+     "cylinder_block"
+    ],
+    "released_by": "-",
+    "direction": "stays put",
+    "note": null
+   }
+  ],
+  "on_vehicle_variants": {
+   "timing_belt": "B-12 lists 19 steps: intake pipe, hoses, belts, water pump pulley, crank plate/pulley/guides, coil and plugs, cam cover, three covers, belt, tensioner, idler",
+   "head_gasket": "B-16 lists 12 steps and removes the head with the manifolds attached",
+   "lifters": "B-20: belt, crank angle sensor, cam pulleys, camshafts, lifters"
+  }
+ },
+ "oil_flow": {
+  "path": [
+   "oil_pan",
+   "oil_pickup_strainer",
+   "oil_pump_assembly (relief valve in body)",
+   "oil_filter",
+   "main gallery in block",
+   "five main bearings",
+   "crank drillings to rod bearings",
+   "4 oil jets fed from the gallery, spraying the pistons",
+   "riser in the block to the head, through an oil control plug",
+   "two head galleries: cam journals and hydraulic lifters",
+   "drain back to the pan"
+  ],
+  "relief_kPa": "343-441",
+  "confidence": "VERIFIED",
+  "sources": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "D-2",
+    "leaf": 118,
+    "says": "Oil circuit drawing with flow arrows; relief pressure",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "D-3",
+    "leaf": 119,
+    "says": "Oil circuit drawing with flow arrows; relief pressure",
+    "checked": "2026-12-22"
+   }
+  ],
+  "notes": "The main riser is drawn toward the rear half of the block. Exact drain-back holes are not labelled. Mitchell's figure adds an oil cooler, which is not part of the 1990 US drawing."
+ },
+ "coolant_flow": {
+  "path": [
+   "radiator bottom outlet",
+   "lower hose",
+   "water_inlet_pipe (exhaust side)",
+   "water_pump (front of block)",
+   "block jackets",
+   "up through the head gasket into the head",
+   "front of head: thermostat_housing, then upper hose to radiator when open",
+   "rear of head: rear_water_outlet_cover to heater, returning by the bypass pipe to the water_inlet_pipe"
+  ],
+  "side_branches": [
+   "Small hose from the thermostat housing back to the pump inlet side (bypass)",
+   "Hoses warming the throttle body, ISC valve and air valve"
+  ],
+  "confidence": "VERIFIED for the main loop and heater loop; INFERRED for the exact direction in the small throttle-body hoses",
+  "sources": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "E-2",
+    "leaf": 132,
+    "says": "Coolant flow drawing with arrows",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "E-9",
+    "leaf": 139,
+    "says": "Coolant flow drawing with arrows",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "B-34",
+    "leaf": 60,
+    "says": "Coolant flow drawing with arrows",
+    "checked": "2026-12-22"
+   }
+  ],
+  "thermostat": "Two-stage wax: sub 83.5-86.5 C, main 86.5-89.5 C, full open 100 C"
+ },
+ "air_exhaust_flow": {
+  "path": [
+   "air_cleaner",
+   "airflow meter (vane)",
+   "intake pipe with resonance chamber",
+   "throttle_body",
+   "intake_manifold dynamic chamber and runners",
+   "intake ports",
+   "cylinders",
+   "exhaust ports",
+   "exhaust_manifold (oxygen sensor)",
+   "front pipe",
+   "catalyst"
+  ],
+  "confidence": "VERIFIED",
+  "sources": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "page": "F-5",
+    "leaf": 148,
+    "says": "Fuel and emission system diagram",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "interference": {
+  "question": "Does this 1.6 B6ZE bend valves if the belt breaks?",
+  "conclusion": "Most evidence says it is non-interference with stock parts. No factory statement and no measured piston-to-valve clearance was found, so say 'generally reported as non-interference', not 'cannot touch'.",
+  "confidence": "INFERRED",
+  "reasoning": "A trade table that flags other Mazda engines leaves the Miata 1.6 unflagged, and one published list omits it. Both tables warn they are incomplete, so absence is weak evidence. Wikipedia and two iFixit answers say non-interference outright.",
+  "supporting": [
+   {
+    "url": "https://archive.org/details/mx-5-service-1990_202607",
+    "page": "file 'interference verification check for ohc engine'",
+    "leaf": 0,
+    "says": "Table of 1983-96 Mazdas: Miata 1990-94 1.6L has no interference mark; 626, 929, MPV and others do. Footnote says other interference engines may exist",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.aa1car.com/library/timing_belts_interference_engines.htm",
+    "page": null,
+    "leaf": null,
+    "says": "Interference list compiled from AERA and Gates; Mazda entries do not include the Miata; list is not all-inclusive",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mazda_B_engine",
+    "page": null,
+    "leaf": null,
+    "says": "Calls the B-series non-interference",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ifixit.com/Answers/View/437784/Timing+belt+broke+while+driving",
+    "page": null,
+    "leaf": null,
+    "says": "Two user answers say Miata engines are non-interference; the question is about a 1997 car (1.8)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "contrary_not_opened": [
+   "openlaborproject.com page on the 1993 1.6 (403): search result says interference",
+   "Continental TB179 seller text in search results: 'for interference engines' including 1990-97 Miata"
+  ],
+  "measured_piston_to_valve_clearance": "not found",
+  "own_estimate": "7.85 mm lift at about 25 deg is roughly 7.1 mm of movement along the bore. Crown relief depth and deck clearance are unknown, so contact cannot be computed.",
+  "caveats": [
+   "Skimmed head or block, thin gasket, high-lift cams or high-compression pistons can remove the margin",
+   "Valve-to-valve contact with cams out of phase: no source found",
+   "Over-revving and valve float are separate failure cases"
+  ],
+  "advice_for_snap_belt_mode": "Show the crank coasting, the cams stopping with some valves open, and no contact. Label it 'reported non-interference, no measured clearance found'."
+ },
+ "fasteners": [
+  {
+   "part": "head_bolts",
+   "count": 10,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-72",
+     "leaf": 98,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "cam_cap_bolts",
+   "count": 20,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": "5 caps per cam, 2 bolts each",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-73",
+     "leaf": 99,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "main_bearing_cap_bolts",
+   "count": 10,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-63",
+     "leaf": 89,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "rod_nuts",
+   "count": 8,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": "2 per rod",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-45",
+     "leaf": 71,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "flywheel_bolts",
+   "count": 6,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-69",
+     "leaf": 95,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_small_bolts",
+   "count": 4,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "crank_pulley_bolt",
+   "count": 1,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-75",
+     "leaf": 101,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "cam_pulley_bolts",
+   "count": 2,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-74",
+     "leaf": 100,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "water_pump_pulley_bolts",
+   "count": 3,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "water_pump bolts",
+   "count": 4,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": "Highlighted bolts",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-68",
+     "leaf": 94,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "thermostat_housing bolts",
+   "count": 2,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-72",
+     "leaf": 98,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "E-8",
+     "leaf": 138,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "oil_jets bolts",
+   "count": 4,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-61",
+     "leaf": 87,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "cam_angle_sensor bolt",
+   "count": 1,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-134",
+     "leaf": 277,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "fuel_pressure_regulator bolts",
+   "count": 2,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-112",
+     "leaf": 255,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "tensioner_lock_bolt",
+   "count": 1,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "idler_bolt",
+   "count": 1,
+   "thread": "not shown",
+   "confidence": "VERIFIED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-12",
+     "leaf": 38,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "cam_cover_bolts",
+   "count": 11,
+   "thread": "M6 (from torque class)",
+   "confidence": "INFERRED",
+   "note": "8 rim holes plus about 3 on the centreline; check against the parts catalogue",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-77",
+     "leaf": 103,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "oil_pump_assembly bolts",
+   "count": "5-6",
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": "Figure is partly hidden",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-67",
+     "leaf": 93,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "rear_main_seal_housing bolts",
+   "count": 4,
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-67",
+     "leaf": 93,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "clutch cover bolts",
+   "count": 6,
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-70",
+     "leaf": 96,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "engine_mount_bracket_right bolts",
+   "count": 3,
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-80",
+     "leaf": 106,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "oil_pan_bolts",
+   "count": "not found",
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": "At least 5 per side plus ends; not countable",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-68",
+     "leaf": 94,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "D-8",
+     "leaf": 124,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "intake_manifold fasteners",
+   "count": "not found",
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "F-95",
+     "leaf": 238,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "part": "exhaust_manifold_nuts",
+   "count": "not found",
+   "thread": "not shown",
+   "confidence": "INFERRED",
+   "note": null,
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "page": "B-83",
+     "leaf": 109,
+     "says": "Counted in the figure",
+     "checked": "2026-12-22"
+    }
+   ]
+  }
+ ],
+ "extra_parts": [
+  {
+   "id": "cam_seal_plate",
+   "why": "Plate behind the cam pulleys carrying the timing marks",
+   "page": "B-40"
+  },
+  {
+   "id": "piston_pin_clips",
+   "why": "2 per piston",
+   "page": "B-45"
+  },
+  {
+   "id": "engine_end_plate",
+   "why": "Between block and transmission",
+   "page": "B-69"
+  },
+  {
+   "id": "crank_pulley_plate",
+   "why": "Outer plate under the 4 small bolts",
+   "page": "B-12"
+  },
+  {
+   "id": "timing_belt_guide_plate_inner",
+   "why": "Manual has two guide plates, outer and inner",
+   "page": "B-12"
+  },
+  {
+   "id": "clutch_disc",
+   "why": "Removed before the flywheel",
+   "page": "B-43"
+  },
+  {
+   "id": "clutch_cover",
+   "why": "Removed before the flywheel",
+   "page": "B-43"
+  },
+  {
+   "id": "oil_control_plug",
+   "why": "In the oil riser to the head",
+   "page": "D-2"
+  },
+  {
+   "id": "oil_strainer_gasket",
+   "why": "At the pump joint",
+   "page": "D-6"
+  },
+  {
+   "id": "oil_pan_end_gaskets",
+   "why": "At the pump and rear cover",
+   "page": "D-8"
+  },
+  {
+   "id": "water_bypass_pipe",
+   "why": "Heater return along the exhaust side, with O-ring",
+   "page": "B-34"
+  },
+  {
+   "id": "water_thermoswitch",
+   "why": "Fan switch in the thermostat cover",
+   "page": "E-13"
+  },
+  {
+   "id": "rod_caps",
+   "why": "Removed before the rods",
+   "page": "B-45"
+  },
+  {
+   "id": "ac_compressor_bracket",
+   "why": "Accessory bracket, A/C cars",
+   "page": "B-34"
+  },
+  {
+   "id": "ps_pump_bracket",
+   "why": "Accessory bracket, P/S cars",
+   "page": "B-34"
+  },
+  {
+   "id": "ac_belt_idler",
+   "why": "A/C cars",
+   "page": "B-34"
+  },
+  {
+   "id": "airflow_meter",
+   "why": "Vane type, in the air cleaner",
+   "page": "F-135"
+  }
+ ]
+}

@@ -15,3 +15,8 @@ Phase 1 (research) in progress. STOP after Phase 1 and wait for the user's OK.
   same archive.org scan from leaf n896. Main thread re-read leaves n917, n920, n933: every number on them matches the records.
   Oil pump B660-14-100E is damaged in the scan; completed from two seller pages.
 - Waiting on: specs, geometry/photos/CAD, materials/failures.
+- Specs done (research/specs.json). Main thread re-read TD-2, TD-3, B-3, B-13, B-76: values match.
+  From the front: intake cam is on the viewer's left (car's right), exhaust on the viewer's right. Tensioner intake side, idler exhaust side.
+  Weak: valve angle, bore spacing, cam spacing, tooth counts (INFERRED); lift 7.85, compression height, belt 145T (SINGLE SOURCE).
+  Block height 221.5 is NOT crank-to-deck; throw + rod + compression height gives 206.6.
+  Interference: reported non-interference, no factory statement or measured clearance.
