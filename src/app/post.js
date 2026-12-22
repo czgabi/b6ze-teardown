@@ -3,7 +3,7 @@
 import * as THREE from 'three'; import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js'; import { mask } from './material.js';
 const V = 'varying vec2 v; void main() { v = uv; gl_Position = vec4(position.xy, 0., 1.); }', full = (fragmentShader, uniforms, o = {}) => new THREE.ShaderMaterial({ vertexShader: V, fragmentShader, uniforms, depthTest: false, depthWrite: false, ...o });
 const u = value => ({ value }), HALTON = (i, b) => { let f = 1, r = 0; while (i > 0) { f /= b; r += f * (i % b); i = Math.floor(i / b); } return r; };
-export const LEVELS = [{ dpr: 1, msaa: 0, ao: 0, scale: .85, shadow: 1024 }, { dpr: 1, msaa: 0, ao: 8, scale: 1, shadow: 2048 }, { dpr: 1.5, msaa: 0, ao: 10, scale: 1, shadow: 2048 }, { dpr: 2, msaa: 4, ao: 14, scale: 1, shadow: 4096 }];
+export const LEVELS = [{ dpr: 1, msaa: 0, ao: 0, scale: 1, shadow: 1024 }, { dpr: 1, msaa: 0, ao: 8, scale: 1, shadow: 2048 }, { dpr: 1.5, msaa: 0, ao: 10, scale: 1, shadow: 2048 }, { dpr: 2, msaa: 4, ao: 14, scale: 1, shadow: 4096 }];
 export const STILL = 40; // frames averaged when the picture is at rest
 
 const AO = `varying vec2 v; uniform sampler2D tD; uniform mat4 uPI; uniform vec2 uR; uniform vec4 uP; uniform float uN, uSeed;
@@ -18,7 +18,7 @@ const COMP = `varying vec2 v; uniform sampler2D tC, tA, tM; uniform float uAO, u
 ${THREE.ShaderChunk.tonemapping_pars_fragment}
 
   float h(vec2 p) { return fract(52.9829189 * fract(dot(p, vec2(.06711056, .00583715)))); }
-  void main() { vec4 c = texture2D(tC, v); vec3 col = c.rgb; bool cap = c.a < .72;
+  void main() { vec4 c = texture2D(tC, v); vec3 col = c.rgb; float top = max(col.r, max(col.g, col.b)); if (top > 1.) col *= 1. / (2. - min(top, 1.97)) / top; bool cap = c.a < .72;
     float ao = uAO > 0. ? texture2D(tA, v).r : 1.; ao = mix(1., ao, cap ? .35 : 1.); col *= ao + ao * (1. - ao) * .5 * clamp(col, 0., .8);
     if (cap) { float e = 0.; for (int i = 0; i < 4; i++) { vec2 o = i == 0 ? vec2(1, 0) : i == 1 ? vec2(-1, 0) : i == 2 ? vec2(0, 1) : vec2(0, -1); float a = texture2D(tC, v + o * uR).a; e = max(e, step(.006, abs(a - c.a))); } col *= 1. - .55 * e; } // seams between cut parts
     col = AgXToneMapping(col); col = max(col, 0.); float L = dot(col, vec3(.2126, .7152, .0722)); col = max(mix(vec3(L), col, 1.28), 0.); col = pow(col, vec3(1.10)) * 1.05; // AgX is flat by design: put some contrast and colour back
@@ -35,11 +35,11 @@ export function makePost(renderer, scene, camera) {
   const ao = full(AO, { tD: u(null), uPI: u(new THREE.Matrix4()), uR: u(new THREE.Vector2()), uP: u(new THREE.Vector4(70, 1, 1, 2.6)), uN: u(12), uSeed: u(0) }), blur = full(BLUR, { tA: u(null), uR: u(new THREE.Vector2()) });
   const comp = full(COMP, { tC: u(null), tA: u(null), tM: u(null), uAO: u(1), uMask: u(0), uTime: u(0), uR: u(new THREE.Vector2()), uPx: u(1), uSel: u(new THREE.Color('#a3202b')), uHover: u(new THREE.Color('#14213a')), uCase: u(new THREE.Color('#ffffff')), toneMappingExposure: u(1) });
   const copy = full('varying vec2 v; uniform sampler2D t; uniform float w; void main() { gl_FragColor = vec4(texture2D(t, v).rgb, w); }', { t: u(null), w: u(1) }), add = copy.clone(); add.transparent = true; add.blending = THREE.NormalBlending;
-  // two sets of targets: full size for the picture at rest, a smaller one while things move and the machine is slow (motion < 1)
+  // two sets of targets: one for the picture at rest, and one for moving frames: larger than the screen if the chip has time to spare (motion > 1), smaller on a slow one (< 1)
   const rt = (w, h, o) => new THREE.WebGLRenderTarget(w, h, { depthBuffer: false, ...o }), half = { type: THREE.HalfFloatType }; let F = null, Q = null, level = 3, motion = 1, W = 1, H = 1, n = 0; const smaa = new SMAAPass(); smaa.renderToScreen = false;
   const free = T => { if (!T) return; T.S.depthTexture.dispose(); for (const t of Object.values(T)) t.dispose?.(); };
   const make = (w, h, samples) => { const S = new THREE.WebGLRenderTarget(w, h, { ...half, samples }); S.depthTexture = new THREE.DepthTexture(w, h, THREE.UnsignedIntType); return { S, A1: rt(w >> 1, h >> 1, half), A2: rt(w >> 1, h >> 1, half), M: rt(w, h), L1: rt(w, h), L2: rt(w, h) }; };
-  const build = () => { free(F); free(Q); Q = null; const q = LEVELS[level], r = Math.min(devicePixelRatio, q.dpr) * q.scale, size = k => [Math.max(2, Math.round(W * r * k)), Math.max(2, Math.round(H * r * k))]; renderer.setPixelRatio(r); renderer.setSize(W, H, false); F = make(...size(1), q.msaa); F.ACC = rt(F.S.width, F.S.height, half); if (motion < 1) Q = make(...size(motion), 0); ao.uniforms.uN.value = q.ao; n = 0; last = null; };
+  const build = () => { free(F); free(Q); Q = null; const q = LEVELS[level], r = Math.min(devicePixelRatio, q.dpr) * q.scale, size = k => [Math.max(2, Math.round(W * r * k)), Math.max(2, Math.round(H * r * k))]; renderer.setPixelRatio(r); renderer.setSize(W, H, false); F = make(...size(1), q.msaa); F.ACC = rt(F.S.width, F.S.height, half); if (motion !== 1) Q = make(...size(motion), q.msaa); ao.uniforms.uN.value = q.ao; n = 0; last = null; };
   let last = null, jittered = false; const use = T => { if (T === last) return; last = T; const { width: w, height: h } = T.S; smaa.setSize(w, h); ao.uniforms.uR.value.set(1 / (w >> 1), 1 / (h >> 1)); blur.uniforms.uR.value.set(1 / (w >> 1), 1 / (h >> 1)); comp.uniforms.uR.value.set(1 / w, 1 / h); comp.uniforms.uPx.value = w / W; };
   // what this file draws with, for ready.js. The passes of SMAA have a square without normals, and that makes a different shader
   const own = (() => { const bare = quad.geometry.clone().deleteAttribute('normal'), m = (mat, g = quad.geometry) => new THREE.Mesh(g, mat); return { passes: [...[copy, add, comp, blur, ao].map(x => m(x)), ...[smaa._materialEdges, smaa._materialWeights, smaa._materialBlend].map(x => m(x, bare))], screen: [m(copy)] }; })();

@@ -1,0 +1,58 @@
+name: Check
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+concurrency: { group: "check-${{ github.ref }}", cancel-in-progress: true }
+permissions: { contents: read }
+env: { B6_FULL: "1" }
+
+jobs:
+  data:
+    name: Data, sources and logic
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: parts.json and more.json match the research files
+        run: |
+          npm run -s parts && npm run -s more
+          git diff --ignore-cr-at-eol --stat --exit-code -- parts.json more.json
+      - run: npm run test:data
+
+  solids:
+    name: Build the solids, look for overlaps
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run geometry
+      - run: npm run test:solids
+      - name: No part inside another (three crank angles)
+        run: npm run overlap
+      - uses: actions/upload-artifact@v7
+        with: { name: solids, path: build/geo, retention-days: 3 }
+
+  page:
+    name: Build the page and open it
+    needs: solids
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - uses: actions/download-artifact@v8
+        with: { name: solids, path: build/geo }
+      - run: npm run page
+      - name: The page opens with every part and no error
+        run: npm run smoke
+      - uses: actions/upload-artifact@v7
+        with: { name: b6ze-teardown-page, path: index.html, retention-days: 30 }

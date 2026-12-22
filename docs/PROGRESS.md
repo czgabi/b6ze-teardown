@@ -58,7 +58,7 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 
 ## Phase 3 state
 - 166 parts, 45 steps, both directions, six extra pages (bolts, measure, cam timing, circuits, jobs, faults). Detail levels and one buffer pool for speed.
-- Every part reviewed once by a separate reader (research/geometry_review.json, 56 findings). Positions then moved to the factory figures; see SOURCES.md, "Where parts sit".
+- Every part reviewed once by a separate reader (research/checks/geometry_review.json, 56 findings). Positions then moved to the factory figures; see SOURCES.md, "Where parts sit".
 - `prism()` in lib.mjs makes a chamfer shallower where an edge is too short; before that it could close a slot with a flat face.
 - After any geometry change: `npm run geometry <group>`, check-overlap, check-teardown, then `node tools/step-needs.mjs` (5 min, job planner), then
   `npm run page && node tools/enclosed.mjs && npm run page`, then `npm test`.
@@ -66,3 +66,9 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - Two rounds of picture checks done: presets, all 45 steps, four crank angles, six pages. Last faults fixed: exhaust 45 mm too far out, step 36 hidden behind the laid-aside sump, seven job plans.
 - Weakest parts: SOURCES.md.
 - Not tested: integrated graphics, real phones, Safari, Firefox.
+
+## Round 2 (after the first complete version)
+- User wants: engine switching and comparison, tuning, fewer made-up shapes, a better interface, speed. Research and reviews are in `research/` (`ui_*.md`, `speed_*.md`, `shapes_*.json`, `check_*.json`).
+- New shell: grouped pages, one search, addresses (`#/step/<id>`, `#/part/<id>@<engine>`, `#/<page>/<item>`), light and dark, works without WebGL (`?flat`).
+- `more.json` (other engines, swaps, tuning) -> `src/app/more.js` (logic) -> `versions.js` (switch, card note) and `views/{compare,swaps,tuning}.js`. Rebuild with `node tools/build-more.mjs`.
+- Cylinder spacing 85.5 -> 86 (four photo measurements). Later size changes come from `research/fixes_*.json`, which go over `overrides.json`.

@@ -2,7 +2,7 @@
 
 The project is a 3D teardown of the Mazda B6ZE 1.6 (MX-5, 1989-91, short nose). The owner wants as few made-up shapes as possible. Research is finished and checked; you rebuild shapes from it. Accuracy first, looks second.
 
-Read first: `MODEL.md` (axes, rules of the solids), `research/EVIDENCE_RULES.md`, `research/check_shapes.json` (`items` = checked values, `order_of_work` = the list; build from `value` and `error`), then the entries for your parts in `research/shapes_a.json`, `shapes_b.json`, `shapes_c.json` (outline points, descriptions, conflicts, not found). Reference photos: `C:/Users/you/Desktop/claude code shit/b6ze-teardown/research/refs/` (and `refs/check/`). Look at them. Do not copy factory drawings line by line; understand the shape and build it.
+Read first: `MODEL.md` (axes, rules of the solids), `docs/EVIDENCE_RULES.md`, `research/checks/check_shapes.json` (`items` = checked values, `order_of_work` = the list; build from `value` and `error`), then the entries for your parts in `research/shapes_a.json`, `shapes_b.json`, `shapes_c.json` (outline points, descriptions, conflicts, not found). Reference photos: `./research/refs/` (and `refs/check/`). Look at them. Do not copy factory drawings line by line; understand the shape and build it.
 
 Your folder is your own git worktree and branch. Change ONLY your files in `src/model/groups/` and your own `research/fixes_<name>.json`. Never edit `parts.json` by hand (run `npm run -s parts`), `overrides.json`, `src/app`, tests, or another group's file. If another group must change to fit yours, write it in your report.
 

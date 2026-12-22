@@ -1,9 +1,12 @@
 node_modules/
-research/tmp/
-*.pdf
+# made by the tools
 build/
+/index.html
+/preview.html
+# pictures and trials while working
 .shots/
-*.stl
-
+# other people's photos and models: for measuring only, kept on this computer
 reference/*
 !reference/README.md
+*.pdf
+*.stl

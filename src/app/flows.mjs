@@ -4,7 +4,7 @@
 // box(id) returns { lo, hi, c } of a part at rest, or null when it is not modelled yet.
 const V = 'VERIFIED', G = 'GENERAL KNOWLEDGE';
 export function makeFlows({ D, box, K }) {
-  const X = D.cylX, M = [-.5, .5, 1.5, 2.5, 3.5].map(k => k * D.pitch), at = (id, d) => box(id)?.c || d, g = [68, -70], hy = 306, ports = X.map(x => [x, 248.6, -100]), exits = X.map(x => [x, 235.6, 98]);
+  const X = D.cylX, M = [-.5, .5, 1.5, 2.5, 3.5].map(k => k * D.pitch), at = (id, d) => box(id)?.c || d, g = [68, -70], hy = 306, ports = X.map(x => [x, 248.6, -100]), exits = X.map(x => [x, 235.6, D.exhFace ?? 80]);
   const pick = at('oil_pickup_strainer', [200, -110, 0]), pickLow = [pick[0] + 90, -125, 30], thb = at('throttle_body', [-110, 330, -195]), rail = at('fuel_rail', [128, 330, -140]), sensor = at('coolant_temp_sensor', [345, 262, 60]);
   const drill = X.map((x, c) => { const p = K.crankpin(0, c); return [[M[c], 0, 0], [M[c] + 9, p.y * .25, 0], [x - 9, p.y * .8, 0], [x, p.y, 0], [x, p.y + Math.sign(p.y) * 21, 0]]; });
   const oil = { title: 'Oil', source: 'oil_flow', paths: [

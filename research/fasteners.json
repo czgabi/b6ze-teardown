@@ -4013,12 +4013,12 @@
    "number_confidence": "VERIFIED",
    "qty": 1,
    "kind": "hex bolt",
-   "size": "M18",
-   "d": 18,
-   "pitch": null,
+   "size": "M14",
+   "d": 14,
+   "pitch": 1.5,
    "length": null,
-   "confidence": "INFERRED",
-   "reasoning": "The thread diameter follows from the 18 mm sealing washer. The pitch and length were not found. An owner's notes page gives M14x1.5 for a Miata drain plug without naming the car; Flyin' Miata says the 14 mm washer is for NB, NC and ND and the NA needs 18 mm, so that figure is not used.",
+   "confidence": "VERIFIED",
+   "reasoning": "Two makers print M14x1.5, 19 mm across flats and a 17 mm long thread for this Mazda number. The 18 mm washer sits on a collar under the head, so its size is not the thread size.",
    "sources": [
     {
      "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
@@ -4051,6 +4051,22 @@
      "where": "product page",
      "says": "For NB, NC and ND; NA drain plugs need the 18 mm washer",
      "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/metzger-sealing-plug-oil-sump/8030089",
+     "title": "Metzger 8030089",
+     "type": "maker listing",
+     "where": "product page",
+     "says": "M14x1.5, 19 mm spanner, thread length 16.5, total 28",
+     "checked": "2026-12-22"
+    },
+    {
+     "url": "https://spareto.com/products/fa1-sealing-plug-oil-sump/257-845-001",
+     "title": "FA1 257.845.001",
+     "type": "maker listing",
+     "where": "product page",
+     "says": "M14x1.5, 19 mm, length 17; needs seal ring 905.330.100, which is 18 x 24",
+     "checked": "2026-12-22"
     }
    ],
    "s": 19,
@@ -4064,7 +4080,7 @@
    "number_confidence": "VERIFIED",
    "qty": 1,
    "kind": "washer",
-   "size": "M18",
+   "size": "18 mm hole",
    "d": 18,
    "pitch": null,
    "length": null,

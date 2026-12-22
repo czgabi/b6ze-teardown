@@ -1,0 +1,19 @@
+# A tag such as v2.0 builds the page and attaches it to a release: one file to download and double-click.
+name: Release
+on: { push: { tags: ["v*"] } }
+permissions: { contents: write }
+env: { B6_FULL: "1" }
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run test:data
+      - run: npm run geometry && npm run page && npm run smoke
+      - run: gh release create "$GITHUB_REF_NAME" index.html --title "$GITHUB_REF_NAME" --generate-notes
+        env: { GH_TOKEN: "${{ github.token }}" }

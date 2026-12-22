@@ -1741,7 +1741,7 @@
    ],
    "weak_points": [
     {
-     "value": "Crank pulley keyway wear on the small nose",
+     "value": "Crank pulley keyway wear on the short nose",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -1760,7 +1760,7 @@
   },
   {
    "id": "b6ze_long_nose",
-   "name": "1.6, later crank (large nose)",
+   "name": "1.6, later crank (long nose)",
    "codes": [
     "B6ZE",
     "B6-ZE(RS)"
@@ -1917,7 +1917,7 @@
      "note": "No source separates it from the early 1.6."
     },
     "crank_nose": {
-     "value": "Large nose, 27 mm",
+     "value": "Long nose, 27 mm",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -1932,7 +1932,7 @@
      "value": "157-167",
      "unit": "N·m",
      "confidence": "INFERRED",
-     "reasoning": "The 1991 article does not name the nose. The early factory manual gives 108-118 for the small nose, and every later engine with the large nose gives 157-167.",
+     "reasoning": "The 1991 article does not name the nose. The early factory manual gives 108-118 for the short nose, and every later engine with the long nose gives 157-167.",
      "sources": [
       [
        5,
@@ -2258,7 +2258,7 @@
      "again": true
     },
     "crank_nose": {
-     "value": "Large nose",
+     "value": "Long nose",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -2570,7 +2570,7 @@
      "again": true
     },
     "crank_nose": {
-     "value": "Large nose",
+     "value": "Long nose",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -3045,7 +3045,7 @@
      "again": true
     },
     "crank_nose": {
-     "value": "Large nose",
+     "value": "Long nose",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -3511,7 +3511,7 @@
      "again": true
     },
     "crank_nose": {
-     "value": "Large nose with separate boss",
+     "value": "Long nose with separate boss",
      "confidence": "VERIFIED",
      "sources": [
       [
@@ -4000,7 +4000,7 @@
      "again": true
     },
     "crank_nose": {
-     "value": "Large nose with separate boss",
+     "value": "Long nose with separate boss",
      "confidence": "VERIFIED",
      "sources": [
       [
@@ -4462,7 +4462,7 @@
      "confidence": "NOT FOUND"
     },
     "crank_nose": {
-     "value": "Large nose",
+     "value": "Long nose",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -4761,7 +4761,7 @@
      "again": true
     },
     "crank_nose": {
-     "value": "Large nose with separate boss",
+     "value": "Long nose with separate boss",
      "confidence": "SINGLE SOURCE",
      "sources": [
       [
@@ -5410,7 +5410,7 @@
    "part": "crankshaft",
    "engine": "b6ze_eu_90",
    "change": "different part number",
-   "what": "Later 1.6 crank with the large nose.",
+   "what": "Later 1.6 crank with the long nose.",
    "base_oem_number": "B616-11-300B",
    "oem_number": "B6S7-11-300A",
    "confidence": "SINGLE SOURCE",
@@ -5428,7 +5428,7 @@
    "part": "crankshaft",
    "engine": "b6_nb",
    "change": "different part number",
-   "what": "Later 1.6 crank with the large nose.",
+   "what": "Later 1.6 crank with the long nose.",
    "base_oem_number": "B616-11-300B",
    "oem_number": "B6S7-11-300A",
    "confidence": "SINGLE SOURCE",
@@ -7301,7 +7301,7 @@
    "part": "crank_woodruff_key",
    "engine": "b6ze_long_nose",
    "change": "different part number",
-   "what": "Key for the larger nose.",
+   "what": "Key for the long nose.",
    "base_oem_number": "B630-11-317A",
    "oem_number": "B3C7-11-317",
    "confidence": "SINGLE SOURCE",
@@ -7378,7 +7378,7 @@
    "part": "crank_woodruff_key",
    "engine": "bp_ze_1994_95",
    "change": "different part number",
-   "what": "Key for the larger nose.",
+   "what": "Key for the long nose.",
    "base_oem_number": "B630-11-317A",
    "oem_number": "B3C7-11-317",
    "confidence": "SINGLE SOURCE",
@@ -7456,7 +7456,7 @@
    "part": "crank_woodruff_key",
    "engine": "bp_ze_1996_97",
    "change": "different part number",
-   "what": "Key for the larger nose.",
+   "what": "Key for the long nose.",
    "base_oem_number": "B630-11-317A",
    "oem_number": "B3C7-11-317",
    "confidence": "SINGLE SOURCE",
@@ -7534,7 +7534,7 @@
    "part": "crank_woodruff_key",
    "engine": "bp_4w",
    "change": "different part number",
-   "what": "Key for the larger nose.",
+   "what": "Key for the long nose.",
    "base_oem_number": "B630-11-317A",
    "oem_number": "B3C7-11-317",
    "confidence": "SINGLE SOURCE",
@@ -7614,7 +7614,7 @@
    "part": "crank_woodruff_key",
    "engine": "bp_z3_vvt",
    "change": "different part number",
-   "what": "Key for the larger nose.",
+   "what": "Key for the long nose.",
    "base_oem_number": "B630-11-317A",
    "oem_number": "B3C7-11-317",
    "confidence": "SINGLE SOURCE",
@@ -7692,7 +7692,7 @@
    "part": "crank_woodruff_key",
    "engine": "bp_turbo_msm",
    "change": "different part number",
-   "what": "Key for the larger nose.",
+   "what": "Key for the long nose.",
    "base_oem_number": "B630-11-317A",
    "oem_number": "B3C7-11-317",
    "confidence": "SINGLE SOURCE",
@@ -8006,7 +8006,7 @@
    "part": "front_main_seal",
    "engine": "b6ze_long_nose",
    "change": "different shape",
-   "what": "Seal for the larger nose. Order by nose type, not by year.",
+   "what": "Seal for the long nose. Order by nose type, not by year.",
    "base_oem_number": "B630-10-602",
    "oem_number": "B3C7-10-602A",
    "confidence": "SINGLE SOURCE",
@@ -8023,7 +8023,7 @@
    "part": "front_main_seal",
    "engine": "bp_ze_1994_95",
    "change": "different shape",
-   "what": "Seal for the larger nose. Order by nose type, not by year.",
+   "what": "Seal for the long nose. Order by nose type, not by year.",
    "base_oem_number": "B630-10-602",
    "oem_number": "B3C7-10-602A",
    "confidence": "SINGLE SOURCE",
@@ -8040,7 +8040,7 @@
    "part": "front_main_seal",
    "engine": "bp_ze_1996_97",
    "change": "different shape",
-   "what": "Seal for the larger nose. Order by nose type, not by year.",
+   "what": "Seal for the long nose. Order by nose type, not by year.",
    "base_oem_number": "B630-10-602",
    "oem_number": "B3C7-10-602A",
    "confidence": "SINGLE SOURCE",
@@ -8057,7 +8057,7 @@
    "part": "front_main_seal",
    "engine": "bp_4w",
    "change": "different shape",
-   "what": "Seal for the larger nose. Order by nose type, not by year.",
+   "what": "Seal for the long nose. Order by nose type, not by year.",
    "base_oem_number": "B630-10-602",
    "oem_number": "B3C7-10-602A",
    "confidence": "SINGLE SOURCE",
@@ -8074,7 +8074,7 @@
    "part": "front_main_seal",
    "engine": "bp_z3_vvt",
    "change": "different shape",
-   "what": "Seal for the larger nose. Order by nose type, not by year.",
+   "what": "Seal for the long nose. Order by nose type, not by year.",
    "base_oem_number": "B630-10-602",
    "oem_number": "B3C7-10-602A",
    "confidence": "SINGLE SOURCE",
@@ -8091,7 +8091,7 @@
    "part": "front_main_seal",
    "engine": "bp_turbo_msm",
    "change": "different shape",
-   "what": "Seal for the larger nose. Order by nose type, not by year.",
+   "what": "Seal for the long nose. Order by nose type, not by year.",
    "base_oem_number": "B630-10-602",
    "oem_number": "B3C7-10-602A",
    "confidence": "SINGLE SOURCE",
@@ -11854,7 +11854,7 @@
    "part": "oil_pump_assembly",
    "engine": "bp_ze_1994_95",
    "change": "different part number",
-   "what": "Pump for the large nose.",
+   "what": "Pump for the long nose.",
    "base_oem_number": "B660-14-100E",
    "oem_number": "B6S8-14-100J",
    "confidence": "SINGLE SOURCE",
@@ -11876,7 +11876,7 @@
    "part": "oil_pump_assembly",
    "engine": "bp_ze_1996_97",
    "change": "different part number",
-   "what": "Pump for the large nose.",
+   "what": "Pump for the long nose.",
    "base_oem_number": "B660-14-100E",
    "oem_number": "B6S8-14-100J",
    "confidence": "SINGLE SOURCE",
@@ -11898,7 +11898,7 @@
    "part": "oil_pump_assembly",
    "engine": "bp_4w",
    "change": "different part number",
-   "what": "Pump for the large nose.",
+   "what": "Pump for the long nose.",
    "base_oem_number": "B660-14-100E",
    "oem_number": "BP4W-14-100A",
    "confidence": "SINGLE SOURCE",
@@ -11920,7 +11920,7 @@
    "part": "oil_pump_assembly",
    "engine": "bp_z3_vvt",
    "change": "different part number",
-   "what": "Pump for the large nose.",
+   "what": "Pump for the long nose.",
    "base_oem_number": "B660-14-100E",
    "oem_number": "BP6D-14-100",
    "confidence": "SINGLE SOURCE",
@@ -11942,7 +11942,7 @@
    "part": "oil_pump_assembly",
    "engine": "bp_turbo_msm",
    "change": "different part number",
-   "what": "Pump for the large nose.",
+   "what": "Pump for the long nose.",
    "base_oem_number": "B660-14-100E",
    "oem_number": "BP6D-14-100",
    "confidence": "SINGLE SOURCE",
@@ -16984,7 +16984,7 @@
     "108-118 N·m (1990 factory manual)",
     "157-167 N·m (Mitchell 1991)"
    ],
-   "handling": "Tied to the nose: low value for the short nose, high value for the large nose.",
+   "handling": "Tied to the nose: low value for the short nose, high value for the long nose.",
    "sources": [
     [
      4,
@@ -17606,7 +17606,7 @@
     "Move over the 1.8 MX-5 parts for a lengthwise engine: sump and pickup, water pipes and outlets, thermostat housing, mount brackets, intake and exhaust manifolds.",
     "Replace the distributor with a cam angle sensor and coils.",
     "The engine then needs the same changes as a 1994-97 MX-5 1.8.",
-    "Check the crank nose first. The catalogue lists 1990-91 Protege 1.8 engines with the same small-nose pulley and timing gear as the 1990 MX-5."
+    "Check the crank nose first. The catalogue lists 1990-91 Protege 1.8 engines with the same short-nose pulley and timing gear as the 1990 MX-5."
    ],
    "why": "Often a cheap way to a 1.8, but only the bare engine is useful.",
    "confidence": "INFERRED",
@@ -17649,7 +17649,7 @@
    "to": "B6ZE 1.6 short-nose",
    "verdict": "fits with changes",
    "what_changes": [
-    "Change the oil pump and front seal to the large-nose type.",
+    "Change the oil pump and front seal to the long-nose type.",
     "Change the timing gear, key, crank bolt, pulley boss, spacer and accessory pulley as a set.",
     "The engine has to come apart. Measure the main and rod bearings and choose new shells."
    ],
@@ -17871,7 +17871,7 @@
    "to": "B6ZE 1.6 short-nose",
    "verdict": "does not fit",
    "what_changes": [
-    "The gear that sits on the crank is made for the larger nose.",
+    "The gear that sits on the crank is made for the long nose.",
     "It goes on only together with the later crank."
    ],
    "why": "Uprated pumps are sold in separate versions for the same reason.",
@@ -22336,7 +22336,7 @@
      "again": true
     }
    ],
-   "verdict": "Check this before spending anything on power. A glued slot is a stopgap. That a later large-nose crank is the proper cure is our judgement.",
+   "verdict": "Check this before spending anything on power. A glued slot is a stopgap. That a later long-nose crank is the proper cure is our judgement.",
    "confidence": "SINGLE SOURCE",
    "sources": [
     [

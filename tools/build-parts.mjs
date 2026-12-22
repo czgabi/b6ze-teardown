@@ -1,13 +1,13 @@
 // Merges research/*.json into parts.json, the single source of truth for the page.
 // Nothing is invented here: every value is copied from a research file, or from research/overrides.json (reasoned manual edits).
-import fs from 'node:fs'; import { mergeGuide } from './merge-guide.mjs';
+import fs from 'node:fs'; import { mergeGuide } from './merge-guide.mjs'; import { terms } from './terms.mjs';
 const R = f => JSON.parse(fs.readFileSync(new URL(`../research/${f}`, import.meta.url), 'utf8'));
 const has = f => fs.existsSync(new URL(`../research/${f}`, import.meta.url));
 const ids = R('part_ids.json'), pn = R('part_numbers.json'), mat = R('materials_failures.json'), spec = R('specs.json');
 const geo = has('geometry.json') ? R('geometry.json') : { parts: [], extra_parts: [], cad: [], photos: [], axes: null };
 // real sizes of the bolts, nuts, studs and washers that hold each part, for the part cards and the torque table
 const hw = has('fasteners.json') ? R('fasteners.json') : { engine: [], other_hardware: [] }, hardware = id => [...hw.engine, ...(hw.other_hardware || [])].filter(e => e.part_id === id).map(({ part_id, ...e }) => e);
-const chkTorque = new Set((has('guide_factcheck_manual.json') ? R('guide_factcheck_manual.json').torques : []).filter(t => t.verdict === 'confirmed').map(t => t.fastener));
+const chkTorque = new Set((has('checks/guide_factcheck_manual.json') ? R('checks/guide_factcheck_manual.json').torques : []).filter(t => t.verdict === 'confirmed').map(t => t.fastener));
 const ov = has('overrides.json') ? R('overrides.json') : { exclude: {}, parts: {} };
 // second round: one file per group of parts, each with the same sections as overrides.json; what they say goes over it
 for (const f of fs.readdirSync(new URL('../research/', import.meta.url)).filter(f => /^fixes_\w+\.json$/.test(f)).sort()) for (const [k, set] of Object.entries(R(f))) if (k !== '_comment') { const into = ov[k] ||= {}; for (const [id, v] of Object.entries(set)) into[id] = Array.isArray(v) ? [...(into[id] || []), ...v] : v && typeof v === 'object' ? { ...(into[id] || {}), ...v } : v; }
@@ -92,5 +92,5 @@ const out = {
   disassembly_sequence: spec.disassembly_sequence, oil_flow: spec.oil_flow, coolant_flow: spec.coolant_flow, air_exhaust_flow: spec.air_exhaust_flow,
   interference: spec.interference, fasteners: spec.fasteners, fastener_catalogue: has('fasteners.json') ? R('fasteners.json') : null, cad: geo.cad, reference_photos: geo.photos, guide: mergeGuide([...spec.torques, ...(ov.torques_add || [])].map(t => t.fastener), 'https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411'), model: ov.model, excluded, out_of_scope: ov.out_of_scope, parts,
 };
-fs.writeFileSync(new URL('../parts.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
+fs.writeFileSync(new URL('../parts.json', import.meta.url), JSON.stringify(terms(out), null, 1) + '\n');
 console.log(JSON.stringify(out.meta.counts, null, 1), 'excluded:', excluded.map(e => e.id).join(', '));

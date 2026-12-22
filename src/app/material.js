@@ -80,6 +80,9 @@ const CAP = `if (uCutOn > .5 && !gl_FrontFacing) { // the inside of a solid seen
     int fam = int(vFlag.z * 255. + .5) / 32; float tone = mod(vFlag.z * 255. + .5, 32.) / 31.; vec3 paint = tinted ? vTint.rgb : uSect[fam] * (.84 + .32 * tone); paint = mix(paint, uSel * 1.7, .35 * vFlag.x);
     outgoingLight = paint * uCapLight; diffuseColor.a = .08 + .4 * tone + .05 * float(fam) * .4; }`;
 
+// Light above 1 is squeezed into 1..2 before the samples of a pixel are averaged, and spread out again in post.js.
+// Otherwise one glint in a corner of a pixel outshines the rest of it, and bright edges turn into stairs.
+export const HOLD = 'float hm = max(gl_FragColor.r, max(gl_FragColor.g, gl_FragColor.b)); if (hm > 1.) gl_FragColor.rgb *= (2. - 1. / hm) / hm;';
 // kind: solid or depth; cut, fade: may be cut, may be half faded in
 function patch(m, kind, { cut = false, fade = false } = {}) { const clip = () => clips && kind === 'solid' && cut && !fade;
   m.onBeforeCompile = s => {
@@ -88,7 +91,7 @@ function patch(m, kind, { cut = false, fade = false } = {}) { const clip = () =>
     let f = s.fragmentShader.replace('#include <common>', '#include <common>\n' + FRAG_PARS).replace('void main() {', 'void main() {\n  loadLook();').replace('#include <clipping_planes_fragment>', (cut && !clip() ? CUTS : '') + (fade ? FADES : ''));
     if (kind === 'solid') f = f.replace('#include <color_fragment>', SURFACE).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = clamp(gRough, .06, 1.);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = metal;')
       .replace('#include <normal_fragment_maps>', 'if (dot(gBump, gBump) > 0.) { vec3 g = gBump - dot(gBump, oN) * oN; normal = normalize(normal - mat3(viewMatrix) * toWorld(g) * faceDirection); }')
-      .replace('#include <opaque_fragment>', (cut ? CAP : '') + '\ngl_FragColor = vec4(outgoingLight, diffuseColor.a);');
+      .replace('#include <opaque_fragment>', (cut ? CAP : '') + '\ngl_FragColor = vec4(outgoingLight, diffuseColor.a); ' + HOLD);
     s.fragmentShader = f;
   };
   m.customProgramCacheKey = () => ['b6', kind, cut && (clip() ? 'clip' : 'cut'), fade && 'fade'].join(); return m;
@@ -113,7 +116,7 @@ export const ghost = new THREE.ShaderMaterial({ transparent: true, depthWrite: f
 export const mask = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: shared, depthTest: false, depthWrite: false, vertexShader: `${LOAD} varying vec3 vW; varying vec4 vF; void main() { loadInst(); vec4 w = instanceMatrix * vec4(position, 1.); vW = w.xyz; vF = iFlag; gl_Position = projectionMatrix * viewMatrix * w; }`,
   fragmentShader: `varying vec3 vW; varying vec4 vF; uniform vec4 uCut; uniform float uCutOn; void main() { if (uCutOn > .5 && vF.y > .5 && dot(vW, uCut.xyz) > uCut.w) discard; gl_FragColor = vec4(vF.x); }` });
 
-// The stage in light and in dark mode (research/ui_design.md, 3.4). Metals keep their colours; only what surrounds them changes.
+// The stage in light and in dark mode (docs/reviews/ui_design.md, 3.4). Metals keep their colours; only what surrounds them changes.
 export const STAGE = {
   light: { wallA: [.62, .665, .625], wallB: [.275, .315, .295], floor: '#d0d1c9', room: .62, env: .95, key: 2.5, fill: ['#dfe9f5', .35, .35, [.6, .5, 1]], ghost: '#31465c', ghostA: [.10, .46], tint: .2, casing: '#ffffff' },
   dark: { wallA: [.088, .102, .096], wallB: [.026, .033, .030], floor: '#3f4643', room: .42, env: .82, key: 2.3, fill: ['#cfe0f2', .7, .25, [1, .7, -1]], ghost: '#9fb6c6', ghostA: [.035, .50], tint: .3, casing: '#0d110f' } };

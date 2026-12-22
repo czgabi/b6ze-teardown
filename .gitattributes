@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bin binary
+*.zip binary
+index.html -diff linguist-generated
+parts.json -diff linguist-generated
+more.json -diff linguist-generated
+research/** linguist-documentation

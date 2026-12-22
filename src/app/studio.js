@@ -1,5 +1,5 @@
 // The gallery: daylight from a tall window on the left, pale lichen-grey walls, and the shadows on the ground.
-import * as THREE from 'three'; import { SIZES } from './light.mjs'; import { LOAD, inst as table } from './material.js';
+import * as THREE from 'three'; import { SIZES } from './light.mjs'; import { LOAD, inst as table, HOLD } from './material.js';
 export const FLOOR = -380; // ground level, mm in engine coordinates
 const ROOM = 5600, C = new THREE.Vector3(130, 0, 0), WINDOW = new THREE.Vector3(-.80, 0, -.60);
 
@@ -28,7 +28,7 @@ const WALL = `uniform vec3 uWallA, uWallB; const vec3 WIN = vec3(${WINDOW.x}, 0.
     float t = clamp(.12 + .62 * side * side + .34 * up, 0., 1.); return mix(uWallB, uWallA, t); }`;
 export function makeRoom(scene) {
   const wall = { uWallA: { value: new THREE.Color(.62, .665, .625) }, uWallB: { value: new THREE.Color(.275, .315, .295) } };
-  const dome = new THREE.Mesh(new THREE.SphereGeometry(ROOM, 48, 32), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: wall, vertexShader: 'varying vec3 vP; void main() { vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: `varying vec3 vP; ${WALL} void main() { gl_FragColor = vec4(wallCol(vP), 1.); }` }));
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(ROOM, 48, 32), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: wall, vertexShader: 'varying vec3 vP; void main() { vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: `varying vec3 vP; ${WALL} void main() { gl_FragColor = vec4(wallCol(vP), 1.); ${HOLD} }` }));
   dome.position.copy(C); dome.renderOrder = -10; scene.add(dome);
   const u = { ...wall, uContact: { value: null }, uContactM: { value: new THREE.Matrix4() }, uCentre: { value: C } };
   // one ground without edges: it takes the colour of the wall behind it long before it ends, so no border shows from any side
@@ -39,7 +39,8 @@ export function makeRoom(scene) {
         vec4 k = uContactM * vec4(vW, 1.); vec2 s = texture2D(uContact, k.xy * .5 + .5).rg * (1. - smoothstep(.86, .99, max(abs(k.x), abs(k.y)))); outgoingLight *= (1. - .62 * s.r) * (1. - .50 * s.g);
         vec3 ray = normalize(vW - cameraPosition), o = vec3(0., cameraPosition.y, 0.); float od = dot(o, ray); vec3 seen = o + ray * (-od + sqrt(max(od * od - dot(o, o) + ${(ROOM * ROOM).toFixed(1)}, 0.)));
         outgoingLight = mix(outgoingLight, wallCol(seen), max(smoothstep(500., 3600., length(vW.xz - uCentre.xz)), 1. - smoothstep(.0, .24, -ray.y)));
-        #include <opaque_fragment>`); }; m.customProgramCacheKey = () => 'ground';
+        #include <opaque_fragment>
+        ${HOLD}`); }; m.customProgramCacheKey = () => 'ground';
   const floor = new THREE.Mesh(new THREE.CircleGeometry(ROOM * .985, 64).rotateX(-Math.PI / 2), m); floor.position.set(C.x, FLOOR, C.z); floor.receiveShadow = true; scene.add(floor);
   const area = b => { const m = 130; return { x: (b.lo[0] + b.hi[0]) / 2, z: (b.lo[1] + b.hi[1]) / 2, w: b.hi[0] - b.lo[0] + 2 * m, d: b.hi[1] - b.lo[1] + 2 * m }; };
   return { u, area, floor, dome, set(s) { wall.uWallA.value.setRGB(...s.wallA); wall.uWallB.value.setRGB(...s.wallB); m.color.set(s.floor); } };

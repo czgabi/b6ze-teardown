@@ -1,6 +1,7 @@
 // The other engines, swaps and tuning parts (more.json, made by tools/build-more.mjs), and what follows from them. No page code here: tests/more.test.mjs runs it in Node.
 export const BASE = 'b6ze_short_nose';
-export const SHORT = { b6ze_short_nose: ['1.6', '1989-91, short nose'], b6ze_long_nose: ['1.6', '1991-93, large nose'], b6ze_eu_90: ['1.6, 90 hp', 'Europe, mid 1990s'], bp_ze_1994_95: ['1.8', '1994-95'], bp_ze_1996_97: ['1.8', '1996-97'], bp_4w: ['1.8', '1999-2000, VICS'], bp_z3_vvt: ['1.8 S-VT', '2001-05, variable valve timing'], b6_nb: ['1.6', 'NB, 1998-2005'], bp_turbo_msm: ['1.8 turbo', '2004-05'] };
+export const SHORT = { b6ze_short_nose: ['1.6 SNC', '1989-91, short nose crank'], b6ze_long_nose: ['1.6 LNC', '1991-93, long nose crank'], b6ze_eu_90: ['1.6, 90 hp', 'Europe, mid 1990s'], bp_ze_1994_95: ['1.8', '1994-95'], bp_ze_1996_97: ['1.8', '1996-97'], bp_4w: ['1.8', '1999-2000, VICS'], bp_z3_vvt: ['1.8 S-VT', '2001-05, variable valve timing'], b6_nb: ['1.6', 'NB, 1998-2005'], bp_turbo_msm: ['1.8 turbo', '2004-05'] };
+export const brief = id => SHORT[id] ? `${SHORT[id][0]} (${SHORT[id][1]})` : id;
 export const label = id => SHORT[id] ? `${SHORT[id][0]}, ${SHORT[id][1]}` : id;
 // how a part of one engine compares with the same part of another
 export const KIND = { shape: ['Another size or shape', 'The sources describe how it differs'], number: ['Another part number', 'Mazda gives it another number; how the shape differs is not always known'], gone: ['Not on that engine', 'Only the 1.6 has it'], added: ['Extra part', 'The 1.6 has no such part'], same: ['Same part', 'The same part number'], none: ['Not known', 'No source found that compares this part: it may be the same or not'] };
