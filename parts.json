@@ -8440,7 +8440,7 @@
    },
    {
     "what": "Engine end plate",
-    "part_id": null,
+    "part_id": "engine_end_plate",
     "torque_name": "engine_end_plate bolts",
     "mazda_number": "99794-0612",
     "number_confidence": "VERIFIED",
@@ -28058,7 +28058,7 @@
    },
    {
     "topic": "Cam cover lettering",
-    "value": "Recessed (cast in)",
+    "value": "Not settled: raised or recessed. The model shows it raised, as an owner describes the painting method; the photos look more like a recess",
     "unit": null,
     "confidence": "INFERRED",
     "applies": "1.6",
@@ -51442,7 +51442,41 @@
    "quantity": 1,
    "quantity_basis": "QTY column, Mazda catalogue 1040-2",
    "applicability": "US 1990 MX-5 Miata, NA35** 100001-200000 (all catalogue numbers are for this range). Manual gearbox",
-   "hardware": [],
+   "hardware": [
+    {
+     "what": "Engine end plate",
+     "torque_name": "engine_end_plate bolts",
+     "mazda_number": "99794-0612",
+     "number_confidence": "VERIFIED",
+     "qty": null,
+     "kind": "flange bolt",
+     "size": "M6",
+     "d": 6,
+     "pitch": 1,
+     "length": 12,
+     "confidence": "INFERRED",
+     "reasoning": "The number is read in the factory catalogue. The size is decoded from its last four digits by the coding rule. Pitch is the Mazda standard pitch for this diameter.",
+     "sources": [
+      {
+       "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n916_w1600.jpg",
+       "title": "Mazda Parts Catalog AU-NA01-07 (Feb 1992)",
+       "type": "factory catalogue",
+       "where": "section 1040-2, leaf n916",
+       "says": "99794-0612: Engine end plate",
+       "checked": "2026-12-22"
+      },
+      {
+       "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+       "title": "1990 Mazda MX-5 Miata Workshop Manual",
+       "type": "factory manual",
+       "where": "page TD-12, leaf 797",
+       "says": "Standard bolt torque table lists M6x1.0, M8x1.25, M10x1.25 and M12x1.5",
+       "checked": "2026-12-22"
+      }
+     ],
+     "qty_note": "Quantity is not stated in the catalogue."
+    }
+   ],
    "material": "not found",
    "material_confidence": "NOT FOUND",
    "material_reasoning": null,

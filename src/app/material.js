@@ -10,18 +10,41 @@ const FAMILY = Object.keys(SECTION), famOf = { castIron: 'iron', machIron: 'iron
 export const familyIndex = finish => FAMILY.indexOf(famOf[NAMES[finish]] || 'steel');
 
 const lin = hex => { c.set(hex); return new THREE.Vector3(c.r, c.g, c.b); };
+export const inst = { value: null }; // the table of pool.js: place, flags and tint of every instance
 export const shared = {
+  uInst: inst,
   uCol: { value: NAMES.map(n => lin(LOOK[n][0])) }, uSurf: { value: NAMES.map(n => new THREE.Vector4(...LOOK[n].slice(1))) },
   uCut: { value: new THREE.Vector4(0, 0, 1, 0) }, uCutOn: { value: 0 }, uSect: { value: FAMILY.map(f => lin(SECTION[f])) },
   uCapLight: { value: new THREE.Vector3(1, 1, 1) }, uSel: { value: lin('#a3202b') }, uPx: { value: 1 }, uGhost: { value: 1 }, uGhostCol: { value: lin('#31465c') }, uDetail: { value: 1 },
 };
-const VARS = `flat varying vec4 vLook; flat varying vec4 vSurf; varying vec3 vObj; varying vec3 vObjN; varying vec3 vWPos; flat varying vec4 vTint; flat varying vec4 vFlag; flat varying mat3 vO2V;`;
-const VERT_PARS = `attribute float fin; attribute vec4 iTint; attribute vec4 iFlag; uniform vec3 uCol[${N}]; uniform vec4 uSurf[${N}]; ${VARS}`;
-const VERT = `{ int k = int(fin + .5); vLook = vec4(uCol[k], fin); vSurf = uSurf[k]; vObj = position; vObjN = normal; vTint = iTint; vFlag = iFlag; vWPos = (instanceMatrix * vec4(position, 1.)).xyz;
-  mat3 im3 = mat3(instanceMatrix); vO2V = normalMatrix * im3; }`;
+// The engine reads place, tint and flags from the table; ordinary instanced meshes (the tools) carry them as attributes.
+export const LOAD = `#ifdef USE_INSTANCING
+  attribute vec4 iTint; attribute vec4 iFlag; void loadInst() {}
+#else
+  #define USE_INSTANCING
+  #define FROM_TABLE
+  attribute float iid; uniform highp sampler2D uInst; mat4 instanceMatrix; vec4 iTint; vec4 iFlag;
+  void loadInst() { int k = int(iid + .5); ivec2 q = ivec2((k % 128) * 5, k / 128); vec4 a = texelFetch(uInst, q, 0), b = texelFetch(uInst, q + ivec2(1, 0), 0), c = texelFetch(uInst, q + ivec2(2, 0), 0);
+    instanceMatrix = mat4(a.x, b.x, c.x, 0., a.y, b.y, c.y, 0., a.z, b.z, c.z, 0., a.w, b.w, c.w, 1.); iFlag = texelFetch(uInst, q + ivec2(3, 0), 0); iTint = texelFetch(uInst, q + ivec2(4, 0), 0); }
+#endif
+`;
+// The vertex stage is the busy one here (a million small triangles), so it hands over little: which instance and finish, and three positions. The rest is looked up per pixel.
+const VARS = `flat varying vec3 vWho; varying vec3 vObj; varying vec3 vObjN; varying vec3 vWPos;`;
+const VERT_PARS = `${LOAD} attribute float fin; ${VARS}`;
+const VERT = `{ vObj = position; vObjN = normal; vWPos = (instanceMatrix * vec4(position, 1.)).xyz;
+#ifdef FROM_TABLE
+  vWho = vec3(iid, fin, 1.);
+#else
+  vWho = vec3(-1., fin, iFlag.w);
+#endif
+}`;
+const FRAG_LOAD = `${VARS} uniform highp sampler2D uInst; uniform vec3 uCol[${N}]; uniform vec4 uSurf[${N}]; vec4 vLook; vec4 vSurf; vec4 vTint; vec4 vFlag;
+  ivec2 cell(int c) { int k = int(vWho.x + .5); return ivec2((k % 128) * 5 + c, k / 128); }
+  void loadLook() { int k = int(vWho.y + .5); vLook = vec4(uCol[k], vWho.y); vSurf = uSurf[k]; if (vWho.x < -.5) { vTint = vec4(0.); vFlag = vec4(0., 0., .157, vWho.z); } else { vFlag = texelFetch(uInst, cell(3), 0); vTint = texelFetch(uInst, cell(4), 0); } }
+  vec3 toWorld(vec3 g) { return vWho.x < -.5 ? g : vec3(dot(texelFetch(uInst, cell(0), 0).xyz, g), dot(texelFetch(uInst, cell(1), 0).xyz, g), dot(texelFetch(uInst, cell(2), 0).xyz, g)); }`;
 const DISCARD = `if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;
   if (vFlag.w < .996 && vFlag.w <= fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) * .99 + .004) discard;`;
-const FRAG_PARS = `${VARS} uniform vec4 uCut; uniform float uCutOn; uniform vec3 uSect[${FAMILY.length}]; uniform vec3 uCapLight; uniform vec3 uSel; uniform float uDetail;
+const FRAG_PARS = `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn; uniform vec3 uSect[${FAMILY.length}]; uniform vec3 uCapLight; uniform vec3 uSel; uniform float uDetail;
   float h31(vec3 p) { p = fract(p * vec3(.1031, .1030, .0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); }
   // value noise with its gradient (value in w)
   vec4 vnoise(vec3 x) { vec3 i = floor(x), f = x - i, u = f * f * (3. - 2. * f), du = 6. * f * (1. - f);
@@ -35,15 +58,15 @@ const SURFACE = `
   bool tinted = vTint.a > .25;
   if (!tinted) {
     float slow = vnoise(vObj * .035 + 7.).w - .5; gRough += slow * .10 * (1. - .5 * vSurf.w); base *= 1. + slow * .10;
-    if (vSurf.z > .02) { // sand-cast skin: fine grain, a coarser swell, and fading with distance so it never shimmers
-      float f1 = uDetail * smoothstep(1.5, .35, px), f2 = uDetail * smoothstep(5., 1.2, px); vec4 g1 = vnoise(vObj * .95), g2 = vnoise(vObj * .27 + 31.);
-      gBump = (g1.xyz * .30 * f1 + g2.xyz * .16 * f2) * vSurf.z; base *= 1. + ((g1.w - .5) * .20 * f1 + (g2.w - .5) * .12 * f2) * vSurf.z; gRough += .04 * vSurf.z * (1. - f1);
+    if (vSurf.z > .02) { // sand-cast skin: grain of about .4 mm that shows mostly as broken-up highlights, with a barely visible swell; gone before it could shimmer
+      float f1 = uDetail * smoothstep(.55, .12, px), f2 = uDetail * smoothstep(1.6, .4, px); vec4 g1 = vnoise(vObj * 2.6), g2 = vnoise(vObj * .8 + 31.);
+      gBump = (g1.xyz * .085 * f1 + g2.xyz * .03 * f2) * vSurf.z; base *= 1. + ((g1.w - .5) * .08 * f1 + (g2.w - .5) * .05 * f2) * vSurf.z; gRough += ((g1.w - .5) * .16 * f1 + (g2.w - .5) * .08 * f2 + .03 * (1. - f1)) * vSurf.z;
     }
     if (vSurf.w > .02) { // tool marks: long streaks across the face
       vec3 a = abs(oN); vec3 q = a.x > .7 ? vec3(vObj.y * 1.7, vObj.z * .035, 3.) : a.y > .7 ? vec3(vObj.z * 1.7, vObj.x * .03, 5.) : a.z > .7 ? vec3(vObj.y * 1.7, vObj.x * .03, 9.) : vec3(vObj.x * 1.9, atan(vObj.y, vObj.z) * 2., 4.);
       float f = uDetail * smoothstep(1.3, .25, px); float s = vnoise(q).w - .5, s2 = vnoise(q * vec3(3.1, 1.6, 1.)).w - .5; gRough += (s * .16 + s2 * .10) * vSurf.w * f; base *= 1. + (s * .10 + s2 * .07) * vSurf.w * f;
     }
-    if (${FIN('exhaust')}) { float h = clamp(vnoise(vObj * .016 + 3.).w * 1.15 + vnoise(vObj * .06).w * .25 - .2, 0., 1.); base = mix(vec3(.26, .125, .07), mix(vec3(.30, .20, .13), vec3(.17, .16, .19), smoothstep(.55, .95, h)), smoothstep(.2, .6, h)); gRough += (h - .5) * .2; }
+    if (${FIN('exhaust')}) { float h = clamp(vnoise(vObj * .016 + 3.).w * 1.15 + vnoise(vObj * .06).w * .25 - .2, 0., 1.); base *= mix(vec3(.90, .88, .87), mix(vec3(1.08, 1.09, 1.11), vec3(.94, .98, 1.03), smoothstep(.55, .95, h)), smoothstep(.2, .6, h)); gRough += (h - .5) * .14; } // heat-dulled steel tube: patches a little browner or greyer than the finish colour
   } else { // confidence colours: matt, so the colour reads the same everywhere
     base = vTint.rgb; metal = 0.; gRough = .62; if (vTint.a < .75) base *= mod(gl_FragCoord.x + gl_FragCoord.y, 9.) < 3.2 ? .55 : 1.; }
   base = mix(base, uSel, .30 * vFlag.x); diffuseColor.rgb = base;`;
@@ -54,10 +77,10 @@ const CAP = `if (uCutOn > .5 && !gl_FrontFacing) { // the inside of a solid seen
 function patch(m, kind) {
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, shared);
-    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\n' + VERT_PARS).replace('#include <begin_vertex>', '#include <begin_vertex>\n' + VERT);
-    let f = s.fragmentShader.replace('#include <common>', '#include <common>\n' + FRAG_PARS).replace('#include <clipping_planes_fragment>', DISCARD);
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\n' + VERT_PARS).replace('void main() {', 'void main() {\n  loadInst();').replace('#include <begin_vertex>', '#include <begin_vertex>\n' + VERT);
+    let f = s.fragmentShader.replace('#include <common>', '#include <common>\n' + FRAG_PARS).replace('void main() {', 'void main() {\n  loadLook();').replace('#include <clipping_planes_fragment>', DISCARD);
     if (kind === 'solid') f = f.replace('#include <color_fragment>', SURFACE).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = clamp(gRough, .06, 1.);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = metal;')
-      .replace('#include <normal_fragment_maps>', 'if (dot(gBump, gBump) > 0.) { vec3 g = gBump - dot(gBump, oN) * oN; normal = normalize(normal - vO2V * g * faceDirection); }')
+      .replace('#include <normal_fragment_maps>', 'if (dot(gBump, gBump) > 0.) { vec3 g = gBump - dot(gBump, oN) * oN; normal = normalize(normal - mat3(viewMatrix) * toWorld(g) * faceDirection); }')
       .replace('#include <opaque_fragment>', CAP + '\ngl_FragColor = vec4(outgoingLight, diffuseColor.a);');
     s.fragmentShader = f;
   };
@@ -67,13 +90,13 @@ export const solid = patch(new THREE.MeshStandardMaterial({ side: THREE.FrontSid
 export const solidCut = patch(new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, shadowSide: THREE.DoubleSide }), 'solid');
 export const depth = patch(new THREE.MeshDepthMaterial({ side: THREE.DoubleSide }), 'depth');
 // Ghosts: depth goes in first (ghostDepth), so only the nearest ghost surface is ever drawn, over whatever solid lies behind it.
-const GV = `${VERT_PARS} varying vec3 vN; varying vec3 vV; void main() { ${VERT.replace('normalMatrix * im3', 'im3')} vec4 mv = viewMatrix * vec4(vWPos, 1.); vN = normalMatrix * mat3(instanceMatrix) * normal; vV = -mv.xyz; gl_Position = projectionMatrix * mv; }`;
+const GV = `${VERT_PARS} varying vec3 vN; varying vec3 vV; void main() { loadInst(); ${VERT} vec4 mv = viewMatrix * vec4(vWPos, 1.); vN = normalMatrix * mat3(instanceMatrix) * normal; vV = -mv.xyz; gl_Position = projectionMatrix * mv; }`;
 const GCUT = 'if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;';
-export const ghostDepth = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, colorWrite: false, uniforms: shared, vertexShader: GV, fragmentShader: `${VARS} uniform vec4 uCut; uniform float uCutOn; void main() { ${GCUT} gl_FragColor = vec4(0.); }` });
+export const ghostDepth = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, colorWrite: false, uniforms: shared, vertexShader: GV, fragmentShader: `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn; void main() { loadLook(); ${GCUT} gl_FragColor = vec4(0.); }` });
 export const ghost = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: shared, vertexShader: GV,
-  fragmentShader: `${VARS} varying vec3 vN; varying vec3 vV; uniform vec4 uCut; uniform float uCutOn, uGhost; uniform vec3 uGhostCol, uSel;
-    void main() { ${GCUT} vec3 n = normalize(vN); float f = abs(dot(n, normalize(vV))), e = pow(1. - f, 2.6); float a = .10 + .46 * e;
+  fragmentShader: `${FRAG_LOAD} varying vec3 vN; varying vec3 vV; uniform vec4 uCut; uniform float uCutOn, uGhost; uniform vec3 uGhostCol, uSel;
+    void main() { loadLook(); ${GCUT} vec3 n = normalize(vN); float f = abs(dot(n, normalize(vV))), e = pow(1. - f, 2.6); float a = .10 + .46 * e;
       vec3 col = uGhostCol * (.8 + .5 * n.y); if (vTint.a > .25) { col = vTint.rgb * (.6 + .4 * f); a += .12; } col = mix(col, uSel, vFlag.x); gl_FragColor = vec4(col, a * (1. - vFlag.w) * uGhost * (1. + 1.4 * vFlag.x)); }` });
 // flat silhouette for the selection outline
-export const mask = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: shared, depthTest: false, depthWrite: false, vertexShader: `varying vec3 vW; attribute vec4 iFlag; varying vec4 vF; void main() { vec4 w = instanceMatrix * vec4(position, 1.); vW = w.xyz; vF = iFlag; gl_Position = projectionMatrix * viewMatrix * w; }`,
+export const mask = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: shared, depthTest: false, depthWrite: false, vertexShader: `${LOAD} varying vec3 vW; varying vec4 vF; void main() { loadInst(); vec4 w = instanceMatrix * vec4(position, 1.); vW = w.xyz; vF = iFlag; gl_Position = projectionMatrix * viewMatrix * w; }`,
   fragmentShader: `varying vec3 vW; varying vec4 vF; uniform vec4 uCut; uniform float uCutOn; void main() { if (uCutOn > .5 && vF.y > .5 && dot(vW, uCut.xyz) > uCut.w) discard; gl_FragColor = vec4(1.); }` });

@@ -1,6 +1,6 @@
 // Builds the exhibit into one self-contained index.html (works from file://, no network). Usage: npm run page
 import fs from 'node:fs'; import path from 'node:path'; import zlib from 'node:zlib'; import { fileURLToPath } from 'node:url';
-import esbuild from 'esbuild'; import { encode } from '../src/app/pack.mjs';
+import esbuild from 'esbuild'; import { encode } from '../src/app/pack.mjs'; import { lods } from './lod.mjs';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url))), at = (...p) => path.join(root, ...p), t0 = Date.now();
 const common = { bundle: true, minify: !process.argv.includes('--debug'), write: false, legalComments: 'none', absWorkingDir: root, logLevel: 'warning' };
 // pages beside the engine: every src/app/views/<id>.js that builds on its own goes in, the rest is left out with a warning
@@ -18,7 +18,7 @@ for (const n of names) {
   try { // a module may be half written by a running build: leave it out rather than fail
     const man = JSON.parse(fs.readFileSync(path.join(dir, n + '.json'), 'utf8')), bin = fs.readFileSync(path.join(dir, n + '.bin'));
     for (const [id, rows] of Object.entries(man.parts)) { have.add(id); for (const r of rows) try { pose(r, 0); } catch (e) { console.warn(`WARNING ${n}, ${id}: ${e.message} is unknown to src/pose.mjs; the page will show that piece standing still`); } }
-    const b = block('geo:' + n, encode(man, bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length))); blocks.push(b); sizes.push(`${n} ${(b.length / 1e6).toFixed(1)}`);
+    const ab = bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length), b = block('geo:' + n, encode(man, ab, process.argv.includes('--full') ? {} : await lods(man, ab))); blocks.push(b); sizes.push(`${n} ${(b.length / 1e6).toFixed(1)}`);
   } catch (e) { console.warn(`left out ${n}: ${e.message}`); }
 }
 const lost = P.parts.filter(p => !have.has(p.id)).map(p => p.id); if (lost.length) console.warn(`WARNING ${lost.length} parts have no shape in this build: ${lost.join(' ')}`);

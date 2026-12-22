@@ -8,13 +8,14 @@
 </head>
 <body class="loading">
 <div id="app">
-  <aside id="panel" aria-label="Parts, steps and torques">
-    <header id="brand"><h1>B6ZE</h1><p>Mazda MX-5 1.6 engine, 1990</p></header>
-  </aside>
+  <nav id="nav" aria-label="Pages"><header id="brand"><h1>B6ZE</h1><p>Mazda MX-5 1.6 engine, 1990</p></header></nav>
+  <aside id="panel" aria-label="Parts, steps and torques"></aside>
+  <section id="page" hidden></section>
   <main id="stage">
     <canvas id="view" tabindex="0" aria-label="The engine in 3D. Drag to turn, scroll to come closer, arrow keys to turn."></canvas>
     <div id="labels" aria-hidden="true"></div>
     <div id="toolbar"></div>
+    <div id="pick" hidden></div>
     <div id="tip" hidden></div>
     <div id="load" role="status">Unpacking the engine</div>
   </main>

@@ -1,0 +1,75 @@
+// The tools that do the work: a socket of the right size on the bolt being turned, with extension and ratchet, or a torque wrench when putting together.
+// All of it follows from the teardown time A and the direction, so scrubbing and playing show the same picture. Also bends the soft parts (belts, hoses, a gasket).
+import * as THREE from 'three'; import * as mat from './material.js'; import { flexAt, clamp, ease, BITE } from './schedule.mjs'; import { bendOf } from './flex.mjs'; import { makeFit, shapeOf, seatOf, basis } from './toolfit.js'; import { el } from './dom.js';
+const { PI, cos, sin, max, min, abs } = Math, FADE_IN = .16, FADE_OUT = .14; // seconds inside a step
+
+// a turned shape about +Y from (radius, height) points; every point pair gets its own flat-lit band
+function lathe(out, pts, fin, seg = 36, place = (x, y, z) => [x, y, z]) { for (let i = 0; i + 1 < pts.length; i++) { const [r0, y0, f] = pts[i], [r1, y1] = pts[i + 1], dy = y1 - y0, dr = r1 - r0, l = Math.hypot(dy, dr) || 1, ny = -dr / l, nr = dy / l, base = out.p.length / 3; if (l < 1e-6) continue;
+    for (let k = 0; k <= seg; k++) { const a = k / seg * 2 * PI, c = cos(a), s = sin(a); for (const [r, y] of [[r0, y0], [r1, y1]]) { out.p.push(...place(r * c, y, r * s)); out.n.push(...place(nr * c, ny, nr * s, true)); out.f.push(mat.FINISH[f || fin]); } }
+    for (let k = 0; k < seg; k++) { const q = base + k * 2; out.i.push(q, q + 1, q + 2, q + 1, q + 3, q + 2); } } }
+const start = () => ({ p: [], n: [], f: [], i: [] });
+const along = (x, y, z) => [y, z, x]; // turned bars that lie along +X
+function finish(o) { const g = new THREE.BufferGeometry(); g.setIndex(o.i); g.setAttribute('position', new THREE.Float32BufferAttribute(o.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(o.n, 3)); g.setAttribute('fin', new THREE.Float32BufferAttribute(o.f, 1)); return g; }
+const socketGeo = S => { const o = start(), { ro, ri, len: L, ext: e } = S, neck = max(e + 2.6, ro * .8); lathe(o, [[0, L * .8], [ri, L * .8], [ri, 1], [ri + .6, 0], [ro - .7, 0], [ro, .7], [ro, L * .5], [neck, L * .5 + (ro - neck) * .8 + .01], [neck, L * .68, 'machAl'], [neck, L * .74], [neck, L - .8], [neck - .8, L], [e, L]], 'zinc'); return finish(o); };
+const extGeo = (S, E) => { const o = start(), e = S.ext, L = S.len; lathe(o, [[e, L - 6], [e, L + E - 20], [e + 2.8, L + E - 17], [e + 2.8, L + E], [0, L + E]], 'zinc', 24); return finish(o); };
+const flat = (h, w) => (x, y, z, dir) => dir ? [y, z / h, x / w] : [y, z * h, x * w]; // bar with an oval section: h high, w wide
+function ratchetGeo(S) { const o = start(), { head: r, high: h, bar: L } = S, up = h / 2; lathe(o, [[0, 0], [r - 1, 0], [r, 1], [r, h - 5], [r - 1.2, h - 3.8], [r * .62, h - 3.4], [r * .6, h], [0, h]], 'zinc', 40);
+  const raise = f => (x, y, z, d) => { const q = f(x, y, z, d); if (!d) q[1] += up; return q; }; lathe(o, [[r * .62, r * .7], [r * .42, r * 1.9], [r * .4, L * .48], [r * .5, L * .5]], 'zinc', 24, raise(flat(.72, 1.15))); lathe(o, [[r * .5, L * .5], [r * .66, L * .53], [r * .62, L * .72], [r * .68, L * .95], [r * .5, L], [0, L]], 'plastic', 24, raise(flat(.85, 1.1))); return finish(o); }
+function wrenchGeo(S) { const o = start(), { head: r, high: h, wrench: L } = S, up = h / 2, q = S.big ? 9 : 7; lathe(o, [[0, 0], [r - 1, 0], [r, 1], [r, h - 5], [r - 1.2, h - 3.8], [r * .62, h - 3.4], [r * .6, h], [0, h]], 'zinc', 40);
+  const raise = f => (x, y, z, d) => { const p = f(x, y, z, d); if (!d) p[1] += up; return p; }, bar = raise(flat(1, 1)); lathe(o, [[r * .5, r * .7], [q, r * 1.7], [q, L * .56], [q + 1.4, L * .565], [q + 1.4, L * .62], [q, L * .625], [q, L * .7]], 'zinc', 24, bar); lathe(o, [[q, L * .7], [q + 3.4, L * .715], [q + 3.6, L * .97], [q + 2, L], [0, L]], 'plastic', 24, bar); lathe(o, [[q + .5, L * .64], [q + .5, L * .69]], 'yellow', 24, bar); return finish(o); } // the grip turns on a scale to set the torque
+
+export function makeTools({ scene, stage, facts, host }) {
+  const group = new THREE.Group(), geos = new Map(), I = new THREE.Matrix4(), M = new THREE.Matrix4(), W = new THREE.Matrix4(), o = new THREE.Vector3(), a = new THREE.Vector3(), e1 = new THREE.Vector3(), e2 = new THREE.Vector3(), p0 = new THREE.Vector3(), p1 = new THREE.Vector3(), a0 = new THREE.Vector3(), a1 = new THREE.Vector3(), x1 = new THREE.Vector3(), z1 = new THREE.Vector3(), pv = new THREE.Vector3(), dA = new THREE.Vector3(), dB = new THREE.Vector3(), dir2 = new THREE.Vector3(); scene.add(group);
+  const fitter = makeFit({ inst: stage.inst, units: stage.units, bvh: stage.bvh });
+  const mesh = () => { const m = new THREE.InstancedMesh(new THREE.BufferGeometry(), mat.solid, 1); m.castShadow = m.receiveShadow = true; m.customDepthMaterial = mat.depth; m.layers.enable(2); m.visible = false; m.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 900); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); group.add(m); return m; };
+  const socket = mesh(), ext = mesh(), handle = mesh(), all = [socket, ext, handle];
+  // one shape per size, made once
+  function geo(kind, S, E = 0) { const k = `${kind}|${kind === 'socket' ? S.af + '|' + S.len : S.big + '|' + S.len}|${E}`; let g = geos.get(k); if (!g) { g = kind === 'socket' ? socketGeo(S) : kind === 'ext' ? extGeo(S, E) : kind === 'bar' ? ratchetGeo(S) : wrenchGeo(S); g.setAttribute('iTint', new THREE.InstancedBufferAttribute(new Uint8Array(4), 4, true)); g.setAttribute('iFlag', new THREE.InstancedBufferAttribute(new Uint8Array([0, 0, 40, 255]), 4, true)); g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 900); geos.set(k, g); } return g; }
+  const alpha = (m, v) => { const f = m.geometry.attributes.iFlag, b = Math.round(v * 255); if (f.array[3] !== b) { f.array[3] = b; f.needsUpdate = true; } };
+  const shapes = new Map(), shape = f => { const k = f.af + (f.x.id === 'spark_plugs' ? .5 : 0); if (!shapes.has(k)) shapes.set(k, shapeOf(f.af, f.x.id === 'spark_plugs')); return shapes.get(k); };
+
+  // the sign beside the tool
+  const big = el('b'), small = el('span'), sign = el('div', { class: 'toolsign', 'aria-hidden': 'true' }, big, small); sign.style.cssText = 'position:absolute;left:0;top:0;z-index:3;pointer-events:none;visibility:hidden;background:#fbfbf8;color:#1c2126;border-left:3px solid #a3202b;padding:5px 10px 6px;border-radius:2px;box-shadow:0 1px 6px rgba(20,26,34,.22);white-space:nowrap;font-size:14px;line-height:1.3'; big.style.cssText = 'display:block;font-weight:640;font-size:15px'; small.style.cssText = 'display:block'; (host || document.body).append(sign);
+  let said = -1, sx = -1, sy = -1, shown = false;
+  function say(q, list, on, done) { const f = q.f, final = q.pass === 0, n = list.n, key = f.no * 1e4 + q.pass * 1e3 + min(999, done) + (on ? 5e8 : 0) + (q.back ? 2e8 : 0); if (key === said) return; said = key; const t = f.torque, size = f.af ? `${f.af} mm ${fitter.fit(f, q.a, on).ok ? 'socket' : 'spanner'}` : 'Socket size not found', pass = q.passes > 1 ? `Pass ${on ? q.passes - q.pass : q.pass + 1} of ${q.passes}` : '';
+    const nm = t && (t.max == null || t.max === t.min ? `${t.min} N·m` : `${t.min} to ${t.max} N·m`); let A1 = '', B1 = '';
+    if (on && t && q.run !== false || on && q.last && t) { A1 = final ? (done >= n && n > 0 ? `${nm}, at torque` : nm) : `${pass}, part way`; B1 = final ? n > 1 ? `${done} of ${n} at torque${pass ? ', ' + pass.toLowerCase() : ''}` : size : `Last pass: ${nm}`; if (n > 1 && final) B1 += f.af ? `, ${f.af} mm` : ', socket size not found'; } else { A1 = size; B1 = pass || (on ? q.back ? 'Tighten' : 'Slacken' : q.back ? 'Tighten' : 'Undo'); }
+    big.textContent = A1; small.textContent = B1; }
+
+  // slots of one step: which one is at work at A, and the counts for the sign
+  let slotsOf = null; function index() { slotsOf = stage.units.slots; for (const L of slotsOf || []) L.forEach((s, i) => s.no = i); said = -1; }
+  const frame = (f, out, ax) => { const q = seatOf(f); W.copy(f.x.world); out.fromArray(f.c).setComponent(q.k, q.y * q.s).applyMatrix4(W); ax.set(0, 0, 0).setComponent(q.k, q.s).transformDirection(W); };
+
+  function place(q, A, on, secs) { // tool on, or on its way to, the bolt of slot q -> how visible it is
+    const f = q.f; if (!f.af) return 0; const S = shape(f), F = fitter.fit(f, q.a, on); if (!F.ok) return 0; const si = q.si, L = stage.units.slots[si], i = q.no, prev = L[i - 1], next = L[i + 1]; let v = 1, swing = 0, lift = 0; frame(f, o, a); 
+    const back = q.back, prog = clamp((A - q.a) / (q.b - q.a)); swing = back ? 1 - ease(prog) : ease(prog);
+    if (A < q.a) { const g = prev ? (q.a - prev.b) * secs : 9; if (prev && prev.f === f && g < .6) swing = back ? 1 : 0; else { const t = (q.a - A) * secs; if (!prev || g > .75 || !carry(prev, q, on, secs, A)) { const T = min(FADE_IN, prev ? (q.a - prev.b) * secs * .35 : 9); v = 1 - ease(clamp(t / T)); lift = 14 * (1 - v); } } }
+    if (A > q.b) { const g = next ? (next.a - q.b) * secs : 9; if (next && next.f === f && g < .6) { const t = ease(clamp((A - q.b) / (next.a - q.b))); swing = back ? t : 1 - t; } else if (!next || g > .75 || !carry(q, next, on, secs, A)) { const T = min(FADE_OUT, next ? g * .35 : 9); v = 1 - ease(clamp((A - q.b) * secs / T)); lift = 14 * (1 - v); } }
+    if (v <= .004) return 0; o.addScaledVector(a, lift); draw(S, F, swing, v); return v; }
+  // from bolt to bolt without letting go, if the way is clear; sets o, a and the handle direction
+  let sweep = null; function carry(q, r, on, secs, A) { const f = q.f, g = r.f; if (f.af !== g.af || !g.af) return false; const S = shape(f), F = fitter.fit(f, q.a, on), G = fitter.fit(g, r.a, on); if (!F.ok || !G.ok || F.E !== G.E || F.wrench !== G.wrench || F.handle !== G.handle) return false; const h = fitter.way(f, g, q.b, S); if (!h) return false;
+    const t = clamp((A - q.b) / (r.a - q.b)); frame(f, p0, a0); frame(g, p1, a1); if (a0.dot(a1) < .999) return false; const up = ease(clamp(t / .28)) * (1 - ease(clamp((t - .72) / .28))), m = ease(clamp((t - .12) / .76)); o.lerpVectors(p0, p1, m).addScaledVector(a0, h * up); a.copy(a0); let from = F.phi + (q.back ? 0 : BITE * 2 * PI), to = G.phi + (r.back ? BITE * 2 * PI : 0), d = to - from; d -= 2 * PI * Math.round(d / (2 * PI)); sweep = from + d * m; return true; }
+  function draw(S, F, swing, v) { const t = sweep ?? F.phi + swing * BITE * 2 * PI; sweep = null; basis(a, e1, e2); x1.copy(e1).multiplyScalar(cos(t)).addScaledVector(e2, sin(t)); z1.crossVectors(x1, a); M.makeBasis(x1, a, z1).setPosition(o); put(socket, geo('socket', S), v); if (F.E) put(ext, geo('ext', S, F.E), v); if (F.handle) { M.setPosition(pv.copy(o).addScaledVector(a, S.len + F.E)); put(handle, geo(F.wrench ? 'wrench' : 'bar', S), v); } }
+  function put(m, g, v) { if (m.geometry !== g) m.geometry = g; m.setMatrixAt(0, M); m.instanceMatrix.needsUpdate = true; m.boundingSphere.center.setFromMatrixPosition(M); alpha(m, v); m.visible = true; }
+
+  // ---------- soft parts ----------
+  const soft = []; let softFor = null;
+  function findSoft() { softFor = stage.units; soft.length = 0; const teeth = stage.inst.filter(x => x.mot?.t === 'belt').sort((p, q) => p.mot.i - q.mot.i).map(x => x.M); for (const u of stage.units) for (const x of u.members.map(i => stage.inst[i])) if (!x.mot && /^(timing_belt|alternator_belt|breather_hose|plug_wires|cam_cover_gasket)$/.test(x.id)) soft.push({ u, x, teeth, v: 0, base: null, off: null }); }
+  function bend() { let ch = false; for (const s of soft) { const v = lastA > 0 ? flexAt(s.u, lastA) : 0; if (v === s.v) continue; const att = s.x.src.position, P = att.array; if (!s.base) { s.base = P.slice(); s.off = bendOf(s.x.id, s.base, s.teeth); } if (!s.off) { s.v = v; continue; } const B = s.base, O = s.off; for (let i = 0; i < P.length; i++) P[i] = B[i] + O[i] * v; att.needsUpdate = true; s.v = v; ch = true; } return ch; }
+
+  let lastA = -1, lastOn = null, was = false, queue = null, wA = -2;
+  // A: teardown time, or -1 for no tools. dir: 'off' | 'on'. Call after stage.apply() and after the camera has moved. true = something changed
+  function update(A, dir, cam, w, h, right = 0, realA = stage.apart) {
+    const on = dir === 'on', units = stage.units; if (units.slots !== slotsOf) index(); if (units !== softFor) findSoft(); const bent = (lastA = realA, bend()); const moved = A !== wA || on !== lastOn; wA = A; lastOn = on;
+    if (moved) for (const m of all) m.visible = false; let q = null;
+    if (A > 0 && slotsOf) { const si = min(slotsOf.length - 1, Math.floor(A)), L = slotsOf[si], secs = stage.seconds(si); // the slot at work; between two, the nearer one
+      let best = 1e9; for (let i = 0; i < L.length; i++) { const s = L[i], d = A < s.a ? (s.a - A) * secs : A > s.b ? (A - s.b) * secs : 0; if (d < best) { best = d; q = s; if (!d) break; } }
+      if (q && best > .9) q = null; if (q) { if (moved) place(q, A, on, secs); label(q, L, A, on, secs, best, cam, w, h, right); } }
+    if (!q && shown) { sign.style.visibility = 'hidden'; shown = false; } const vis = socket.visible, ch = bent || (moved && (vis || was)); was = vis; return ch; }
+  const grp = { n: 0 };
+  function label(q, L, A, on, secs, gap, cam, w, h, right) { let n = 0, done = 0; for (let i = 0; i < L.length; i++) { const s = L[i]; if (s.f.x.id !== q.f.x.id || s.f.af !== q.f.af || s.f.torque !== q.f.torque || s.back !== q.back || (on ? s.pass || s.k : s.k)) continue; n++; if (on ? A <= s.a : A >= s.b) done++; } grp.n = n; if (gap > .32 && !(on && done >= n && q.f.torque)) { if (shown) { sign.style.visibility = 'hidden'; shown = false; } return; } if (!q.f.af && !(on && q.f.torque)) { if (shown) { sign.style.visibility = 'hidden'; shown = false; } return; }
+    say(q, grp, on, on && !q.pass ? done : 0); frame(q.f, dA, dB); const T = q.f.af && socket.visible; if (T) dir2.copy(x1); dA.addScaledVector(dB, 34); p1.copy(dA).addScaledVector(T ? dir2 : dB, 60).project(cam); dA.project(cam); const lx = (p1.x - dA.x) * w > 0 ? -215 : 54, x = Math.round(min(w - right - 200, max(8, (dA.x * .5 + .5) * w + lx))), y = Math.round(min(h - 60, max(60, (.5 - dA.y * .5) * h + ((p1.y - dA.y) > .01 ? 26 : -78)))); if (dA.z > 1) return; if (x !== sx || y !== sy) { sx = x; sy = y; sign.style.transform = `translate(${x}px,${y}px)`; } if (!shown) { sign.style.visibility = 'visible'; shown = true; } }
+  // while nothing else happens: look for room for the next tool. One bolt per call, true while there is more to do
+  function warm() { if (!stage.units.slots) return false; if (stage.units.slots !== slotsOf) index(); const key = stage.direction; if (!queue || queue.dir !== key || queue.of !== slotsOf) queue = { dir: key, of: slotsOf, i: 0, all: slotsOf.flat() }; const q = queue.all[queue.i++]; if (!q) return false; const at = stage.apart; fitter.fit(q.f, q.a, key === 'on'); const nx = queue.all[queue.i]; if (nx && nx.si === q.si && nx.f !== q.f && q.f.af && nx.f.af === q.f.af) fitter.way(q.f, nx.f, q.b, shape(q.f)); return true; }
+  return { update, warm, fitter, group, get sign() { return sign; }, get visible() { return socket.visible; }, soft };
+}
