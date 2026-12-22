@@ -41,7 +41,7 @@ Valve lift 7.85 mm (a cam maker), piston compression height 31.90 mm (an afterma
 | Value | Used | Basis |
 |---|---|---|
 | Cam / crank pulley teeth | 46 / 23 | Counted in drawings and photos; could be one out |
-| Bore spacing | 85.5 +/-1.5 mm | Two photo measurements |
+| Bore spacing | 86 +/-1.5 mm | Four photo measurements |
 | Cam spacing | 152 mm (142-154) | Factory front views scaled on the pulley |
 | Included valve angle | about 50 degrees (38-54) | Section drawings; weak |
 | Crank to deck | 206.6 +/-1 mm | Throw + rod + compression height |
@@ -60,7 +60,7 @@ Most materials are inferred from normal practice.
 ## Conflicts
 1. **Snapped belt.** Reported non-interference by Wikipedia and in owner answers; unmarked in Mitchell's table and absent from an AERA/Gates list, both of which say they are incomplete. projectjdm.org calls it an interference engine. No factory statement and no measured piston-to-valve clearance was found.
 2. **Block height 221.5 mm.** Some sources call it deck height. It cannot be crank to deck, which would need a 46.8 mm compression height. A factory rear view scales to 221 mm from deck to sump rail.
-3. **Bore spacing** 85.5 (photos) against 87 mm (drawing). **Cam spacing** 152 (drawings) against 142-149 mm (photos).
+3. **Bore spacing** 85.5 to 86 (photos) against 87 mm (drawing). **Cam spacing** 152 (drawings) against 142-149 mm (photos).
 4. **Crank timing pulley bolt** 108-118 N m in the factory manual. The often quoted 157-167 belongs to the later long-nose crank: a Mitchell article gives the low figure for 1986-91 and the high one for 1992-95. A popular video tutorial quotes the high figure without naming the crank.
 5. **Power** 116 hp (two US sources) against 115 hp (Wikipedia).
 6. **Exhaust valve** B660-12-121 in the 1990 catalogue; current sellers list B695-12-121B or BJ01-12-121.
@@ -109,10 +109,10 @@ Lifter diameter and height, piston crown relief depth, deck clearance and valve 
 ## Weakest parts
 Worst first. Each part card carries its own rating.
 1. **Inside passages.** Water jacket, oil galleries, port shapes and the sump's inner form have no reference. They are plausible filler. The oil and coolant overlays show the order of flow, not the real paths.
-2. **Shapes in general.** No part's shape is verified: 72 are inferred from drawings and photos, 94 are invented to some degree, and 56 of those are pure filler (gaskets, thermostat, seal plate, oil pump cover, engine mount rubbers and others).
+2. **Shapes in general.** No part's shape is verified: 117 are inferred from drawings, photos and printed sizes, 49 are invented to some degree. Of those, 31 have no measured size at all and 18 were judged by eye from a figure or photo. The largest are the three timing covers, the alternator strap, the thermostat case and housing, the mount brackets and the starter brackets. The page "About", under "Still open", lists them all.
 3. **Piston crown, lifter size and deck clearance.** Not found. The 1.79 mm valve gap and the 9.31:1 ratio in the tests describe the model, not a real engine. Whether a snapped belt bends valves stays unproven.
-4. **Heat shield and exhaust.** Outline from a drawing, depth from one photo, possibly of two different shields. Good to about 10 mm at the top, less certain below the hand mark.
-5. **Positions of bolted-on parts.** Scaled from line drawings, good to 10-20 mm. Photos put the coil bracket's mount about 30 mm away from where the model has it, and the top front of the head about 8 mm further forward.
+4. **Heat shield and exhaust manifold.** Both follow photos of genuine parts with later numbers (manifold 450B, shield 380D). The 1990 US numbers are 450A and 380A. No difference in shape was found, and none was ruled out. The depth of the shield between its bolts is by eye.
+5. **Positions of bolted-on parts.** Scaled from line drawings, good to 10-20 mm. The starter's place is good to about 8 mm. The water pump is shorter than the 105 mm one maker prints, because its hub has to stand in the belt plane. Which way round the engine mount rubbers sit is a guess.
 6. **Bolt sizes.** Most are decoded from Mazda part numbers. None was found for the main cap, cam cap, rod, flywheel and crank bolts. Two printed torques are high for the decoded thread, so one of the two may be wrong: the power steering bracket (37-52 N m on M8, where the manual usually gives M8 19-25) and the cam pulley bolts (49-61 N m on M10, usually 37-52). The page shows the printed torque.
 7. **How parts come off.** The order is the manual's. The exact path of the timing covers, seal plate, water pump pulley and the two hidden exhaust nuts is chosen so that nothing collides.
 8. **Open looks.** Raised or recessed cam cover lettering (conflict 11), round or square throttle position sensor (conflict 17).

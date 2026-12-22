@@ -14,7 +14,7 @@ export const inst = { value: null }; // the table of pool.js: place, flags and t
 export const shared = {
   uInst: inst,
   uCol: { value: NAMES.map(n => lin(LOOK[n][0])) }, uSurf: { value: NAMES.map(n => new THREE.Vector4(...LOOK[n].slice(1))) },
-  uCut: { value: new THREE.Vector4(0, 0, 1, 0) }, uCutOn: { value: 0 }, uSect: { value: FAMILY.map(f => lin(SECTION[f])) },
+  uCut: { value: new THREE.Vector4(0, 0, 1, 0) }, uCutOn: { value: 0 }, uTick: { value: 0 }, uSect: { value: FAMILY.map(f => lin(SECTION[f])) },
   uCapLight: { value: new THREE.Vector3(1, 1, 1) }, uSel: { value: lin('#a3202b') }, uPx: { value: 1 }, uTint: { value: .2 }, uGhost: { value: 1 }, uGhostCol: { value: lin('#31465c') }, uGhostA: { value: new THREE.Vector2(.10, .46) }, uDetail: { value: 1 },
 };
 // What the graphics chip can do, asked once per context (after a lost one the page starts again, so this runs again too).
@@ -49,8 +49,8 @@ const FRAG_LOAD = `${VARS} uniform highp sampler2D uInst; uniform vec3 uCol[${N}
   void loadLook() { int k = int(vWho.y + .5); vLook = vec4(uCol[k], vWho.y); vSurf = uSurf[k]; if (vWho.x < -.5) { vTint = vec4(0.); vFlag = vec4(0., 0., .157, vWho.z); } else { vFlag = texelFetch(uInst, cell(3), 0); vTint = texelFetch(uInst, cell(4), 0); } }
   vec3 toWorld(vec3 g) { return vWho.x < -.5 ? g : vec3(dot(texelFetch(uInst, cell(0), 0).xyz, g), dot(texelFetch(uInst, cell(1), 0).xyz, g), dot(texelFetch(uInst, cell(2), 0).xyz, g)); }`;
 // Any `discard` in a shader stops the chip from sorting out hidden pixels early, also where it never happens. So only what is cut or fading is drawn with one.
-const CUTS = `if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;`, FADES = `if (vFlag.w < .996 && vFlag.w <= fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) * .99 + .004) discard;`;
-const FRAG_PARS = `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn; uniform vec3 uSect[${FAMILY.length}]; uniform vec3 uCapLight; uniform vec3 uSel; uniform float uDetail, uTint;
+const CUTS = `if (uCutOn > .5 && vFlag.y > .5 && dot(vWPos, uCut.xyz) > uCut.w) discard;`, FADES = `if (vFlag.w < .996 && vFlag.w <= fract(52.9829189 * fract(dot(gl_FragCoord.xy + uTick, vec2(.06711056, .00583715)))) * .99 + .004) discard;`;
+const FRAG_PARS = `${FRAG_LOAD} uniform vec4 uCut; uniform float uCutOn, uTick; uniform vec3 uSect[${FAMILY.length}]; uniform vec3 uCapLight; uniform vec3 uSel; uniform float uDetail, uTint;
   float h31(vec3 p) { p = fract(p * vec3(.1031, .1030, .0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); }
   // value noise with its gradient (value in w)
   vec4 vnoise(vec3 x) { vec3 i = floor(x), f = x - i, u = f * f * (3. - 2. * f), du = 6. * f * (1. - f);

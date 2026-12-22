@@ -72,3 +72,11 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - New shell: grouped pages, one search, addresses (`#/step/<id>`, `#/part/<id>@<engine>`, `#/<page>/<item>`), light and dark, works without WebGL (`?flat`).
 - `more.json` (other engines, swaps, tuning) -> `src/app/more.js` (logic) -> `versions.js` (switch, card note) and `views/{compare,swaps,tuning}.js`. Rebuild with `node tools/build-more.mjs`.
 - Cylinder spacing 85.5 -> 86 (four photo measurements). Later size changes come from `research/fixes_*.json`, which go over `overrides.json`.
+- Shapes: 94 invented at the start of this round, 49 now, 31 of them without any measured size. Most gains came from maker photos with printed sizes. Left: SOURCES.md, "Weakest parts", and the page About, "Still open".
+- One owner per setting. `S` in main.js holds every choice; bars, pages and address only show it. Each mode remembers its own settings (`kept`). A page that needs another mode borrows it and gives everything back (`lend`). Tests: `tests/page-settings.test.mjs`.
+- `app.goTo(step)` is for links into the guide: it keeps the direction and offers the way back. `app.goStep` belongs to the guide itself.
+- Camera while a step plays (`framing.js`): close to the first bolt of a row, then back for the rest. Work done four times over is watched at cylinder 1 only. Tests: `tests/page-guide.test.mjs`.
+- Quality while moving: soft shadows and corner shading go first, pixels last and never under three quarters each way.
+- Speed: one draw call per kind of surface (68 -> 11 in orbit), light baked into the page, shapes packed without rounding (page 16.9 -> 12.2 MB).
+- `src/jobs.mjs`: NEEDS is measured by `tools/step-needs.mjs`; FIXES holds what the manual says otherwise, each with its page. Regenerate NEEDS after a change of shape, then run `tests/view-jobs.test.mjs`: a new failure there is either a wrong shape or a missing entry in FIXES.
+- Page tests share one graphics chip. More than two or three at once run into their time limits without a real fault.

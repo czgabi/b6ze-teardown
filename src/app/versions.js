@@ -18,7 +18,7 @@ export function makeSwitch(app, R, brand) {
   const h = el('h1'), p = el('p'), b = btn([h, p, icon('down')], () => {}, { class: 'engineb', title: 'Choose another MX-5 engine and see what is different' }), rows = [...R.engines.values()].map(e => { const n = R.count(BASE, e.id), d = n.shape + n.number + n.gone + n.added, x = btn([el('span', {}, el('b', {}, `${e.codes[0]}  ${SHORT[e.id][0]}`), ` ${SHORT[e.id][1]}`), el('small', {}, e.id === BASE ? 'The engine of this model: its shapes, torques and steps' : d ? `${d} parts recorded as different${n.none > 40 ? `, ${n.none} not known` : ''}` : 'Hardly any part numbers known')], () => app.setEngine(e.id), { role: 'menuitemradio' }); x.e = e.id; return x; });
   const cmp = btn('Compare two engines side by side', () => app.openView('compare'), { class: 'cmp' });
   fill(brand, pop(b, el('div', { class: 'menu engines', role: 'menu', 'aria-label': 'Engine' }, rows, app.pages?.has('compare') !== false && cmp)));
-  return { sync() { const e = R.engines.get(app.S.engine); h.textContent = e.codes[0]; p.textContent = `MX-5 ${SHORT[e.id].join(', ')}`; b.classList.toggle('other', e.id !== BASE); for (const x of rows) x.setAttribute('aria-checked', String(x.e === e.id)); } };
+  return { sync() { const e = R.engines.get(app.S.engine); h.textContent = e.codes[0]; p.textContent = `MX-5 ${SHORT[e.id].join(', ')}`; h.dataset.s = SHORT[e.id][0]; b.classList.toggle('other', e.id !== BASE); for (const x of rows) x.setAttribute('aria-checked', String(x.e === e.id)); } };
 }
 // on the part card: what this part is on the engine that is switched on, and otherwise how far it is shared
 export function engineNote(app, id) { const R = app.more, { proof } = kit(R), S = app.S; if (!R) return null;
