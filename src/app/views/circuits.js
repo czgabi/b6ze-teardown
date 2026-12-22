@@ -26,7 +26,7 @@ export function diagrams(flows) {
       ['jets', 'Oil jets', [4, 4], [3, 4], 'oil_jets', 7, say('oil', 7), ['oil_jet_count']],
       ['pistons', 'Pistons', [4, 5], [3, 5], 'pistons', null, [['Sprayed from below by the jets.', V]]],
       ['riser', 'Riser to the head', [2, 1.6], [0, 1.7], 'cylinder_block', 8, say('oil', 8)],
-      ['head', 'Two galleries in the head', [3, 0, 2.9], [1.5, 0, 4], 'cylinder_head', 9, say('oil', 9)],
+      ['head', 'Galleries in the head', [3, 0, 2.9], [1.5, 0, 4], 'cylinder_head', 9, say('oil', 9)],
       ['cams', 'Cam journals', [3, 1], [1, 1], 'intake_camshaft', null, [['Fed from the galleries in the head.', V]], ['cam_journal_oil_clearance']],
       ['lifters', 'Hydraulic lifters', [4, 1], [2, 1], 'hydraulic_lifters', null, [['Fed from the galleries in the head.', V]], ['valve_actuation', 'hla_to_head_clearance']],
       ['drain', 'Drain back', [5, 3], [3, 2], 'cylinder_block', 10, say('oil', 10)] ],

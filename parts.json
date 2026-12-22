@@ -17477,7 +17477,7 @@
      "Whether the cover gasket must be new is not stated in the fitting text."
     ],
     "disassemble": {
-     "text": "Remove the coil, leads and spark plugs, then the cover.",
+     "text": "With the coil, leads and spark plugs off, undo the bolts and lift the cover.",
      "page": "B-12",
      "leaf": 38,
      "confidence": "INFERRED",
