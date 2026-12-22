@@ -1,0 +1,3676 @@
+{
+ "checked": "2026-12-22",
+ "source": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+ "pages_opened": [
+  32,
+  34,
+  36,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  120,
+  121,
+  122,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  137,
+  138,
+  142,
+  237,
+  238,
+  241,
+  242,
+  244,
+  255,
+  256,
+  257,
+  277,
+  279,
+  280,
+  282,
+  296,
+  299,
+  302,
+  303,
+  304,
+  305,
+  307
+ ],
+ "claims": [
+  {
+   "step": "heat_shield",
+   "text": "Remove the bolts and lift the shield off the exhaust manifold. It is the first part off on this side.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-34 (leaf 60); INFERRED is the right mark."
+  },
+  {
+   "step": "heat_shield",
+   "text": "Fit the shield over the manifold and tighten to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109)."
+  },
+  {
+   "step": "exhaust",
+   "text": "Remove the nuts and take the manifold off with its two gaskets. The factory order leaves the oxygen sensor in the manifold.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-34 (leaf 60); INFERRED is the right mark."
+  },
+  {
+   "step": "exhaust",
+   "text": "Clean the joint face.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109), B-34 (leaf 60), F-139 (leaf 282), B-16 (leaf 42)."
+  },
+  {
+   "step": "exhaust",
+   "text": "Fit new gaskets and the manifold, and tighten the nuts to 38-46 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109), B-34 (leaf 60), F-139 (leaf 282), B-16 (leaf 42)."
+  },
+  {
+   "step": "exhaust",
+   "text": "If the oxygen sensor was out, tighten it to 29-49 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109), B-34 (leaf 60), F-139 (leaf 282), B-16 (leaf 42)."
+  },
+  {
+   "step": "exhaust",
+   "text": "On the car, join the front pipe with a new gasket, 31-46 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109), B-34 (leaf 60), F-139 (leaf 282), B-16 (leaf 42)."
+  },
+  {
+   "step": "exhaust",
+   "text": "Unplug the oxygen sensor before removing it.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-139 (leaf 282)."
+  },
+  {
+   "step": "exhaust",
+   "text": "New manifold gaskets. The drawing shows two, one on the other.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-34 (leaf 60)."
+  },
+  {
+   "step": "exhaust",
+   "text": "Manifold face distortion on the head",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): limit 0.15 max mm."
+  },
+  {
+   "step": "water_side",
+   "text": "Undo the bypass pipe where it is held near the exhaust manifold and pull it out of its O-ring. The water inlet pipe comes off after the A/C compressor bracket.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-34 (leaf 60); INFERRED is the right mark."
+  },
+  {
+   "step": "water_side",
+   "text": "Clean the joint face, fit a new gasket and the water inlet pipe, and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109), B-82 (leaf 108)."
+  },
+  {
+   "step": "water_side",
+   "text": "Wet a new O-ring with coolant and push the bypass pipe in.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "B-83 text says coolant. The drawing on B-82 (leaf 108) shows an oil symbol at the same O-ring; the manual contradicts itself, the text is followed."
+  },
+  {
+   "step": "water_side",
+   "text": "Tighten the bypass pipe fastener to 38-46 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-83 (leaf 109), B-82 (leaf 108)."
+  },
+  {
+   "step": "water_side",
+   "text": "New O-ring on the bypass pipe and new inlet pipe gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-83 (leaf 109)."
+  },
+  {
+   "step": "water_side",
+   "text": "The bypass pipe shares an exhaust manifold stud, so that nut holds both.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "B-18 calls it an exhaust manifold nut; the drawing on B-82 (leaf 108) shows a bolt there. Rightly marked INFERRED. Same torque either way: 38-46 N m."
+  },
+  {
+   "step": "water_side",
+   "text": "The A/C compressor bracket uses two torques: 19-25 N·m for the small bolt, 37-52 N·m for the others.",
+   "verdict": "corrected",
+   "kind": "gotcha",
+   "note": "B-83 marks one bolt A (19-25) and four bolts B (37-52). It never calls A small; B-82 draws the 19-25 bolt as the longer one.",
+   "text_new": "The A/C compressor bracket uses two torques: 19-25 N·m for the single bolt at its front edge (A on the page), 37-52 N·m for the other four (B)."
+  },
+  {
+   "step": "mount_left",
+   "text": "Remove the three bolts and take the mount off the exhaust side of the block.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-34 (leaf 60); INFERRED is the right mark."
+  },
+  {
+   "step": "mount_left",
+   "text": "Fit the mount and tighten to 36-54 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-82 (leaf 108)."
+  },
+  {
+   "step": "mount_left",
+   "text": "When the engine goes back in, fit the mount nuts loosely first, then tighten to 57-78 N·m.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "B-85 prints the loose fitting; B-86 (leaf 112) prints 57-78 N m, tightened after the power plant frame is installed.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "B-86",
+     "leaf": 112,
+     "says": "Engine mount nuts 57-78 N m, final tightening",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "ignition",
+   "text": "Pull the leads by their boots and unplug the coil connector, then remove the bolts and the coil.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on G-21 (leaf 304)."
+  },
+  {
+   "step": "ignition",
+   "text": "Fit the ignition coil and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-81 (leaf 107)."
+  },
+  {
+   "step": "ignition",
+   "text": "Connect the high-tension leads.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-81 (leaf 107)."
+  },
+  {
+   "step": "ignition",
+   "text": "Pull on the boot, never on the wire.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on G-20 (leaf 303)."
+  },
+  {
+   "step": "ignition",
+   "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the negative battery cable.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-12 (leaf 38)."
+  },
+  {
+   "step": "ignition",
+   "text": "Coil primary resistance at 20 °C",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-21 (leaf 304): standard 0.78-0.94 Ω."
+  },
+  {
+   "step": "ignition",
+   "text": "Coil secondary resistance at 20 °C",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-21 (leaf 304): standard 11.2-15.2 kΩ."
+  },
+  {
+   "step": "ignition",
+   "text": "Coil insulation resistance, 500 V",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-21 (leaf 304): limit 10 min MΩ."
+  },
+  {
+   "step": "ignition",
+   "text": "Lead resistance per 1 m",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-22 (leaf 305): standard 16 kΩ."
+  },
+  {
+   "step": "cas",
+   "text": "Unplug the sensor, remove its bolt and pull it out of the back of the head.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-37 (leaf 63); INFERRED is the right mark."
+  },
+  {
+   "step": "cas",
+   "text": "Grease a new O-ring and the drive blade.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Grease on the new O-ring and the blade is printed on B-81 (leaf 107) and F-134 (leaf 277). The drawings on B-78 and F-134 show an oil symbol; the text is followed."
+  },
+  {
+   "step": "cas",
+   "text": "Fit the sensor with its bolt loose and plug it in.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-19 (leaf 302), B-81 (leaf 107), B-8 (leaf 34)."
+  },
+  {
+   "step": "cas",
+   "text": "Warm the engine with all accessories off, connect a timing light and tachometer to IG-, then bridge TEN and GND in the diagnosis connector.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-19 (leaf 302), B-81 (leaf 107), B-8 (leaf 34)."
+  },
+  {
+   "step": "cas",
+   "text": "Idle at 850 ± 50 rpm and turn the sensor until the yellow mark reads 10 ± 1 degrees BTDC.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-19 (leaf 302), B-81 (leaf 107), B-8 (leaf 34)."
+  },
+  {
+   "step": "cas",
+   "text": "Tighten the bolt to 19-25 N·m and remove the bridge.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "19-25 N m on G-19 (leaf 302) and B-20. F-134 (leaf 277) prints 19-27 N m, 1.9-2.6 m-kg, 14-20 ft-lb: the m-kg figure matches 19-25, the ft-lb figure matches 19-27, so that page disagrees with itself. Three other pages print 19-25."
+  },
+  {
+   "step": "cas",
+   "text": "Do not ground the blue 1-pin power connector; that blows the 20 A wiper fuse.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on G-19 (leaf 302)."
+  },
+  {
+   "step": "cas",
+   "text": "Take great care at the diagnosis connector: a wrong connection causes a malfunction.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on G-19 (leaf 302)."
+  },
+  {
+   "step": "cas",
+   "text": "Fit a new O-ring.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-81 (leaf 107)."
+  },
+  {
+   "step": "cas",
+   "text": "Mark the sensor position before you loosen it, so the first start is close to correct timing.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Basis checked on G-19 (leaf 302); INFERRED is the right mark."
+  },
+  {
+   "step": "cas",
+   "text": "Ignition timing at idle, TEN grounded",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-19 (leaf 302): standard 10 ± 1 degrees BTDC."
+  },
+  {
+   "step": "cas",
+   "text": "Idle speed",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-19 (leaf 302): standard 850 ± 50 rpm."
+  },
+  {
+   "step": "manifold_stay",
+   "text": "Remove the bolt at each end and take the bracket off.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-37 (leaf 63); INFERRED is the right mark."
+  },
+  {
+   "step": "manifold_stay",
+   "text": "Fit the bracket and tighten to 36-54 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-80 (leaf 106)."
+  },
+  {
+   "step": "intake",
+   "text": "Release the fuel pressure. On the car, take off the throttle body, air valve, vacuum hoses, throttle cable, fuel hoses, injector plugs, fuel rail with injectors, harness and bracket, then the manifold.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on F-95 (leaf 238)."
+  },
+  {
+   "step": "intake",
+   "text": "Clean the joint face.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-80 (leaf 106), B-19 (leaf 45)."
+  },
+  {
+   "step": "intake",
+   "text": "Fit a new gasket and the manifold, and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-80 (leaf 106), B-19 (leaf 45)."
+  },
+  {
+   "step": "intake",
+   "text": "Fit the bracket underneath, 36-54 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-80 (leaf 106), B-19 (leaf 45)."
+  },
+  {
+   "step": "intake",
+   "text": "On the car, set the throttle cable free play to 1-3 mm.",
+   "verdict": "corrected",
+   "kind": "assemble",
+   "note": "B-19 (leaf 45) prints deflection, not free play. Not applied by merge-guide: change by hand.",
+   "text_new": "On the car, set the throttle cable deflection to 1-3 mm."
+  },
+  {
+   "step": "intake",
+   "text": "Release the fuel pressure first: with the engine running, unplug the circuit opening relay, let the engine stall, switch off and plug the relay back in.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-101 (leaf 244)."
+  },
+  {
+   "step": "intake",
+   "text": "Hold a rag over the fuel hose as you pull it off, then plug the hoses.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-17 (leaf 43)."
+  },
+  {
+   "step": "intake",
+   "text": "New manifold gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-80 (leaf 106)."
+  },
+  {
+   "step": "intake",
+   "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-101 (leaf 244)."
+  },
+  {
+   "step": "intake",
+   "text": "Manifold face distortion on the head",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): limit 0.15 max mm."
+  },
+  {
+   "step": "intake",
+   "text": "Throttle cable deflection",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-19 (leaf 45): standard 1-3 mm."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Drain some coolant before taking the water hoses off. Unplug the idle valve and throttle sensor, then unbolt the throttle body. The air valve is unbolted separately.",
+   "verdict": "corrected",
+   "kind": "disassemble",
+   "note": "F-94 and F-98 print drain the engine coolant, not some of it. F-98 (leaf 241) prints the separate air valve removal. Not applied by merge-guide: change by hand.",
+   "text_new": "Drain the engine coolant before taking the water hoses off. Unplug the idle valve and throttle sensor, then unbolt the throttle body. The air valve is unbolted separately.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "F-98",
+     "leaf": 241,
+     "says": "Drain the engine coolant before disconnecting the water hoses; then remove the air valve from the intake manifold",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Fit a new gasket and the throttle body, and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-137 (leaf 280), F-94 (leaf 237), F-99 (leaf 242)."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Fit the air valve with a new gasket, 4.9-7.8 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-137 (leaf 280), F-94 (leaf 237), F-99 (leaf 242)."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "If the throttle sensor was moved, set it: loosen the two screws, turn it about 30 degrees clockwise, then back until continuity just appears with a 0.4 mm feeler at the stop. With 0.7 mm there must be none.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-137 (leaf 280), F-94 (leaf 237), F-99 (leaf 242)."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Tighten the sensor screws to 1.6-2.4 N·m without moving it, work the throttle a few times and check again.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-137 (leaf 280), F-94 (leaf 237), F-99 (leaf 242)."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Do not clean off the thin sealing coat on the throttle valve and bore.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-94 (leaf 237)."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "New gaskets for the throttle body, air valve and idle valve.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Basis checked on F-99 (leaf 242); INFERRED is the right mark."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Idle valve resistance at 20 °C",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-99 (leaf 242): standard 12 ± 1 Ω."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Throttle sensor IDL-TL with 0.4 mm feeler",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-137 (leaf 280): standard continuity."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Throttle sensor IDL-TL with 0.7 mm feeler",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-137 (leaf 280): standard no continuity."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Throttle sensor POW-TL, wide open",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-137 (leaf 280): standard continuity."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Air valve tightening torque",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-99 (leaf 242): standard 4.9-7.8 N·m."
+  },
+  {
+   "step": "throttle_strip",
+   "text": "Idle valve tightening torque",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-99 (leaf 242): standard 2.8-4.0 N·m."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "With the fuel pressure released, unplug the injectors and take off the fuel rail with its regulator. Then lift out the grommets, injectors and insulators.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on F-113 (leaf 256)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Fit new O-rings to the injectors and wet them with a little clean engine oil.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-114 (leaf 257), F-112 (leaf 255)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Fit the injectors with new insulators; the O-rings must not twist or pinch.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-114 (leaf 257), F-112 (leaf 255)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Fit the fuel rail and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-114 (leaf 257), F-112 (leaf 255)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "If the regulator was off, fit a new O-ring and tighten its bolts to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with F-114 (leaf 257), F-112 (leaf 255)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Release the fuel pressure first: with the engine running, unplug the circuit opening relay, let the engine stall, switch off and plug the relay back in.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-101 (leaf 244)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "New injector O-rings and new insulators.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-114 (leaf 257)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Before starting, build up fuel pressure: bridge F/P and GND in the diagnosis connector, ignition on for about 10 seconds, look for leaks, ignition off, remove the bridge.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-101 (leaf 244)."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Injector resistance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-112 (leaf 255): standard 12-16 Ω."
+  },
+  {
+   "step": "fuel_strip",
+   "text": "Injector leak test",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-113 (leaf 256): standard no leak, limit 1 drop after 1 minute is acceptable."
+  },
+  {
+   "step": "alternator",
+   "text": "Slacken the two alternator bolts, back off the adjusting bolt and slip the belt off. Then take the bolts out and remove the alternator.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on G-16 (leaf 299); INFERRED is the right mark."
+  },
+  {
+   "step": "alternator",
+   "text": "Fit the alternator bracket, 36-54 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-16 (leaf 299), B-80 (leaf 106), B-6 (leaf 32)."
+  },
+  {
+   "step": "alternator",
+   "text": "Fit the alternator with its bolts loose, then the belt.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-16 (leaf 299), B-80 (leaf 106), B-6 (leaf 32)."
+  },
+  {
+   "step": "alternator",
+   "text": "Turn the adjusting bolt until the belt deflection is right at 98 N.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-16 (leaf 299), B-80 (leaf 106), B-6 (leaf 32)."
+  },
+  {
+   "step": "alternator",
+   "text": "Tighten the upper (adjuster) bolt to 19-25 N·m and the lower bolt to 37-52 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with G-16 (leaf 299), B-80 (leaf 106), B-6 (leaf 32)."
+  },
+  {
+   "step": "alternator",
+   "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the negative battery cable.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-12 (leaf 38)."
+  },
+  {
+   "step": "alternator",
+   "text": "Set a new belt to the middle of the new-belt range.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on G-16 (leaf 299)."
+  },
+  {
+   "step": "alternator",
+   "text": "Belt deflection at 98 N, new belt",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-6 (leaf 32): standard 8.0-9.0 mm."
+  },
+  {
+   "step": "alternator",
+   "text": "Belt deflection at 98 N, used belt",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-6 (leaf 32): standard 9.0-10.0 mm."
+  },
+  {
+   "step": "alternator",
+   "text": "Belt tension, new belt",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-16 (leaf 299): standard 491-589 N."
+  },
+  {
+   "step": "alternator",
+   "text": "Belt tension, used belt",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-16 (leaf 299): standard 422-491 N."
+  },
+  {
+   "step": "mount_right",
+   "text": "Remove the three bolts and take the mount off the intake side of the block.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-37 (leaf 63); INFERRED is the right mark."
+  },
+  {
+   "step": "mount_right",
+   "text": "Fit the mount and tighten to 36-54 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-80 (leaf 106)."
+  },
+  {
+   "step": "mount_right",
+   "text": "When the engine goes back in, fit the mount nuts loosely first, then tighten to 57-78 N·m.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "B-85 prints the loose fitting; B-86 (leaf 112) prints 57-78 N m, tightened after the power plant frame is installed.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "B-86",
+     "leaf": 112,
+     "says": "Engine mount nuts 57-78 N m, final tightening",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "oil_filter",
+   "text": "Drain the engine oil, then take off the filter and the oil pressure sender.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-37 (leaf 63); INFERRED is the right mark."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Clean the filter seat on the engine.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Oil the rubber seal of the new filter and screw it on by hand until the seal touches.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Turn it a further 1 and 1/6 turn with a filter wrench.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Fit the pressure sender, 12-18 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Fit the drain plug with a new gasket, 29-41 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "New drain plug gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "After filling with oil, run the engine, look for leaks and check the oil level again.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on D-5 (leaf 121)."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Oil pressure at 1000 rpm, warm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-4 (leaf 120): standard 196-294 kPa."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Oil pressure at 3000 rpm, warm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-4 (leaf 120): standard 294-392 kPa."
+  },
+  {
+   "step": "oil_filter",
+   "text": "Oil filter capacity",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-5 (leaf 121): standard 0.17 L."
+  },
+  {
+   "step": "starter",
+   "text": "Disconnect the negative battery cable, then the wiring and the starter bracket. Raise the front of the car on stands, remove the bolts and take the starter out.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on G-24 (leaf 307)."
+  },
+  {
+   "step": "starter",
+   "text": "Bolt the starter to the transmission housing, 37-52 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-84 (leaf 110)."
+  },
+  {
+   "step": "starter",
+   "text": "Then tighten the bracket bolt, 37-52 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-84 (leaf 110)."
+  },
+  {
+   "step": "starter",
+   "text": "Reconnect the wiring and the battery.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-84 (leaf 110)."
+  },
+  {
+   "step": "starter",
+   "text": "Disconnect the battery before touching the starter wiring.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on G-24 (leaf 307)."
+  },
+  {
+   "step": "rear_water",
+   "text": "Remove the temperature sensor and unbolt the water outlet from the back of the head.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-37 (leaf 63); INFERRED is the right mark."
+  },
+  {
+   "step": "rear_water",
+   "text": "Clean the joint face.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), F-136 (leaf 279)."
+  },
+  {
+   "step": "rear_water",
+   "text": "Fit a new gasket and the outlet, and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), F-136 (leaf 279)."
+  },
+  {
+   "step": "rear_water",
+   "text": "Fit the temperature sensor with a new washer, 25-29 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105), F-136 (leaf 279)."
+  },
+  {
+   "step": "rear_water",
+   "text": "New outlet gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-79 (leaf 105)."
+  },
+  {
+   "step": "rear_water",
+   "text": "New washer under the temperature sensor.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on F-136 (leaf 279)."
+  },
+  {
+   "step": "rear_water",
+   "text": "Temperature sensor at -20 °C",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-136 (leaf 279): standard 14.6-17.8 kΩ."
+  },
+  {
+   "step": "rear_water",
+   "text": "Temperature sensor at 20 °C",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-136 (leaf 279): standard 2.2-2.7 kΩ."
+  },
+  {
+   "step": "rear_water",
+   "text": "Temperature sensor at 80 °C",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on F-136 (leaf 279): standard 0.29-0.35 kΩ."
+  },
+  {
+   "step": "plugs",
+   "text": "Pull the leads by their boots and unscrew the plugs. Then pull out the dipstick, undo the nut on its pipe bracket and pull the pipe out of the oil pan.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on G-20 (leaf 303); INFERRED is the right mark."
+  },
+  {
+   "step": "plugs",
+   "text": "Put anti-seize or molybdenum lubricant on the plug threads and tighten to 15-23 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105)."
+  },
+  {
+   "step": "plugs",
+   "text": "Oil a new O-ring, push the dipstick pipe into the oil pan and tighten the bracket nut to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105)."
+  },
+  {
+   "step": "plugs",
+   "text": "Put the dipstick back.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-79 (leaf 105)."
+  },
+  {
+   "step": "plugs",
+   "text": "New O-ring on the dipstick pipe.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-79 (leaf 105)."
+  },
+  {
+   "step": "plugs",
+   "text": "Look at the plug insulator, electrodes, carbon deposits and gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on G-20 (leaf 303)."
+  },
+  {
+   "step": "plugs",
+   "text": "Spark plug gap",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on G-20 (leaf 303): standard 1.0-1.1 mm."
+  },
+  {
+   "step": "plugs",
+   "text": "Compression at 300 rpm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-10 (leaf 36): standard 1324, limit 932 min, 196 max difference between cylinders kPa."
+  },
+  {
+   "step": "hangers",
+   "text": "Unbolt the front and rear engine hangers.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-37 (leaf 63); INFERRED is the right mark."
+  },
+  {
+   "step": "hangers",
+   "text": "Fit the front hanger on the exhaust side and the rear hanger on the intake side.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-78 (leaf 104)."
+  },
+  {
+   "step": "hangers",
+   "text": "Tighten to 37-52 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-78 (leaf 104)."
+  },
+  {
+   "step": "pump_pulley",
+   "text": "Remove the drive belts, then the bolts and the water pump pulley.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-12 (leaf 38); INFERRED is the right mark."
+  },
+  {
+   "step": "pump_pulley",
+   "text": "Fit the pulley and tighten to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103)."
+  },
+  {
+   "step": "pump_pulley",
+   "text": "Fit and tension the drive belts.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103)."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Hold the flywheel with the special tool and remove the small bolts. Take off the plate, the pulley, the outer belt guide plate and the inner belt guide plate, in that order.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-39 (leaf 65)."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Fit the inner guide plate the right way round, as drawn on the page.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103), B-15 (leaf 41)."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Add the outer guide plate, the pulley and the plate.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103), B-15 (leaf 41)."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Tighten the bolts to 12-17 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103), B-15 (leaf 41)."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "Take the holding tool off the flywheel.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103), B-15 (leaf 41)."
+  },
+  {
+   "step": "crank_pulley",
+   "text": "The inner guide plate only fits correctly one way. Follow the profile drawing on the page.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-77 (leaf 103)."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Remove the coil, leads and spark plugs, then the cover.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-12 (leaf 38); INFERRED is the right mark."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Put silicone sealant on the six spots shown: both sides of each front camshaft cap, and both sides of the crank angle sensor housing at the rear.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103), B-15 (leaf 41)."
+  },
+  {
+   "step": "cam_cover",
+   "text": "Fit the cover and tighten to 4.9-8.8 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-77 (leaf 103), B-15 (leaf 41)."
+  },
+  {
+   "step": "cam_cover",
+   "text": "The gasket alone is not enough: six spots need silicone.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-77 (leaf 103)."
+  },
+  {
+   "step": "belt_covers",
+   "text": "Take the covers off from the top down: upper, middle, lower.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-12 (leaf 38); INFERRED is the right mark."
+  },
+  {
+   "step": "belt_covers",
+   "text": "Fit the lower cover, then the middle, then the upper.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102)."
+  },
+  {
+   "step": "belt_covers",
+   "text": "Tighten the bolts to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102)."
+  },
+  {
+   "step": "belt_covers",
+   "text": "The ignition timing scale is on the lower cover.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "G-19 says only timing belt cover; B-8 (leaf 34) names the lower cover.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "B-8",
+     "leaf": 34,
+     "says": "Names the lower timing belt cover for the timing mark",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "timing_belt",
+   "text": "Turn the crankshaft until the timing marks line up and mark the belt's direction of travel. Slacken the tensioner lock bolt, hold the tensioner back with its spring fully stretched, then take the belt off.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-13 (leaf 39)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Line up the mark on the crank timing pulley with the timing mark on the oil pump body.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Line up the camshaft pulleys with the marks on the seal plate: the E mark on the intake pulley, the I mark on the exhaust pulley.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Fit the belt with no slack on the idler side or between the two camshaft pulleys, following the direction arrow you made.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Turn the crankshaft two turns clockwise back to the timing mark and check both camshaft marks. If they are off, take the belt off and start again from fitting the tensioner.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Turn the crankshaft 1 and 5/6 turns clockwise to the tension set mark, about 60 degrees before the timing mark.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Slacken the tensioner lock bolt so the spring tensions the belt, then tighten it to 37-52 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Turn the crankshaft 2 and 1/6 turns clockwise and check that all marks line up.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Press midway between the camshaft pulleys with 98 N (10 kg). The belt should give 9.0-11.5 mm; if not, repeat from slackening the lock bolt.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-76 (leaf 102), B-75 (leaf 101), B-13 (leaf 39), B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Never turn the crankshaft counterclockwise during this job.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "The letters look swapped: for belt timing the intake pulley uses its E mark and the exhaust pulley its I mark.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-14 (leaf 40)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Never twist the belt, turn it inside out or bend it tighter than 25 mm, and keep oil and grease off it.",
+   "verdict": "corrected",
+   "kind": "gotcha",
+   "note": "B-59: the drawing measures 25 mm across the loop, not as a radius, and the caution is against forceful twisting.",
+   "text_new": "Never forcefully twist the belt, turn it inside out or bend it into a loop less than 25 mm across, and keep oil and grease off it."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Protect the tensioner with a rag while you hold it back.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-39 (leaf 65)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "On the car, get the radio code and deactivate the audio anti-theft before disconnecting the battery, and drain the coolant.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-12 (leaf 38)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Replace the belt if there is any oil or grease on it, or if it is worn, peeling, cracked or hardened.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-59 (leaf 85)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "After refitting on the car, fill the coolant, check for leaks and check the ignition timing.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-15 (leaf 41)."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Belt deflection midway between camshaft pulleys at 98 N",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-76 (leaf 102): standard 9.0-11.5 mm."
+  },
+  {
+   "step": "timing_belt",
+   "text": "Smallest bend of the belt",
+   "verdict": "corrected",
+   "kind": "check",
+   "note": "25 mm min is right (B-59, leaf 85) but it is measured across the loop, not a radius. Not applied by merge-guide: change by hand.",
+   "text_new": "Smallest loop of the belt, measured across"
+  },
+  {
+   "step": "tensioner",
+   "text": "With the belt off, remove the tensioner with its spring, then the idler.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-38 (leaf 64)."
+  },
+  {
+   "step": "tensioner",
+   "text": "Fit the idler and tighten to 37-52 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-75 (leaf 101)."
+  },
+  {
+   "step": "tensioner",
+   "text": "Fit the tensioner and its spring.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-75 (leaf 101)."
+  },
+  {
+   "step": "tensioner",
+   "text": "Hold the tensioner with its spring fully stretched until the belt is on; the lock bolt gets its final torque during belt tensioning.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-75 (leaf 101)."
+  },
+  {
+   "step": "tensioner",
+   "text": "Do not wash the tensioner or idler in cleaning fluid; wipe them with a soft rag and do not scratch them.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-59 (leaf 85)."
+  },
+  {
+   "step": "tensioner",
+   "text": "Turn each pulley by hand and check that it runs smoothly without noise.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-59 (leaf 85)."
+  },
+  {
+   "step": "tensioner",
+   "text": "Tensioner spring free length",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-59 (leaf 85): standard 58.8 mm."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Hold the flywheel with the special tool and remove the lock bolt. Take off the timing belt pulley, then its Woodruff key.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-39 (leaf 65)."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Fit the timing belt pulley.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-75 (leaf 101)."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Fit the Woodruff key with its tapered side toward the oil pump body.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Printed on B-75 (leaf 101) and again on D-10 (leaf 126): pulley first, then key, tapered side toward the oil pump body."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Hold the flywheel with the special tool turned round for tightening.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-75 (leaf 101)."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "Fit the lock bolt and tighten to 108-118 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-75 (leaf 101)."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "The key has a direction: tapered side toward the oil pump body.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-75 (leaf 101)."
+  },
+  {
+   "step": "crank_sprocket",
+   "text": "If the pulley is tight on the crankshaft, use a steering wheel puller.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-39 (leaf 65)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Hold the camshaft with a wrench on its cast hexagon and remove the pulley lock bolt, then the pulley.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-41 (leaf 67)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Turn the camshafts until their dowel pins point straight up.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-74 (leaf 100), B-73 (leaf 99)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Fit the pulleys so that the I mark points straight up on the intake side and the E mark straight up on the exhaust side.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-74 (leaf 100), B-73 (leaf 99)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Hold each camshaft with a wrench on its hexagon and tighten the bolt to 49-61 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-74 (leaf 100), B-73 (leaf 99)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Do not wash the pulleys in cleaning fluid and do not scratch them. Wipe with a soft rag.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-59 (leaf 85)."
+  },
+  {
+   "step": "cam_pulleys",
+   "text": "Each pulley carries both letters. For fitting, I is up on the intake and E on the exhaust; later, for belt timing, the other letter is used.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Basis checked on B-73 (leaf 99); INFERRED is the right mark."
+  },
+  {
+   "step": "camshafts",
+   "text": "Slacken the twenty cap bolts in the numbered order over two or three passes. Lift off the caps, take out the camshafts, then slide the oil seals off them.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-41 (leaf 67)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Oil the camshaft journals and bearings.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Lay the camshafts in the head. The one with the groove that drives the crank angle sensor is the intake camshaft.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Put silicone sealant on the shaded patches at the front edge of the head, either side of each front journal.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Fit the caps by their number and arrow.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Tighten the cap bolts in the numbered order, in two or three passes, to 11.3-14.2 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Oil the lip of each new seal, start it by hand, then tap it in evenly with a pipe until it is flush with the edge of the cap.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Keep the sealant off the camshaft journal surfaces.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-73 (leaf 99)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Measure the camshaft oil clearance with the hydraulic lifters out of the head.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-53 (leaf 79)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Fit new camshaft oil seals. Gaskets and oil seals are not to be reused.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-60 (leaf 86)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Oil clearance over the limit means replacing the cylinder head. End play over the limit means replacing the camshaft, the head, or both.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-54 (leaf 80)."
+  },
+  {
+   "step": "camshafts",
+   "text": "The caps are marked I or E with a number 2 to 5 and an arrow; the front caps carry only the letter.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-53 (leaf 79)."
+  },
+  {
+   "step": "camshafts",
+   "text": "Camshaft runout",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): limit 0.03 max mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Lobe height, intake",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): standard 40.888, limit 40.688 min mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Lobe height, exhaust",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): standard 40.889, limit 40.689 min mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Journal diameter",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-53 (leaf 79): standard 25.940-25.965 mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Journal out-of-round",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-53 (leaf 79): limit 0.05 max mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Journal oil clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-54 (leaf 80): standard 0.035-0.081, limit 0.15 max mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Camshaft end play",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-54 (leaf 80): standard 0.07-0.19, limit 0.20 max mm."
+  },
+  {
+   "step": "camshafts",
+   "text": "Oil seal outer diameter (pipe size guide)",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-73 (leaf 99): standard 48 mm."
+  },
+  {
+   "step": "lifters",
+   "text": "Mark each lifter with a felt pen so it can go back in the same bore, then lift them out.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-41 (leaf 67)."
+  },
+  {
+   "step": "lifters",
+   "text": "Oil the rubbing surfaces.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98)."
+  },
+  {
+   "step": "lifters",
+   "text": "Put reused lifters back in the bores they came from.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98)."
+  },
+  {
+   "step": "lifters",
+   "text": "Check that each one moves smoothly in its bore.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98)."
+  },
+  {
+   "step": "lifters",
+   "text": "Do not try to repair a lifter.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-54 (leaf 80)."
+  },
+  {
+   "step": "lifters",
+   "text": "Press the plunger by hand. If it moves, replace the lifter.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-54 (leaf 80)."
+  },
+  {
+   "step": "lifters",
+   "text": "Look at the rubbing surfaces for wear or damage.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-54 (leaf 80)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Take off the seal plate, then the thermostat housing.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-40 (leaf 66)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Clean the thermostat housing face, fit a new O-ring and tighten the housing to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Fit the seal plate and tighten to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Do not use an impact wrench on the thermoswitch. Fit it with a new O-ring wetted with coolant.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on E-13 (leaf 142)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "New O-ring for the thermostat housing.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-72 (leaf 98)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "New thermostat gasket, with the printed green face toward the thermostat.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on E-8 (leaf 137)."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Thermostat starts to open, main valve",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on E-8 (leaf 137): standard 86.5-89.5 °C."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Thermostat starts to open, sub valve",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on E-8 (leaf 137): standard 83.5-86.5 °C."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Thermostat fully open",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on E-8 (leaf 137): standard 100 °C."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Full lift, main valve",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on E-8 (leaf 137): limit 8.0 min mm."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Full lift, sub valve",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on E-8 (leaf 137): limit 1.5 min mm."
+  },
+  {
+   "step": "seal_plate",
+   "text": "Fan thermoswitch: continuity",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on E-13 (leaf 142): standard above 97 yes, below 90 no °C."
+  },
+  {
+   "step": "head_off",
+   "text": "With the camshafts out of the way, slacken the ten head bolts in the numbered order over two or three passes, then take the bolts, head and gasket off.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-41 (leaf 67)."
+  },
+  {
+   "step": "head_off",
+   "text": "Clean the top of the block completely.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98), B-19 (leaf 45), B-70 (leaf 96)."
+  },
+  {
+   "step": "head_off",
+   "text": "Lay a new head gasket and set the head on it.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98), B-19 (leaf 45), B-70 (leaf 96)."
+  },
+  {
+   "step": "head_off",
+   "text": "Put clean engine oil on the bolt threads and on the faces the bolt heads seat against.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98), B-19 (leaf 45), B-70 (leaf 96)."
+  },
+  {
+   "step": "head_off",
+   "text": "Fit the ten bolts and tighten in the numbered order, in two or three passes, to 76-81 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-72 (leaf 98), B-19 (leaf 45), B-70 (leaf 96)."
+  },
+  {
+   "step": "head_off",
+   "text": "Do not damage the aluminium joint faces or the bearing surfaces, and clear away every scrap of old gasket before measuring.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-48 (leaf 74)."
+  },
+  {
+   "step": "head_off",
+   "text": "Before the head is ground flat, first check valve seat sinking, manifold face damage, and camshaft oil clearance and end play.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-48 (leaf 74)."
+  },
+  {
+   "step": "head_off",
+   "text": "On the car, release the fuel pressure first and keep sparks and flames away.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-16 (leaf 42)."
+  },
+  {
+   "step": "head_off",
+   "text": "The head gasket is marked for replacement every time.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-70 (leaf 96)."
+  },
+  {
+   "step": "head_off",
+   "text": "A washer sits under each head bolt; the oil goes on the seat faces as well as the threads.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-16 (leaf 42)."
+  },
+  {
+   "step": "head_off",
+   "text": "Head gasket face distortion, six directions",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-48 (leaf 74): limit 0.15 max mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Head height",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-48 (leaf 74): standard 133.8-134.0 mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Head grinding allowance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-48 (leaf 74): limit 0.20 max mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Manifold face distortion on the head",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): limit 0.15 max mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Block top face distortion, six directions",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-54 (leaf 80): limit 0.15 max mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Block height",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-54 (leaf 80): standard 221.5 mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Block grinding allowance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-54 (leaf 80): limit 0.20 max mm."
+  },
+  {
+   "step": "head_off",
+   "text": "Compression at 300 rpm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-10 (leaf 36): standard 1324, limit 932 min, 196 max difference between cylinders kPa."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Set the spring compressor against the upper spring seat, press the spring down and take out the keepers. Then remove the upper seat, spring and lower seat.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-41 (leaf 67)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Fit the lower spring seat, then the valve.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-71 (leaf 97)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Fit the spring with its closer coils toward the head, then the upper seat.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-71 (leaf 97)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Compress the spring and fit the keepers.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-71 (leaf 97)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Tap the end of the stem lightly two or three times with a plastic hammer to check that the keepers are fully seated.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-71 (leaf 97)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "The closer-wound end of the spring goes toward the cylinder head.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-71 (leaf 97)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Mark identical parts so each goes back to its own cylinder.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-36 (leaf 62)."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Spring free length, intake",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): standard 48.0, limit 47.0 min mm."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Spring free length, exhaust",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): standard 48.3, limit 47.3 min mm."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Spring out-of-square, intake",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): limit 1.68 max mm."
+  },
+  {
+   "step": "valve_springs",
+   "text": "Spring out-of-square, exhaust",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): limit 1.69 max mm."
+  },
+  {
+   "step": "valves",
+   "text": "With the springs off, take the valves out of the head.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-40 (leaf 66)."
+  },
+  {
+   "step": "valves",
+   "text": "Slide each valve into its own guide before the spring goes on.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-71 (leaf 97)."
+  },
+  {
+   "step": "valves",
+   "text": "If seats or valves were cut or replaced, lap the valves and check stem height.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-71 (leaf 97)."
+  },
+  {
+   "step": "valves",
+   "text": "Measure how far each stem stands out of the head. At 44.1-45.0 mm fit a washer under the spring seat; from 45.1 mm replace the head.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-52 (leaf 78)."
+  },
+  {
+   "step": "valves",
+   "text": "Seat contact should run all the way round the valve face; check with Prussian blue.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-51 (leaf 77)."
+  },
+  {
+   "step": "valves",
+   "text": "Valve length, intake",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 105.29, limit 104.79 min mm."
+  },
+  {
+   "step": "valves",
+   "text": "Valve length, exhaust",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 105.39, limit 104.89 min mm."
+  },
+  {
+   "step": "valves",
+   "text": "Margin thickness",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 1.0 mm."
+  },
+  {
+   "step": "valves",
+   "text": "Stem diameter, intake",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 5.970-5.985 mm."
+  },
+  {
+   "step": "valves",
+   "text": "Stem diameter, exhaust",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 5.965-5.980 mm."
+  },
+  {
+   "step": "valves",
+   "text": "Stem to guide clearance, intake",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 0.025-0.060, limit 0.20 max mm."
+  },
+  {
+   "step": "valves",
+   "text": "Stem to guide clearance, exhaust",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 0.030-0.065, limit 0.20 max mm."
+  },
+  {
+   "step": "valves",
+   "text": "Valve face angle",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 45 degrees."
+  },
+  {
+   "step": "valves",
+   "text": "Stem protrusion",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-52 (leaf 78): standard 43.5, limit 44.0 max without a washer mm."
+  },
+  {
+   "step": "valves",
+   "text": "Seat contact width",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-51 (leaf 77): standard 0.8-1.4 mm."
+  },
+  {
+   "step": "guides",
+   "text": "Pull the stem seals with the special tool. Guides are only driven out if they need replacing, again with a special tool.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-42 (leaf 68); INFERRED is the right mark."
+  },
+  {
+   "step": "guides",
+   "text": "Set the guide installer to a depth of 16.8-17.4 mm and tighten its locknut.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-50 (leaf 76), B-71 (leaf 97)."
+  },
+  {
+   "step": "guides",
+   "text": "Tap the new guide in from the side opposite the combustion chamber until the tool touches the head, then check its height.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "B-50 text says this; the drawing on the same page shows the tool on the chamber side. The gotcha on this step warns of it."
+  },
+  {
+   "step": "guides",
+   "text": "Set the seal installer to a depth of 18.3-18.5 mm.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-50 (leaf 76), B-71 (leaf 97)."
+  },
+  {
+   "step": "guides",
+   "text": "Slide the seal onto the guide and press it down with the tool until the tool touches the head.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-50 (leaf 76), B-71 (leaf 97)."
+  },
+  {
+   "step": "guides",
+   "text": "Press the seals on. Do not hammer them.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-71 (leaf 97)."
+  },
+  {
+   "step": "guides",
+   "text": "Check the driving direction before you start: the text says from the side opposite the combustion chamber, but the drawing shows the tool on the chamber side.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "B-50: text and drawing disagree, as the claim says. Keep INFERRED."
+  },
+  {
+   "step": "guides",
+   "text": "Intake and exhaust guides differ in shape, but the exhaust guide is the replacement part for both sides.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-50 (leaf 76)."
+  },
+  {
+   "step": "guides",
+   "text": "Guide height above the head",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-50 (leaf 76): standard 16.8-17.4 mm."
+  },
+  {
+   "step": "guides",
+   "text": "Guide inner diameter",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-49 (leaf 75): standard 6.01-6.03 mm."
+  },
+  {
+   "step": "guides",
+   "text": "Seal installer depth",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-71 (leaf 97): standard 18.3-18.5 mm."
+  },
+  {
+   "step": "guides",
+   "text": "Seat contact width",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-51 (leaf 77): standard 0.8-1.4 mm."
+  },
+  {
+   "step": "flywheel",
+   "text": "Hold the flywheel with the special tool, remove the six bolts and take the flywheel off.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "flywheel",
+   "text": "Clean the old sealant out of the bolt holes in the crankshaft and off the bolts.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95)."
+  },
+  {
+   "step": "flywheel",
+   "text": "Put sealant on the bolts if they are being reused, none on new ones.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95)."
+  },
+  {
+   "step": "flywheel",
+   "text": "Hold the flywheel with the special tool and tighten in the numbered order, in two or three passes, to 96-103 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95)."
+  },
+  {
+   "step": "flywheel",
+   "text": "New bolts go in without sealant.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-69 (leaf 95)."
+  },
+  {
+   "step": "flywheel",
+   "text": "If the old sealant cannot all be removed from a bolt, replace that bolt.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-69 (leaf 95)."
+  },
+  {
+   "step": "end_plate",
+   "text": "With the flywheel off, unbolt the thin plate and lift it away.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order agrees with the numbered drawing or notes on B-43 (leaf 69); INFERRED is the right mark."
+  },
+  {
+   "step": "end_plate",
+   "text": "Fit the end plate and tighten to 7.8-11 N·m before the flywheel goes on.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95)."
+  },
+  {
+   "step": "sump",
+   "text": "Remove the pan bolts. Pry only at the two points shown on the page, using a screwdriver or similar tool, then lower the pan.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "sump",
+   "text": "Clean the joint faces.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95), B-68 (leaf 94), D-8 (leaf 124)."
+  },
+  {
+   "step": "sump",
+   "text": "Put silicone sealant on the curved seats of the oil pump body and rear cover.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95), B-68 (leaf 94), D-8 (leaf 124)."
+  },
+  {
+   "step": "sump",
+   "text": "Fit new end gaskets with their projections in the notches.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95), B-68 (leaf 94), D-8 (leaf 124)."
+  },
+  {
+   "step": "sump",
+   "text": "Run a continuous bead of silicone around the pan, inside the bolt holes, and overlap the ends.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95), B-68 (leaf 94), D-8 (leaf 124)."
+  },
+  {
+   "step": "sump",
+   "text": "Fit the pan and tighten to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-69 (leaf 95), B-68 (leaf 94), D-8 (leaf 124)."
+  },
+  {
+   "step": "sump",
+   "text": "Do not force a tool between the block and the pan; it damages the joint faces.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "sump",
+   "text": "Do not scratch the faces when removing old sealant.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "sump",
+   "text": "The pan must be bolted up within 30 minutes of putting sealant on the baffle.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-68 (leaf 94)."
+  },
+  {
+   "step": "sump",
+   "text": "New end gaskets at the oil pump and rear cover.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-69 (leaf 95)."
+  },
+  {
+   "step": "sump",
+   "text": "Oil pan capacity",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-5 (leaf 121): standard 3.2 L."
+  },
+  {
+   "step": "sump",
+   "text": "Oil filter capacity",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-5 (leaf 121): standard 0.17 L."
+  },
+  {
+   "step": "sump",
+   "text": "Dipstick, L to F",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-5 (leaf 121): standard 0.8 L."
+  },
+  {
+   "step": "pickup",
+   "text": "Take off the strainer, then ease the baffle off the block with a screwdriver.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "D-6 (leaf 122) numbers the strainer 6 and the baffle 7 in removal order, so this need not stay INFERRED. Not applied by merge-guide: raise by hand and add the source.",
+   "confidence": "VERIFIED",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "D-6",
+     "leaf": 122,
+     "says": "Removal order: 6 oil strainer, 7 oil baffle",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "pickup",
+   "text": "Clean the joint faces.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-68 (leaf 94)."
+  },
+  {
+   "step": "pickup",
+   "text": "Run a continuous bead of silicone along the baffle, inside the bolt holes, and fit it.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-68 (leaf 94)."
+  },
+  {
+   "step": "pickup",
+   "text": "Fit the strainer with a new gasket and tighten to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-68 (leaf 94)."
+  },
+  {
+   "step": "pickup",
+   "text": "Do not bend the baffle while prying.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "pickup",
+   "text": "From the moment the baffle gets its sealant you have 30 minutes to secure the oil pan.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-68 (leaf 94)."
+  },
+  {
+   "step": "pickup",
+   "text": "New strainer gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-68 (leaf 94)."
+  },
+  {
+   "step": "water_pump",
+   "text": "Unbolt the pump from the front of the block and discard its gasket.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on E-9 (leaf 138)."
+  },
+  {
+   "step": "water_pump",
+   "text": "Clean the mounting face.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-68 (leaf 94)."
+  },
+  {
+   "step": "water_pump",
+   "text": "Fit the pump with a new gasket and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-68 (leaf 94)."
+  },
+  {
+   "step": "water_pump",
+   "text": "Do not take the pump apart. If it is faulty, replace it as a unit.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on E-9 (leaf 138)."
+  },
+  {
+   "step": "water_pump",
+   "text": "The gaskets are marked for replacement. The drawing shows a separate strip gasket besides the pump gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on E-9 (leaf 138)."
+  },
+  {
+   "step": "water_pump",
+   "text": "Look for cracks, a damaged mounting face, a bad bearing and signs of leakage.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on E-9 (leaf 138)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Remove the pump from the front of the block. To change the front seal, lever it out with a screwdriver, with a rag protecting the pump body.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Oil the lip of a new seal, start it by hand and press it in evenly with a pipe until flush with the edge of the pump body.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93), B-68 (leaf 94)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Clean the joint faces and fit a new gasket.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "The new gasket is printed on B-67 (leaf 93). Cleaning is not printed there; it rests on the general rule on B-60 (leaf 86): clean all parts before reinstallation."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Fit the pump and tighten to 19-25 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93), B-68 (leaf 94)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Cut off the part of the gasket that sticks out toward the oil pan.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93), B-68 (leaf 94)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Do not scratch the pump when trimming the gasket.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-68 (leaf 94)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "The seal must end up flush with the edge of the pump body.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on D-13 (leaf 129)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "New gasket and new front oil seal.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-67 (leaf 93)."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Front oil seal outer diameter (pipe size guide)",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-67 (leaf 93): standard 44 mm."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Oil pressure at 1000 rpm, warm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-4 (leaf 120): standard 196-294 kPa."
+  },
+  {
+   "step": "oil_pump",
+   "text": "Oil pressure at 3000 rpm, warm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-4 (leaf 120): standard 294-392 kPa."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Take out the front seal, then the cover, outer rotor and inner rotor. The pressure relief valve comes apart after its retaining pin is pulled: spring seat, spring, plunger.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Order matches D-11 (leaf 127). The page calls the retaining pin a roll pin."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Oil the inner rotor, outer rotor and relief valve plunger.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with D-11 (leaf 127), D-13 (leaf 129)."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Assemble in the reverse of the removal order.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with D-11 (leaf 127), D-13 (leaf 129)."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Tighten the cover screws to 5.9-8.8 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with D-11 (leaf 127), D-13 (leaf 129)."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Fit a new seal with an oiled lip, pressed flush with the edge of the pump body.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with D-11 (leaf 127), D-13 (leaf 129)."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Wrap the screwdriver or protect the body with a rag when levering out the seal.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on D-12 (leaf 128)."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "The oil seal is marked for replacement.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on D-11 (leaf 127)."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Look for a distorted cover or body, and for wear on the plunger.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on D-11 (leaf 127), not D-12.",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "D-11",
+     "leaf": 127,
+     "says": "Inspection: distortion or damage of pump body or cover, plunger wear",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Tooth tip clearance between rotors",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-12 (leaf 128): limit 0.20 max mm."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Outer rotor to body clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-12 (leaf 128): limit 0.22 max mm."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Rotor side clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-12 (leaf 128): limit 0.14 max mm."
+  },
+  {
+   "step": "oil_pump_strip",
+   "text": "Relief spring free length",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on D-12 (leaf 128): standard 45.5 mm."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Lever the seal out of the rear cover with a screwdriver, with a rag protecting the cover.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-44 (leaf 70)."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Oil the lip of a new seal and start it in the cover by hand.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93)."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Press it in evenly with a pipe until flush with the edge of the cover.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93)."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Put silicone sealant on the shaded area shown on the page.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93)."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Fit the cover and tighten to 7.8-11 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-67 (leaf 93)."
+  },
+  {
+   "step": "rear_seal",
+   "text": "The seal must end up flush with the edge of the rear cover, not deeper.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "B-67 prints flush with the edge of the rear cover. The words not deeper are the guide's own explanation."
+  },
+  {
+   "step": "rear_seal",
+   "text": "New oil seal.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-67 (leaf 93)."
+  },
+  {
+   "step": "rear_seal",
+   "text": "Rear oil seal outer diameter (pipe size guide)",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-67 (leaf 93): standard 100 mm."
+  },
+  {
+   "step": "rods",
+   "text": "Measure the side clearance of each rod before its cap comes off, then remove the nuts and cap and measure the oil clearance before the rod is pushed out.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-46 (leaf 72)."
+  },
+  {
+   "step": "rods",
+   "text": "Check oil clearance with Plastigage, the same way as the main bearings.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-66 (leaf 92), B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "Oil the crankpins and rod bearings generously.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-66 (leaf 92), B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "Fit each cap with its matching mark lined up with the mark on the rod.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-66 (leaf 92), B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "Tighten the nuts in two or three passes to 50-54 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-66 (leaf 92), B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "Check the side clearance.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-66 (leaf 92), B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "The marks on rod and cap must line up.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-66 (leaf 92)."
+  },
+  {
+   "step": "rods",
+   "text": "If side clearance is over the limit, replace the rod together with its cap.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "If oil clearance is over the limit, grind the crankshaft and fit undersize bearings.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-65 (leaf 91)."
+  },
+  {
+   "step": "rods",
+   "text": "Mark identical parts so each goes back to the cylinder it came from.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-36 (leaf 62)."
+  },
+  {
+   "step": "rods",
+   "text": "Rod bearing oil clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-65 (leaf 91): standard 0.028-0.068, limit 0.10 max mm."
+  },
+  {
+   "step": "rods",
+   "text": "Rod side clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-65 (leaf 91): standard 0.110-0.262, limit 0.30 max mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Clean off the Plastigage, then push each piston and rod out through the top of the bore with a hammer handle.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-46 (leaf 72)."
+  },
+  {
+   "step": "pistons",
+   "text": "Slip rubber sleeves over the rod bolts.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-65 (leaf 91)."
+  },
+  {
+   "step": "pistons",
+   "text": "Oil the cylinder walls, pistons and rings generously.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-65 (leaf 91)."
+  },
+  {
+   "step": "pistons",
+   "text": "Check that the ring gaps are where they should be.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-65 (leaf 91)."
+  },
+  {
+   "step": "pistons",
+   "text": "Put each piston in with its F mark toward the front of the engine, using a ring compressor.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-65 (leaf 91)."
+  },
+  {
+   "step": "pistons",
+   "text": "Do not scratch the crank journals or the cylinder walls.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-46 (leaf 72)."
+  },
+  {
+   "step": "pistons",
+   "text": "Cover the rod bolts with rubber sleeves so they cannot mark the crankpins.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-65 (leaf 91)."
+  },
+  {
+   "step": "pistons",
+   "text": "The F mark on the piston faces the front of the engine.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-65 (leaf 91)."
+  },
+  {
+   "step": "pistons",
+   "text": "If one bore must be opened up, bore all four to the same oversize, chosen from the oversize piston.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-55 (leaf 81)."
+  },
+  {
+   "step": "pistons",
+   "text": "If the top of a bore has a wear ridge, remove it with a ridge reamer.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-55 (leaf 81)."
+  },
+  {
+   "step": "pistons",
+   "text": "Bore, standard",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-55 (leaf 81): standard 78.006-78.013 mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Bore, 0.25 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-55 (leaf 81): standard 78.256-78.263 mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Bore, 0.50 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-55 (leaf 81): standard 78.506-78.513 mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Bore taper",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-55 (leaf 81): limit 0.019 max mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Bore out-of-round",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-55 (leaf 81): limit 0.019 max mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Piston to bore clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-56 (leaf 82): standard 0.039-0.052, limit 0.15 max mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Piston diameter, standard (16.5 mm below the oil ring land, 90 degrees to the pin)",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "As printed on B-56 (leaf 82), 77.954-77.974 mm, but it disagrees with the printed bore (78.006-78.013) and clearance (0.039-0.052), which would need 77.961-77.967. The oversize rows do agree. Keep the value and show this note; judge by measured clearance."
+  },
+  {
+   "step": "pistons",
+   "text": "Piston diameter, 0.25 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-56 (leaf 82): standard 78.211-78.217 mm."
+  },
+  {
+   "step": "pistons",
+   "text": "Piston diameter, 0.50 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-56 (leaf 82): standard 78.461-78.467 mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Take the rings off with a ring expander. Mark which way round the rod sits, remove the pin clips and drive the piston pin out with the special tool.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Printed on B-46 (leaf 72)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Fit one pin clip. Put piston and rod together in their original direction.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-62 (leaf 88), B-61 (leaf 87), B-63 (leaf 89)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Oil the pin and insert it from the side opposite the clip, tapping with the special tool until it touches the clip. Fit the second clip.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-62 (leaf 88), B-61 (leaf 87), B-63 (leaf 89)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Check that the big end drops under its own weight.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-62 (leaf 88), B-61 (leaf 87), B-63 (leaf 89)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Fit the oil ring spacer with its ends pointing up, then the two rails; the rails are the same and can go either way up. Check they turn smoothly.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-62 (leaf 88), B-61 (leaf 87), B-63 (leaf 89)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Oil the rings. Fit the second ring, scraper face down, then the top ring, both with the R mark up.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-62 (leaf 88), B-61 (leaf 87), B-63 (leaf 89)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Set the gaps from the piston pin line: top ring 30 degrees to one side and second ring 30 degrees to the other at one end; at the opposite end the spacer on the line, the upper rail across from the second ring and the lower rail across from the top ring.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-62 (leaf 88), B-61 (leaf 87), B-63 (leaf 89)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Do not open the rings further than needed.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-46 (leaf 72)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "If the pin will not go in easily, replace the connecting rod.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-61 (leaf 87)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "If the big end does not drop under its own weight, replace the piston, the pin, or both.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-62 (leaf 88)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "A new piston needs new rings.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-56 (leaf 82)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Push each ring down to the bottom of ring travel with the piston before measuring its gap.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-56 (leaf 82)."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Ring end gap, top",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 0.15-0.30, limit 1.0 max mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Ring end gap, second",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 0.15-0.30, limit 1.0 max mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Ring end gap, oil rail",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 0.20-0.70, limit 1.0 max mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Ring to land clearance, top and second (new ring)",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-56 (leaf 82): standard 0.03-0.07, limit 0.15 max mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Pin bore in piston",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 19.988-20.000 mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Piston pin diameter",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 19.987-19.993 mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Pin to piston clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard -0.005 to 0.013 mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Rod bush inner diameter",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 20.003-20.014 mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Pin to rod bush clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): standard 0.010-0.027 mm."
+  },
+  {
+   "step": "piston_strip",
+   "text": "Rod bend per 50 mm",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-57 (leaf 83): limit 0.075 max mm."
+  },
+  {
+   "step": "crank",
+   "text": "Measure the end play before the caps come off. Slacken the ten cap bolts in the numbered order over two or three passes and remove the caps, then measure the oil clearances. The crankshaft comes out next, followed by the main bearings and last the thrust bearings.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Measuring and cap order are on B-47 (leaf 73); the removal order crankshaft, main bearings, thrust bearings is on B-45 (leaf 71).",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "B-45",
+     "leaf": 71,
+     "says": "Removal order: crankshaft, main bearings, thrust bearings",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "crank",
+   "text": "Put the grooved upper main bearings in the block.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Fit the thrust bearings in the block with their oil grooves facing the crankshaft.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Check oil clearance with Plastigage, without turning the crankshaft.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Oil the main bearings, thrust bearings and journals generously and lay the crankshaft in.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Fit the caps by their number and arrow.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Tighten the bolts in the numbered order, in two or three passes, to 54-59 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Measure the end play.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "Agrees with B-64 (leaf 90), B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Do not turn the crankshaft while Plastigage is in the bearings.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "If the journals are ground, leave the rolled fillet (1.5 mm radius) at the ends alone.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-58 (leaf 84)."
+  },
+  {
+   "step": "crank",
+   "text": "Replace bearings that are peeling, burned or damaged.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-60 (leaf 86)."
+  },
+  {
+   "step": "crank",
+   "text": "Undersize bearings are listed at 0.25, 0.50 and 0.75 mm for ground journals.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-58 (leaf 84)."
+  },
+  {
+   "step": "crank",
+   "text": "The grooved half of each main bearing goes in the block, not in the cap.",
+   "verdict": "confirmed",
+   "kind": "gotcha",
+   "note": "Printed on B-63 (leaf 89)."
+  },
+  {
+   "step": "crank",
+   "text": "Main bearing oil clearance",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-64 (leaf 90): standard 0.018-0.036, limit 0.10 max mm."
+  },
+  {
+   "step": "crank",
+   "text": "Crankshaft end play",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-64 (leaf 90): standard 0.080-0.282, limit 0.30 max mm."
+  },
+  {
+   "step": "crank",
+   "text": "Thrust bearing width, standard",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-64 (leaf 90): standard 2.500-2.550 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Thrust bearing width, 0.25 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-64 (leaf 90): standard 2.625-2.675 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Thrust bearing width, 0.50 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-64 (leaf 90): standard 2.750-2.800 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Thrust bearing width, 0.75 oversize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-64 (leaf 90): standard 2.875-2.925 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Crankshaft runout at centre journal",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): limit 0.04 max mm."
+  },
+  {
+   "step": "crank",
+   "text": "Main journal diameter",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 49.938-49.956 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Crankpin diameter",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 44.940-44.956 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Journal out-of-round, mains and crankpins",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): limit 0.05 max mm."
+  },
+  {
+   "step": "crank",
+   "text": "Main journal, 0.25 undersize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 49.704-49.708 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Main journal, 0.50 undersize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 49.454-49.458 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Main journal, 0.75 undersize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 49.204-49.208 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Crankpin, 0.25 undersize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 44.690-44.706 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Crankpin, 0.50 undersize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 44.440-44.456 mm."
+  },
+  {
+   "step": "crank",
+   "text": "Crankpin, 0.75 undersize",
+   "verdict": "confirmed",
+   "kind": "check",
+   "note": "Printed on B-58 (leaf 84): standard 44.190-44.206 mm."
+  },
+  {
+   "step": "oil_jets",
+   "text": "Unscrew the four oil jets from inside the block.",
+   "verdict": "confirmed",
+   "kind": "disassemble",
+   "note": "Removal is on B-45 (leaf 71), which draws one jet; the count of four is drawn on B-63 (leaf 89).",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "B-63",
+     "leaf": 89,
+     "says": "Drawing shows four oil jets",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "oil_jets",
+   "text": "Blow through each jet: air must pass and the check ball must move smoothly.",
+   "verdict": "corrected",
+   "kind": "assemble",
+   "note": "B-55 (leaf 81) prints two separate checks, not one. Not applied by merge-guide: change by hand.",
+   "text_new": "Push the check ball in each jet: it must move smoothly. Then blow through the jet: air must pass."
+  },
+  {
+   "step": "oil_jets",
+   "text": "Fit the jets with a washer on each side and tighten to 12-18 N·m.",
+   "verdict": "confirmed",
+   "kind": "assemble",
+   "note": "12-18 N m printed on B-63 (leaf 89); the washer on each side is drawn on B-61 (leaf 87).",
+   "sources": [
+    {
+     "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+     "title": "1990 Mazda MX-5 Workshop Manual",
+     "type": "factory manual",
+     "where": "B-61",
+     "leaf": 87,
+     "says": "Exploded drawing shows a washer on each side of the nozzle",
+     "checked": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "step": "oil_jets",
+   "text": "Blow air through each jet and check that the ball moves freely.",
+   "verdict": "corrected",
+   "kind": "gotcha",
+   "note": "B-55 prints two separate checks: push the ball and check that it moves smoothly; blow air through and check that air passes.",
+   "text_new": "Push the check ball in each jet: it must move smoothly. Then blow through the jet: air must pass."
+  }
+ ],
+ "torques": [
+  {
+   "fastener": "head_bolts",
+   "verdict": "confirmed",
+   "printed": "76-81 N m",
+   "leaf": 42
+  },
+  {
+   "fastener": "main_bearing_cap_bolts",
+   "verdict": "confirmed",
+   "printed": "54-59 N m",
+   "leaf": 87
+  },
+  {
+   "fastener": "rod_nuts",
+   "verdict": "confirmed",
+   "printed": "50-54 N m",
+   "leaf": 87
+  },
+  {
+   "fastener": "oil_jets",
+   "verdict": "confirmed",
+   "printed": "12-18 N m",
+   "leaf": 87
+  },
+  {
+   "fastener": "cam_cap_bolts",
+   "verdict": "confirmed",
+   "printed": "11.3-14.2 N m",
+   "leaf": 46
+  },
+  {
+   "fastener": "cam_pulley_bolts",
+   "verdict": "confirmed",
+   "printed": "49-61 N m",
+   "leaf": 46
+  },
+  {
+   "fastener": "crank_pulley_bolt",
+   "verdict": "confirmed",
+   "printed": "108-118 N m",
+   "leaf": 101,
+   "note": "Also on B-74 (leaf 100) and D-10 (leaf 126), which prints 11.0-12.0 m-kg, 80-87 ft-lb."
+  },
+  {
+   "fastener": "crank_pulley_small_bolts",
+   "verdict": "confirmed",
+   "printed": "12-17 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "tensioner_lock_bolt",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "idler_bolt",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "timing_cover_bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 102,
+   "note": "B-77 (leaf 103), cited in parts.json, does not print this torque; B-76 (leaf 102) and B-12 (leaf 38) do. Change the source by hand."
+  },
+  {
+   "fastener": "water_pump_pulley_bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "cam_cover_bolts",
+   "verdict": "confirmed",
+   "printed": "4.9-8.8 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "cam_seal_plate bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 96
+  },
+  {
+   "fastener": "thermostat_housing bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 98
+  },
+  {
+   "fastener": "water_pump bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 94
+  },
+  {
+   "fastener": "water_inlet_pipe bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 109
+  },
+  {
+   "fastener": "oil_pump_assembly bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 93
+  },
+  {
+   "fastener": "oil pump cover screws",
+   "verdict": "confirmed",
+   "printed": "5.9-8.8 N m",
+   "leaf": 127
+  },
+  {
+   "fastener": "rear_main_seal_housing bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 93
+  },
+  {
+   "fastener": "oil_pickup_strainer fasteners",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 94
+  },
+  {
+   "fastener": "oil_pan_bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 95
+  },
+  {
+   "fastener": "oil pan to transmission bolts",
+   "verdict": "confirmed",
+   "printed": "64-89 N m",
+   "leaf": 124
+  },
+  {
+   "fastener": "oil_drain_plug",
+   "verdict": "confirmed",
+   "printed": "29-41 N m",
+   "leaf": 121
+  },
+  {
+   "fastener": "engine_end_plate bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 95
+  },
+  {
+   "fastener": "clutch cover bolts",
+   "verdict": "confirmed",
+   "printed": "18-26 N m",
+   "leaf": 96
+  },
+  {
+   "fastener": "spark_plugs",
+   "verdict": "confirmed",
+   "printed": "15-23 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "coil_pack bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 38
+  },
+  {
+   "fastener": "intake_manifold fasteners",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 106
+  },
+  {
+   "fastener": "fuel_rail bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 238
+  },
+  {
+   "fastener": "fuel_pressure_regulator bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 255
+  },
+  {
+   "fastener": "throttle_body fasteners",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 237
+  },
+  {
+   "fastener": "throttle_position_sensor screws",
+   "verdict": "confirmed",
+   "printed": "1.6-2.4 N m",
+   "leaf": 280
+  },
+  {
+   "fastener": "exhaust_manifold_nuts",
+   "verdict": "confirmed",
+   "printed": "38-46 N m",
+   "leaf": 42
+  },
+  {
+   "fastener": "exhaust_manifold_heat_shield bolts",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 42
+  },
+  {
+   "fastener": "front exhaust pipe flange nuts",
+   "verdict": "confirmed",
+   "printed": "31-46 N m",
+   "leaf": 42
+  },
+  {
+   "fastener": "water bypass pipe nut",
+   "verdict": "confirmed",
+   "printed": "38-46 N m",
+   "leaf": 108,
+   "note": "B-82 draws a bolt here; B-18 (leaf 44) calls it an exhaust manifold nut. Same value."
+  },
+  {
+   "fastener": "oxygen_sensor",
+   "verdict": "confirmed",
+   "printed": "29-49 N m",
+   "leaf": 282
+  },
+  {
+   "fastener": "coolant_temp_sensor",
+   "verdict": "confirmed",
+   "printed": "25-29 N m",
+   "leaf": 279
+  },
+  {
+   "fastener": "water thermoswitch (fan)",
+   "verdict": "confirmed",
+   "printed": "5.9-8.8 N m",
+   "leaf": 142
+  },
+  {
+   "fastener": "rear_water_outlet_cover bolts",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 105
+  },
+  {
+   "fastener": "oil_pressure_sender",
+   "verdict": "confirmed",
+   "printed": "12-18 N m",
+   "leaf": 105
+  },
+  {
+   "fastener": "engine_hanger bolts",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 104
+  },
+  {
+   "fastener": "engine_mount_bracket_right bolts",
+   "verdict": "confirmed",
+   "printed": "36-54 N m",
+   "leaf": 106
+  },
+  {
+   "fastener": "engine_mount_bracket_left bolts",
+   "verdict": "confirmed",
+   "printed": "36-54 N m",
+   "leaf": 108
+  },
+  {
+   "fastener": "engine mount nuts",
+   "verdict": "confirmed",
+   "printed": "57-78 N m",
+   "leaf": 112
+  },
+  {
+   "fastener": "alternator lower bolt",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 299
+  },
+  {
+   "fastener": "alternator_adjuster bolt",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 299
+  },
+  {
+   "fastener": "alternator pulley nut",
+   "verdict": "confirmed",
+   "printed": "59-98 N m",
+   "leaf": 296
+  },
+  {
+   "fastener": "starter_motor bolts",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 110
+  },
+  {
+   "fastener": "transmission to engine bolts",
+   "verdict": "confirmed",
+   "printed": "64-89 N m",
+   "leaf": 110
+  },
+  {
+   "fastener": "dipstick_tube nut",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 105
+  },
+  {
+   "fastener": "P/S pump bracket bolts",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 109
+  },
+  {
+   "fastener": "A/C idler bolts",
+   "verdict": "confirmed",
+   "printed": "37-52 N m",
+   "leaf": 109
+  },
+  {
+   "fastener": "flywheel_bolts",
+   "verdict": "confirmed",
+   "printed": "96-103 N m",
+   "leaf": 95
+  },
+  {
+   "fastener": "intake_manifold_support bolts",
+   "verdict": "confirmed",
+   "printed": "36-54 N m",
+   "leaf": 42
+  },
+  {
+   "fastener": "alternator_bracket bolts",
+   "verdict": "confirmed",
+   "printed": "36-54 N m",
+   "leaf": 106,
+   "note": "36-54 N m is printed on B-78 (leaf 104) and B-80 (leaf 106). The 19-25 label on B-78 points to the bolt that goes through the slot of this bracket into the alternator's upper ear, so it is the alternator's own upper bolt (G-16 gives that bolt 19-25), not a bracket bolt. Reword the note in parts.json by hand."
+  },
+  {
+   "fastener": "cam_angle_sensor bolt",
+   "verdict": "confirmed",
+   "printed": "19-25 N m",
+   "leaf": 302,
+   "note": "F-134 (leaf 277) prints 19-27 N m, 1.9-2.6 m-kg, 14-20 ft-lb: the m-kg figure matches 19-25, the ft-lb figure matches 19-27, so that page disagrees with itself. Three other pages print 19-25. The conflict text in parts.json wrongly says the ft-lb figure matches 19-25: reword by hand."
+  },
+  {
+   "fastener": "A/C compressor bracket bolts",
+   "verdict": "confirmed",
+   "printed": "A 19-25, B 37-52 N m",
+   "leaf": 109,
+   "note": "One bolt at the front edge (A) 19-25, four bolts (B) 37-52. The page does not call A small: reword the note by hand."
+  },
+  {
+   "fastener": "air_valve fasteners",
+   "verdict": "confirmed",
+   "printed": "4.9-7.8 N m",
+   "leaf": 242
+  },
+  {
+   "fastener": "idle_air_control_valve fasteners",
+   "verdict": "confirmed",
+   "printed": "2.8-4 N m",
+   "leaf": 242
+  },
+  {
+   "fastener": "injector harness bracket fasteners",
+   "verdict": "confirmed",
+   "printed": "7.8-11 N m",
+   "leaf": 238
+  },
+  {
+   "fastener": "starter_motor nut 1 (G-24)",
+   "verdict": "confirmed",
+   "printed": "10-12 N m",
+   "leaf": 307
+  },
+  {
+   "fastener": "starter_motor bolt 3 (G-24)",
+   "verdict": "confirmed",
+   "printed": "16-23 N m",
+   "leaf": 307,
+   "note": "Printed 1.6-2.3 m-kg agrees with 16-23 N m; printed 5.0-7.2 ft-lb does not and must be a misprint."
+  }
+ ],
+ "sequences": [
+  {
+   "name": "head_bolts_tighten",
+   "verdict": "confirmed",
+   "printed": "intake_row 8,4,1,5,9 / exhaust_row 7,3,2,6,10",
+   "leaf": 98,
+   "note": "Two or three steps printed."
+  },
+  {
+   "name": "head_bolts_loosen",
+   "verdict": "confirmed",
+   "printed": "intake_row 3,7,10,6,2 / exhaust_row 4,8,9,5,1",
+   "leaf": 67,
+   "note": "Two or three steps printed."
+  },
+  {
+   "name": "cam_caps_tighten",
+   "verdict": "confirmed",
+   "printed": "intake_outer 18,14,11,15,19 / intake_inner 17,13,12,16,20 / exhaust_inner 8,4,1,5,9 / exhaust_outer 7,3,2,6,10",
+   "leaf": 99,
+   "note": "Two or three steps printed."
+  },
+  {
+   "name": "cam_caps_loosen",
+   "verdict": "confirmed",
+   "printed": "intake_outer 3,7,10,6,2 / intake_inner 4,8,9,5,1 / exhaust_inner 13,17,20,16,12 / exhaust_outer 14,18,19,15,11",
+   "leaf": 67,
+   "note": "Two or three steps printed."
+  },
+  {
+   "name": "main_caps_tighten",
+   "verdict": "confirmed",
+   "printed": "upper_row 10,6,2,3,7 / lower_row 9,5,1,4,8",
+   "leaf": 89,
+   "note": "Seen from below, front at left; also B-64 (leaf 90). Lower row is the intake side."
+  },
+  {
+   "name": "main_caps_loosen",
+   "verdict": "confirmed",
+   "printed": "upper_row 1,5,9,8,4 / lower_row 2,6,10,7,3",
+   "leaf": 73,
+   "note": "Seen from below, front at left. Lower row is the intake side."
+  },
+  {
+   "name": "flywheel_tighten",
+   "verdict": "confirmed",
+   "printed": "clockwise from the top: 1,6,4,2,5,3",
+   "leaf": 95,
+   "note": "Matches 1 top, 2 bottom, 3 upper left, 4 lower right, 5 lower left, 6 upper right."
+  },
+  {
+   "name": "manifolds",
+   "verdict": "confirmed",
+   "printed": "no order printed",
+   "leaf": 106,
+   "note": "B-80 and B-83 (leaf 109) print torques only. The Mitchell advice was not checked here."
+  },
+  {
+   "name": "oil_pan",
+   "verdict": "confirmed",
+   "printed": "no order printed",
+   "leaf": 95
+  }
+ ],
+ "notes": [
+  "merge-guide.mjs applies claims only to gotchas. Corrections with kind disassemble, assemble or check, the torque source and notes, and tool sources must be changed by hand.",
+  "guides tools: the set 49 L012 0A0 is on B-48 (leaf 74) and B-60 (leaf 86), not B-36 (leaf 62).",
+  "Missing entries that ask whether cover gaskets must be new: B-60 (leaf 86) prints a general caution not to reuse gaskets or oil seals.",
+  "The manual names one fastener two ways: B-6 calls P/S fastener B a nut, G-16 a bolt."
+ ],
+ "not_checked": [
+  "Claims from owners, videos and other print sources (Mitchell torque conflicts, leaf 20 of another file): outside this check.",
+  "H-14 (clutch section).",
+  "F-75 (ignition timing in section F, referred to by F-134).",
+  "Thread sizes and lengths of fasteners: not printed on the pages read."
+ ]
+}

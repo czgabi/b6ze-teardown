@@ -8,12 +8,15 @@ const css = (await esbuild.build({ ...common, entryPoints: ['src/app/style.css']
 const block = (name, bytes) => `<script type="application/octet-stream" data-pack="${name}">${zlib.gzipSync(bytes, { level: 9 }).toString('base64')}</script>`;
 const blocks = [block('parts', Buffer.from(JSON.stringify(JSON.parse(fs.readFileSync(at('parts.json'), 'utf8')))))];
 const dir = at('build/geo'), names = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : [], sizes = [];
+const { readDims } = await import('../src/dims.mjs'), { makeKin, timingDrive } = await import('../src/kin.mjs'), { makePose } = await import('../src/pose.mjs'), P = JSON.parse(fs.readFileSync(at('parts.json'), 'utf8')), D = readDims(P), K = makeKin(D), pose = makePose(D, K, timingDrive(D)), have = new Set();
 for (const n of names) {
   try { // a module may be half written by a running build: leave it out rather than fail
     const man = JSON.parse(fs.readFileSync(path.join(dir, n + '.json'), 'utf8')), bin = fs.readFileSync(path.join(dir, n + '.bin'));
+    for (const [id, rows] of Object.entries(man.parts)) { have.add(id); for (const r of rows) try { pose(r, 0); } catch (e) { console.warn(`WARNING ${n}, ${id}: ${e.message} is unknown to src/pose.mjs; the page will show that piece standing still`); } }
     const b = block('geo:' + n, encode(man, bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length))); blocks.push(b); sizes.push(`${n} ${(b.length / 1e6).toFixed(1)}`);
   } catch (e) { console.warn(`left out ${n}: ${e.message}`); }
 }
+const lost = P.parts.filter(p => !have.has(p.id)).map(p => p.id); if (lost.length) console.warn(`WARNING ${lost.length} parts have no shape in this build: ${lost.join(' ')}`);
 const safe = s => s.replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--');
 const html = fs.readFileSync(at('src/app/page.html'), 'utf8').replace('/*CSS*/', () => css.replace(/<\/style/gi, '<\\/style')).replace('<!--DATA-->', () => blocks.join('\n')).replace('/*JS*/', () => safe(js));
 fs.writeFileSync(at('index.html'), html);
