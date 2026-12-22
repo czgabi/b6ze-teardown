@@ -79,12 +79,12 @@ export default function ({ D, L, add, parts }) {
   const EAR = 364.6, LIP = 357;
   const ears = [...BI.map(x => post(x, -BZ, -96, 8.6, Y0, EAR)), ...BE.map(x => post(x, BZ, 96, 8.6, Y0, EAR))];
   const lips = BF.map(([x, z], i) => postX(x, z, i ? -128 : -132, 8.8, Y0, LIP));
-  const lug2 = (() => { const a = [290, BZ], b = [321, 119], dx = b[0] - a[0], dz = b[1] - a[1], q = dx * dx + dz * dz; return near((x, y, z) => { const t = max(0, min(1, ((x - a[0]) * dx + (z - a[1]) * dz) / q)); const s = hypot(x - a[0] - dx * t, z - a[1] - dz * t); return rnd(s - 5.2, abs(y - 346) - 7, 1.5); }, 284, 339, 107, 327, 353, 125); })();
+  const lug2 = (() => { const a = [290, BZ], b = [331, 122.5], dx = b[0] - a[0], dz = b[1] - a[1], q = dx * dx + dz * dz; return near((x, y, z) => { const t = max(0, min(1, ((x - a[0]) * dx + (z - a[1]) * dz) / q)); const s = hypot(x - a[0] - dx * t, z - a[1] - dz * t); return rnd(s - 5.2, abs(y - 346) - 7, 1.5); }, 284, 339, 107, 337, 353, 129); })();
   const ob0 = S.U(3.5, hump(0, -80, X1, 15), arch(0, -141, -78, 5, -157));
 const outerBody = ob0;
   const body = S.U(5, outerBody, valley, flange);
-  const outer = S.U(6, body, ears, lips, lug2, vcyl(321, 119, 8.2, FY + .6, 356),
-    near(S.U(3, S.box(300, 345.5, -36, 337.5, 356.5, -20.5, 2), S.box(296, 340, -33, 312, 363, -29, 1.5)), 296, 340, -36, 338, 363, -20),
+  const outer = S.U(6, body, ears, lips, lug2, vcyl(331, 122.5, 8.2, FY + .6, 356.8),
+    near(S.U(3, S.box(300, 345.5, -31, 333.5, 356.8, -14.5, 2), S.box(296, 340, -28, 311, 363, -24, 1.5)), 296, 340, -31, 334, 363, -14), // two ears for the coil bracket, places measured on the bracket: (323, -23) and (331, 123)
     vcyl(FX, FZ, d('filler_neck_outer') / 2, 365, 397, 1.5),
     near(S.cyl([BRX, BRY, 88], [BRX, BRY, 114], 9.8, 1.5), BRX - 10, BRY - 10, 88, BRX + 10, BRY + 10, 114),
     near(S.cyl(onPcv(-4), onPcv(20.5), 15.2, 1.5), 126, 350, -118, 158, 392, -80));
@@ -143,7 +143,7 @@ const outerBody = ob0;
   const fill = L.latheY([[360, 18.7], ...thr, [396, 18.7], [398, 20.7]], 64).translate([FX, 0, FZ]);
   const pcvM = L.frameY(pcvP, pcvU);
   cover = cut(cover, M(bolts.map(([x, z]) => L.cylY(FY - 1, EAR + 3, 3.4, x, z)), BF.map(([x, z]) => L.cylY(FY - 1, LIP + 3, 3.4, x, z)), BV.map(x => L.cylY(FY - 1, FLOOR + 6, 3.4, x, 0)), PLUG.map(x => L.latheY([[FY - 1, 14.5], [FLOOR + 1, 14.5], [FLOOR + 3, 16.5]], 56).translate([x, 0, 0])), fill,
-    bolts.map(([x, z]) => L.cylY(EAR + .4, EAR + 14, 7.7, x, z)), BF.map(([x, z]) => L.cylY(LIP + .4, LIP + 60, 8.4, x, z)), L.cylY(0, 8, 17.5).transform(L.frameY(onPcv(20.2), pcvU)), L.cylZ(85, 104, 4.4, BRX, BRY), L.cylZ(101, 118, 6, BRX, BRY), L.latheY([[0, 10], [19.7, 10], [21.5, 11.8]], 48).transform(pcvM), L.cylY(FY, 360, 4.2, 327, -28.5), L.cylY(FY, 360, 4.2, 321, 119),
+    bolts.map(([x, z]) => L.cylY(EAR + .4, EAR + 14, 7.7, x, z)), BF.map(([x, z]) => L.cylY(LIP + .4, LIP + 60, 8.4, x, z)), L.cylY(0, 8, 17.5).transform(L.frameY(onPcv(20.2), pcvU)), L.cylZ(85, 104, 4.4, BRX, BRY), L.cylZ(101, 118, 6, BRX, BRY), L.latheY([[0, 10], [19.7, 10], [21.5, 11.8]], 48).transform(pcvM), L.cylY(FY, 360, 4.2, 323, -23), L.cylY(FY, 360, 4.2, 331, 122.5), L.cylY(356.8, 361, 13.4, 323, -23), L.cylY(356.8, 361, 9, 331, 122.5),
     [-1, 1].map(s => L.cylX(-84, -71, 28.1, CAMY, s * CAMZ)), L.cylX(309, 325, 28.1, CAMY, -CAMZ), CLIP.map(([x, z]) => L.cylY(348, 362, 2.55, x, z, 16))));
 
   // ---- gasket and its groove ----

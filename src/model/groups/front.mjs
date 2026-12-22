@@ -23,7 +23,7 @@ export default function ({ D, L, add, timing, parts }) {
   // Two more plain holes sit left and right of the key on the same circle (seen in the plates and in the timing pulley).
   const A4 = [52, 132, -56, -133].map(a => a * RAD), HC = 22.75, onR = (r, a) => [r * cos(a), r * sin(a)]; // [y, z]
   const holes = (r, R, list) => u2(list.map(a => { const [y, z] = onR(R, a); return circ(r, z, y, 20); }));
-  const key = rect(-2.7, 0, 2.7, 17.9), hub2 = r => circ(r, 0, 0, 80).subtract(u2(circ(15.75, 0, 0, 64), key, holes(3.2, HC, A4)));
+  const key = rect(-4.9, 0, 4.9, 18.3) /* the timing pulley's boss carries a wide lug at the key */, hub2 = r => circ(r, 0, 0, 80).subtract(u2(circ(15.75, 0, 0, 64), key, holes(3.2, HC, A4)));
   const spare = holes(2.8, HC, [99 * RAD, -109 * RAD]);
   // inner guide plate: bright pressed plate with a swage, a wide rubber ring bonded to its edge
   { const mid = exX(hub2(31).subtract(spare), -110.5, -109, .15), rim = ringX([[-110.5, 30.8], [-109, 30.8], [-109, 32], [-108.4, 33.4], [-108.4, 36.4], [-109, 37.6], [-109, 41.6], [-110.4, 41.6], [-110.4, 37.2], [-109.8, 36], [-109.8, 34], [-110.5, 32.6]], 72);
@@ -73,8 +73,8 @@ export default function ({ D, L, add, timing, parts }) {
     foam.push(exX(side(1), -85.4, -82.45), exX(side(-1), -85.4, -82.45)); const ar = u2(circ(42.4, 0, 252, 64), rect(-42.4, 200, 42.4, 252)).subtract(u2(circ(40.1, 0, 252, 64), rect(-40.1, 190, 40.1, 252))).intersect(rect(-60, bot - 1, 60, 320)); foam.push(exX(ar, -85.4, -82.45).subtract(U([[62, 246, 43, 226], [-62, 246, -43, 226], [0, 331, 0, 297], [-26, 284.5, 26, 284.5]].map(q => exX(L.slot(...q, 3.8), -83.4, -80))))); /* the foam squashes over the plate's ribs */ }
   { // middle and lower shields share one outline; their rims line up
     const px = [-113.5, -111], xr = -85.4, G = .6;
-    const M = roundCs(poly([[-117, 175], [-115.5, 161], [-109.5, 149.5], [-99, 141], [-84, 132.5], [-80, 116], [-60, 112], [-52, 101.5], [-36, 101.5], [-20, 140], [30, 186.5], [104.6, 186.5], [104.6, 211.1], [-104.6, 211.1], [-104.6, 205], [-117, 190]]), 2.5);
-    const Lo = roundCs(poly([[-60, -28], [-46, -28], [-20, 20], [20, 20], [46, -28], [60, -28], [63, 30], [58, 56], [57.4, 98], [63, 120], [72, 131], [88, 138], [104.6, 155], [104.6, 185.7], [30, 185.7], [-20, 139], [-36, 100.7], [-66, 100.7], [-73, 78], [-75, 52], [-63, 30]]), 2.5);
+    const M = roundCs(poly([[-117, 175], [-115.5, 161], [-109.5, 149.5], [-99, 141], [-84, 132.5], [-80, 116], [-60, 112], [-52, 101.5], [-36, 101.5], [-20, 140], [30, 186.5], [106.8, 186.5], [106.8, 202], [104.6, 205], [104.6, 211.1], [-104.6, 211.1], [-104.6, 205], [-117, 190]]), 2.5);
+    const Lo = roundCs(poly([[-60, -28], [-46, -28], [-20, 20], [20, 20], [46, -28], [60, -28], [63, 30], [58, 56], [57.4, 98], [63, 120], [72, 131], [88, 138], [106.8, 156], [106.8, 185.7], [30, 185.7], [-20, 139], [-36, 100.7], [-66, 100.7], [-73, 78], [-75, 52], [-63, 30]]), 2.5);
     const pumpArch = circ(33.6, PZ, PY, 72), crankArch = u2(circ(45.2, 0, 0, 72), rect(-45.2, -40, 45.2, 0));
     const union = u2(M, Lo).offset(1, 'Miter').offset(-1, 'Miter').subtract(u2(pumpArch)); void union;
     const wallOf = cs => { const R = u2(M, Lo, rect(-104.6, 203, 104.6, 250)).offset(1.2, 'Miter').offset(-1.2, 'Miter'); return R.subtract(R.offset(-2.4, 'Round', 2, 24)).intersect(cs); };
@@ -86,11 +86,11 @@ export default function ({ D, L, add, timing, parts }) {
     const ear = (list, cs) => roundCs(u2(cs, list.map(([y, z]) => h2(circ(11.6, z, y), circ(8, z * .82, y)))).subtract(pumpArch), 2).subtract(u2(pumpArch, crankArch));
     // raised ring round the pump arch and the two shallow dimples in front of the tensioner and idler bolts (B-38, covers 5 and 6);
     // ears for the shared corner bolts, tucked behind the upper cover's posts (inferred)
-    const DX = [px[0] - 2.1, px[0] + .1, [1.4, 0]], ears2 = U([-1, 1].map(q => exX(u2(h2(circ(5.9, q * 95.3, 219), rect(...(q > 0 ? [88.6, 200, 100.4, 206] : [-100.4, 200, -88.6, 206]))), rect(...(q > 0 ? [95, 200, 103.4, 206] : [-103.4, 200, -95, 206]))).subtract(circ(3.3, q * 95.5, 219)), -89.3, -87.05, .3)));
+    const DX = [px[0] - 2.1, px[0] + .1, [1.4, 0]], ears2 = U([-1, 1].map(q => exX(u2(h2(circ(5.9, q * 95.3, 219), rect(...(q > 0 ? [88.6, 203.8, 100.4, 206] : [-100.4, 203.8, -88.6, 206]))), rect(...(q > 0 ? [95, 200, 103.4, 206] : [-103.4, 200, -95, 206]))).subtract(circ(3.3, q * 95.5, 219)), -89.3, -87.05, .3)));
     // stiffening swages pressed into the flat faces
     const sw = (a, b, c, d) => exX(L.slot(b, a, d, c, 2.2), px[0] - 1.2, px[0] + .1, .5);
-    let mid = mk(ear(mB, mid2).subtract(Lo.offset(.4)), wallOf(mid2), ribM, mB, mB); mid = U(mid, fin(U(sw(190, -100, 160, -97), sw(199, 66, 199, 82), ears2), 'plastic')); mid = cut(mid, fin(cylX(-120, px[0] + 1, 9, 168, -77.01, 36), 'plastic'));
-    let low = mk(ear(lB, low2).subtract(M.offset(.4)), wallOf(low2), ribL, lB, lB); low = U(low, fin(U(sw(173, 90, 160, 81), sw(80, -22, 80, 22)), 'plastic')); low = cut(low, fin(cylX(-120, px[0] + 1, 9, 175, 74, 36), 'plastic'));
+    let mid = mk(ear(mB, mid2).subtract(Lo.offset(.4)), wallOf(mid2), ribM, mB, mB); mid = U(mid, fin(U(sw(190, -100, 160, -97), sw(199, 66, 199, 82), ears2), 'plastic')); mid = cut(mid, fin(cylX(-120, px[0] + 1, 9, timing.pulleys[1].y, timing.pulleys[1].z, 36), 'plastic'));
+    let low = mk(ear(lB, low2).subtract(M.offset(.4)), wallOf(low2), ribL, lB, lB); low = U(low, fin(U(sw(173, 90, 160, 81), sw(80, -22, 80, 22)), 'plastic')); low = cut(low, fin(cylX(-120, px[0] + 1, 9, timing.pulleys[4].y, timing.pulleys[4].z, 36), 'plastic'));
     // half cup round the pump nose: a shallow cone with a fan of ribs (catalogue leaf n915, both covers)
     { const cone = (r0, x0, r1, x1) => ringX([[x0, r0], [x1, r1], [x1, 20], [-122, 20], [-122, r0]], 72).translate([0, PY, PZ]), sh = ringX([[px[0] - .1, 46.4], [px[1], 46.4], [px[1], 45.6], [-105.4, 34.6], [-105.4, 33.6], [-107.8, 33.6], [-107.8, 35], [px[0] - .1, 45]], 72).translate([0, PY, PZ]);
       const fan = U(Array.from({ length: 30 }, (_, k) => L.Manifold.hull([exX(rect(-.8, 34.2, .8, 35.2), -108.6, -106.8), exX(rect(-.8, 44, .8, 46), px[0], px[0] + .8), exX(rect(-.8, 35, .8, 36), px[0] + 2, px[0] + 3)]).rotate([k * 12, 0, 0]).translate([0, PY, PZ])));
@@ -199,7 +199,7 @@ export default function ({ D, L, add, timing, parts }) {
       const valve = fin(at0(latheY([[-1.4, 11.6], [-.4, 12.9], [.6, 13], [1.8, 12.4], [3.4, 6], [3.8, 4]], N)), 'brass'), wax = fin(at0(latheY([[-26.6, 6.4], [-26, 7], [-13, 7], [-12.4, 6.2], [-2.6, 6.2], [-1.3, 7], [-1, 7]], 36)), 'copper'), pin = fin(at0(cylY(3, 14, 1.9, 0, 0, 16)), 'ground');
       const spr = fin(L.coil(17.2, 20, 1.5, 3.6).translate([0, -20.2, M]), 'steel');
       const sm = U(fin(at1(U(latheY([[1.4, 5.4], [2.4, 5.4], [2.8, 4]], 28), latheY([[-3, 5.2], [-1.2, 5.6], [0, 5.6]], 28))), 'rubber'), fin(at1(U(latheY([[2.6, 3], [6.4, 3], [6.9, 2.4]], 20), latheY([[6.9, 1.1], [9.6, 1.1]], 12), latheY([[-12.3, 2.7], [-11.8, 3.2], [-7.4, 3.2], [-7, 4.3], [-3, 4.3]], 24))), 'brass'));
-      const leaf = fin(L.sweep(L.bend([[0, -7.2, Q + 4.4], [0, -8.4, Q - 5], [0, -12.6, Q - 8.4], [0, -5, Q - 10.6], [0, -.4, Q - 7.4]], 2.2, 6), 1, { section: [[-2.2, -.3], [2.2, -.3], [2.2, .3], [-2.2, .3]], up: [0, 0, 1] }).subtract(cylY(-14, 0, 3.4, 0, Q, 24)).subtract(L.box(-9, -.05, -30, 9, 9, 30)), 'steel');
+      const leaf = fin(L.sweep(L.bend([[0, -7.6, Q + 4.4], [0, -8.8, Q - 5], [0, -12.6, Q - 8.4], [0, -5, Q - 10.6], [0, -.4, Q - 7.4]], 2.2, 6), 1, { section: [[-2.2, -.3], [2.2, -.3], [2.2, .3], [-2.2, .3]], up: [0, 0, 1] }).subtract(cylY(-14, 0, 3.4, 0, Q, 24)).subtract(L.box(-9, -.05, -30, 9, 9, 30)), 'steel');
       const g = U(fl, cone, fin(at0(U(arch, leg)), 'zinc'), valve, wax, pin); add('thermostat', [U(g, spr), sm, leaf].map(m => ({ geo: m, at: mul(fr(-1.4), L.rotY(-PI / 2)) }))); }
     // fan switch standing in the post of the lid: M16 x 1.5, 17 hex, one pin (Facet 7.5189 photo)
     { const h = U(fin(U(latheY([[-31, 2.6], [-30, 3.3], [-22, 3.3], [-21.6, 5.4], [-21, 5.9], [-12, 5.9]], 28), L.toY(L.prism(L.hexCs(17), 9, .6)).translate([0, 1.8, 0]), latheY([[1.2, 9.4], [1.8, 9.4]], 32)), 'brass'), L.stud(16, 13.4, 'brass').transform(L.rotX(PI)), fin(ringY([[0, 7.4], [0, 9.4], [1.2, 9.4], [1.2, 7.4]], 36), 'rubber'));

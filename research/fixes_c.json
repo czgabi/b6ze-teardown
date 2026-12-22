@@ -68,16 +68,6 @@
     "confidence": "INFERRED",
     "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
     "error": "+/-4"
-   },
-   "pcv_hole": {
-    "value": [
-     142.8,
-     -96
-    ],
-    "unit": "mm",
-    "confidence": "INFERRED",
-    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
-    "error": "+/-4"
    }
   },
   "oil_filler_cap": {
@@ -95,9 +85,852 @@
     "method": "same page; whole cap with its neck",
     "error": "+/-2"
    }
+  },
+  "alternator": {
+   "diameter": {
+    "value": 132,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on the pulley in the seller photo",
+    "error": "+/-4"
+   },
+   "length": {
+    "value": 156,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for the B61P alternator",
+    "error": null
+   },
+   "pulley_diameter": {
+    "value": 74,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "HC-Cargo and HELLA print the same",
+    "error": null
+   },
+   "pivot_to_axis": {
+    "value": 90,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for the B61P alternator",
+    "error": null
+   },
+   "adjuster_ear_to_axis": {
+    "value": 85,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for the B61P alternator",
+    "error": null
+   },
+   "gap_between_lower_ears": {
+    "value": 66,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for the B61P alternator",
+    "error": null
+   },
+   "pivot_hole": {
+    "value": 10.5,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for the B61P alternator",
+    "error": null
+   }
+  },
+  "alternator_belt": {
+   "outside_length": {
+    "value": [
+     911,
+     921
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "belts of several makers, all quoted on one shop page",
+    "error": "+/-5"
+   },
+   "top_width": {
+    "value": [
+     12,
+     13.5
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "same shop page",
+    "error": "+/-0.8"
+   }
+  },
+  "engine_mount_rubbers": {
+   "studs": {
+    "value": 2,
+    "unit": "pcs",
+    "confidence": "SINGLE SOURCE",
+    "method": "dealer photos and weight",
+    "error": null
+   },
+   "plate_length": {
+    "value": 88,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on the stud, taken as M10",
+    "error": "+/-9"
+   },
+   "plate_width": {
+    "value": 48,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on the stud, taken as M10",
+    "error": "+/-7"
+   },
+   "overall_length": {
+    "value": 108,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled on the stud, taken as M10",
+    "error": "+/-11"
+   }
+  },
+  "water_inlet_pipe": {
+   "tube_diameter": {
+    "value": 31,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "an owner measured about 31 on a thermostat-end hose; that this pipe is the same size is a guess",
+    "error": "+/-3"
+   },
+   "flange_length": {
+    "value": 85,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "printed size of the gasket",
+    "error": null
+   },
+   "flange_width": {
+    "value": 54,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "printed size of the gasket",
+    "error": null
+   },
+   "flange_bolt_spacing": {
+    "value": 67.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from the gasket photo",
+    "error": "+/-1.5"
+   }
+  },
+  "water_bypass_pipe": {
+   "outer_diameter": {
+    "value": 17.5,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "an owner gives 11/16 in for the heater return tube",
+    "error": "+/-1"
+   }
+  },
+  "water_pump": {
+   "bolts_yz": {
+    "value": [
+     [
+      192,
+      -35
+     ],
+     [
+      164.5,
+      47.5
+     ],
+     [
+      119,
+      -41.5
+     ],
+     [
+      87,
+      27.7
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on the manual front view, scale from known sizes",
+    "error": "+/-3"
+   },
+   "chamber_centre_yz": {
+    "value": [
+     155.5,
+     -2
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on the manual front view",
+    "error": "+/-4"
+   },
+   "hub_hole_spacing": {
+    "value": 36,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "maker page",
+    "error": "+/-0.5"
+   },
+   "hub_flange": {
+    "value": 60,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "maker page",
+    "error": null
+   },
+   "overall_height": {
+    "value": 105,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "maker page. NOT met by the model: the hub is held in the belt plane instead",
+    "error": null
+   }
+  },
+  "water_pump_gasket": {
+   "bolts_yz": {
+    "value": [
+     [
+      192,
+      -35
+     ],
+     [
+      164.5,
+      47.5
+     ],
+     [
+      119,
+      -41.5
+     ],
+     [
+      87,
+      27.7
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "the four pump bolts, measured on the manual front view",
+    "error": "+/-3"
+   },
+   "thickness": {
+    "value": 0.8,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "filler: plausible size, no measurement",
+    "error": "not measured"
+   }
+  },
+  "water_pump_pulley": {
+   "outer_diameter": {
+    "value": 144,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "crank pulley 151 divided by the factory speed ratio 1.05",
+    "error": "+/-7"
+   }
+  },
+  "front_main_seal": {
+   "outer_diameter": {
+    "value": 44,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "factory and Elring",
+    "error": null
+   },
+   "inner_diameter": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Elring 022.160, second maker the same",
+    "error": null
+   },
+   "width": {
+    "value": 7,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Elring 022.160, second maker the same",
+    "error": null
+   }
+  },
+  "crank_pulley_small_bolts": {
+   "thread": {
+    "value": "M6 x 1",
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "dealer page",
+    "error": null
+   },
+   "length": {
+    "value": 22,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "dealer page",
+    "error": null
+   },
+   "thread_length": {
+    "value": 18,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "dealer page",
+    "error": null
+   },
+   "bolt_circle": {
+    "value": 45.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-2"
+   }
+  },
+  "crank_accessory_pulley": {
+   "outer_diameter": {
+    "value": 151,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-7"
+   },
+   "front_rim_diameter": {
+    "value": 138,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-6"
+   },
+   "bolt_circle": {
+    "value": 45.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-2"
+   }
+  },
+  "crank_pulley_plate": {
+   "outer_diameter": {
+    "value": 63,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-3"
+   }
+  },
+  "timing_belt_outer_plate": {
+   "outer_diameter": {
+    "value": 65,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-3"
+   }
+  },
+  "timing_belt_guide_plate": {
+   "outer_diameter": {
+    "value": 99,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-4"
+   },
+   "plate_diameter": {
+    "value": 78,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on a saved photo of the used pulley set, scaled on known holes",
+    "error": "+/-4"
+   }
+  },
+  "timing_cover_upper": {
+   "width_z": {
+    "value": 291,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "follows from the pump, pulleys and cover ears it has to clear; shape after the B-76 view and catalogue page",
+    "error": "not measured"
+   },
+   "height": {
+    "value": 130,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "follows from the pump, pulleys and cover ears it has to clear; shape after the B-76 view and catalogue page",
+    "error": "not measured"
+   }
+  },
+  "timing_cover_middle": {
+   "height": {
+    "value": 123,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "follows from the pump, pulleys and cover ears it has to clear; shape after the B-76 view and catalogue page",
+    "error": "not measured"
+   },
+   "bolts": {
+    "value": 1,
+    "unit": "pcs",
+    "confidence": "INVENTED",
+    "method": "as modelled",
+    "error": null
+   }
+  },
+  "timing_cover_lower": {
+   "height": {
+    "value": 214,
+    "unit": "mm",
+    "confidence": "INVENTED",
+    "method": "follows from the pump, pulleys and cover ears it has to clear; shape after the B-76 view and catalogue page",
+    "error": "not measured"
+   }
+  },
+  "timing_cover_bolts": {
+   "count": {
+    "value": 7,
+    "unit": "pcs",
+    "confidence": "INVENTED",
+    "method": "as modelled: four upper, one middle, two lower",
+    "error": null
+   }
+  },
+  "thermostat": {
+   "flange_diameter": {
+    "value": 52,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Gates photo and Wahler drawing",
+    "error": null
+   },
+   "height": {
+    "value": 45,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Wahler drawing 45, other makers up to 47",
+    "error": "+/-1"
+   }
+  },
+  "thermostat_gasket": {
+   "bolt_spacing": {
+    "value": 64,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from the gasket photo",
+    "error": "+/-4"
+   },
+   "bore": {
+    "value": 49.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "scaled from the gasket photo",
+    "error": "+/-3"
+   }
+  },
+  "water_thermoswitch": {
+   "thread": {
+    "value": "M16 x 1.5",
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "ERA and Facet",
+    "error": null
+   },
+   "across_flats": {
+    "value": 17,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "ERA and Facet",
+    "error": null
+   },
+   "pins": {
+    "value": 1,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "ERA and Facet",
+    "error": null
+   }
+  },
+  "coolant_temp_sensor": {
+   "thread": {
+    "value": "M12 x 1.5",
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Delphi and Facet",
+    "error": null
+   },
+   "across_flats": {
+    "value": 19,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "Delphi and Facet",
+    "error": null
+   }
+  },
+  "starter_motor": {
+   "diameter": {
+    "value": 75,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "two readings of one photo, 75 and 83",
+    "error": "+/-7"
+   },
+   "length": {
+    "value": 201,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for B61R-18-400, MX-5 1.6 named: 148 + 53",
+    "error": null
+   },
+   "flange_spigot": {
+    "value": 74,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "seller table and ERA",
+    "error": null
+   },
+   "pinion_teeth": {
+    "value": 8,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "seller table and ERA",
+    "error": null
+   },
+   "mounting_holes": {
+    "value": 3,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "seller table and ERA; two are tapped",
+    "error": null
+   },
+   "hole_distances": {
+    "value": [
+     85.3,
+     111.6,
+     67.9
+    ],
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for B61R-18-400, MX-5 1.6 named",
+    "error": null
+   },
+   "behind_flange": {
+    "value": 148,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for B61R-18-400, MX-5 1.6 named",
+    "error": null
+   },
+   "nose": {
+    "value": 53,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "seller table for B61R-18-400, MX-5 1.6 named",
+    "error": null
+   }
+  },
+  "cam_cover_gasket": {
+   "bolt_rings": {
+    "value": 3,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "counted on two makers' photos",
+    "error": null
+   },
+   "plug_rings": {
+    "value": 4,
+    "unit": "pcs",
+    "confidence": "VERIFIED",
+    "method": "counted on two makers' photos",
+    "error": null
+   },
+   "plug_ring_spacing": {
+    "value": 86,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "follows the cylinders",
+    "error": "+/-1"
+   }
   }
  },
- "dims_drop": {},
- "dims_sources": {},
- "geometry_set": {}
+ "dims_drop": {
+  "water_inlet_pipe": [
+   "bypass_tube_diameter"
+  ]
+ },
+ "dims_sources": {
+  "alternator": [
+   {
+    "url": "https://hc-cargo.com/gb/en/article/f032111342/alternator",
+    "says": "Pulley 74, distances of pivot and adjuster ear",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://wagendass.com/en/automotive-alternators/15686-alternator-replacing-a005t01577-a005t01977-a005t03677-a005t03677a-a005t03777.html",
+    "says": "Length 156, pulley distance 43, ear 13, gap 66, hole 10.5, pivot 90, adjuster ear 85, M8",
+    "checked": "2026-12-22"
+   }
+  ],
+  "alternator_belt": [
+   {
+    "url": "https://www.autopartsprime.com/p/1990-mazda-miata-v-belt",
+    "says": "V belts for the 1990 Miata: outside length 911 to 921, top width 12 to 13.5",
+    "checked": "2026-12-22"
+   }
+  ],
+  "engine_mount_rubbers": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-rubber-engine-mounting-3555/3187",
+    "says": "Photos of NA01-39-040 from three sides",
+    "checked": "2026-12-22"
+   }
+  ],
+  "water_inlet_pipe": [
+   {
+    "url": "https://spareto.com/products/ajusa-gasket-water-pump/01565800",
+    "says": "Gasket 85 x 54 x 0.9 with a cornered opening and two holes",
+    "checked": "2026-12-22"
+   }
+  ],
+  "water_bypass_pipe": [
+   {
+    "url": "https://too-many-parts.blogspot.com/2011/09/cooling-system-hoses-my-engine-came.html",
+    "says": "Heater return tube 11/16 in",
+    "checked": "2026-12-22"
+   }
+  ],
+  "water_pump": [
+   {
+    "url": "https://archive.org/download/1990-mazda-mx-5-miata-workshop-manual_202411/page/n93_w1600.jpg",
+    "says": "Front view of the pump: four bolts and two rollers",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/ashika-water-pump/35-03-311",
+    "says": "Overall height 105, hub holes 36 apart",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+    "says": "Hub flange 60, pump and gasket photos",
+    "checked": "2026-12-22"
+   }
+  ],
+  "water_pump_gasket": [
+   {
+    "url": "https://spareto.com/products/optimal-water-pump/aq-1400",
+    "says": "Photo of the gasket beside the pump",
+    "checked": "2026-12-22"
+   }
+  ],
+  "front_main_seal": [
+   {
+    "url": "https://spareto.com/products/elring-seal-ring/022-160",
+    "says": "30 x 44 x 7",
+    "checked": "2026-12-22"
+   }
+  ],
+  "crank_pulley_small_bolts": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-pulley-screw-small-crankshaft-5273",
+    "says": "M6 x 1.0, 22 long, 18 of thread",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "Photo of the pulley with its plates (measured on a saved copy)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "crank_pulley_plate": [
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "Photo of the pulley with its plates (measured on a saved copy)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "timing_belt_outer_plate": [
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "Photo of the pulley with its plates (measured on a saved copy)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "crank_accessory_pulley": [
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "Photo of the pulley with its plates (measured on a saved copy)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "timing_belt_guide_plate": [
+   {
+    "url": "https://www.ebay.com/itm/900089545288",
+    "says": "Photo of the pulley with its plates (measured on a saved copy)",
+    "checked": "2026-12-22"
+   }
+  ],
+  "thermostat": [
+   {
+    "url": "https://spareto.com/products/gates-thermostat-coolant/th30688g1",
+    "says": "52 across, photo with both valves",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/ashika-thermostat-coolant/22-034",
+    "says": "Flange and height",
+    "checked": "2026-12-22"
+   }
+  ],
+  "thermostat_gasket": [
+   {
+    "url": "https://spareto.com/products/ajusa-gasket-thermostat/00324500",
+    "says": "Photo of the gasket",
+    "checked": "2026-12-22"
+   }
+  ],
+  "water_thermoswitch": [
+   {
+    "url": "https://spareto.com/products/era-temperature-switch-radiator-fan/330192",
+    "says": "M16 x 1.5, 17 hex, one pin",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/facet-temperature-switch-radiator-fan/7-5189",
+    "says": "M16 x 1.5, 17 hex, one pin, photo",
+    "checked": "2026-12-22"
+   }
+  ],
+  "coolant_temp_sensor": [
+   {
+    "url": "https://spareto.com/products/delphi-sensor-coolant-temperature/ts10364",
+    "says": "M12 x 1.5, 19 hex",
+    "checked": "2026-12-22"
+   }
+  ],
+  "starter_motor": [
+   {
+    "url": "https://wagendass.com/en/starter-for-toyota-mazda-daihatsu-komatsu/4706-starter-replacing-mitsubishi-m3t48181-m003t48181.html",
+    "says": "Sizes, drawing and photo",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cam_cover_gasket": [
+   {
+    "url": "https://spareto.com/products/corteco-gasket-cylinder-head-cover/440209p",
+    "says": "Photo of the whole gasket",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/herth-plus-buss-jakoparts-gasket-cylinder-head-cover/j1223015",
+    "says": "Photo of the whole gasket",
+    "checked": "2026-12-22"
+   }
+  ],
+  "oil_filler_cap": [
+   {
+    "url": "https://spareto.com/products/motorad-sealing-cap-oil-filler-neck/mo82",
+    "says": "Prints 62 and 30",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "geometry_set": {
+  "alternator": {
+   "geom_confidence": "INFERRED",
+   "position": "INTAKE side, low at the front. Lower pivot at Z -144, Y 10; axis at about Z -171, Y 96. The pivot is INFERRED, the axis follows from the printed ear distances and the belt length.",
+   "description": "Slotted two-piece aluminium case held by four long screws, an internal fan behind the front slots, a single-groove V pulley, two lower ears on one pivot bolt and one tapped ear above for the adjuster. B+ stud and a two-pin plug at the back.",
+   "reasoning": "Ear, gap and pulley sizes are printed by a seller; the rest of the shape follows seller photos and figure 05U0GX-026."
+  },
+  "alternator_adjuster": {
+   "geom_confidence": "INVENTED",
+   "description": "Bent plate with a curved slot for the alternator ear and a folded hook for the jack bolt. The slider block rides in the slot: one bolt locks it, one long bolt pulls the belt tight.",
+   "reasoning": "Shape after figure 05U0GX-026 (G-12). No size was found; slot radius and bolts follow from the alternator it has to fit."
+  },
+  "alternator_belt": {
+   "geom_confidence": "INFERRED",
+   "description": "Single V belt round the crank pulley's rear groove, the water pump pulley and the alternator.",
+   "reasoning": "Length printed; it closes on the three pulleys with the alternator about in mid slot."
+  },
+  "engine_mount_rubbers": {
+   "geom_confidence": "INFERRED",
+   "description": "Flat steel plate with a stud, a waisted rubber block, and a shallow rubber cup whose thick ends stand up like horns beside the block. A second stud stands in line with the first.",
+   "reasoning": "Shape after three dealer photos. Sizes hang on the stud being M10; with M12 everything grows by a fifth. Which end sits on the bracket is inferred."
+  },
+  "water_inlet_pipe": {
+   "geom_confidence": "INFERRED",
+   "description": "Cast elbow with a tilted two-bolt lozenge flange and gasket onto the water pump. A separate steel bypass pipe plugs into it with an O-ring and runs back along the exhaust side; a small upright steel pipe at the front takes the bypass hose from the thermostat case."
+  },
+  "water_pump": {
+   "geom_confidence": "INFERRED",
+   "position": "Front of the block, centre at Y 155.5, Z -2 (+/-4).",
+   "description": "Cast tray that also carries the belt tensioner and the idler: four bolts at uneven places, two threaded posts, an inlet arm down to a tilted two-bolt flange on the exhaust side. Lobed hub in front, six-bladed impeller with a closed back plate behind.",
+   "reasoning": "Shape after maker photos (SKF, Optimal, Ashika), bolt places after the manual front view. One maker prints 105 as overall height; the model is shorter because its hub stands in the belt plane."
+  },
+  "water_pump_gasket": {
+   "geom_confidence": "INFERRED",
+   "position": "Between pump and block.",
+   "description": "Paper ring round the pump chamber with three small ears, one long arm to the fourth bolt and a short finger beside the lower intake-side ear.",
+   "reasoning": "Outline after the photo of a maker's gasket, laid over the four bolt places of the pump."
+  },
+  "front_main_seal": {
+   "geom_confidence": "INFERRED",
+   "description": "Rubber lip seal, 30 x 44 x 7, flush with the pump body edge."
+  },
+  "crank_pulley_small_bolts": {
+   "geom_confidence": "INFERRED",
+   "position": "On a 45.5 mm circle at 52, 132, -56 and -133 degrees from the key (+/-6), so the pulley fits one way only."
+  },
+  "crank_pulley_plate": {
+   "geom_confidence": "INFERRED",
+   "position": "On the crank nose, between the pulley bolts and the timing pulley.",
+   "description": "Thin round steel plate under the four pulley bolts, with a large centre hole and four unevenly spaced bolt holes.",
+   "reasoning": "Diameter and holes measured on a photo of the used set."
+  },
+  "timing_belt_outer_plate": {
+   "geom_confidence": "INFERRED",
+   "position": "On the crank nose, between the pulley bolts and the timing pulley.",
+   "description": "Thin round steel plate between pulley hub and guide plate, with the same uneven bolt holes.",
+   "reasoning": "Diameter and holes measured on a photo of the used set."
+  },
+  "timing_belt_guide_plate": {
+   "geom_confidence": "INFERRED",
+   "description": "Dished steel plate with a thick black rubber edge ring and the same uneven bolt holes as the pulley. It keeps the belt on the crank pulley and must face the right way.",
+   "reasoning": "Measured on a photo of the used set. Its place in the stack comes from the factory figure."
+  },
+  "thermostat": {
+   "geom_confidence": "INFERRED",
+   "description": "Brass flange with a raised seat, one domed bridge over the main valve, and a wax capsule in a spring and two-legged frame below. A small second valve with a black seal stands near the edge, held by a leaf spring.",
+   "reasoning": "Shape after the Gates photo and the Wahler drawing."
+  },
+  "thermostat_gasket": {
+   "geom_confidence": "INFERRED",
+   "description": "Round paper gasket with two pointed ears whose holes stand slightly off opposite, and a red sealing bead round the bore. The printed green face goes towards the thermostat.",
+   "reasoning": "Outline after the photo of a maker's gasket."
+  },
+  "water_thermoswitch": {
+   "geom_confidence": "INFERRED",
+   "position": "Upright in the thermostat cover.",
+   "description": "Fan switch: stepped brass probe, M16 thread with a sealing ring, 17 mm hex, light grey plug housing with one pin.",
+   "reasoning": "Thread, hex and pin count are printed by two makers; the lengths are scaled from the Facet photo."
+  },
+  "coolant_temp_sensor": {
+   "geom_confidence": "INFERRED",
+   "description": "Slim plain probe, M12 thread with a washer, 19 mm hex and a green two-pin plug housing.",
+   "reasoning": "Thread and hex are printed by two makers; the lengths are scaled from the Facet photo. Place from the factory figure. Do not confuse it with the thermoswitch at the front."
+  },
+  "thermostat_case": {
+   "geom_confidence": "INVENTED",
+   "reasoning": "Shape after figures E-8 and B-83. No size was found; the bore follows the thermostat."
+  },
+  "starter_motor": {
+   "geom_confidence": "INFERRED",
+   "description": "Direct-drive starter: black yoke with two slotted pole screws, bright pressed end cap with two studs, solenoid on top, a three-eared cast flange and a cone with a window for the pinion.",
+   "reasoning": "Hole distances are printed. How the starter is turned (+/-10 degrees) is inferred from figures 05U0BX-103 and 05U0GX-058; the lowest hole falls on the lower gearbox bolt of the block."
+  },
+  "cam_cover_gasket": {
+   "geom_confidence": "INFERRED",
+   "description": "One-piece moulded rubber gasket: outer loop with closed eyes at the side bolts, and a centre string of four plug rings and three small bolt rings joined by short bars, tied to the loop at both ends.",
+   "reasoning": "Shape after two makers' photos (Corteco 440209P, Herth+Buss J1223015). The strip under the front arch is not in those photos and is filler; the section is filler too."
+  },
+  "oil_filler_cap": {
+   "geom_confidence": "INFERRED",
+   "description": "Black screw cap with eight rounded lobes and fine grip ribs, a sunk disc with a raised oil can, a hollow skirt and a hollow threaded neck.",
+   "reasoning": "Shape after the Japanparts KO-019 photos and photos of a running engine. Cap sizes rest on one page whose labels seem swapped."
+  },
+  "cam_cover_bolts": {
+   "position": "Intake side X=-60, 72, 184, 285; exhaust side X=-65, 70, 186, 292; valley X=-34, 129, 289; front lip at Z=0 and Z=+118."
+  }
+ }
 }

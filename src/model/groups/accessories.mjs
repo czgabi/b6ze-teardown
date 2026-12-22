@@ -36,7 +36,7 @@ export default function ({ L, add }) {
     const back = fin(U(latheX([[-17, 20], [-2, 19], [0, 17.6], [0, 0], [-17, 0]], 56), exX(roundCs(u2(rect(-46, -31, -6, 25), circ(25, -22, 6), rect(12, -36, 44, -8)), 7), -17, 7, [0, 1.6]), exX(roundCs(rect(-40, -22, -12, 16), 4), 6.4, 10.4, .8)), 'castAl');
     rr = cut(U(rr, fin(cut(rearEar, ringX([[-60, 0], [-60, 57.6], [-28, 57.6], [-21, 44], [-21, 0]], N)), 'castAl'), back, fin(U(tie.map(([y, z]) => cylX(-50, -24, 7, y, z, 28))), 'castAl')), fin(U(cylX(-50, 10, 5.25, -90, 0, 24), exX(roundCs(rect(-35, -17, -17, 11), 2.4), -6, 12)), 'machAl'));
     const crown = u2(circ(56.4, 0, 0, 72)).subtract(u2(circ(49.4, 0, 0, 64), ring(24, 0).map(a => circ(1.9, 56.8 * sin(a * RAD), 56.8 * cos(a * RAD), 12))));
-    const body = U(cut(U(fr, mid, rr), fin(U(tie.map(([y, z]) => cylX(-86, -30, 2.65, y, z, 14))), 'machAl')), fin(U(exX(crown, -82, -70, 1.2), exX(crown, -50, -30, 1.2)), 'copper'));
+    const body = U(cut(U(fr, mid, rr), fin(U(tie.map(([y, z]) => U(cylX(-86, -30, 2.65, y, z, 14), cylX(-96, -88, 5, y, z, 24))), cylX(-100, X1, 11.6, -90, 0, 36), cylX(X2, X3, 14, -90, 0, 40) /* the fixed eye of block and oil pump sits here */), 'machAl')), fin(U(exX(crown, -82, -70, 1.2), exX(crown, -50, -30, 1.2)), 'copper'));
     const PZ = 30, PYL = -21; // B+ post at about 8 o'clock seen from behind
     const post = fin(U(latheX([[7, 8], [10.6, 8], [11.4, 7]], 28)), 'plastic'), stud = fin(latheX([[11, 2.98], [21, 2.98], [22, 2.3]], 18), 'zinc'), pn = nut({ d: 6, af: 10, finish: 'zinc' }).transform(L.rotZ(-PI / 2));
     const plug = fin(cut(exX(roundCs(rect(-7.6, -13, 7.6, 13), 2), -6, 8.6, .5), exX(u2(rect(-6, -11.4, 6, -.6), rect(-6, .6, 6, 11.4)), -2, 12)), 'plastic'), pins = fin(U([-6, 6].map(y => L.box(-3, y - 3.2, -.4, 5, y + 3.2, .4))), 'brass');
@@ -85,13 +85,13 @@ export default function ({ L, add }) {
     // the nose bush and its pressed-in cap. Window size and bush size are inferred.
     const toCrank = nrm([0, -Y, -Z]), window = exY(roundCs(rect(324.6, -30, 353.6, 30), 9), -5, 70).transform(frameY([0, Y, Z], toCrank, [1, 0, 0]));
     const snout = put(fin(latheX(nx, N), 'castAl')); nose = U(nose, snout);
-    nose = cut(nose, fin(U(put(latheX([[316, 31], [326, 31], [329, 29.6], [343, 21.6], [351, 13.6], [354.6, 8]], 56)), window, put(cylX(270, 317, 24.5)), put(cylX(268, 276.2, 37.3)), cylX(262, 284, 18, sy, sz, 40), cylX(255, 274, 27, sy, sz, 48), put(cylX(350, 372, 5.9)), cylX(317.02, 330, 10.2, ...ears[0], 32), ears.map(([y, z], i) => i === 1 ? U(cylX(300, 330, 5.3, y, z, 20), exX(h2(circ(12.9, z, y), circ(12.9, z - 36, y), circ(12.9, z - 10, y - 30)), 270, 306.6)) : cylX(290, 330, 5.05, y, z, 20))), 'machAl'), fin(cylX(326, 375, RING, 0, 0, 128), 'machAl'), fin(exX(dish, 311.5, 320), 'castAl'));
+    nose = cut(nose, fin(U(put(latheX([[316, 31], [326, 31], [329, 29.6], [343, 21.6], [351, 13.6], [354.6, 8]], 56)), window, put(cylX(270, 317, 24.5)), put(cylX(268, 276.2, 37.3)), cylX(262, 284, 18, sy, sz, 40), cylX(255, 274, 27, sy, sz, 48), put(cylX(350, 372, 5.9)), cylX(317.02, 330, 11, ...ears[0], 32), ears.map(([y, z], i) => i === 1 ? U(cylX(300, 330, 5.3, y, z, 20), exX(h2(circ(12.9, z, y), circ(12.9, z - 36, y), circ(12.9, z - 10, y - 30)), 270, 306.6)) : cylX(290, 330, 5.05, y, z, 20))), 'machAl'), fin(cylX(326, 375, RING, 0, 0, 128), 'machAl'), fin(exX(dish, 311.5, 320), 'castAl'));
     nose = U(nose, put(fin(ringX([[355.6, 4.35], [355.6, 5.9], [366.6, 5.9], [366.6, 4.35]], 32), 'brass')), put(fin(latheX([[367.4, 5.9], [369.6, 5.9], [370, 5.3]], 32), 'zinc')));
     const cap = put(fin(cut(U([40, 220].map(q => cylX(169, 184, 7.4, 28 * cos(q * RAD), 28 * sin(q * RAD), 28)).concat(ringX([[206, 33], [206, 37.6], [181, 37.6], [175.5, 35.4], [172.6, 30], [171.6, 14], [169, 12], [169, 0], [206, 0]], N))), U([0, 90, 180, 270].map(q => exX(rect(-9, 20, 9, 25).rotate(q + 20), 168, 173))), U([40, 220].map(q => cylX(160, 190, 3.05, 28 * cos(q * RAD), 28 * sin(q * RAD), 14)))), 'castAl'));
     const body = U(cap, put(fin(U(latheX([[206, 36.6], [206.6, 37.2], [275.6, 37.2], [276.2, 36.6]], N)), 'blackPaint')), [-125, 125].map(q => fin(cut(L.latheX([[0, 5.6], [1.2, 5.6], [1.6, 5]], 28), L.box(.7, -7, -.8, 3, 7, .8)), 'blackPaint').rotate([0, 0, 90]).translate([0, 36.4, 0]).rotate([q + 90, 0, 0]).translate([236, Y, Z]))); // two slotted round pole screws: seller drawing
     const sol = fin(latheX([[214, 20.4], [215, 21.8], [217, 21.8], [217, 22.6], [272, 22.6], [273.9, 21.8]], 56), 'zinc').translate([0, sy, sz]), solCap = fin(latheX([[204, 17.6], [205, 19], [214, 20.6]], 48), 'plastic').translate([0, sy, sz]);
     const term = (y, z) => U(fin(cylX(191, 205, 3.9, y, z, 16), 'copper'), fin(exX(L.hexCs(12), 198, 204, .5).translate([0, y, z]), 'copper')), spade = fin(box(196, sy - 13, sz - 3, 205, sy - 12, sz + 3), 'brass');
-    const strap = fin(sweep(bend([[196, sy - 9, sz + 6], [196, 106, -138], [204, 99.4, -139]], 6), 2.6, { n: 10 }), 'copper');
+    const strap = fin(sweep(bend([[196, sy - 9, sz + 6], [196, 106, -138], [204, 100.4, -139]], 6), 2.6, { n: 10 }), 'copper');
     // eight-tooth pinion, module 2.54, parked just ahead of the ring gear
     const pin = circ(12.7, 0, 0, 48).subtract(u2(Array.from({ length: 8 }, (_, k) => poly([[-4.3, 13.4], [-3.6, 11], [-1.9, 7.3], [1.9, 7.3], [3.6, 11], [4.3, 13.4]]).rotate(k * 45 + 11))));
     const drive = put(U(fin(exX(pin, 315, 331.4, .8), 'forged'), fin(latheX([[288, 21], [289, 23.4], [304, 23.4], [306, 18], [313, 16], [315, 11]], 48), 'steel'), fin(latheX([[276.2, 7], [313, 7], [315, 5.8], [353.4, 5.8], [354.2, 4.3], [366, 4.3], [366.5, 3.8]], 32), 'ground')));
@@ -175,7 +175,7 @@ export default function ({ L, add }) {
       if (s < 0) { G = G.mirror([0, 0, 1]); R = R.map(m => m.mirror([0, 0, 1])); }
       const sh = tr(0, 0, z0); return { g: { geo: G, at: sh }, r: R.map(geo => ({ geo, at: sh })), b: holes.map(([x, y]) => at([x, y, z0 + s * T0], [0, 0, s])) }; };
     const b15 = bolt({ d: 10, L: 15, af: 14, flange: 21, finish: 'zinc' }) /* 99784-1015 */, b25 = bolt({ d: 10, L: 25, af: 14, flange: 21, finish: 'zinc' }) /* 99784-1025, right side only; in the deepest hole, 21.5 mm */;
-    const l = mount(104, 1), r = mount(-104, -1);
+    const l = mount(115, 1), r = mount(-111, -1); // pads just outside the pan rail, as in bottom.mjs
     add('engine_mount_bracket_left', [l.g, ...l.b.map(m => ({ geo: b15, at: m }))]); add('engine_mount_bracket_right', [r.g, ...r.b.map((m, i) => ({ geo: i === 0 ? b25 : b15, at: m }))]); add('engine_mount_rubbers', [...l.r, ...r.r]); }
 
   // ---------------- dipstick ----------------
