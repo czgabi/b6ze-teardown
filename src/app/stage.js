@@ -1,5 +1,5 @@
 // The engine on stage: instanced meshes, where every instance is now, and how it is shown (solid, ghost, hidden, tinted).
-import * as THREE from 'three'; import { MeshBVH } from 'three-mesh-bvh';
+import * as THREE from 'three'; import { MeshBVH } from 'three-mesh-bvh'; import { HOW } from './trees.mjs';
 import * as mat from './material.js'; import { makePool } from './pool.js'; import { movesFor } from '../moves.mjs'; import { STEPS } from '../teardown.mjs';
 import { clusterUnits, planLayout, boxOf } from '../layout.mjs'; import { schedule, poseUnit, poseMember, stepSeconds, numberUnits, orderFor, clamp } from './schedule.mjs'; import { planExplode } from './explode.mjs'; import { FLOOR } from './studio.js'; import { mul } from '../pose.mjs';
 
@@ -79,7 +79,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   // --- measuring and picking ---
   const box = new THREE.Box3(), tb = new THREE.Box3();
   function bounds(ids, target = new THREE.Box3()) { target.makeEmpty(); for (const id of ids || parts.keys()) { const P = parts.get(id); if (!P || (!ids && P.want === 'hidden')) continue; for (const x of P.inst) target.union(tb.set(v1.fromArray(x.lo), box.max.fromArray(x.hi)).applyMatrix4(x.world)); } return target; }
-  const bvh = s => { if (!s.bvh) { const g = new THREE.BufferGeometry(); g.setAttribute('position', s.position); g.setIndex(s.index.clone()); s.bvh = new MeshBVH(g, { indirect: false }); s.bvhGeo = g; } return s.bvh; };
+  const bvh = s => { if (!s.bvh) { const g = new THREE.BufferGeometry(); g.setAttribute('position', s.position); g.setIndex(s.index.clone()); s.bvh = new MeshBVH(g, HOW); s.bvhGeo = g; } return s.bvh; };
   const inv = new THREE.Matrix4(), lr = new THREE.Ray(), hitBox = new THREE.Box3(), hp = new THREE.Vector3();
   function pick(ray, onlySolid = true) { let best = null; const cut = mat.shared.uCutOn.value > .5, pl = mat.shared.uCut.value;
     for (const x of inst) { const P = x.P; if (P.want === 'hidden' || (onlySolid && P.want !== 'solid')) continue; inv.copy(x.world).invert(); lr.copy(ray).applyMatrix4(inv); hitBox.min.fromArray(x.lo); hitBox.max.fromArray(x.hi); if (!lr.intersectBox(hitBox, hp)) continue; if (best && !hitBox.containsPoint(lr.origin) && hp.applyMatrix4(x.world).distanceTo(ray.origin) > best.distance) continue;
@@ -90,9 +90,12 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   function sight(ids, dirs) { const all = inst.filter(x => !ids.includes(x.id)).map(x => ({ x, b: new THREE.Box3(new THREE.Vector3(...x.lo), new THREE.Vector3(...x.hi)).applyMatrix4(x.world), inv: x.world.clone().invert() })), ray = new THREE.Ray(), l = new THREE.Ray();
     const pts = ids.map(id => { const P = parts.get(id), o = [], n = P ? Math.min(6, P.inst.length) : 0; for (let k = 0; k < n; k++) { const x = P.inst[Math.floor((k + .5) * P.inst.length / n)], p = x.src.position.array; for (let j = 0; j < 4; j++) o.push(new THREE.Vector3().fromArray(p, 3 * Math.floor((j + .5) / 4 * p.length / 3)).applyMatrix4(x.world)); } return o; }).filter(o => o.length);
     return dirs.map(d => { ray.direction.set(...d).normalize(); return pts.map(o => o.filter(p => { ray.origin.copy(p).addScaledVector(ray.direction, .8); return !all.some(({ x, b, inv }) => ray.intersectsBox(b) && bvh(x.src).raycastFirst(l.copy(ray).applyMatrix4(inv), THREE.DoubleSide)); }).length / o.length); }); }
+  // all trees in the background, one after another; one that is needed sooner is built on the spot (bvh). A shape that was bent meanwhile gets no tree of its old form.
+  let growing = false;
+  async function grow(worker) { if (!worker || growing) return; growing = true; try { for (const s of new Set(inst.map(x => x.src))) { if (s.bvh) continue; const v = s.position.version, d = await worker.build(s.position.array.slice(), s.index.array.slice()); if (s.bvh || s.position.version !== v) continue; const g = new THREE.BufferGeometry(); g.setAttribute('position', s.position); g.setIndex(new THREE.BufferAttribute(d.index, 1)); s.bvh = MeshBVH.deserialize(d, g, { ...HOW, setIndex: false }); s.bvhGeo = g; } } catch (e) { console.warn('trees are built on the main thread:', e.message); } worker.stop(); growing = false; }
   function warm() { const next = inst.find(x => !x.src.bvh); if (next) bvh(next.src); return !!next; }
 
-  return { parts, inst, problems, sight, addModule, finish, apply, bounds, pick, warm, bvh, setLook, fade, setMarks, setTint, setCut, setEnclosed, setSkip, get shade() { return shade; },
+  return { parts, inst, problems, sight, addModule, finish, apply, bounds, pick, warm, grow, get growing() { return growing; }, bvh, setLook, fade, setMarks, setTint, setCut, setEnclosed, setSkip, get shade() { return shade; },
     seconds: i => stepSeconds(totals[i] || 3), numbered(si, dir) { const o = orderFor(si, orders, dir); return o ? { ...o, map: numberUnits(units.filter(u => u.id === o.id), o.rows, o.circle) } : null; },
     set direction(d) { if (d !== direction) { direction = d; reschedule(); } }, get direction() { return direction; },
     get plan() { return plan; }, get units() { return units; }, get version() { return version; }, choose, touch() { pool.bend(); shade++; look++; }, set full(v) { full = v; seenCam = ''; }, get pool() { return pool; }, get drawn() { return D3; }, get tris() { return D3.solid.userData.tris + D3.fade.userData.tris; }, get draws() { return Object.values(D3).reduce((a, m) => a + (m.visible ? m.geometry.groups.length : 0), 0); },
