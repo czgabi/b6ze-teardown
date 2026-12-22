@@ -17,6 +17,9 @@ export const shared = {
   uCut: { value: new THREE.Vector4(0, 0, 1, 0) }, uCutOn: { value: 0 }, uSect: { value: FAMILY.map(f => lin(SECTION[f])) },
   uCapLight: { value: new THREE.Vector3(1, 1, 1) }, uSel: { value: lin('#a3202b') }, uPx: { value: 1 }, uTint: { value: .2 }, uGhost: { value: 1 }, uGhostCol: { value: lin('#31465c') }, uGhostA: { value: new THREE.Vector2(.10, .46) }, uDetail: { value: 1 },
 };
+// What the graphics chip can do, asked once per context (after a lost one the page starts again, so this runs again too).
+// `flat` values come from a triangle's last point in OpenGL and from its first in Direct3D; browsers on Windows bridge that with a hidden geometry stage in every pass. All three points of a triangle carry the same values here, so take the first.
+export function setUp(gl) { const pv = gl.getExtension('WEBGL_provoking_vertex'); pv?.provokingVertexWEBGL(pv.FIRST_VERTEX_CONVENTION_WEBGL); return { first: !!pv }; }
 // The engine reads place, tint and flags from the table; ordinary instanced meshes (the tools) carry them as attributes.
 export const LOAD = `#ifdef USE_INSTANCING
   attribute vec4 iTint; attribute vec4 iFlag; void loadInst() {}

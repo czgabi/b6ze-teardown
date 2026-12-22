@@ -1,0 +1,8 @@
+// What keeps the page quick: settings of the graphics chip, shaders that are ready before they are needed, the camera's motion. Needs a built index.html (npm run page).
+import { test, before, after } from 'node:test'; import assert from 'node:assert/strict'; import { open } from '../tools/browser.mjs';
+const page = new URL('../index.html', import.meta.url).href, X = 'window.__exhibit', A = 'window.app', wait = ms => new Promise(r => setTimeout(r, ms)); let b;
+before(async () => { b = await open(page, { width: 1440, height: 900, gpu: true }); await b.until(`${X}?.ready`); }); after(() => b?.close());
+const load = async q => { b.errors.length = 0; await b.ev('window.__old = 1'); await b.cdp('Page.navigate', { url: page + q }); await b.until(`!window.__old && ${X}?.ready`, 40000); }, clean = async tag => { assert.deepEqual(await b.ev(`${X}.errors`), [], tag); assert.deepEqual(b.errors, [], tag); };
+
+test('flat values come from the first point of a triangle, also after the graphics chip dropped the picture', async () => { const rule = () => b.ev(`(() => { const g = document.querySelector('#view').getContext('webgl2'); return g.getExtension('WEBGL_provoking_vertex') ? g.getParameter(0x8e4f) : 'none'; })()`), want = [0x8e4d, 'none']; assert.ok(want.includes(await rule()));
+  await b.ev(`window.__old = 1; const L = document.querySelector('#view').getContext('webgl2').getExtension('WEBGL_lose_context'); L.loseContext(); setTimeout(() => L.restoreContext(), 300); 0`); await b.until(`!window.__old && ${X}?.ready`, 40000); assert.ok(want.includes(await rule())); await wait(300); await clean('after a lost context'); });
