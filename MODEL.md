@@ -44,7 +44,7 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Water pump | block hole r 39.5 at y=155, z=-4, front face x=-58, 5 bolts M8 on (y,z): (200,-42) (200,36) (120,-46) (112,38) (165,46). Pump body fills x -84..-58 inside |z+4|<44, snout r 30 to x=-114; hub/pulley seat x=-116. Must stay clear of the timing belt (x -107..-85, runs cross z -48..-30 and +33..+48 between y 60 and 230, see `timing.path`) |
 | Pump and accessory belt plane | V groove centre x=-122. Water pump pulley disc r 67.5; alternator pulley r 34 |
 | Starter stay boss | on the block at (x,y) (140,18), face z=-100, hole 10 deep |
-| Intake manifold support | tapped boss on the block at (145,150), face z=-74, M10, 21 deep |
+| Intake manifold support | tapped boss on the block at (145,150), face z=-74, M10, 33 deep |
 | Tensioner spring | lower hook through the lever's hole at (-76,202,-89); upper loop round a pin r 2.5 along X at (y 260, z -109), x -82..-71, on an ear of the seal plate. Pin position INFERRED |
 | Fasteners | `bolt()`, `nut()`, `washerY()`, `stud()` in lib.mjs take their head from the one catalogue (`src/model/fasteners.mjs`); same size and length gives the same mesh. `special: true` only for a head the engine really has different |
 | Alternator | axis parallel to X at y=78, z=-176, body r 62, x -100..28 |
@@ -70,3 +70,14 @@ A module is `src/model/groups/<name>.mjs` with `export default function ({ D, K,
 | Cam angle sensor | on the intake cam axis; two-piece housing: lower half in the head, upper half = cas_housing_cap (its two M8 bolts at x=329, z=-76 +/-33 belong to the cap part); bore r 23.5, housing x 300..338; sensor flange face x=338, spigot from x=304, body x 338..404 |
 | Coil pack | x 330..392, z -20..125, y 330..392 |
 | Hangers | front: exhaust side, head face x -60, z 100..; rear: intake side x 300 |
+
+## Joints fixed in the fastener round
+| Joint | Position |
+|---|---|
+| Head bolts | M11x1.5x122, holes r 5.55 in the block, bottom at y=148 |
+| Sump bolts | 16 M6x20 at z=+-96, seat y=-27; two long rear bolts M10x84 at z=+-115 |
+| Alternator bosses on the block | (-26.5,183) and (38.5,183), face z=-86, M12 |
+| Oil pickup flange | y=-41.6, tube 17.6 mm outside |
+| Tensioner and idler | posts on the water pump casting, faces x=-80 and x=-83, M10; the block only has clearance pockets |
+| Throttle axis | y 304, z -211 |
+| PCV hose, manifold end | nipple seat (172,376,-176), axis (0,.92,.39), outer radius 5.5 |
