@@ -97,6 +97,18 @@ Lifter diameter and height, piston crown relief depth, deck clearance and valve 
 ## CAD leads
 [Thingiverse 7326616](https://www.thingiverse.com/thing:7326616) (1.6 port covers, CC BY-SA) was measured, see Main sources. [4973719](https://www.thingiverse.com/thing:4973719) (B6ZE intake covers, CC BY-NC) was not downloaded and could confirm the intake port spacing. The complete-engine models found were of the 1.8 or other cars. Printables and Cults3D blocked access and were not searched.
 
+## Weakest parts
+Worst first. Each part card carries its own rating.
+1. **Inside passages.** Water jacket, oil galleries, port shapes and the sump's inner form have no reference. They are plausible filler. The oil and coolant overlays show the order of flow, not the real paths.
+2. **Shapes in general.** No part's shape is verified: 72 are inferred from drawings and photos, 94 are invented to some degree, and 56 of those are pure filler (gaskets, thermostat, seal plate, oil pump cover, engine mount rubbers and others).
+3. **Piston crown, lifter size and deck clearance.** Not found. The 1.79 mm valve gap and the 9.31:1 ratio in the tests describe the model, not a real engine. Whether a snapped belt bends valves stays unproven.
+4. **Heat shield and exhaust.** Outline from a drawing, depth from one photo, possibly of two different shields. Good to about 10 mm at the top, less certain below the hand mark.
+5. **Positions of bolted-on parts.** Scaled from line drawings, good to 10-20 mm. Photos put the coil bracket's mount about 30 mm away from where the model has it, and the top front of the head about 8 mm further forward.
+6. **Bolt sizes.** Most are decoded from Mazda part numbers. None was found for the main cap, cam cap, rod, flywheel and crank bolts. Two printed torques are high for the decoded thread, so one of the two may be wrong: the power steering bracket (37-52 N m on M8, where the manual usually gives M8 19-25) and the cam pulley bolts (49-61 N m on M10, usually 37-52). The page shows the printed torque.
+7. **How parts come off.** The order is the manual's. The exact path of the timing covers, seal plate, water pump pulley and the two hidden exhaust nuts is chosen so that nothing collides.
+8. **Open looks.** Raised or recessed cam cover lettering (conflict 11), round or square throttle position sensor (conflict 17).
+9. **Left out.** The dowel sleeves, clip B61P-15-547 and bolt 99796-0835B are not modelled. Wiring, fuel hoses and radiator hoses are outside the model.
+
 ## Links
 `npm run links` re-tests them. Last run: 121 load; 12 are on sites that refuse scripts (flyinmiata.com, grabcad.com, cgtrader.com); 30 are eBay pages, which refused further access after the photos were viewed and will expire. A loading page does not prove its content. The agents opened each page; the main session re-read only a sample.
 Oil pump B660-14-100E: two characters are damaged in the scan and were completed from two seller pages.

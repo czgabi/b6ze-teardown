@@ -62,4 +62,7 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - `prism()` in lib.mjs makes a chamfer shallower where an edge is too short; before that it could close a slot with a flat face.
 - After any geometry change: `npm run geometry <group>`, check-overlap, check-teardown, then `node tools/step-needs.mjs` (5 min, job planner), then
   `npm run page && node tools/enclosed.mjs && npm run page`, then `npm test`.
+- Speed, final page at 1440x900 on a GTX 1070 Ti: 1.9 to 4.6 ms a frame; processor slowed 4x: 3.6 to 8.7 ms, worst gap 35 ms (`node tools/perf.mjs`).
+- Two rounds of picture checks done: presets, all 45 steps, four crank angles, six pages. Last faults fixed: exhaust 45 mm too far out, step 36 hidden behind the laid-aside sump, seven job plans.
+- Weakest parts: SOURCES.md.
 - Not tested: integrated graphics, real phones, Safari, Firefox.
