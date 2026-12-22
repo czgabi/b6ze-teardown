@@ -10,6 +10,7 @@ const by = a => Object.fromEntries((a || []).map(p => [p.id, p]));
 const P = by([...pn.parts, ...(pn.extra_parts || [])]);
 const M = by([...mat.parts, ...(mat.extra_parts || [])]);
 const G = by([...(geo.parts || []), ...(geo.extra_parts || [])]);
+const pick = (T, id) => T[id] || (ov.alias?.[id] || []).map(a => T[a]).find(Boolean) || {};
 const RANK = ['VERIFIED', 'SINGLE SOURCE', 'INFERRED', 'INVENTED'];
 const norm = c => { const u = String(c || '').toUpperCase().replace(/_/g, ' ').trim(); return RANK.includes(u) ? u : 'NOT FOUND'; };
 const title = id => { const s = id.replace(/_/g, ' '); return s[0].toUpperCase() + s.slice(1); };
@@ -19,11 +20,24 @@ const src = (role, list) => (list || []).filter(s => s && s.url).map(s => ({
 
 const order = [];
 for (const [group, list] of Object.entries(ids)) for (const id of list) order.push([id, group]);
-for (const p of pn.extra_parts || []) if (!order.some(o => o[0] === p.id)) order.push([p.id, p.group || ov.parts[p.id]?.group || 'extra']);
+for (const p of pn.extra_parts || []) if (!order.some(o => o[0] === p.id)) order.push([p.id, ov.groups[p.id]]);
+for (const id of ov.add) order.push([id, ov.groups[id]]);
+// The scan's section E pages sit at leaf = page + 129; one research file had them one too high.
+const fixLeaf = o => { if (Array.isArray(o)) o.forEach(fixLeaf); else if (o && typeof o === 'object') { const m = /^E-(\d+)$/.exec(o.page || ''); if (m && o.leaf) o.leaf = +m[1] + 129; Object.values(o).forEach(fixLeaf); } };
+[spec, mat, geo].forEach(fixLeaf);
+for (const [id, patch] of Object.entries(ov.specs)) Object.assign(spec.specs.find(s => s.id === id), patch, { decided_in: 'research/overrides.json' });
+spec.interference.contrary = ov.interference_contrary;
+// A shape whose every size is filler is INVENTED, whatever the research file called it.
+const geomRating = g => { const r = norm(g.geom_confidence); if (r !== 'INFERRED') return r;
+  const sizes = Object.entries(g.dimensions || {}).filter(([k, d]) => d && d.unit === 'mm' && d.value != null && !/clearance|gap|play|lift(?!er)|deflection|runout|travel|torque/i.test(k)).map(([, d]) => d); return sizes.some(d => norm(d.confidence) !== 'INVENTED' && norm(d.confidence) !== 'NOT FOUND') ? r : 'INVENTED'; };
 
+// What the best size on a part rests on, so that INVENTED can be read honestly.
+const sizeBasis = g => { const D = Object.values(g.dimensions || {}).filter(Boolean); if (!g.dimensions) return 'none'; if (geomRating(g) !== 'INVENTED') return 'measured or factory';
+  return D.some(d => /by eye/.test(d.method || '')) ? 'by eye from a figure or photo' : 'filler'; };
 const parts = [], excluded = [];
 for (const [id, group] of order) {
-  const p = P[id] || {}, m = M[id] || {}, g = G[id] || {}, o = ov.parts[id] || {};
+  const { pn_confidence, pn_source, ...o } = ov.parts[id] || {}, m = pick(M, id), g = pick(G, id);
+  const p = P[id] || (pn_source ? { pn_confidence, sources: [pn_source] } : {});
   if (ov.exclude[id]) { excluded.push({ id, reason: ov.exclude[id] }); continue; }
   const rec = {
     id, name: title(id), group,
@@ -36,26 +50,28 @@ for (const [id, group] of order) {
     material: m.material || 'not found', material_confidence: norm(m.material_confidence), material_reasoning: m.material_reasoning || null,
     function: m.function || 'not found',
     failures: m.failures || [],
-    confidence: { part_number: norm(p.pn_confidence), geometry: norm(g.geom_confidence) },
+    confidence: { part_number: norm(p.pn_confidence), geometry: geomRating(g) },
     part_number_notes: p.notes || null,
-    geometry: { dimensions: g.dimensions || {}, position: g.position || null, description: g.description || null, finish: g.finish || null, reasoning: g.reasoning || null },
+    geometry: { dimensions: g.dimensions || {}, position: g.position || null, description: g.description || null, finish: g.finish || null, reasoning: g.reasoning || (g.dimensions ? 'Form taken from the cited figure or photo; no measured size.' : 'No geometry researched yet.'),
+      size_basis: sizeBasis(g) },
     sources: [...src('part_number', p.sources), ...src('material/function', m.sources), ...(m.failures || []).flatMap(f => src('failure: ' + f.title, f.sources)), ...src('geometry', g.sources)],
     ...o,
   };
   parts.push(rec);
 }
 const tally = k => Object.fromEntries([...RANK, 'NOT FOUND'].map(r => [r, parts.filter(p => p.confidence[k] === r).length]));
+const dimTally = () => { const c = {}; for (const p of parts) for (const d of Object.values(p.geometry.dimensions)) { const k = norm(d?.confidence); c[k] = (c[k] || 0) + 1; } return c; };
 const out = {
   meta: {
     engine: 'Mazda B6ZE(RS), B6 DOHC 16V, 1597 cc', variant: 'US-market 1990 model-year Mazda MX-5 Miata, 5-speed manual, short-nose crankshaft',
     vin: 'JM1NA351*L0 100001 onward', factory_manual: '1990 Mazda MX-5 Workshop Manual, form 1193-10-89C',
     factory_parts_catalogue: 'Mazda Parts Catalog MX-5 Miata U.S.A. (\'90), AU-NA01-07, Feb 1992',
     confidence_scale: { VERIFIED: 'A factory document, or two independent sources', 'SINGLE SOURCE': 'One source', INFERRED: 'Estimated from photos, drawings or neighbouring parts, with reasoning', INVENTED: 'Plausible filler' },
-    counts: { parts: parts.length, part_number: tally('part_number'), geometry: tally('geometry') },
+    counts: { parts: parts.length, part_number: tally('part_number'), geometry: tally('geometry'), dimensions: dimTally(), invented_geometry_basis: parts.filter(p => p.confidence.geometry === 'INVENTED').reduce((c, p) => (c[p.geometry.size_basis] = (c[p.geometry.size_basis] || 0) + 1, c), {}) },
   },
   axes: geo.axes, specs: spec.specs, torques: spec.torques, tightening_sequences: spec.tightening_sequences, standard_bolt_table: spec.standard_bolt_table,
   disassembly_sequence: spec.disassembly_sequence, oil_flow: spec.oil_flow, coolant_flow: spec.coolant_flow, air_exhaust_flow: spec.air_exhaust_flow,
-  interference: spec.interference, fasteners: spec.fasteners, cad: geo.cad, reference_photos: geo.photos, excluded, parts,
+  interference: spec.interference, fasteners: spec.fasteners, cad: geo.cad, reference_photos: geo.photos, excluded, out_of_scope: ov.out_of_scope, parts,
 };
 fs.writeFileSync(new URL('../parts.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
 console.log(JSON.stringify(out.meta.counts, null, 1), 'excluded:', excluded.map(e => e.id).join(', '));

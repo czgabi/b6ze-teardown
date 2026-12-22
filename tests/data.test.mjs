@@ -38,3 +38,8 @@ test('deck height equals throw + rod + compression height; cam pulleys have twic
   assert.ok(Math.abs(h - S.crank_centre_to_deck.value) < 0.2, `${h}`);
   assert.equal(S.cam_pulley_teeth.value, 2 * S.crank_pulley_teeth.value);
 });
+test('every part belongs to a group and every manual citation uses a consistent page-to-leaf offset', () => {
+  assert.deepEqual(d.parts.filter(p => !p.group).map(p => p.id), []);
+  const off = {}; const walk = o => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { const m = /^([A-Z]{1,2})-(\d+)$/.exec(o.page || ''); if (m && /workshop-manual/.test(o.url || '') && Number.isInteger(+o.leaf) && o.leaf) (off[m[1]] ||= {})[+o.leaf - +m[2]] = `${o.page} leaf ${o.leaf}`; Object.values(o).forEach(walk); } }; walk(d);
+  for (const [sec, v] of Object.entries(off)) assert.equal(Object.keys(v).length, 1, `${sec}: ${JSON.stringify(v)}`);
+});

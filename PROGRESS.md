@@ -1,7 +1,7 @@
 # PROGRESS
 
 ## State
-Phase 1 (research) in progress. STOP after Phase 1 and wait for the user's OK.
+Phase 1 (research) COMPLETE. STOPPED at the checkpoint: do not start Phase 2 until the user says OK.
 
 ## Decisions
 - Variant: US-market 1990 MX-5 Miata, B6ZE, 5MT, short-nose crank. Reason: the factory workshop manual that is readable
@@ -25,3 +25,11 @@ Phase 1 (research) in progress. STOP after Phase 1 and wait for the user's OK.
 - OPEN: classicmotorsports.com / grassrootsmotorsports.com refuse scripts (403). Materials agent asked to record how each page was
   actually read and to downgrade anything not read. asahi-net page re-read in full by main thread: its claims are correct.
 - 5xracing says 1.6 and 1.8 bore spacing differ, and quotes 221.5 as "deck height" (same factory number, still impossible as crank-to-deck).
+- Geometry done. Merged: 158 parts, 4 excluded, 7 out of scope. 9/9 data tests pass. Decisions and reasons: research/overrides.json.
+- Rebuild: `npm run parts`; test: `npm test`; links: `npm run links` (sites in parallel, 2.5 s apart within a site).
+
+## Phase 2 notes
+- Axes: origin on the crank axis under cylinder 1, +X rearward, +Y up, +Z exhaust side (car's left). Crank turns clockwise from the front.
+- Model the deck at 206.6, sump rail at -14.9. Solve cam height/spacing, valve angle and tensioner position together so a 145-tooth belt closes.
+- Piston reliefs, lifter size and gasket thickness are INVENTED: valve-to-piston results from the model are not evidence about the real engine.
+- Open user questions: lettering recessed or raised; download of the two Thingiverse port covers.
