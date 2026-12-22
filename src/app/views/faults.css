@@ -7,7 +7,7 @@
 .v-faults .big { font-size: 17px; margin: 22px 0 6px; }
 .v-faults .brief button { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 8px 7px 0; text-align: left; font-weight: 600; line-height: 1.3; border-top: 1px solid var(--line); } .v-faults .brief button:last-child { border-bottom: 1px solid var(--line); } .v-faults .brief button:hover { background: var(--tint); } .v-faults .brief small { font-weight: 440; }
 .v-faults .clues { list-style: none; } .v-faults .clues li { padding: 8px 0 9px; border-top: 1px solid var(--line); } .v-faults .proof { font-size: 13px; }
-.v-faults .dims { margin-top: 8px; } .v-faults .dims td + td { white-space: nowrap; }
+.v-faults .dims { margin-top: 8px; } .v-faults .dims td:nth-child(n) { white-space: normal; }
 .v-faults .cause { margin-top: 14px; padding: 12px 0 12px 14px; border-top: 1px solid #aeb7b1; border-left: 4px solid transparent; margin-left: -18px; } .v-faults .cause { outline: 0; } .v-faults .cause.on { border-left-color: var(--red); background: linear-gradient(90deg, var(--sel), transparent 60%); } .v-faults .cause > h3 { font-size: 16px; margin-bottom: 0; }
 .v-faults .acts { align-items: center; margin-top: 8px; } .v-faults .cause dl { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 6px 10px; margin: 10px 0 6px; } .v-faults dt { color: var(--soft); } .v-faults dd.soft { color: var(--soft); font-size: 14px; }
 .v-faults .srcs { padding-left: 18px; } .v-faults .srcs li + li { margin-top: 5px; } .v-faults summary { font-size: 14px; }
