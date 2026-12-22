@@ -6,9 +6,9 @@ export default function ({ D, V, L, add, parts }) {
   const fb = (d, L) => bolt({ d, L, af: { 6: 10, 8: 12, 10: 14 }[d], flange: { 6: 14, 8: 17.5, 10: 21 }[d], finish: 'zinc' }), nut8 = nut({ d: 8, af: 12, flange: 17.5, finish: 'zinc' }); // nut 99940-0801
   const cast = (f, b, e, m, t) => sculpt(L, f, b, e, m, t);
   const { hypot, min, max, abs, sin, cos, PI, round } = Math;
-  const CX = D.cylX, P = CX[1] - CX[0], PY = 249, FACE = -101, BACK = -113;         // head flange: machined face and outer side
-  const TOPB = [-34.4, 42.5, 128.25, 214, 290.9].map(x => [x, 282.8]), BOTB = [8.9, 89.9, 166.6, 247.6].map(x => [x, 214.5]), FB = [...TOPB, ...BOTB];
-  const PLY = 330, PLZ = -200, TBY = 304, TBZ = -211, XF = -70;                      // plenum axis; throttle axis (lower and further out: engine bay photos eng1, eng2, eng3); throttle face
+  const CX = D.cylX, P = CX[1] - CX[0], PY = 249, FACE = -100.5, BACK = -113, KX = P / 85.5, kx = a => a.map(x => x * KX);   // head flange: machined face behind a 0.5 mm gasket, and outer side. Bolt places were read on a pitch of 85.5; the Ajusa gasket confirms them on 86 within half a millimetre
+  const TOPB = kx([-34.4, 42.5, 128.25, 214, 290.9]).map(x => [x, 282.8]), BOTB = kx([8.9, 89.9, 166.6, 247.6]).map(x => [x, 214.5]), FB = [...TOPB, ...BOTB];
+  const PLY = 330, PLZ = -200, TBY = 304, TBZ = -215, XF = -70;                      // plenum axis; throttle axis (lower and further out: engine bay photos eng1, eng2, eng3); throttle face
   const WALL = 5, st = (a, b, x) => { const t = max(0, min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
   // injector line: s runs from the nozzle tip up to the rail
@@ -24,26 +24,27 @@ export default function ({ D, V, L, add, parts }) {
     for (const s of SEG) { const py = y - s[0], pz = z - s[1], k = max(0, min(1, (py * s[2] + pz * s[3]) / s[4])); const ey = py - s[2] * k, ez = pz - s[3] * k, dx = max(0, ax - (s[7] + s[8] * k)); const e = hypot(dx, ey, ez) - (s[5] + s[6] * k) + t; const h = max(3 - abs(d - e), 0) / 3; d = min(d, e) - h * h * .75; } return d; };
   const rr2 = (u, v, hu, hv, r) => { const a = abs(u) - hu + r, b = abs(v) - hv + r; return hypot(max(a, 0), max(b, 0)) + min(max(a, b), 0) - r; };
   // the log: broad, flat topped, running nearly the full head; at the front it drops, swings out and slims to a round neck
-  const plenum = t => (x, y, z) => { const k = st(45, -68, x), d = rr2(y - PLY - (TBY - PLY) * k, z - PLZ - (TBZ - PLZ) * k, 38 - 3.5 * k - t, 43 - 8.5 * k - t, 30 + 4.5 * k - t); const e = x - (287 - t), h = max(20 - abs(d - e), 0) / 20; return max(max(d, e) + h * h * 5, -76 - x); };
-  const tFlange = (x, y, z) => { const a = rr2(y - TBY, z - TBZ, 42, 42, 9), b = max(-73 - x, x + 58); const A = a + 1.5, B = b + 1.5; return hypot(max(A, 0), max(B, 0)) + min(max(A, B), 0) - 1.5; };
+  const plenum = t => (x, y, z) => { const k = st(45, -68, x), d = rr2(y - PLY - (TBY - PLY) * k, z - PLZ - (TBZ - PLZ) * k, 38 - 3.5 * k - t, 43 - 8.5 * k - t, 30 + 4.5 * k - t); const e = x - (CX[3] + 30.5 - t), h = max(20 - abs(d - e), 0) / 20; return max(max(d, e) + h * h * 5, -76 - x); };
+  const tFlange = (x, y, z) => { const a = rr2(y - TBY + 3, z - TBZ, 43, 43, 9), b = max(-73 - x, x + 58); const A = a + 1.5, B = b + 1.5; return hypot(max(A, 0), max(B, 0)) + min(max(A, B), 0) - 1.5; };
+  const TB = [[30, -31], [30, 31], [-33, -35.5], [-33, 35.5]], TBS = o => u2(slot(TBZ - 5.5, o - 36.4, TBZ + 5.5, o - 36.4, 3.5), slot(TBZ + 20.5, o - 39, TBZ + 20.5, o - 28.5, 2), h2(circ(4, TBZ - 21, o - 38), circ(4, TBZ - 21, o - 31), circ(3, TBZ - 26, o - 29))); // four bolts and the air slots under the bore, from the throttle axis [y, z]: factory figure 05U0FX-110 scaled on the 55 bore
   // pad for the air valve: a runs outwards from the plenum axis towards the cam cover and up
   const Q = Math.SQRT1_2, AO = 1.5, avA = (y, z) => (y - PLY) * Q + (z - PLZ) * Q - AO, avB = (y, z) => (y - PLY) * Q - (z - PLZ) * Q;
   const avBox = (x0, x1, a0, a1, b0, b1, r) => { const f = S.box(x0, a0, b0, x1, a1, b1, r); return (x, y, z) => f(x, avA(y, z), avB(y, z)); };
   const avPt = (x, a, b) => [x, PLY + (a + AO + b) * Q, PLZ + (a + AO - b) * Q], avUp = [0, Q, Q];
   // support stay: its bolt goes down through a lug under runner 1 along uS, clear of the runner; the foot sits on the block just above the sump rail (B-80, figures 247 and 248; catalogue 1300)
   const uS = [0, cos(25 * RAD), -sin(25 * RAD)], sAt = (x, h, o = 147) => [x, o * -sin(25 * RAD) + h * uS[1], o * -cos(25 * RAD) + h * uS[2]], LUGX = 13, LUG0 = 290, LUG1 = 317, FOOT = [78, 3, -116.5];
-  const LOW = [[68, 28], [138, 22]], STR = [85, 119];                                  // air valve: lower screws, straps
-  const railX = [21.5, 235], RW = -12.6, POST = 67; // rail posts: offset towards the plenum, top along the injector line
+  const LOW = [[68.4, 28], [138.8, 22]], STR = kx([85, 119]);                                  // air valve: lower screws, straps
+  const railX = kx([21.5, 235]), RW = -12.6, POST = 67; // rail posts: offset towards the plenum, top along the injector line
   //                                                            // rail posts
-  const flange2 = S.U(8, S.box(-32, 239, BACK, 289, 260, -97, 2), S.box(194, 225, BACK, 234, 258, -97, 2), ...CX.map(x => S.box(x - 32, 230, BACK, x + 32, 270, -97, 2)),
+  const flange2 = S.U(8, S.box(-32, 239, BACK, 290.5, 260, -97, 2), S.box(CX[2] + 17, 225, BACK, CX[2] + 68, 258, -97, 2), ...CX.map(x => S.box(x - 32, 230, BACK, x + 32, 270, -97, 2)),
     ...FB.map(([x, y]) => S.cyl([x, y, BACK - 1], [x, y, -96], 9.7, 1.5)), ...TOPB.map(([x], i) => S.cap([x, 282, -105], [x + [11, 0, 0, 0, -11][i], 258, -105], 7.5)), ...BOTB.map(([x]) => S.box(x - 9, 215, BACK, x + 9, 244, -97, 2)));
-  const ribX = [21, 42.75, 64.5, 106.5, 128.25, 150, 192, 213.75, 235.5];
-  const web = S.U(5, S.box(-6, 242, -190, 262, 247.5, -108, 2.2), ...ribX.map(x => S.box(x - 2, 233, -178, x + 2, 254, -108, 1.6)));
+  const ribX = kx([21, 42.75, 64.5, 106.5, 128.25, 150, 192, 213.75, 235.5]);
+  const web = S.U(5, S.box(-6, 242, -190, CX[3] + 6, 247.5, -108, 2.2), ...ribX.map(x => S.box(x - 2, 233, -178, x + 2, 254, -108, 1.6)));
   // two straight tie ribs from the flange up to the plenum
   const tie = x => { const pl = S.plane(0, .69, .724, .69 * 268 + .724 * -106), lo = S.box(x - 3, 246, -200, x + 3, 316, -104, 2); return (X, y, z) => max(lo(X, y, z), y * .69 + z * .724 - (.69 * 268 + .724 * -112)); };
   // hose nipples as [seat, direction, radius, length, boss radius, boss length]: PCV hose behind the air valve, regulator vacuum, brake servo at the rear end, throttle vacuum on the neck
-  const NIP = [[[172, 376, -176], nrm([0, .92, .39]), 5.5, 24, 9.5, 24], [[214, 372, -176], nrm([0, .92, .39]), 3.4, 16, 7.5, 20], [[294, 340, -204], [1, 0, 0], 7.5, 24, 10.5, 24], [[-44, 346, -217], nrm([.25, .93, -.27]), 3.2, 16, 6, 18],
-    [[-37, 246, -116], nrm([-.45, -.42, -.79]), 7.2, 22, 10, 16, 14]]; // last: coolant outlet at the front end of the flange (catalogue 1370, point X; manual F-97)
+  const NIP = [[[173, 376, -176], nrm([0, .92, .39]), 5.5, 24, 9.5, 24], [[215.2, 372, -176], nrm([0, .92, .39]), 3.4, 16, 7.5, 20], [[295.5, 340, -204], [1, 0, 0], 7.5, 24, 10.5, 24], [[-44, 346, -217], nrm([.25, .93, -.27]), 3.2, 16, 6, 18],
+    [[-37, 246, -116], nrm([-.45, -.42, -.79]), 4.3, 22, 8, 16, 14]]; // last: coolant outlet at the front end of the flange (catalogue 1370, point X; manual F-97)
   const outer = S.U(10, S.U(7, plenum(0), runner(0)), tFlange,
     S.U(7, flange2, web, ...CX.map(x => S.cyl(iAt(x, -6), iAt(x, 18), 13, 1.5)), ...railX.map(x => S.cyl(iAt(x, -4, RW), iAt(x, POST + 1, RW), 8.5, 1.2)), tie(railX[0]), tie(railX[1])),
     S.U(12, avBox(60, 147, 20, 46, -13, 37, 4), S.cap(avPt(14, 24, 6), avPt(76, 33, 8), 8, 16)),
@@ -52,13 +53,13 @@ export default function ({ D, V, L, add, parts }) {
     ...NIP.map(([p, d, , , q, l]) => S.cyl(p.map((v, i) => v - d[i] * l), p, q, 2)));
   const inner = S.U(6, plenum(WALL), runner(WALL));
   let man = cast(outer, [-76, 200, -286, 306, 392, -95], 3.1, 'castAl', .1).subtract(cast(inner, [-80, 220, -282, 300, 380, -99], 4, 'castAl', .2));
-  const portCs = u2(slot(-10, PY, 10, PY, 12), circ(8, 0, PY + 11));
-  const faceCut = [box(-60, 195, FACE, 320, 300, -80), exX(rect(-262, 262, -146, 382), -90, XF)];
+  const portCs = roundCs(u2(slot(-9.5, PY, 9.5, PY, 13), rect(-9.5, PY, 9.5, PY + 22)), 3);                  // 45 wide; oval 26 high, notch 19 wide standing 9 above it
+  const faceCut = [box(-60, 195, FACE, 320, 300, -80), exX(rect(-262, 250, -146, 382), -90, XF)];
   const holes = [...FB.map(([x, y]) => cylZ(-125, -90, 4.4, x, y)), ...FB.map(([x, y]) => cylZ(-126, BACK + .6, 9.2, x, y)),
-    cylZ(-150, BACK - 2, 11.2, ...TOPB[1]), ...CX.map(x => T(exZ(portCs, -112, -95), x)), exZ(slot(200.5, 232.4, 227, 232.4, 4), -108, -95), cylZ(-108, -95, 6.5, 42.5, 250),
-    ...CX.flatMap(x => [place(cylY(-20, 20, 7.6), iAt(x, 0), iD), place(cylY(12, 24, 10.1), iAt(x, 0), iD)]),
+    cylZ(-150, BACK - 2, 11.2, ...TOPB[1]), ...CX.map(x => T(exZ(portCs, -114, -95), x)), exZ(slot(CX[2] + 24, 233, CX[2] + 61, 233, 4.6), -108, -95), cylZ(-108, -95, 6.6, CX[1] / 2, PY),
+    ...CX.flatMap(x => [place(cylY(-20, 20, 5.6), iAt(x, 0), iD), place(cylY(12, 24, 7.65), iAt(x, 0), iD), place(cylY(18, 40, 13.5), iAt(x, 0), iD)]),
     ...railX.map(x => place(U(cylY(POST - 18.5, POST + 9, 4.05), cylY(POST, POST + 40, 10.4)), iAt(x, 0, RW), iD)),
-    ...[-33, 33].flatMap(a => [-33, 33].map(b => cylX(-80, -52, 4.1, TBY + a, TBZ + b))), exX(slot(TBZ - 12, TBY - 38, TBZ + 12, TBY - 38, 1.8), -80, -64),
+    ...TB.map(([a, b]) => cylX(-80, -52, 4.1, TBY + a, TBZ + b)), exX(TBS(TBY), -80, -64),
     ...[LUGX, 76].flatMap(x => [place(cylY(-30, 0, 22), sAt(x, LUG0), uS), place(cylY(0, 40, 12.8), sAt(x, LUG1), uS), place(cylY(-20, 60, 5.4), sAt(x, LUG0), uS)]),
     ...STR.map(x => place(cylY(28, 60, 3.1), avPt(x, 0, 26), avUp)), ...LOW.map(([x, b]) => place(cylY(28, 60, 3.1), avPt(x, 0, b), avUp)), place(box(-43.5, 45.95, -40, 46.5, 70, 40), avPt(102, 0, 10), avUp).intersect(box(57, 330, -220, 158, 400, -100)),
     place(cylY(34, 60, 6), avPt(102, 0, 0), avUp),
@@ -66,7 +67,7 @@ export default function ({ D, V, L, add, parts }) {
     ...[315, 335].map(y => cylZ(-280, -248, 3.1, 43, y)), box(20, 290, -280, 57.5, 352, -263.5)];
   man = cut(man, fin(U(faceCut), 'machAl'), fin(U(holes), 'machAl'));
   // hose nipples pressed into the plenum
-  const nip = (p, d, r = 5, h = 24) => place(cut(latheY([[-5, 3.4], [0, 3.4], [0, r], [h - 9, r], [h - 8, r + .9], [h - 3, r], [h, r - .6]], 28), cylY(-6, h + 1, r - 1.6)), p, d);
+  const nip = (p, d, r = 5, h = 24) => place(cut(latheY([[-5, min(r, 3.4)], [0, min(r, 3.4)], [0, r], [h - 9, r], [h - 8, r + .9], [h - 3, r], [h, r - .6]], 28), cylY(-6, h + 1, r < 4.6 ? r - 1.3 : r - 1.6)), p, d);
   man = U(man, fin(U(NIP.map(([p, d, q, l]) => nip(p, d, q, l))), 'zinc'));
   // cast mark on the second runner, read from outside
   { const h = 15, w = 7, st3 = 1.35, seg = (a, b) => slot(...a, ...b, st3), arc = (cx, cy, rx, ry, a0, a1) => { const p = []; for (let i = 0; i <= 8; i++) { const a = (a0 + (a1 - a0) * i / 8) * RAD; p.push([cx + rx * cos(a), cy + ry * sin(a)]); } return p.slice(1).map((q, i) => seg(p[i], q)); };
@@ -78,11 +79,12 @@ export default function ({ D, V, L, add, parts }) {
   // Throttle joint: bolts M8x60 (99794-0860) and studs with the same nut; two and two is INFERRED. The studs stay in the plenum flange.
   const ENDS = [TOPB[0], TOPB[4]], sd8 = L0 => fin(U(cylY(0, 1, 3.4, 0, 0, 16), cylY(1, L0 - 14, 3.98, 0, 0, 16), T(stud(8, 15), 0, L0 - 15, 0)), 'zinc'), s70 = sd8(70), atF = ([x, y]) => frameY([x, y, BACK + .6], [0, 0, -1]);
   add('intake_manifold', [man, ...FB.filter(b => !ENDS.includes(b)).map(b => ({ geo: fb(8, 30), at: atF(b) })), ...ENDS.map(b => ({ geo: nut8, at: atF(b) })),
-    ...[-33, 33].map(b => ({ geo: s70, at: frameY([-55, TBY - 33, TBZ + b], [-1, 0, 0]) }))]);
+    ...TB.slice(2).map(([a, b]) => ({ geo: s70, at: frameY([-55, TBY + a, TBZ + b], [-1, 0, 0]) }))]);
 
   // ---------------- head gasket ----------------
-  { const cs = roundCs(u2(rect(-32, 240, 289, 259), rect(196, 225, 232, 250), ...FB.map(([x, y]) => circ(9.5, x, y)), ...TOPB.map(([x], i) => h2(circ(7, x, 282), circ(7, x + [11, 0, 0, 0, -11][i], 256))), ...BOTB.map(([x]) => rect(x - 8, 215, x + 8, 242)), ...CX.map(x => h2(circ(9, x - 20, 239), circ(9, x + 20, 239), circ(9, x - 12, 263), circ(9, x + 12, 263)))), 3).simplify(.04);
-    const g = exZ(cs, FACE, FACE + 1); add('intake_manifold_gasket', [fin(cut(g, ...CX.map(x => T(exZ(portCs.offset(.8, 'Round', 2, 24), -103, -98), x)), ...FB.map(([x, y]) => cylZ(-103, -98, 4.8, x, y)), exZ(slot(200.5, 232.4, 227, 232.4, 4.4), -103, -98), cylZ(-103, -98, 7, 42.5, 250)), 'gasket')]); }
+  { const wide = roundCs(u2(slot(-10, PY - 1, 10, PY - 1, 12.4), circ(10.4, 0, PY + 20), h2(circ(9, -9, PY + 6), circ(9, 9, PY + 6), circ(8, 0, PY + 16))), 3); // opening 44.8 wide and about 43 high, larger than the port behind it
+    const cs = roundCs(u2(...CX.map(x => wide.offset(7.6, 'Round', 2, 24).translate(x, 0)), rect(-10, PY - 9, CX[3] + 10, PY + 5), h2(circ(14.5, CX[1] / 2, PY), circ(9, CX[1] / 2 - 16, PY - 1), circ(9, CX[1] / 2 + 16, PY - 1)), ...FB.map(([x, y]) => circ(9.3, x, y)), ...TOPB.map(([x], i) => h2(circ(6.6, x, 282), circ(6.6, x + [12, 0, 0, 0, -12][i], 254))), ...BOTB.map(([x]) => h2(circ(7.5, x, 215), circ(7.5, x, 240))), L.poly([[BOTB[1][0] - 4, 206.5], [BOTB[2][0] + 4, 206.5], [CX[2] - 4, 240], [CX[1] + 4, 240]]), slot(CX[2] + 24, 233, CX[2] + 61, 233, 11), rect(CX[2] + 14, 233, CX[3] - 14, 246)), 2.4).simplify(.04);
+    const g = exZ(cs, FACE, -100); add('intake_manifold_gasket', [fin(cut(g, ...CX.map(x => T(exZ(wide, -103, -98), x)), ...FB.map(([x, y]) => cylZ(-103, -98, 4.8, x, y)), exZ(slot(CX[2] + 25, 233, CX[2] + 60, 233, 5.5), -103, -98), cylZ(-103, -98, 7.5, CX[1] / 2, PY)), 'gasket')]); }
 
   // ---------------- support to the block ----------------
   // One bolt at each end: M10x50 (99794-1050) down through the lug, M10x35 (99794-1035B) into the block.
@@ -99,22 +101,22 @@ export default function ({ D, V, L, add, parts }) {
     add('intake_manifold_support', [sty, { geo: fb(10, 50), at: frameY(sAt(LUGX, LUG1), uS) }, { geo: fb(10, 35), at: frameY([FOOT[0], FOOT[1], FZ - 11], [0, 0, -1]), mot: { t: 'spin', y: 0, z: 0, k: 0, end: 'rear' } /* does not turn: the label lets the teardown draw the foot bolt outwards and the top bolt upwards */ }]); }
 
   // ---------------- throttle body ----------------
-  const XG = XF - 1, SX = -106, COL = -114, TS = [[-17, 17], [17, -17]];                                                        // shaft station
+  const XG = XF - 1, SX = -106, COL = -114, TS = [[0, 41], [0, -41]];                                                        // shaft station
   const ADD = add; { // drawn round the axis (322, -204), then moved onto the neck
     const MV = tr(0, TBY - 322, TBZ + 204); { const TBY = 322, TBZ = -204, add = (id, l) => ADD(id, l.map(e => e.geo ? { ...e, at: e.at ? mul(MV, e.at) : MV } : { geo: e, at: MV }));
-    const sq = roundCs(rect(TBZ - 42, TBY - 42, TBZ + 42, TBY + 42), 8.9).simplify(.04);
-    const scr = [-33, 33].flatMap(a => [-33, 33].map(b => [TBY + a, TBZ + b]));
-    add('throttle_body_gasket', [fin(cut(exX(sq, XG, XF), cylX(-75, -65, 28.5, TBY, TBZ), ...scr.map(([y, z]) => cylX(-75, -65, 4.4, y, z)), exX(slot(TBZ - 12, TBY - 38, TBZ + 12, TBY - 38, 2.2), -75, -65)), 'gasket')]);
-    const barrel = T(latheX([[-145, 31.4], [-144.2, 32.4], [-143.4, 33.6], [-139.6, 33.6], [-138.6, 32.6], [-137.6, 31.8], [-125, 31.8], [-122, 32.6], [-119, 34.6], [-117, 35.4], [-87.5, 35.4], [-85, 36], [-83, 37.4], [-81.6, 39], [-80, 39]], 96), 0, TBY, TBZ), PADZ = TBZ + 36;
-    let tb = U(barrel, exX(sq, XG - 11, XG, [1.2, .5]), exZ(roundCs(u2(circ(17, SX, TBY), slot(SX - 17, TBY + 17, SX + 17, TBY - 17, 7.2)), 3), TBZ + 8, PADZ, [0, .7]), T(latheY([[0, 15], [16, 14], [19, 11.6], [21, 11]], 40).transform(L.rotX(-90 * RAD)), SX, TBY, TBZ - 24),
+    const sq = roundCs(rect(TBZ - 43, TBY - 46, TBZ + 43, TBY + 40), 8.9).simplify(.04);
+    const scr = TB.map(([a, b]) => [TBY + a, TBZ + b]), slots = exX(TBS(TBY).translate(7, 0), -88, -60);
+    add('throttle_body_gasket', [fin(cut(exX(sq, XG, XF), cylX(-75, -65, 28.5, TBY, TBZ), ...scr.map(([y, z]) => cylX(-75, -65, 4.4, y, z)), slots), 'gasket')]);
+    const barrel = T(latheX([[-145, 31.4], [-144.2, 32.4], [-143.4, 33.6], [-139.6, 33.6], [-138.6, 32.6], [-137.6, 31.8], [-125, 31.8], [-122, 32.6], [-119, 33.6], [-117, 34], [-87.5, 34.4], [-85, 36], [-83, 37.4], [-81.6, 39], [-80, 39]], 96), 0, TBY, TBZ), PADZ = TBZ + 44.4;
+    let tb = U(barrel, exX(sq, XG - 11, XG, [1.2, .5]), exZ(roundCs(u2(circ(15, SX, TBY)), 1), TBZ + 8, PADZ, [0, .7]), exZ(slot(SX, TBY + 40, SX, TBY - 40, 7), TBZ + 27, PADZ, [0, .7]), T(latheY([[0, 15], [16, 14], [19, 11.6], [21, 11]], 40).transform(L.rotX(-90 * RAD)), SX, TBY, TBZ - 24),
       ...scr.map(([y, z]) => exX(circ(9.4, z, y), COL, XG - 5, [.5, 0])), ...scr.map(([y, z]) => exX(h2(circ(3, TBZ + (z - TBZ) * .62, TBY + (y - TBY) * .62), circ(3, z, y)), COL + 3, XG - 5, .8)), // long bolt columns, webbed to the barrel
       exY(roundCs(rect(-122, TBZ - 19.5, -73, TBZ + 19.5), 5), 279, 306, [.6, 0]), exY(roundCs(rect(-118, TBZ - 15, -80, TBZ + 15), 6), 340, 360, [0, 1.6]), cylY(355, 364, 6, -104, TBZ + 8), exY(roundCs(rect(-142, -249, -120, -222), 3), 316, 328, .8));
     tb = cut(fin(tb, 'castAl'), box(XG, 260, -260, -50, 380, -140));
     const bore = latheX([[-150, 30.4], [-145.2, 30.2], [-142, 28.4], [-134, 27.5], [-60, 27.5]], 72);
     tb = cut(tb, fin(U(T(bore, 0, TBY, TBZ), ...scr.map(([y, z]) => cylX(-125, -60, 4.35, y, z)),
-      cylZ(-270, -150, 4.08, SX, TBY), ...TS.map(([a, b]) => cylZ(TBZ + 25, -150, 2.05, SX + a, TBY + b)), cylY(318, 330, 2.55, -131, -243), exX(slot(TBZ - 12, TBY - 38, TBZ + 12, TBY - 38, 1.8), -88, -60), exY(slot(-108, TBZ - 11, -90, TBZ - 11, 4), 270, 288), exY(slot(-108, TBZ + 11, -90, TBZ + 11, 4), 270, 288), cylY(356, 370, 3, -104, TBZ + 8)), 'machAl'));
+      cylZ(-270, -150, 4.08, SX, TBY), ...TS.map(([a, b]) => cylZ(TBZ + 34, -150, 2.05, SX + a, TBY + b)), cylY(318, 330, 2.55, -131, -243), slots, exY(slot(-108, TBZ - 11, -90, TBZ - 11, 4), 270, 288), exY(slot(-108, TBZ + 11, -90, TBZ + 11, 4), 270, 288), cylY(356, 370, 3, -104, TBZ + 8)), 'machAl'));
     // linkage: spindle, butterfly, half-moon cable wheel, all one moving piece
-    const sp = cylZ(-264, -162.4, 4, SX, TBY), disc = T(place(latheY([[-.8, 27.1], [-.2, 27.36], [.2, 27.36], [.8, 27.1]], 72), [0, 0, 0], [cos(4 * RAD), sin(4 * RAD), 0]), SX, TBY, TBZ);
+    const sp = cylZ(-264, PADZ + 5, 4, SX, TBY), disc = T(place(latheY([[-.8, 27.1], [-.2, 27.36], [.2, 27.36], [.8, 27.1]], 72), [0, 0, 0], [cos(4 * RAD), sin(4 * RAD), 0]), SX, TBY, TBZ);
     const pie = []; for (let a = -178; a <= 38; a += 6) pie.push([31 * cos(a * RAD), 31 * sin(a * RAD)]); const wh = roundCs(u2(L.poly(pie).subtract(u2(slot(4, -17, 14, -14, 5), slot(-14, -14, -8, -18, 4))), circ(12), h2(circ(5, 0, -1), circ(4, -32, 0))), 1);
     const groove = L.toY(L.latheRing([[1.5, 29.6], [1.5, 34], [4.5, 34], [4.5, 29.6]], 72)); // cable groove
     let wheel = cut(T(L.prism(wh, 6, .5), 0, 0, -262), T(groove.transform(L.rotX(-90 * RAD)), 0, 0, -262 + 6)); wheel = T(wheel, SX, TBY);
@@ -128,22 +130,28 @@ export default function ({ D, V, L, add, parts }) {
     const brk = cut(exY(roundCs(h2(rect(-141, -248, -125, -238), circ(11, dx, dz)), 3), by, by + 2, .3), cylY(320, 335, 3.3, dx, dz)), plg = latheY([[-1.9, 2.5], [-1.2, 3], [3, 3], [3, 4], [2.5, 4]].slice(0, 3), 20);
     add('throttle_dashpot', [U(fin(T(can, dx, by, dz), 'zincYellow'), fin(brk, 'zincYellow'), fin(T(plg, dx, by, dz), 'steel'), fin(T(bolt({ d: 5, L: 6, af: 8, head: 3.5 }), -131, by + 2, -243), 'steel'))]);
     // throttle position switch on the engine side
-    const zt = TBZ + 36; let t = U(exZ(roundCs(u2(circ(19), rect(-13, -15, 13, 17), slot(-17, 17, 17, -17, 6)), 2.5), 0, 13, 1), exZ(circ(13), 13, 15.5, .6), exZ(roundCs(rect(-23, -13, -10, 9), 2), 1.5, 12.6, .8)); t = cut(t, exZ(rect(-34, -10.5, -20.5, 6.5), 3.5, 10), cylZ(-1, 6, 4.1), ...TS.map(([a, b]) => cylZ(-1, 20, 2.3, a, b)));
+    // a flat, nearly square black box with rounded corners on a pressed plate; a slotted ear above and below, three-pin plug towards the front (Meat & Doria 83089, Facet 10.5066; height 70 and depth 26 from figure 05U0FX-110)
+    const zt = PADZ, sqb = roundCs(rect(-32, -33.5, 29, 33.5), 7); let t = U(exZ(sqb, 1.6, 23.2, 3), exZ(sqb.offset(1.1, 'Round', 2, 24), 1.6, 8, .8), exZ(roundCs(rect(-47, -11, -28, 11), 1.6), 5, 18, .8), exZ(roundCs(rect(-39, -13, -30, 13), 1.6), 3.6, 20, .8));
+    t = cut(t, exZ(rect(-57, -9, -37, 9), 7, 16), cylZ(-1, 7, 4.1)); const pinsT = [-5.4, 0, 5.4].map(q => box(-46, q - 1.2, 11, -36.5, q + 1.2, 11.8));
+    const earP = cut(exZ(roundCs(u2(roundCs(rect(-30, -32, 27, 32), 5), rect(-8, -47, 8, 47)), 2), 0, 1.7, .2), cylZ(-1, 3, 4.1), ...[-1, 1].map(q => exZ(slot(-2.6, q * 41, 2.6, q * 41, 2.3), -1, 3)));
     const ts = bolt({ d: 4, L: 10, af: 7, head: 3, washer: 9, finish: 'zincYellow' }); // yellow in eng1 and eng3
-    add('throttle_position_sensor', [T(fin(t, 'plastic'), SX, TBY, zt), ...TS.map(([a, b]) => ({ geo: ts, at: frameY([SX + a, TBY + b, zt + 13], [0, 0, 1]) }))]);
+    add('throttle_position_sensor', [T(U(fin(t, 'plastic'), fin(earP, 'zinc'), fin(U(...pinsT), 'brass')), SX, TBY, zt), ...TS.map(([a, b]) => ({ geo: ts, at: frameY([SX + a, TBY + b, zt + 1.7], [0, 0, 1]) }))]);
     // idle valve under the body
-    const ic = S.U(6, S.box(-120, 251, TBZ - 28, -77, 283, TBZ + 26, 5), S.cyl([-124, 262, -190], [-84, 262, -190], 18.5, 2), S.cyl([-100, 262, -216], [-100, 262, -244], 9, 1), S.cyl([-92, 262, -195], [-80, 262, -183], 9, 1));
-    let iv = cast(ic, [-128, 240, -248, -72, 286, -164], 2, 'castAl', .06); iv = cut(iv, fin(U(box(-150, 279, -260, -60, 300, -150), exY(slot(-108, TBZ - 11, -90, TBZ - 11, 4), 266, 281), exY(slot(-108, TBZ + 11, -90, TBZ + 11, 4), 266, 281)), 'machAl'));
-    const pn = (p, d, l) => fin(place(cut(latheY([[-3, 7.2], [l - 5.5, 7.2], [l - 4, 8.1], [l - 1.5, 7.2], [l, 6.5]], 28), cylY(-1, l + 1, 5.4)), p, d), 'zinc');
-    const sol = fin(U(latheX([[-152, 13], [-150.5, 15], [-146, 15], [-146, 17.5], [-124, 17.5], [-124, 16]], 48), T(exY(roundCs(rect(-146, -8, -132, 8), 2), -30, -12, .8))), 'plastic');
-    add('idle_air_control_valve', [U(iv, pn([-100, 262, -244], [0, 0, -1], 20), pn([-80, 262, -183], [Q, 0, Q], 22), T(sol, 0, 262, -190))]); } }
+    // block about 50 high (figure 05U0FX-110): round air inlet on the front beside a fluted cap, solenoid on the engine side, a straight coolant stub above it and a bent one at the outer lower corner
+    const ic = S.U(5, S.box(-122, 252, TBZ - 28, -83, 283, TBZ + 26, 5), S.box(-118, 231, TBZ - 24, -84, 262, TBZ + 24, 7), S.cyl([-128, 258, TBZ - 6], [-110, 258, TBZ - 6], 14, 1.5), S.cyl([-122, 252, TBZ + 20], [-104, 252, TBZ + 20], 10.5, 1), S.cyl([-101, 246, TBZ + 10], [-101, 246, TBZ + 30], 15, 1.5), S.cyl([-100, 243, TBZ - 16], [-100, 243, TBZ - 33], 7.4, 1), S.cyl([-90, 269, -198], [-90, 269, -176.5], 6.6, 1));
+    let iv = cast(ic, [-132, 229, -242, -72, 286, -170], 2, 'castAl', .06); iv = cut(iv, fin(U(box(-150, 279, -260, -60, 300, -150), exY(slot(-108, TBZ - 11, -90, TBZ - 11, 4), 266, 281), exY(slot(-108, TBZ + 11, -90, TBZ + 11, 4), 266, 281), box(-140, 240, -260, -127.4, 276, -150), cylX(-140, -112, 8.5, 258, TBZ - 6), cylZ(TBZ + 29.4, TBZ + 40, 30, -101, 245).intersect(box(-140, 200, -200, -60, 262.6, -100))), 'machAl'));
+    const pn = (p, d, l) => fin(place(cut(latheY([[-3, 4.3], [l - 5.5, 4.3], [l - 4, 5], [l - 1.5, 4.3], [l, 3.8]], 28), cylY(-1, l + 1, 3)), p, d), 'zinc');
+    const bent = fin(U(tube(bend([[-100, 243, TBZ - 30], [-100, 243, TBZ - 44], [-100, 219, TBZ - 44]], 7), 4.3, 3, { n: 24 }), L.ringY([[222, 4.2], [223.4, 5], [225.4, 5], [226.6, 4.2]], 24).translate([-100, 0, TBZ - 44])), 'zinc');
+    const flut = fin(T(L.exX(u2(circ(8.4), ...Array.from({ length: 12 }, (_, i) => circ(1.5, 8 * cos(i * 30 * RAD), 8 * sin(i * 30 * RAD), 10))), -131, -121, .5), 0, 252, TBZ + 20), 'plastic');
+    const sol = fin(T(U(latheY([[0, 15], [.6, 17.5], [20, 17.5], [21, 16.6], [26, 15], [27, 13]], 48).transform(L.rotX(90 * RAD)), exY(roundCs(rect(-8, 8, 8, 20), 2), -30, -12, .8)), -101, 245, TBZ + 29.4), 'plastic');
+    add('idle_air_control_valve', [U(iv, bent, pn([-90, 269, -176.5], [0, 0, 1], 18), sol, flut)]); } }
 
   // ---------------- warm-up air valve on the plenum ----------------
   // A barrel along the log, clamped under two cast ridges; coolant neck at the front end with one straight stub and one on a side arm (eng1, eng2, eng3).
-  { const plate = exY(roundCs(u2(rect(60, -36, 147, 10)), 6), 46, 53, .8), stub = [[54, 66, 0, 7.2, 5.4, 21], [58, 62, 22, 7.2, 5.4, 20], [66, 54.5, 7.5, 4.4, 3, 18]]; // two coolant stubs and the small air pipe: [root x, y, z, radius, bore, length]
+  { const plate = exY(roundCs(u2(rect(60, -36, 147, 10)), 6), 46, 53, .8), stub = [[54, 66, 0, 4.3, 3, 21], [58, 68, 18, 4.3, 3, 20], [66, 54.5, 7.5, 4.4, 3, 18]]; // two coolant stubs and the small air pipe: [root x, y, z, radius, bore, length]
     const ridge = x => exX(roundCs(u2(h2(circ(7, -26, 65), circ(7, -9, 81)), h2(circ(7, -9, 81), circ(7, 9, 80)), h2(circ(7, 9, 80), circ(5, 19, 66)), circ(19, 0, 66), h2(circ(7, -26, 65), rect(-33, 48, -19, 54)), h2(circ(5, 19, 66), rect(6, 48, 16, 54))), 1.5), x - 7, x + 7, 2.2);
     let v = U(plate, T(latheX([[70, 12.8], [71, 14], [71, 17.6], [72.4, 19], [131, 19], [133, 18], [134.6, 15.6], [138, 15], [139, 14]], 72), 0, 66), exX(h2(circ(18, 0, 66), rect(-17, 47, 17, 52)), 76, 131, 1), ...STR.map(ridge), ...STR.map(x => cylY(46, 74, 9, x, -26)), ...LOW.map(([x, b]) => cylY(46, 54, 7.8, x, -b)),
-      T(latheX([[50, 8.6], [51.2, 9.7], [58, 9.7], [60, 12.6], [72, 12.6]], 48), 0, 66), cylY(66, 83, 6.2, 63, 0), exZ(h2(circ(8.8, 63, 66), circ(8.8, 63, 63)), 0, 24, 1), T(latheX([[56, 8.4], [57, 9.4], [71, 9.4], [72, 8.4]], 36), 0, 62, 22), cylX(65, 84, 6, 54.5, 7.5));
+      T(latheX([[50, 8.6], [51.2, 9.7], [58, 9.7], [60, 12.6], [72, 12.6]], 48), 0, 66), cylY(66, 83, 6.2, 63, 0), exZ(h2(circ(8.8, 63, 66), circ(8.8, 63, 68)), 0, 20, 1), T(latheX([[56, 8.4], [57, 9.4], [71, 9.4], [72, 8.4]], 36), 0, 68, 18), cylX(65, 84, 6, 54.5, 7.5));
     v = cut(fin(v, 'castAl'), fin(U(...STR.map(x => cylY(40, 100, 3.6, x, -26)), ...STR.map(x => cylY(71, 100, 9.4, x, -26)), ...LOW.map(([x, b]) => cylY(40, 60, 3.6, x, -b)), ...LOW.map(([x, b]) => cylY(54, 95, 9.4, x, -b)), cylY(40, 58, 6, 102, 0), cylY(76, 90, 2.5, 63, 0)), 'machAl'));
     const hx = ([x1, y, z, q, i, l]) => T(cut(latheX([[x1 - l, q - .7], [x1 - l + 1.5, q], [x1 - l + 4, q + .9], [x1 - l + 5.5, q], [x1 + 4, q]], 32), cylX(x1 - l - 1, x1 + 3, i)), 0, y, z);
     v = place(U(v, fin(U(...stub.map(hx)), 'zinc')), avPt(0, 0, 0), avUp);
@@ -151,28 +159,29 @@ export default function ({ D, V, L, add, parts }) {
     add('air_valve', [v, ...STR.map(x => ({ geo: s1, at: frameY(avPt(x, 71, 26), avUp) })), ...LOW.map(([x, b]) => ({ geo: fb(6, 24), at: frameY(avPt(x, 54, b), avUp) }))]); }
 
   // ---------------- injectors and rail (all along the injector line) ----------------
-  { const off = -13, body = fin(latheY([[0, 2.6], [.4, 3.2], [4, 3.4], [4.4, 6], [5, 6.35], [18, 6.35], [18, 9.4], [18.6, 9.9], [22, 9.9], [22, 9], [23.2, 9], [23.2, 10.6], [24, 11], [38, 11], [39, 10.4], [39, 8.4]], 40), 'steel');
+  { const off = -13, body = fin(latheY([[0, 2.6], [.4, 3.2], [4, 3.4], [4.4, 4], [5, 4.42], [18, 4.42], [18, 7.4], [18.6, 7.9], [21, 7.9], [21, 9.4], [21.6, 9.9], [22.4, 9.9], [22.4, 9], [23.2, 9], [23.2, 10.6], [24, 11], [38, 11], [39, 10.4], [39, 8.4]], 40), 'steel');
     const up = fin(U(latheY([[39, 8.4], [39.6, 9], [52, 9], [53.5, 7.5], [54, 6]], 36), (() => { const d = nrm([.8, .35, .3]); return cut(U(place(exY(roundCs(rect(-6, -4.5, 6, 4.5), 1.5), 5, 22.6, .6), [0, 45, 0], d), place(exY(roundCs(rect(-7.4, -6, 7.4, 6), 2), 13, 21.8, .6), [0, 45, 0], d)), place(exY(roundCs(rect(-5.6, -4.2, 5.6, 4.2), 1), 15.5, 24), [0, 45, 0], d)); })()), 'plastic');
-    const neck = fin(cut(latheY([[53, 6], [55, 6], [55, 5.4], [65, 5.4], [65, 6.6], [66, 6.6], [66, 4.6], [70.4, 4.6], [70.4, 6.6], [73.2, 6.6], [74, 6]], 36), cylY(56, 80, 2.6)), 'steel');
+    const neck = fin(cut(latheY([[53, 6], [55, 6], [55, 4.6], [68, 4.6], [68, 5.4], [69.1, 5.4], [69.1, 3.9], [71.1, 3.9], [71.1, 5.4], [73.2, 5.4], [74, 4.8]], 36), cylY(56, 80, 2)), 'steel');
     const inj = U(body, up, neck); add('fuel_injectors', CX.map(x => ({ geo: inj, at: iF(x) })));
-    const lo = fin(cut(latheY([[12, 9.4], [12.6, 10.05], [14, 10.05], [14.6, 9.7], [15.4, 9.7], [16, 10.05], [17.4, 10.05], [18, 9.4]], 40), cylY(11, 19, 6.37)), 'rubber'); add('injector_seals_lower', CX.map(x => ({ geo: lo, at: iF(x) })));
-    const o = []; for (let i = 0; i < 40; i++) { const a = i / 40 * 2 * PI; o.push([6.05 * cos(a), 68.2, 6.05 * sin(a)]); } const hi = fin(cut(latheY([[66.6, 6.9], [67.4, 7.45], [69, 7.45], [69.8, 6.9]], 40), cylY(60, 75, 4.62)), 'rubber'); add('injector_seals_upper', CX.map(x => ({ geo: hi, at: iF(x) })));
+    // lower seal: thick ring with twelve lobes, 15 outside and 9 inside (Ajusa 00897300, Febest). Upper seal: O-ring 11.6 x 7.8 x 1.9 in the rail cup and a separate thick grommet with a groove under it (figure 05U0FX-173)
+    const lobes = u2(circ(6.7), ...Array.from({ length: 12 }, (_, i) => circ(1.5, 6 * cos(i * 30 * RAD), 6 * sin(i * 30 * RAD), 14))), lo = fin(cut(exY(lobes, 12.1, 18, .5), cylY(11, 19, 4.5)), 'rubber'); add('injector_seals_lower', CX.map(x => ({ geo: lo, at: iF(x) })));
+    const o = []; for (let i = 0; i < 40; i++) { const a = i / 40 * 2 * PI; o.push([4.83 * cos(a), 70.1, 4.83 * sin(a)]); } const hi = fin(U(sweep(o, .93, { n: 10, closed: true }), cut(latheY([[55.1, 7.6], [55.6, 8.4], [57.4, 8.4], [57.6, 7], [59.4, 7], [59.6, 8.4], [61.8, 8.4], [62.3, 7.6]], 40), cylY(50, 75, 4.7))), 'rubber'); add('injector_seals_upper', CX.map(x => ({ geo: hi, at: iF(x) })));
     // Finish: no photo of a B61P rail at hand, so plain zinc (neutral). Rail: chamfered square bar with a drilled gallery, four cups, two bolted lugs
-    const R0 = -26, R1 = 280, sR = 83, SEAT = 91.6, LOC = iF(0), EAR = [[off, 27], [off, -27]]; // bolt seat on the rail lugs; regulator ears as (outwards, along the injector line)
+    const R0 = -23, R1 = 281, sR = 83, SEAT = 91.6, LOC = iF(0), EAR = [[off, 27], [off, -27]]; // bolt seat on the rail lugs; regulator ears as (outwards, along the injector line)
     const regCs = u2(h2(circ(8), circ(9.5, off)), ...EAR.map(e => h2(circ(9.5, off), circ(7.6, ...e)))); const bar = exX(h2(rect(-8, sR - 5, 8, sR + 5), rect(-5, sR - 8, 5, sR + 8)), R0, R1, 1);
-    const cups = CX.map(x => T(latheY([[62.5, 9.2], [63, 9.8], [66, 9.8], [67, 9.2], [80, 9.2]], 36), x));
+    const cups = CX.map(x => T(latheY([[62.5, 8.6], [63, 9.2], [66, 9.2], [67, 8.6], [80, 8.6]], 36), x));
     const lug = railX.map(x => U(exY(roundCs(h2(circ(9, x, RW), rect(x - 7, -7, x + 7, -3)), 1), POST + 5, SEAT, [.5, 0])));
-    let rail = fin(U(bar, cups, lug, T(exX(regCs, 268.6, R1, .6), 0, sR)), 'zinc'); rail = cut(rail, fin(U(T(cylX(-40, 300, 4.5), 0, sR), ...CX.map(x => cylY(60, 75, 7.5, x)), ...CX.map(x => cylY(70, 84, 3, x)), ...railX.map(x => cylY(60, 100, 4.3, x, RW)), ...EAR.map(([w, h]) => cylX(270.6, 290, 3.05, sR + h, w))), 'machAl'));
-    // front end closed with a hex plug; the inlet nipple hangs below the bar behind the first injector (catalogue 1320-2)
-    const plug = fin(T(U(exX(hexCs(17), -33, -26, .6), latheX([[-35, 6], [-34, 7], [-33, 7]], 32)), 0, sR), 'zinc'), inl = fin(T(latheY([[46, 4.6], [47.5, 5], [50, 5.8], [51, 5], [68, 5], [68, 7.4], [76, 7.4]], 32), 43), 'zinc');
-    rail = cut(U(rail, plug, inl), fin(T(cylY(40, sR, 3.4), 43), 'machAl')); add('fuel_rail', [{ geo: rail, at: LOC }]);
+    let rail = fin(U(bar, cups, lug, T(exX(regCs, 269.6, R1, .6), 0, sR)), 'zinc'); rail = cut(rail, fin(U(T(cylX(-40, 300, 4.5), 0, sR), ...CX.map(x => cylY(60, 75, 5.75, x)), ...CX.map(x => T(latheY([[62, 6.4], [63.2, 5.7]], 32), x)), ...CX.map(x => cylY(70, 84, 3, x)), ...railX.map(x => cylY(60, 100, 4.3, x, RW)), ...EAR.map(([w, h]) => cylX(271.6, 290, 3.05, sR + h, w))), 'machAl'));
+    // front end closed with a hex plug
+    const plug = fin(T(U(exX(hexCs(14), -28, -23, .6)), 0, sR), 'zinc'), fp = bend([[-14, sR + 4, 1.6], [-14, sR + 12.4, 1.6], [44, sR + 12.4, 1.6], [44, sR + 12.4, -17], [44, sR - 24, -17]], 8), inl = fin(U(sweep(fp, 4.2, { n: 16 }), T(latheY([[sR - 26, 3.6], [sR - 25, 4.2], [sR - 22, 5], [sR - 21, 4.2], [sR - 21, 4.1]], 24), 44, -17), T(latheY([[sR + 6, 6], [sR + 8.4, 6], [sR + 8.8, 5.2]], 28), -14, 0, 1.2), box(30, sR + 6, .2, 36, sR + 11, 3)), 'zinc'); // steel feed pipe looped over the front of the bar and held by a small post (figure 05U0FX-173); where its open end points is INFERRED
+    rail = cut(U(rail, plug, inl), fin(T(cylY(sR - 30, sR - 10, 2.8), 44, -17), 'machAl')); add('fuel_rail', [{ geo: rail, at: LOC }]);
     const ins = fin(cut(latheY([[POST, 8], [POST + .6, 8.4], [POST + 4.4, 8.4], [POST + 5, 8]], 32), cylY(60, 80, 4.3)), 'plastic'); add('fuel_rail_insulators', railX.map(x => ({ geo: ins, at: mul(LOC, tr(x, 0, RW)) })));
     add('fuel_rail_bolts', railX.map(x => ({ geo: fb(8, 40), at: mul(LOC, tr(x, SEAT, RW)) }))); // F8B3-13-164, M8 by its torque, 40 long*
     // pressure regulator on the rear end, two M6x12 (99794-0612)
-    const fl = exX(regCs, 280, 283.5, .4), can = T(latheX([[283, 12], [286, 12], [288, 15.4], [297, 16], [297, 17.5], [300, 17.5], [300, 16], [306, 14.6], [309, 11], [309.5, 5]], 48), 0, 0, off);
+    const fl = exX(regCs, 281, 284.5, .4), can = T(latheX([[284, 13], [288, 13], [290, 17], [296, 17.4], [296, 19], [299.4, 19], [299.4, 17.4], [306, 16], [309, 12], [309.5, 5]], 48), 0, 0, off);
     let reg = fin(U(cut(fl, ...EAR.map(([w, h]) => cylX(270, 290, 3.3, h, w))), can), 'zinc'); const nz = fin(T(cut(latheX([[308, 2.6], [320, 2.6], [321, 3.3], [324, 2.6]], 20), cylX(309, 330, 1.4)), 0, 0, off), 'steel');
-    const ret = fin(tube(bend([[292, 0, off - 12], [292, 0, off - 30], [292, -34, off - 32]], 9), 4.4, 3.2, { n: 16 }), 'zinc');
-    add('fuel_pressure_regulator', [{ geo: U(reg, nz, ret), at: mul(LOC, tr(0, sR, 0)) }, ...EAR.map(([w, h]) => ({ geo: fb(6, 12), at: mul(LOC, frameY([283.5, sR + h, w], [1, 0, 0])) }))]); }
+    const ret = fin(tube(bend([[293.4, 0, off - 12], [293.4, 0, off - 28], [293.4, -34, off - 29]], 9), 4.4, 3.2, { n: 16 }), 'zinc');
+    add('fuel_pressure_regulator', [{ geo: U(reg, nz, ret), at: mul(LOC, tr(0, sR, 0)) }, ...EAR.map(([w, h]) => ({ geo: fb(6, 12), at: mul(LOC, frameY([284.5, sR + h, w], [1, 0, 0])) }))]); }
 
   // ---------------- hoses and the cable bracket ----------------
   // Each part is built only once parts.json has its record. Routes: manual E-2, F-6, F-97, catalogue 1010-3 and 1370, photos eng1 to eng3.
@@ -183,16 +192,16 @@ export default function ({ D, V, L, add, parts }) {
     const clips = {}, clip = r => clips[r] ||= (() => { const c = L.latheRing([[-4, r], [-4, r + .8], [4, r + .8], [4, r]], 32).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]);
       return fin(U(c, box(r, -4, -3, r + 7, 4, -1.8), box(r, -4, 1.8, r + 7, 4, 3), box(r - .4, -4, -3, r + .8, 4, 3).subtract(latheY([[-5, r], [5, r]], 32))), 'zinc'); })();
     const at = (p, d, s, r, hint = [0, 1, 0]) => ({ geo: clip(r), at: frameY(sub(p, d, s), d, hint) });
-    const st = ([x1, y, z, , , l]) => avPt(x1 - l, y, -z), F = [-1, 0, 0], W = 9.8, WR = 7.25, WB = 8.15; // water hoses, 20 outside (photos), all with the one clip JF02-15-538
-    const A0 = st([54, 66, 0, 0, 0, 21]), A1 = st([58, 62, 22, 0, 0, 20]);
-    const mv = ([x, y, z]) => [x, y + TBY - 322, z + TBZ + 204], I0 = mv([-100, 262, -264]), I1 = mv([-80 + 22 * Q, 262, -183 + 22 * Q]), IO = [0, 0, -1], II = [Q, 0, Q];
+    const st = ([x1, y, z, , , l]) => avPt(x1 - l, y, -z), F = [-1, 0, 0], W = 7.5, WR = 4.25, WB = 5.05; // water hoses: pipes of 8.6 in two factory figures, hose about 15 outside; all with the one clip JF02-15-538
+    const A0 = st([54, 66, 0, 0, 0, 21]), A1 = st([58, 68, 18, 0, 0, 20]);
+    const mv = ([x, y, z]) => [x, y + TBY - 322, z + TBZ + 204], I0 = mv([-100, 219, -248]), I1 = mv([-90, 269, -158.5]), IO = [0, -1, 0], II = [0, 0, 1];
     const n2 = NIP[4], X = sub(n2[0], n2[1], n2[3]), XD = n2[1], TC = [-160, 207.9, -31.6], TD = nrm([0, -.622, -.783]); // manifold outlet; nipple under the thermostat case, down and outwards (manual E-8)
     const run = (p, d, q, e, mid, g = 14) => spline([sub(p, d, -14), sub(p, d, -5), sub(p, d, 5), ...mid, sub(q, e, 5), sub(q, e, -5), sub(q, e, -g)], 6);
     if (has('pcv_hose')) { const p = [142, 392, -133.57], d = [0, .5, -.866], n = NIP[0], q = sub(n[0], n[1], n[3]), e = n[1], R = 8;
       add('pcv_hose', [hose(spline([sub(p, d, -13), sub(p, d, -5), sub(p, d, 3), [146, 402, -150], [157, 411, -160], [168, 408, -164], sub(q, e, 1), sub(q, e, -8), sub(q, e, -19)], 6), R, 4.2, [[sub(p, d, 1), d, 5.25], [sub(q, e, 1), e, 6.45]]), at(p, d, -8, R, [1, 0, 0]), at(q, e, -13, R, [1, 0, 0])]); }
-    if (has('air_valve_inlet_hose')) add('air_valve_inlet_hose', [hose(run(I1, II, A1, F, [[-50, 252, -159], [-48, 272, -156.5], [-50, 300, -157], [-46, 330, -157.5], [-26, 352, -156], [4, 364, -146], [20, 365, -140]]), W, WR, [[I1, II, WB], [A1, F, WB]]), at(I1, II, -9, W), at(A1, F, -9, W, [0, 0, 1])]);
+    if (has('air_valve_inlet_hose')) add('air_valve_inlet_hose', [hose(run(I1, II, A1, F, [[-87, 251.5, -159], [-76, 255, -153], [-61, 266, -152.5], [-51, 284, -156], [-49.5, 304, -157.5], [-45, 331, -157.5], [-26, 352, -156], [4, 366, -145], [20, 368, -138.5]]), W, WR, [[I1, II, WB], [A1, F, WB]]), at(I1, II, -9, W, [-1, 0, 0]), at(A1, F, -9, W, [0, 0, 1])]);
     if (has('air_valve_outlet_hose')) add('air_valve_outlet_hose', [hose(run(A0, F, TC, TD, [[14, 383, -158], [-6, 387, -150], [-26, 378, -138], [-46, 356, -134], [-51, 325, -133], [-53, 294, -133], [-68, 269, -136], [-100, 260, -138], [-127, 242, -136], [-147, 220, -120], [-156, 201, -96], [-159, 192.5, -72], [-160, 195, -51]], 17.5), W, WR, [[A0, F, WB], [TC, TD, WB]]), at(A0, F, -9, W), at(TC, TD, -12.3, W)]);
-    if (has('throttle_water_hose')) add('throttle_water_hose', [hose(run(X, XD, I0, IO, [[-56, 220, -160], [-62, 211, -184], [-70, 208, -215], [-82, 210, -258], [-95, 226, -290]]), W, WR, [[X, XD, WB], [I0, IO, WB]]), at(X, XD, -9, W), at(I0, IO, -9, W)]);
+    if (has('throttle_water_hose')) add('throttle_water_hose', [hose(run(X, XD, I0, IO, [[-56, 220, -160], [-64, 202, -186], [-76, 187, -215], [-90, 178, -240], [-99, 182, -253]]), W, WR, [[X, XD, WB], [I0, IO, WB]]), at(X, XD, -9, W), at(I0, IO, -9, W)]);
     if (has('regulator_vacuum_hose')) { const n = NIP[1], p = sub(n[0], n[1], n[3]), d = n[1], q = iAt(324, 83, -13), e = [1, 0, 0];
       add('regulator_vacuum_hose', hose(spline([sub(p, d, -12), sub(p, d, -4), sub(p, d, 5), [222, 400, -160], [262, 396, -152], [306, 378, -146], [338, 354, -144], sub(q, e, 12), sub(q, e, 2), sub(q, e, -4), sub(q, e, -11)], 6), 4.8, 2.5, [[sub(p, d, 1), d, 4.35], [sub(q, e, 1), e, 3.35]])); }
     // accelerator cable bracket: plate on the cast pad, eye turned outwards for the cable end
