@@ -1,0 +1,103 @@
+{
+ "_comment": "Agent c, accessories, front and cover groups: sizes measured or checked in research/check_shapes.json and rebuilt in the model.",
+ "dims": {
+  "cam_cover": {
+   "plug_hole_x": {
+    "value": [
+     0,
+     86,
+     172,
+     258
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "follow the cylinders, 86 mm apart",
+    "error": "+/-1"
+   },
+   "valley_bolts_x": {
+    "value": [
+     -34.2,
+     129,
+     288.7
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
+    "error": "+/-3"
+   },
+   "intake_side_bolts_x": {
+    "value": [
+     -60.4,
+     72.4,
+     184.1,
+     284.7
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
+    "error": "+/-3"
+   },
+   "exhaust_side_bolts_x": {
+    "value": [
+     -65.4,
+     70.4,
+     186.1,
+     291.7
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
+    "error": "+/-3"
+   },
+   "dohc_text_x": {
+    "value": [
+     35.2,
+     222.3
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
+    "error": "+/-4"
+   },
+   "mazda_text_x": {
+    "value": [
+     90.5,
+     178.0
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
+    "error": "+/-4"
+   },
+   "pcv_hole": {
+    "value": [
+     142.8,
+     -96
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "top photo, scaled on the plug wells at 86 mm (was 85.5)",
+    "error": "+/-4"
+   }
+  },
+  "oil_filler_cap": {
+   "diameter": {
+    "value": 62,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "Motorad MO82 page prints 62 and 30 with the labels height and outer diameter; read here as swapped. The page lists the Mazda number but no MX-5",
+    "error": "+/-2"
+   },
+   "height": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same page; whole cap with its neck",
+    "error": "+/-2"
+   }
+  }
+ },
+ "dims_drop": {},
+ "dims_sources": {},
+ "geometry_set": {}
+}

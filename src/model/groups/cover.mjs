@@ -48,7 +48,7 @@ export default function ({ D, L, add, parts }) {
   const FY = D.flangeY + 1;                       // cover flange, 1 mm of gasket showing under it
   const WALL = 4, TOP = 388, CZ = 65, HA = 43, HY = 352, HB = TOP - HY, HN = 2.2; // hump: half width, where the flank ends, crown height, fullness
   const FLOOR = 358, X1 = 319, CAMY = D.camY, CAMZ = D.camZ;
-  const PLUG = raw('plug_hole_x'), BI = raw('intake_side_bolts_x'), BE = raw('exhaust_side_bolts_x'), BV = raw('valley_bolts_x'), BF = raw('front_lip_bolts'), BZ = d('side_bolt_z');
+  const PLUG = D.cylX, BI = raw('intake_side_bolts_x'), BE = raw('exhaust_side_bolts_x'), BV = raw('valley_bolts_x'), BF = raw('front_lip_bolts'), BZ = d('side_bolt_z');
   const [FX, FZ] = raw('filler_centre'), BRX = d('breather_x'), BRY = 367, CLIP = [141, 224.2].map(x => [x - 6.6, raw('valley_clip_screws')[0][1]]); // comb screws: measured at x 134.3 and 218.6 in the photo of a bare cover, placed within 1.1 mm of that so the combs meet the leads
   const HW = 1 / HN;
   // ---- hump cross-section: straight flanks into a superellipse crown, t = distance inside the outer skin
@@ -94,9 +94,9 @@ const outerBody = ob0;
   const archIn = arch(2.8, -138.2, -81.2, 3.5, -153.5);
   const hollow = (x, y, z) => -min(cavity(x, y, z), archIn(x, y, z));
   // ---- underside: plug collars, bolt bosses, stiffening ribs, baffle seats
-  const NR = d('filler_neck_outer') / 2, BAF = 371.2, PL = [[-1, 101, 294, 43, 87], [1, 9, 210, 43, 87]];
+  const NR = d('filler_neck_outer') / 2, BAF = 371.2, PL = [[-1, 101.6, 295.6, 43, 87], [1, 9, 211, 43, 87]];
   const LINES = [[-60, -65, 90, -65], [10, -84, 10, -36], [60, -84, 60, -65], [222, 65, 305, 65], [262, 38, 262, 84], [226, 65, 226, 88]], DOTS = [[-52, -65], [10, -82], [10, -40], [60, -82], [82, -65], [262, 82], [262, 41], [300, 65]];
-  const collars = PLUG.map(x => vcyl(x, 0, 20.5, Y0, 354.8, 1)), vb = BV.map(x => vcyl(x, 0, 8.6, Y0, 354.8, 1));
+  const collars = PLUG.map(x => vcyl(x, 0, 20.5, Y0, 354.8, 1)), vb = BV.map((x, i) => i === 1 ? vcyl(x, 0, 8.6, Y0, 354.8, 1) : near(S.U(4, S.cyl([x, Y0, 0], [x, 354.8, 0], 9.6, 1), S.box(min(x, PLUG[i ? 3 : 0]), Y0, -7.2, max(x, PLUG[i ? 3 : 0]), 354.8, 7.2, 1)), min(x - 10, PLUG[i ? 3 : 0]), Y0, -10, max(x + 10, PLUG[i ? 3 : 0]), 354.8, 10)); // the end bosses run into the plug wells next to them: photo cover4
   const core = S.U(3, hollow, collars, vb); // like a sand core: the space inside the casting, negated
   // raised rims on the valley floor
   // outside and inside are meshed separately: in one field the thin wall falls between grid points and gets pitted
@@ -148,17 +148,20 @@ const outerBody = ob0;
 
   // ---- gasket and its groove ----
   const rr = (x0, z0, x1, z1, r) => L.roundCs(L.rect(x0, z0, x1, z1), r), GH = 3.2;
-  const inZ = L.rect(-200, -111.5, 400, 111.5), ring = L.u2(bolts.map(([x, z]) => L.ring2(8.2, 4.6, x, z))).intersect(L.rect(-73, -111.5, 400, 111.5));
+  const ring = L.u2(bolts.map(([x, z]) => L.ring2(7.3, 4.6, x, z))); // closed eyes at the eight side bolts: maker photos
   let main = rr(-78, -110, 315.5, 110, 5).subtract(rr(-73.6, -105.8, 311.4, 105.8, 3)).subtract(L.u2(bolts.map(([x, z]) => L.circ(4.6, x, z)))).add(ring).subtract(L.u2([-1, 1].map(s => L.rect(-82, s * CAMZ - 27.2, -70, s * CAMZ + 27.2)), L.rect(308, -CAMZ - 27.2, 318, -CAMZ + 27.2)));
-  const web = L.u2(PLUG.map(x => L.ring2(17, 14.9, x, 0)), BV.map(x => L.ring2(6.6, 4.4, x, 0)));
+  const rings = L.u2(PLUG.map(x => L.ring2(17, 14.9, x, 0)), BV.map(x => L.ring2(6.6, 4.4, x, 0)));
+  // the centre string: four plug rings and three bolt rings joined by short bars, tied to the loop at both ends (Corteco 440209P and Herth+Buss J1223015 photos)
+  const bar = (a, b, w) => L.rect(a, -w, b, w), [q0, q1, q2, q3] = PLUG, ties = L.u2(bar(q0 + 16, q1 - 16, 1.2), bar(q1 + 16, BV[1] - 5.6, 1.2), bar(BV[1] + 5.6, q2 - 16, 1.2), bar(q2 + 16, q3 - 16, 1.2), bar(-75, BV[0] - 5.6, .8), bar(BV[2] + 5.6, 313, .8), [BV[0] - 14, BV[2] + 14].map(x => L.circ(1.7, x, 0, 16)));
+  const necks = L.u2(bar(BV[0] + 5.6, q0 - 16, 1.5), bar(q3 + 16, BV[2] - 5.6, 1.5)), web = L.u2(rings, necks), key = L.u2(bar(BV[0], q0, 5), bar(q3, BV[2], 5)).subtract(L.u2(PLUG.map(x => L.circ(14.9, x, 0)), BV.map(x => L.circ(4.4, x, 0))));
   let bul; const bul0 = L.u2([-1, 1].map(s => L.roundCs(L.rect(-155.2, s * DC - DA + 1.8, -110, s * DC + DA - 1.8), 9))); const aw = 1.7;
   bul = bul0.add(rr(-139.2, -139.2, -71.8, 139.2, 12).subtract(L.u2([-1, 1].map(s => L.poly(s > 0 ? [[-200, (CHC - 1.8 - 200 * .836) / .549], [-60, (CHC - 1.8 - 60 * .836) / .549], [-200, 400]] : [[-200, -(CHC - 1.8 - 200 * .836) / .549], [-200, -400], [-60, -(CHC - 1.8 - 60 * .836) / .549]])), L.circ(DIP[1] + 1.8, DIP[0], 0, 96)))); const front = bul.subtract(bul.offset(-aw, 'Miter', 2)).subtract(L.rect(-100, -110, -60, 110)).add(L.u2([-1, 1].map(s => L.rect(-78, min(s * 104, s * 139), -78 + aw, max(s * 104, s * 139))))).subtract(L.u2(BF.map(([x, z]) => L.circ(4.4, x, z)))).intersect(L.rect(-170, -141, -71, 141));
   const halfRing = (x0, x1, z, ri, ro) => L.exX(L.ring2(ro, ri, z, CAMY).intersect(L.rect(z - 40, FY - 1, z + 40, CAMY + 40)), x0, x1);
   const arcs = [halfRing(-77.5, -73, -CAMZ, 27, 28.1), halfRing(-77.5, -73, CAMZ, 27, 28.1), halfRing(311.4, 315.5, -CAMZ, 27, 28.1)];
   const gM = main.subtract(L.rect(-79, 200, -74, 210));
-  const groove = U(L.exY(gM.offset(.05, 'Miter', 2), FY - 2, FY + GH), L.exY(web.offset(.05, 'Round', 2, 24), FY - 2, FY + 2), L.exY(front.offset(.05, 'Miter', 2), FY - 2, FY + 2.2));
+  const groove = U(L.exY(gM.offset(.05, 'Miter', 2), FY - 2, FY + GH), L.exY(L.u2(web, key).offset(.05, 'Round', 2, 24), FY - 2, FY + 2), L.exY(front.offset(.05, 'Miter', 2), FY - 2, FY + 2.2));
   cover = cut(cover, fin(groove, 'castAl'));
-  const gasket = fin(U(L.exY(gM, FY - 1, FY + GH), L.exY(web, FY - 1, FY + 2), L.exY(front, FY, FY + 2.2), arcs), 'rubber');
+  const gasket = fin(U(L.exY(gM, FY - 1, FY + GH), L.exY(web, FY - 1, FY + 2), L.exY(ties, FY - .97, FY - .03), L.exY(front, FY, FY + 2.2), arcs), 'rubber');
   add('cam_cover', [cover, fin(L.latheRing([[0, 4.4], [0, 6], [30, 5.9], [31, 6], [32.5, 6], [34, 5], [34, 4.4]], 28).translate([BRX, BRY, 103.6]), 'steel')]);
   add('cam_cover_gasket', gasket);
 
@@ -171,18 +174,22 @@ const outerBody = ob0;
   const plate = (cs2, holes, y0, dents) => { let p = L.exY(L.roundCs(cs2, 3).subtract(L.u2(holes)), y0, y0 + 1.2, .3); const dn = dents.map(([x, z, a, b]) => L.exY(L.slot(x, z - b, x, z + b, a), y0 - 2.2, y0 + .6, [1.5, 0])); return p.add(U(dn)); };
   const plates = PL.map(([s, x0, x1, z0, z1]) => { const z = s < 0 ? [-z1, -z0] : [z0, z1], sc = [[x0 + 4, z[0] + 4], [x1 - 4, z[0] + 4], [x0 + 4, z[1] - 4], [x1 - 4, z[1] - 4], [(x0 + x1) / 2, z[0] + 4]]; const c = (z[0] + z[1]) / 2;
     const slab = plate(L.rect(x0, z[0], x1, z[1]), [], BAF - 1.2, [[x0 + 24, c + 8, 5, 5], [x0 + 62, c + 8, 5, 5], [x0 + 112, c + 2, 6, 11]]); return U(fin(slab, 'baffle'), fin(U(sc.map(([x, y]) => scr(x, BAF - 1.2, y))), 'zinc')); });
-  const vx0 = 60, vx1 = 196, vy = FLOOR - WALL - 4.4; const vh = [L.circ(23, PLUG[1], 0), L.circ(23, PLUG[2], 0), L.circ(14.5, BV[1], 0), L.circ(3.6, CLIP[0][0], CLIP[0][1])];
+  const vx0 = 60, vx1 = 197, vy = FLOOR - WALL - 4.4; const vh = [L.circ(23, PLUG[1], 0), L.circ(23, PLUG[2], 0), L.circ(14.5, BV[1], 0), L.circ(3.6, CLIP[0][0], CLIP[0][1])];
   const vplate = U(fin(plate(L.rect(vx0, -28, vx1, 28), vh, vy, [[112, 15, 4, 5], [145, -15, 4, 5]]), 'baffle'), fin(U([[vx0 + 5, -23], [vx1 - 5, -23], [vx0 + 5, 23], [vx1 - 5, 23]].map(([x, z]) => [scr(x, vy, z), L.cylY(vy + 1.2, FLOOR - WALL, 3, x, z, 16)])), 'zinc'));
   add('cam_cover_baffles', [...plates, vplate]);
 
   // ---- oil filler cap ----
-  { const R = d('diameter', 'oil_filler_cap') / 2, H = d('height', 'oil_filler_cap'), n = d('lobes', 'oil_filler_cap'); const y0 = 397.6; const scal = r => L.roundCs(L.circ(R + r).subtract(L.u2([...Array(n)].map((_, i) => L.circ(11, (R + r + 7.4) * cos(2 * PI * i / n), (R + r + 7.4) * sin(2 * PI * i / n), 64)))), 4);
-    let c = U(L.exY(scal(0), y0 + 1, y0 + H - 3, [.8, 1.6]), L.latheY([[y0, 24.6], [y0 + 4, 24.6]], 48), L.latheY([[y0 + 4, 27.5], [y0 + H - 3, 27.5], [y0 + H - 1, 26.4], [y0 + H, 24]], 64), L.latheY([[y0 - 17, 15.5], [y0 - 16, 17.4], [y0 + 2, 17.4]], 48));
-    c = cut(c, L.latheY([[y0 + H - 1.6, 21], [y0 + H + 1, 22.5]], 64));
+  // after the Japanparts KO-019 photos (top and underside) and the owner's engine photos: eight rounded lobes with fine grip ribs, a sunk round disc with a raised oil can, hollow skirt, hollow threaded neck
+  { const R = d('diameter', 'oil_filler_cap') / 2, H = d('height', 'oil_filler_cap'), n = d('lobes', 'oil_filler_cap'), NK = 11, T0 = 397.6, T1 = T0 + H - NK, DR = 14.5;
+    const lobes = r => L.roundCs(L.circ(R + r, 0, 0, 160).subtract(L.u2([...Array(n)].map((_, i) => { const a = 2 * PI * (i + .5) / n, q = R + r + 8.2; return L.circ(12, q * cos(a), q * sin(a), 48); }))), 3);
+    const grip = L.u2([...Array(n)].flatMap((_, i) => [-2, -1, 0, 1, 2].map(k => { const a = 2 * PI * i / n + k * 2.35 / R; return L.circ(.62, (R + .1) * cos(a), (R + .1) * sin(a), 10); })));
+    let c = cut(L.exY(lobes(0), T0 + 1.2, T1, [.5, 2.6]), L.exY(grip, T0 + 3, T1 - 3), L.exY(lobes(-2.6), T0 - 1, T0 + 7), L.latheY([[T1 - .5, 22.6], [T1 - .5, 23.4], [T1 + 1, 24.4], [T1 + 1, 21.6]].map(p => p), 72).subtract(L.cylY(T1 - 2, T1 + 2, 22.4, 0, 0, 72)), L.latheY([[T1 - 1.3, DR - .4], [T1 - .9, DR], [T1 + 1, DR + .5]], 64));
+    const nk = []; for (let y = 387.8; y < 394; y += 3.6) nk.push([y - .7, 17.4], [y + .1, 18.55], [y + .9, 18.55], [y + 1.7, 17.4]);
+    c = U(c, L.latheY([[T0, 24.6], [T0 + 7.5, 24.6]], 64), L.latheY([[T0 - NK, 16.6], [T0 - NK + .8, 17.4], ...nk.filter(p => p[0] > T0 - NK + .9), [T0 + 1, 17.4]], 72)).subtract(U(L.latheY([[T0 - NK - 1, 15], [T0 + 3, 14.6]], 56)));
     // oil can: body, spout, handle, drop
-    const T = y0 + H - 1.8, can = L.u2(L.poly([[-7, -3.5], [-7, 5], [5, 5], [5, -1], [13, -6], [12, -7.5], [3.4, -3.5]]), L.poly([[-4, -3.5], [-4, -6], [1, -6], [1, -3.5]]), L.ring2(4, 2.6, -8.5, 0).intersect(L.rect(-14, -5, -7, 5)), L.circ(1.5, 14.6, -1.6), L.poly([[13.3, -2.2], [14.6, -5.2], [15.9, -2.2]]));
-    c = c.add(L.exY(can.scale([.95, .95]), T, T + 1.5, [0, .3])); const cap = U(fin(c, 'plastic')).translate([FX, 0, FZ]).rotate([0, 0, 0]);
-    add('oil_filler_cap', [cap, fin(L.latheRing([[397.3, 18], [397.3, 24], [398.4, 24], [398.4, 24.7], [397.6, 24.7], [397.3, 24.7]], 48).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]).subtract(L.latheY([[396, 17.4], [397.6, 17.4], [397.6, 24.6], [402, 24.6]], 48)).translate([FX, 0, FZ]), 'rubber')]); }
+    const can = L.u2(L.poly([[-7, -3.5], [-7, 5], [5, 5], [5, -1], [13, -6], [12, -7.5], [3.4, -3.5]].reverse()), L.rect(-4, -6, 1, -3), L.ring2(4, 2.6, -8.5, 0).intersect(L.rect(-14, -5, -7, 5)), L.circ(1.5, 14.6, -1.6), L.poly([[13.3, -2.2], [14.6, -5.2], [15.9, -2.2]]));
+    c = c.add(L.exY(can.translate(-1.4, 0).scale([.76, .76]), T1 - 1.6, T1 - .5, [0, .2]));
+    add('oil_filler_cap', [fin(c, 'plastic').translate([FX, 0, FZ]), fin(L.latheY([[397.3, 23.4], [398.6, 23.4]], 64).subtract(L.latheY([[390, 17.5], [400, 17.5]], 48)).translate([FX, 0, FZ]).subtract(L.latheY([[T0, 24.6], [402, 24.6]], 64).translate([FX, 0, FZ])), 'rubber')]); }
 
   // ---- PCV valve and grommet, built along the boss axis ----
   { const g = L.latheRing([[4, 6.4], [4, 9.2], [5.5, 10], [20.2, 10], [20.2, 13], [24.5, 13], [25.5, 12], [25.5, 6.4]].map(([a, r]) => [a, r]), 40).transform([0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]);
