@@ -1,0 +1,227 @@
+{
+ "_comment": "Shape round 2, group a (head, exhaust and ignition, intake). Same sections as overrides.json.",
+ "dims": {
+  "head_gasket": {
+   "thickness": {
+    "value": 1.2,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "tightened thickness: factory form of the sister engine 1.2 +/-0.1; Elring gives 1.26 for the MX-5 gasket (checked in research/check_shapes.json)",
+    "error": "+/-0.1"
+   },
+   "bore": {
+    "value": 79.5,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "three makers print it (checked in research/check_shapes.json)",
+    "error": "+/-0.1"
+   },
+   "overall_length": {
+    "value": 375,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Ajusa prints 375; the Elring photo scaled on its own bore agrees",
+    "error": null
+   },
+   "overall_width": {
+    "value": 154,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Ajusa prints 155; the Elring photo gives 153",
+    "error": "+/-2"
+   },
+   "x_range": {
+    "value": [
+     -59.5,
+     315.5
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "measured on the Elring 016.590 photo",
+    "error": "+/-1"
+   },
+   "z_range": {
+    "value": [
+     -77.6,
+     75.2
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "over the corner tabs, measured on the Elring 016.590 photo; the sheet between them ends near -60.5 and 60.4",
+    "error": "+/-1"
+   }
+  },
+  "exhaust_valve_guides": {
+   "outer_diameter": {
+    "value": 11.05,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Metelli prints 11.05 for B6Z0-10-290",
+    "error": "+/-0.02"
+   },
+   "length": {
+    "value": 48.6,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Metelli prints 48.6 for B6Z0-10-290; another maker is said to give 45.09",
+    "error": "+/-3.5"
+   }
+  },
+  "intake_valve_guides": {
+   "outer_diameter": {
+    "value": 11.05,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "Metelli prints 11.05 for B6Z0-10-290 (exhaust guide); taken over for the intake guide",
+    "error": "+/-0.02"
+   },
+   "length": {
+    "value": 48.6,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "Metelli prints 48.6 for B6Z0-10-290; another maker is said to give 45.09. Taken over from the exhaust guide",
+    "error": "+/-3.5"
+   }
+  },
+  "valve_stem_seals": {
+   "outer_diameter": {
+    "value": 13.6,
+    "unit": "mm",
+    "confidence": "SINGLE SOURCE",
+    "method": "Elring prints 13.6; Ajusa 10.8 and Corteco 11 are probably measured on the rubber",
+    "error": null
+   },
+   "height": {
+    "value": 10.3,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "10.3, 10.2 and 10 on three maker pages",
+    "error": "+/-0.2"
+   }
+  },
+  "cam_seals": {
+   "inner_diameter": {
+    "value": 34,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "34 x 48 x 7 on four maker pages",
+    "error": null
+   },
+   "width": {
+    "value": 7,
+    "unit": "mm",
+    "confidence": "VERIFIED",
+    "method": "34 x 48 x 7 on four maker pages; Corteco gives 8",
+    "error": "+/-1"
+   }
+  },
+  "cylinder_head": {
+   "exhaust_port_face_z": {
+    "value": 80,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "two photos of heads seen from below, each solved on the ten bolt holes: port lands at 79.5 to 80 (checked in research/check_shapes.json)",
+    "error": "+/-2"
+   },
+   "deck_edge_exhaust_z": {
+    "value": 74.5,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "same two photos: deck edge between the ports",
+    "error": "+/-2"
+   },
+   "deck_edge_intake_z": {
+    "value": -62,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "photo of a bare 1.6 head from below, scaled on its plug holes; four columns reach out to about -80",
+    "error": "+/-2"
+   },
+   "exhaust_port_at_face": {
+    "value": [
+     43,
+     24
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "dimensioned drawing in the FIA form of the sister engine (B6 DOHC turbo)",
+    "error": "+/-2"
+   },
+   "intake_port_at_face": {
+    "value": [
+     45,
+     32
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "dimensioned drawing in the FIA form of the sister engine (B6 DOHC turbo): height with the injector notch",
+    "error": "+/-2"
+   },
+   "rear_sensor_face_x": {
+    "value": 346,
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "two head photos: 345 and 350",
+    "error": "+/-6"
+   }
+  }
+ },
+ "dims_drop": {},
+ "dims_sources": {
+  "head_gasket": [
+   {
+    "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+    "says": "Product photo: outline, ten bolt holes, split corner slots, slanted oil slot and water holes",
+    "checked": "2026-12-22"
+   }
+  ],
+  "exhaust_valve_guides": [
+   {
+    "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+    "says": "11.05 x 48.6, bore 6, groove in the upper third",
+    "checked": "2026-12-22"
+   }
+  ],
+  "intake_valve_guides": [
+   {
+    "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+    "says": "11.05 x 48.6 for the exhaust guide B6Z0-10-290",
+    "checked": "2026-12-22"
+   }
+  ],
+  "valve_stem_seals": [
+   {
+    "url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+    "says": "13.6 outside, 10.3 high; photo shows steel sleeve, green cap and spring ring",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cam_seals": [
+   {
+    "url": "https://spareto.com/products/elring-seal-ring/022-170",
+    "says": "34 x 48 x 7",
+    "checked": "2026-12-22"
+   }
+  ],
+  "cylinder_head": [
+   {
+    "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+    "says": "Four photos of a new genuine head: port face runs down to the deck, studs, rear face with the B660 mark",
+    "checked": "2026-12-22"
+   },
+   {
+    "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+    "says": "Head gasket photo that places the deck holes",
+    "checked": "2026-12-22"
+   }
+  ]
+ },
+ "geometry_set": {
+  "head_gasket": {
+   "geom_confidence": "VERIFIED",
+   "description": "Fibre sheet with a folded steel ring round each of the four 79.5 mm bores. The hole pattern is not symmetrical: split oval slots at both exhaust corners and at the rear intake corner, an oval slot and a slanted slot on bumps of the intake edge, four round water holes on the exhaust side, small holes between the cylinders.",
+   "position": "On the block deck, Y 206.6 to 207.8.",
+   "reasoning": "Outline and holes measured on the Elring 016.590 photo (0.39 mm per pixel); Corteco and Payen show the same pattern. The outline of the bumps between the measured points is drawn by eye, about 2 mm."
+  }
+ }
+}

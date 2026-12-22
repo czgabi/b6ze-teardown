@@ -21,20 +21,20 @@
     "NOT FOUND": 12
    },
    "geometry": {
-    "VERIFIED": 0,
+    "VERIFIED": 1,
     "SINGLE SOURCE": 0,
     "INFERRED": 72,
-    "INVENTED": 94,
+    "INVENTED": 93,
     "NOT FOUND": 0
    },
    "dimensions": {
-    "VERIFIED": 126,
-    "INFERRED": 160,
-    "INVENTED": 149,
-    "SINGLE SOURCE": 27
+    "VERIFIED": 130,
+    "INFERRED": 169,
+    "INVENTED": 142,
+    "SINGLE SOURCE": 30
    },
    "invented_geometry_basis": {
-    "by eye from a figure or photo": 38,
+    "by eye from a figure or photo": 37,
     "filler": 56
    }
   }
@@ -34536,6 +34536,54 @@
       "confidence": "INFERRED",
       "method": "reman rear photo; B-40",
       "error": "+/-5"
+     },
+     "exhaust_port_face_z": {
+      "value": 80,
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "two photos of heads seen from below, each solved on the ten bolt holes: port lands at 79.5 to 80 (checked in research/check_shapes.json)",
+      "error": "+/-2"
+     },
+     "deck_edge_exhaust_z": {
+      "value": 74.5,
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "same two photos: deck edge between the ports",
+      "error": "+/-2"
+     },
+     "deck_edge_intake_z": {
+      "value": -62,
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "photo of a bare 1.6 head from below, scaled on its plug holes; four columns reach out to about -80",
+      "error": "+/-2"
+     },
+     "exhaust_port_at_face": {
+      "value": [
+       43,
+       24
+      ],
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "dimensioned drawing in the FIA form of the sister engine (B6 DOHC turbo)",
+      "error": "+/-2"
+     },
+     "intake_port_at_face": {
+      "value": [
+       45,
+       32
+      ],
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "dimensioned drawing in the FIA form of the sister engine (B6 DOHC turbo): height with the injector notch",
+      "error": "+/-2"
+     },
+     "rear_sensor_face_x": {
+      "value": 346,
+      "unit": "mm",
+      "confidence": "INFERRED",
+      "method": "two head photos: 345 and 350",
+      "error": "+/-6"
      }
     },
     "position": "Sits on the gasket, Y=207.6 up to about 341. Cylinder centres X = 0, 85.5, 171, 256.5. ",
@@ -34674,6 +34722,24 @@
      "image": null,
      "says": "Squared-up photo of a remanufactured 1990-93 1.6 head: row spacing agrees within perspective error and places the rows above the deck",
      "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://www.ilmotorsport.de/en/mx-5-cylinder-head-mk1-16-mk2mk25-16-7922",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Four photos of a new genuine head: port face runs down to the deck, studs, rear face with the B660 mark",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Head gasket photo that places the deck holes",
+     "checked": "2026-12-22"
     }
    ]
   },
@@ -34701,44 +34767,44 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INFERRED"
+    "geometry": "VERIFIED"
    },
    "part_number_notes": null,
    "geometry": {
     "dimensions": {
      "thickness": {
-      "value": 1,
+      "value": 1.2,
       "unit": "mm",
-      "confidence": "SINGLE SOURCE",
-      "method": "0.040 in aftermarket gasket described as stock thickness",
-      "error": "+/-0.2"
+      "confidence": "INFERRED",
+      "method": "tightened thickness: factory form of the sister engine 1.2 +/-0.1; Elring gives 1.26 for the MX-5 gasket (checked in research/check_shapes.json)",
+      "error": "+/-0.1"
      },
      "bore": {
-      "value": 80,
+      "value": 79.5,
       "unit": "mm",
-      "confidence": "SINGLE SOURCE",
-      "method": "seller's stated bore for the photographed gasket",
-      "error": null
+      "confidence": "VERIFIED",
+      "method": "three makers print it (checked in research/check_shapes.json)",
+      "error": "+/-0.1"
      },
      "x_range": {
       "value": [
-       -58,
-       317
+       -59.5,
+       315.5
       ],
       "unit": "mm",
       "confidence": "INFERRED",
-      "method": "scaled from photo",
-      "error": "+/-3"
+      "method": "measured on the Elring 016.590 photo",
+      "error": "+/-1"
      },
      "z_range": {
       "value": [
-       -76,
-       75
+       -77.6,
+       75.2
       ],
       "unit": "mm",
       "confidence": "INFERRED",
-      "method": "scaled from photo",
-      "error": "+/-3"
+      "method": "over the corner tabs, measured on the Elring 016.590 photo; the sheet between them ends near -60.5 and 60.4",
+      "error": "+/-1"
      },
      "bolt_holes": {
       "value": 10,
@@ -34753,12 +34819,26 @@
       "confidence": "INFERRED",
       "method": "scaled from photo",
       "error": "+/-1"
+     },
+     "overall_length": {
+      "value": 375,
+      "unit": "mm",
+      "confidence": "SINGLE SOURCE",
+      "method": "Ajusa prints 375; the Elring photo scaled on its own bore agrees",
+      "error": null
+     },
+     "overall_width": {
+      "value": 154,
+      "unit": "mm",
+      "confidence": "SINGLE SOURCE",
+      "method": "Ajusa prints 155; the Elring photo gives 153",
+      "error": "+/-2"
      }
     },
-    "position": "Y=206.6 to 207.6.",
-    "description": "Thin plate with four 80 mm bores, ten bolt holes, teardrop water holes round each bore, long corner slots, and two small tabs.",
+    "position": "On the block deck, Y 206.6 to 207.8.",
+    "description": "Fibre sheet with a folded steel ring round each of the four 79.5 mm bores. The hole pattern is not symmetrical: split oval slots at both exhaust corners and at the rear intake corner, an oval slot and a slanted slot on bumps of the intake edge, four round water holes on the exhaust side, small holes between the cylinders.",
     "finish": "Colour of the original not confirmed. The photographed one is bare steel.",
-    "reasoning": "Plan shape is from a square-on photo of an aftermarket part.",
+    "reasoning": "Outline and holes measured on the Elring 016.590 photo (0.39 mm per pixel); Corteco and Payen show the same pattern. The outline of the bumps between the measured points is drawn by eye, about 2 mm.",
     "size_basis": "measured or factory"
    },
    "sources": [
@@ -34815,6 +34895,15 @@
      "leaf": null,
      "image": null,
      "says": "Used 1.6 head B61P10100H with cams, pulleys and seal plate fitted; six views",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/elring-gasket-cylinder-head/016-590",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "Product photo: outline, ten bolt holes, split corner slots, slanted oil slot and water holes",
      "checked": "2026-12-22"
     }
    ],
@@ -35742,16 +35831,16 @@
      "inner_diameter": {
       "value": 34,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "VERIFIED",
+      "method": "34 x 48 x 7 on four maker pages",
+      "error": null
      },
      "width": {
-      "value": 8,
+      "value": 7,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "VERIFIED",
+      "method": "34 x 48 x 7 on four maker pages; Corteco gives 8",
+      "error": "+/-1"
      }
     },
     "position": "Front of each cam, X about -85.",
@@ -35836,6 +35925,15 @@
      "leaf": 99,
      "image": null,
      "says": "Same seal size",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/elring-seal-ring/022-170",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "34 x 48 x 7",
      "checked": "2026-12-22"
     }
    ]
@@ -37056,18 +37154,18 @@
       "error": null
      },
      "outer_diameter": {
-      "value": 11,
+      "value": 11.05,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Metelli prints 11.05 for B6Z0-10-290 (exhaust guide); taken over for the intake guide",
+      "error": "+/-0.02"
      },
      "length": {
-      "value": 40,
+      "value": 48.6,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "INFERRED",
+      "method": "Metelli prints 48.6 for B6Z0-10-290; another maker is said to give 45.09. Taken over from the exhaust guide",
+      "error": "+/-3.5"
      }
     },
     "position": "On each intake valve axis, standing proud of the spring seat.",
@@ -37123,6 +37221,15 @@
      "image": null,
      "says": "Section view and the two shapes",
      "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "11.05 x 48.6 for the exhaust guide B6Z0-10-290",
+     "checked": "2026-12-22"
     }
    ]
   },
@@ -37167,18 +37274,18 @@
       "error": null
      },
      "outer_diameter": {
-      "value": 11,
+      "value": 11.05,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "SINGLE SOURCE",
+      "method": "Metelli prints 11.05 for B6Z0-10-290",
+      "error": "+/-0.02"
      },
      "length": {
-      "value": 40,
+      "value": 48.6,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "filler: plausible size, no measurement",
-      "error": "not measured"
+      "confidence": "SINGLE SOURCE",
+      "method": "Metelli prints 48.6 for B6Z0-10-290; another maker is said to give 45.09",
+      "error": "+/-3.5"
      }
     },
     "position": "On each exhaust valve axis, standing proud of the spring seat.",
@@ -37234,6 +37341,15 @@
      "image": null,
      "says": "Section view and the two shapes",
      "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/metelli-valve-guides/01-2546",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "11.05 x 48.6, bore 6, groove in the upper third",
+     "checked": "2026-12-22"
     }
    ]
   },
@@ -37262,7 +37378,7 @@
    "failures": [],
    "confidence": {
     "part_number": "VERIFIED",
-    "geometry": "INVENTED"
+    "geometry": "INFERRED"
    },
    "part_number_notes": "CONFLICT: catalogue has one seal for all 16 valves; I.L. Motorsport splits inlet and exhaust after chassis 133232.",
    "geometry": {
@@ -37275,18 +37391,25 @@
       "error": null
      },
      "outer_diameter": {
-      "value": 11.5,
+      "value": 13.6,
       "unit": "mm",
-      "confidence": "INVENTED",
-      "method": "sized by eye from the cited photo or figure; no measurement logged",
-      "error": "unknown, allow 20% or more"
+      "confidence": "SINGLE SOURCE",
+      "method": "Elring prints 13.6; Ajusa 10.8 and Corteco 11 are probably measured on the rubber",
+      "error": null
+     },
+     "height": {
+      "value": 10.3,
+      "unit": "mm",
+      "confidence": "VERIFIED",
+      "method": "10.3, 10.2 and 10 on three maker pages",
+      "error": "+/-0.2"
      }
     },
     "position": "Pushed over each guide top.",
     "description": "Small cap seal with garter spring.",
     "finish": "Coloured or black rubber on a steel shell",
     "reasoning": "Shape from the figure.",
-    "size_basis": "by eye from a figure or photo"
+    "size_basis": "measured or factory"
    },
    "sources": [
     {
@@ -37342,6 +37465,15 @@
      "leaf": 97,
      "image": null,
      "says": "Seal fitting depth 18.3-18.5",
+     "checked": "2026-12-22"
+    },
+    {
+     "for": "geometry",
+     "url": "https://spareto.com/products/elring-seal-valve-stem/707-180",
+     "page": null,
+     "leaf": null,
+     "image": null,
+     "says": "13.6 outside, 10.3 high; photo shows steel sleeve, green cap and spring ring",
      "checked": "2026-12-22"
     }
    ]
