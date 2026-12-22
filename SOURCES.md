@@ -21,7 +21,7 @@ Two rules are stricter than the scale requires. Sites that republish Mazda's cat
 | Specialist sites, forums, owner teardowns | Failures, some materials |
 | Sales listings and two Wikimedia Commons photos | Shapes and photo-scaled sizes |
 
-No factory diagram was copied into this project and no CAD or 3D model was downloaded.
+No factory diagram was copied into this project. One 3D file was used for measuring only: the project owner saved the exhaust port cover from Thingiverse 7326616 (CC BY-SA), and its nine holes gave the exhaust stud pattern. No shape was taken from it and the file is not in this repository.
 
 ## Verified
 Read by the research agents from factory page images. The items marked * were read a second time by the main session.
@@ -49,7 +49,13 @@ Valve lift 7.85 mm (a cam maker), piston compression height 31.90 mm (an afterma
 | Valve springs | 26.1 mm outside, 3.7 wire | The same 1986 form |
 | Most bolt sizes | see below | Decoded from the Mazda part number |
 
-Most materials are inferred from normal practice. 
+Most materials are inferred from normal practice.
+
+**Where parts sit.** The manual gives almost no positions. They were read off its line drawings by scaling on known sizes (bores, stroke, head studs, pulleys), which is good to about 10-20 mm:
+- Engine mounts, water inlet and bypass pipes, dipstick, exhaust manifold and heat shield outline, intake manifold bracket, starter: B-79 to B-83. Drain plug and sump: D-7, D-8. Thermostat hoses: E-8.
+- Head, rear water outlet and thermostat port: photos of a bare head from a seller, year not stated, with the camera position solved from known points.
+- How far the heat shield and exhaust pipes stand out from the head, and the breather hose: one photo of a complete 1.6 in a car, camera solved on 12 cover bolts, average error 5 pixels in 1,024, so about 10 mm. No drawing shows this side-on.
+- Removal directions of the timing covers, seal plate and water pump pulley: chosen so that the parts clear each other. The manual does not state them.
 
 ## Conflicts
 1. **Snapped belt.** Reported non-interference by Wikipedia and in owner answers; unmarked in Mitchell's table and absent from an AERA/Gates list, both of which say they are incomplete. projectjdm.org calls it an interference engine. No factory statement and no measured piston-to-valve clearance was found.
@@ -68,6 +74,10 @@ Most materials are inferred from normal practice.
 13. **Standard piston diameter.** B-56 prints 77.954-77.974 mm, which does not fit the printed bore and clearance. Go by measured clearance.
 14. **Letters on the cam pulleys.** Factory figures B-73 and B-75 put I and E two spokes (120 degrees) apart. A photo of a used head seems to show stamped marks on neighbouring spokes, but it is too coarse to read. The model follows the factory.
 
+15. **Sump bolt spacing.** Drawings B-80 and B-82 agree on the spacing used in the model. One figure on D-8 fits it; another on the same page fits wider spacing better.
+16. **Middle timing cover.** One catalogue figure shows ribs, B-38 shows a smooth front. The model has the smooth front; the ribs are probably inside.
+17. **Throttle position sensor.** Drawn square in the manual; the model has a round one. Photos seen so far do not settle it.
+
 ## Fasteners
 One shape per size and kind, taken from JIS tables (flange bolts M6-M12: two sources) and used for every bolt of that size. `research/fasteners.json` holds the tables and 83 entries for this engine.
 Mazda's standard hardware numbers end in the size: 99796-1045 is M10x45. No Mazda text that states this was found. A specialist prints sizes beside the numbers and every one checked agrees, so decoded sizes are marked INFERRED. No thread size was found for the main cap, cam cap, rod, flywheel and crank bolts.
@@ -82,8 +92,8 @@ Sources: the 1990 factory manual, owners' write-ups, 43 opened videos (35 transc
 ## Not found
 Lifter diameter and height, piston crown relief depth, deck clearance and valve lift stated for this engine, sump and manifold bolt counts, engine overall size and weight, any Mazda bulletin on the crank nose, and any public CAD or scan of a B6ZE block, head, crank or complete engine.
 
-## CAD leads, not downloaded
-[Thingiverse 7326616](https://www.thingiverse.com/thing:7326616) (1.6 port covers, CC BY-SA) and [4973719](https://www.thingiverse.com/thing:4973719) (B6ZE intake covers, CC BY-NC) could confirm port spacing. The full models found were of the 1.8 or other cars. Printables and Cults3D blocked access and were not searched.
+## CAD leads
+[Thingiverse 7326616](https://www.thingiverse.com/thing:7326616) (1.6 port covers, CC BY-SA) was measured, see Main sources. [4973719](https://www.thingiverse.com/thing:4973719) (B6ZE intake covers, CC BY-NC) was not downloaded and could confirm the intake port spacing. The complete-engine models found were of the 1.8 or other cars. Printables and Cults3D blocked access and were not searched.
 
 ## Links
 `npm run links` re-tests them. Last run: 121 load; 12 are on sites that refuse scripts (flyinmiata.com, grabcad.com, cgtrader.com); 30 are eBay pages, which refused further access after the photos were viewed and will expire. A loading page does not prove its content. The agents opened each page; the main session re-read only a sample.

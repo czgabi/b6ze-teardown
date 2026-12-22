@@ -55,3 +55,11 @@ part list on the site easy navigatable with info and highlight (other parts ghos
   (tensioner then lands within 1 mm of the drawing) and leaves a plausible 18.7 mm for the hydraulic lifter.
 - Lobe outline is computed from the factory events and lobe height for a flat follower; its contact reaches 14.0 mm off centre, so the lifter must be at least 28 mm: supports the invented 30.
 - Piston skirt is 55 mm so that it clears the 67 mm counterweights. Valve reliefs are sized to clear full lift (INVENTED).
+
+## Phase 3 state
+- 166 parts, 45 steps, both directions, six extra pages (bolts, measure, cam timing, circuits, jobs, faults). Detail levels and one buffer pool for speed.
+- Every part reviewed once by a separate reader (research/geometry_review.json, 56 findings). Positions then moved to the factory figures; see SOURCES.md, "Where parts sit".
+- `prism()` in lib.mjs makes a chamfer shallower where an edge is too short; before that it could close a slot with a flat face.
+- After any geometry change: `npm run geometry <group>`, check-overlap, check-teardown, then `node tools/step-needs.mjs` (5 min, job planner), then
+  `npm run page && node tools/enclosed.mjs && npm run page`, then `npm test`.
+- Not tested: integrated graphics, real phones, Safari, Firefox.
