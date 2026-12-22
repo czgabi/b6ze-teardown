@@ -1,0 +1,1772 @@
+{
+ "reviewed": "geometry builds of 15:00 to 15:48",
+ "method": "Each part rendered alone and/or in place, compared by eye with photos and factory figures; positions read off line drawings are +/-15 to 20 mm.",
+ "totals": {
+  "parts": 164,
+  "findings": 56,
+  "by_severity": {
+   "wrong": 31,
+   "implausible": 6,
+   "cosmetic": 19
+  },
+  "open_by_severity": {
+   "wrong": 17,
+   "implausible": 5,
+   "cosmetic": 19
+  },
+  "parts_by_first_verdict": {
+   "wrong": 25,
+   "ok": 124,
+   "cosmetic": 12,
+   "implausible": 3
+  },
+  "no_reference": [
+   "intake_valve_guides",
+   "exhaust_valve_guides",
+   "valve_stem_seals",
+   "valve_seats",
+   "front_main_seal",
+   "valve_guide_clips",
+   "fuel_rail_insulators",
+   "fuel_rail_bolts",
+   "throttle_water_hose",
+   "air_valve_outlet_hose",
+   "regulator_vacuum_hose"
+  ],
+  "in_place_only": [
+   "timing_cover_bolts",
+   "dipstick",
+   "dipstick_tube",
+   "water_pump_pulley_bolts",
+   "exhaust_manifold_studs",
+   "exhaust_manifold_nuts",
+   "plug_wires",
+   "alternator_adjuster",
+   "alternator_belt",
+   "fuel_rail_bolts",
+   "thermostat_housing_oring",
+   "throttle_water_hose",
+   "air_valve_inlet_hose",
+   "air_valve_outlet_hose",
+   "regulator_vacuum_hose"
+  ]
+ },
+ "tool_results": {
+  "overlap_first_run": "about 15:10, crank 0/90/200, all modules: none deeper than 0.1 mm",
+  "overlap_last_run": "about 15:50, crank 0: 10 pairs, 9 of them because head and timing_seal_plate were rebuilt and hangers, water outlet cover, thermostat case and timing covers were not yet; the tenth is thermostat_case x air_valve_outlet_hose, 0.18 mm",
+  "audit": "nothing floating; sockets blocked only at throttle_position_sensor by timing_cover_upper (throttle body comes off as a unit, so no harm)",
+  "teardown": "6 collisions deeper than 0.15 mm on the way out: drain plug and washer with pan and strainer, timing_cover_upper and timing_seal_plate with thermostat_case"
+ },
+ "findings": [
+  {
+   "part": "tensioner_spring",
+   "module": "core",
+   "severity": "wrong",
+   "what": "Spring is on the wrong side of the tensioner. Modelled outboard and near vertical, from the lever hole at (-76,202,-89) up to an ear on the seal plate at (y 260, z -109).",
+   "evidence": "Factory manual B-75 fig 05U0BX-229, B-39 (n65) and B-14 fig 05U0BX-032, all the 1.6: the spring lies INBOARD, between the two belt runs, almost horizontal and rising a little, from an eye at the upper inner side of the tensioner to a hook close under the thermostat housing. B-59 (n85) shows it inside a sleeve. Three pictures agree.",
+   "fix": "Turn the lever so its eye sits near (x -80, y 185, z -48) and run the spring to a pin at about (y 200, z -15..-20) on the water pump or block side; read from the figure with the 52 mm roller as scale, +/-8 mm. Add the sleeve (about 10 OD over the coils). Delete the ear on timing_seal_plate.",
+   "image": ".shots/review/ten.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "tensioner_pulley",
+   "module": "core",
+   "severity": "wrong",
+   "what": "Lever points up and outboard; the lock slot does not lie as drawn.",
+   "evidence": "Same figures as tensioner_spring: slot runs diagonally (lower left to upper right seen from the front), eye is on the inner side.",
+   "fix": "Rotate hub plate with the spring fix; slot axis roughly 35-40 deg from horizontal, rising towards +Z.",
+   "image": ".shots/review/ten.jpg",
+   "status": "changed since, looks fixed in the build of 15:48 (lever and spring line only)"
+  },
+  {
+   "part": "oil_drain_plug",
+   "module": "lube",
+   "severity": "wrong",
+   "what": "Plug is on the exhaust side (229.5,-121,+95).",
+   "evidence": "Manual D-8 fig 05U0DX-021 and D-7 fig 05U0BX-105, seen from below with the crank pulley left, so image bottom is -Z: the plug sits at the bottom edge, in a rounded recess next to the rear flange, on the same side as the clutch slave cylinder. D-6 (n122) shows the dipstick (exhaust) side of the pan with no plug on it.",
+   "fix": "Move plug, washer and boss to the intake side: about x 255..265, y -120, z -90, axis -Z, in a scooped recess of the ribbed wall.",
+   "image": ".shots/review/lub6.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "oil_pan",
+   "module": "lube",
+   "severity": "wrong",
+   "what": "Front end has no bolts at all and a square front with sharp corners; the first bolts are at x -45, 35 mm behind the front wall.",
+   "evidence": "Manual D-8 fig 05U0DX-020 shows the front end rounded with bolt holes round the curve; fig 05U0DX-021 shows two bolts in the front end itself; D-11 fig (n127) shows the matching hole in the corner of the pump flange.",
+   "fix": "Two more M6 bolts from below into the pump flange at about x -71, z +/-70 (clear of the seal strip), front corners rounded r 30 or more.",
+   "image": ".shots/review/lub5.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "oil_pump_assembly",
+   "module": "lube",
+   "severity": "wrong",
+   "what": "Relief valve housing is a tall tower on the intake side ABOVE the pan flange (z -54, y -13..46).",
+   "evidence": "Manual D-11 (n127) and the oil pump figure n9119: the valve housing hangs BELOW the pan flange, just on the exhaust side of the rotor circle, open downward with a cotter pin through it, beside the pickup inlet.",
+   "fix": "Move the bore to about z +35..+45, y -15 down to -60 (next to the pickup inlet at z 56; shift the inlet outboard a little if needed), remove the tower; move oil_pump_relief_valve with it.",
+   "image": ".shots/review/lub2.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "oil_pump_relief_valve",
+   "module": "lube",
+   "severity": "wrong",
+   "what": "Wrong place, follows the pump body.",
+   "evidence": "See oil_pump_assembly: n127, n9119.",
+   "fix": "Move with the housing; insertion from below, cotter pin across the bottom.",
+   "image": ".shots/review/lub2.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "cylinder_block",
+   "module": "bottom",
+   "severity": "wrong",
+   "what": "The bulkheads between the bays are machined flat at pan rail height (y -14.9) from z +/-52 out to the rails, so the underside is one flat plate with four windows.",
+   "evidence": "Photo blk1 (underside of a 1.6 block): only two straight machined rails about 22 mm wide; the bulkheads are raw black casting set back well above the rail, and the bays reach out to the rails' inner edge with chamfered corners.",
+   "fix": "Cut everything between z +/-76 back to y 0..+4 as cast surface (keep the cap saddles), rails at |z| 76..100 the only machined face, widen the bays to |z| 76.",
+   "image": ".shots/review/blk2.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "cylinder_block",
+   "module": "bottom",
+   "severity": "wrong",
+   "what": "The front core plug on each side is only 24 mm and is squeezed between the engine mount bosses, which cut into its rim: (32,139) intake, (57.5,139) exhaust. The manifold support boss (145,150) also eats the edge of the plug at (112,148).",
+   "evidence": "Catalogue 1030 (n913) lists only 30 and 35 mm plugs, four equal ones along the side; photos blk2 and blk3 show four full size plugs at one pitch, with the bosses between them, none touching.",
+   "fix": "Four 34 mm plugs per side at about x 25, 110, 195, 270; put the bosses between them. From blk2 the intake bosses are directly under the deck between plugs 1-2 and 2-3, plus two near the front edge.",
+   "image": ".shots/review/blk4.jpg",
+   "status": "improved, plug is larger now; bosses still crowd it until the engine mounts move"
+  },
+  {
+   "part": "cylinder_block",
+   "module": "bottom",
+   "severity": "wrong",
+   "what": "Saw-tooth edge where each bore bottom meets the crankcase bay (y about 60..68, all four bores, both sides).",
+   "evidence": "Render from below.",
+   "fix": "Machine the bay with a clean cutter around the bore foot (cylinder r 43.5 stopped by an exact plane at y 68) in place of the field subtraction there.",
+   "image": ".shots/review/blk4.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "cylinder_head",
+   "module": "head",
+   "severity": "wrong",
+   "what": "The milled trench for the rear hanger goes through the wall of the cam tray: from inside you see daylight at about x 287..298, y 311..318, z -103, and a stump of the casting is left in the trench. Oil would run out here.",
+   "evidence": "Seen from inside (hd5.jpg, third picture) and section y 322.",
+   "fix": "No box cut. Give the hanger a raised square boss under the cover flange with a 13 mm thick wall behind it, or bend the hanger clear of the head.",
+   "image": ".shots/review/hd5.jpg",
+   "status": "changed since, looks fixed in the build of 15:48; engine_hanger_rear must follow"
+  },
+  {
+   "part": "cylinder_head",
+   "module": "head",
+   "severity": "wrong",
+   "what": "Same kind of box cut at the front exhaust corner: an L-shaped flat patch with a hollow left in the middle, x -70..-20, y 300..325, z +98..112. The hanger hole is also too low and too far forward.",
+   "evidence": "Seller photo rh/3 (B6 head, retouched, year not stated): a clean square boss right under the cover flange, hole about 15..20 below the flange at x about -43, and a second identical one near x +30.",
+   "fix": "Remove the box cutter. Two square bosses 26 x 28 with M10 holes at about (-43,322) and (30,322), face z +110; move engine_hanger_front to them.",
+   "image": ".shots/review/hd3.jpg",
+   "status": "changed since, looks fixed in the build of 15:48; engine_hanger_front must follow"
+  },
+  {
+   "part": "timing_seal_plate",
+   "module": "head",
+   "severity": "wrong",
+   "what": "Arch for the thermostat neck is about 78 wide and leaves the whole housing flange open to the timing case. Six loose ears that the photo does not show.",
+   "evidence": "Photo head1 (used 1.6 head): with the pulley spacing of 152 as scale the arch is about 45..50 wide, has a double lip with a seal strip, and its top is about 48 below the cam axis. Manual B-72 (n98): housing goes on first, the seal plate after it, over the flange. Catalogue 1040 (n915) has the arch seal 10-544.",
+   "fix": "Arch r 24, centre y about 270, with a 10 deep lip and seal strip; set the lower half of the head front (y below 285, |z| below 60) back 12..15 mm so the housing flange and its bolts sit behind the plate, as in photo rh/1; plate outline: two straight tapering sides, small holes in the two lower corners, one ear each side at the height of the pulley bottoms.",
+   "image": ".shots/review/sp.jpg",
+   "status": "changed since, looks fixed in the build of 15:48; thermostat case, O-ring and covers must follow"
+  },
+  {
+   "part": "cylinder_head",
+   "module": "head",
+   "severity": "wrong",
+   "what": "Rear water outlet is at z +38 with a 44 hole and two bolts level at +/-30 z.",
+   "evidence": "Seller photo rh/2, measured with the two cam axes as scale: round flange about 67 across, opening 50, centre z 0 +/-5, y 236 +/-5, two bolts on a diagonal: about (z +18, y 260) and (z -17, y 206). Manual B-40 (n66) and B-37 (n63) also show a large round flange.",
+   "fix": "Move and enlarge the outlet, then rear_water_outlet_cover with it. One photo of one head: check that no other owner has a better picture first.",
+   "image": ".shots/review/hd2.jpg",
+   "status": "changed since, looks fixed in the build of 15:48; rear_water_outlet_cover must follow"
+  },
+  {
+   "part": "pcv_valve",
+   "module": "cover",
+   "severity": "wrong",
+   "what": "The hose between the PCV valve (142,375,-115) and the upright nipple on the plenum (x about 172) is missing: both ends stand open.",
+   "evidence": "Photo eng2: thick black hose, about 80 long, from the valve in the intake hump straight to the plenum.",
+   "fix": "Add the hose (16 OD) with two clips, as part of pcv_valve or intake_manifold.",
+   "image": ".shots/review/cv3.jpg",
+   "status": "changed since, looks fixed in the build of 15:48 (new part pcv_hose)"
+  },
+  {
+   "part": "dipstick_tube",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "The tube goes into the side of the cylinder block at about (292,60,84) and has no seat; a thin crescent of the hole shows beside its foot.",
+   "evidence": "Manual B-79 (n105), Oil Level Gauge Pipe: 'Push the level gauge pipe into the oil pan', figure 05U0BX-239: the foot with O-ring stands in a tubular boss on the exhaust side of the pan, below the sump rail, just ahead of the bellhousing flange.",
+   "fix": "Add a round boss (about 18 OD) on the outside of the pan wall at about x 265, top at y -55 +/-15, with an oblique hole into the sump; lead the tube outside the block down to it; remove the hole in cylinder_block.",
+   "image": ".shots/review/ac4.jpg",
+   "status": "open"
+  },
+  {
+   "part": "dipstick",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "Blade ends at y -25, only 9 below the sump flange. That is above the crank counterweights' lowest sweep, so it could never touch the oil.",
+   "evidence": "pos.mjs bounding box; engineering sense; manual B-79 as above.",
+   "fix": "With the tube in the pan, let the blade end at about y -120, inside the deep sump, clear of the baffle.",
+   "image": ".shots/review/ac3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "engine_mount_bracket_left",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "Bracket sits high and at the front: bolts at x 30/85, y 155/118.",
+   "evidence": "Manual B-82 (n108) figure 05U0BX-252 and B-83 (n109) figure 05U0BX-254, front at left: three bolts just above the sump rail in the rear half of the block, two in a column at the front (upper about y +45, lower about y -2), one at the rear (about y -4); the rubber hangs beside the oil pan.",
+   "fix": "Bolts at about (110,45), (110,-2), (225,-4), +/-20 in x (read from line drawings); rubber body y -30..-150; move the block bosses with it (cylinder_block).",
+   "image": ".shots/review/x1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "engine_mount_bracket_right",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "Same: bolts at x 5/60, y 155/118.",
+   "evidence": "Manual B-80 (n106) figure 05U0BX-244, front at right: two bolts in a column at the front, one low at the rear, all just above the sump rail; rubber beside the pan.",
+   "fix": "Bolts at about (105,45), (105,-2), (222,-2), +/-20 in x; engine_mount_rubbers and block bosses move too. Check the oil filter, starter bracket and manifold support afterwards.",
+   "image": ".shots/review/x3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "Follow the brackets: they sit at y 72..126, the manual shows them beside the oil pan.",
+   "evidence": "Manual figures 05U0BX-244 and -252.",
+   "fix": "Move with the brackets.",
+   "image": ".shots/review/x3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "water_inlet_pipe",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "The big hose end points forward, to x -116.",
+   "evidence": "Manual B-83 (n109) figure 05U0BX-254, also B-34 (n60): the elbow runs rearward from the pump flange along the block and its hose end faces outward at about x 50..60, y 90, below the bypass pipe.",
+   "fix": "Turn the elbow: flange at x -70 as now, body back to about (55,90,130), hose end facing +Z and slightly down.",
+   "image": ".shots/review/x1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cylinder_head",
+   "module": "head",
+   "severity": "wrong",
+   "what": "The thermostat port is blind: bore x -81..-69, then 16 mm of solid metal before the water jacket at x -52. No coolant can reach the thermostat.",
+   "evidence": "Sections y 245 and y 258 (fr3.jpg, sp.jpg).",
+   "fix": "Carry the bore (r 17) through to x -50 at y 258, z 0.",
+   "image": ".shots/review/fr3.jpg",
+   "status": "changed since, looks fixed in the build of 15:48"
+  },
+  {
+   "part": "rear_water_outlet_cover",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "Outlet stands at z +38, points down, bolts level.",
+   "evidence": "Manual B-79 (n105) figure 05U0BX-241: the cover sits near the centreline below and inboard of the angle sensor, the pipe points sideways to the exhaust side, the sensor stands upright on top, one bolt low on the intake side. Agrees with photo rh/2 (batch 2, item 4), so certainty is now high.",
+   "fix": "Centre z 0 +/-5, y 236 +/-5; pipe towards +Z, nearly level; sensor on top; bolts on the diagonal.",
+   "image": ".shots/review/x3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "water_bypass_pipe",
+   "module": "accessories",
+   "severity": "wrong",
+   "what": "The stay is at the front end (-42,172).",
+   "evidence": "Manual B-83 (n109) figure 05U0BX-254 and n60: the only stay is near the rear, just below the head, about x 225..235, y 195, then the pipe drops to the heater hose.",
+   "fix": "Move the stay and its bolt to about (230,195,93); give the pipe a gentle fall to the rear; a boss is needed on the block there.",
+   "image": ".shots/review/x1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "thermostat_case",
+   "module": "front",
+   "severity": "wrong",
+   "what": "The small side pipe of the housing and the nipple on the water inlet pipe both end open.",
+   "evidence": "Manual B-83 figure 05U0BX-254: a clipped hose joins the two, running down the front of the engine on the exhaust side; catalogue 1500 (n935) lists it as 15-261A.",
+   "fix": "Add the hose with two clips.",
+   "image": ".shots/review/x1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "intake_manifold_support",
+   "module": "intake",
+   "severity": "wrong",
+   "what": "A 90 mm stub at x 114..159 that ends on a boss at y 150.",
+   "evidence": "Manual B-80 (n106) figure 05U0BX-248 and catalogue 1300 (n923) 13-121B: long channel-shaped stay just behind the alternator, down to one bolt just above the sump rail.",
+   "fix": "Stay at about x 45..80 (+/-15), from a lug under runner 2 to one bolt at about y 0; add the block boss, remove the one at (145,150). Check against the right engine mount.",
+   "image": ".shots/review/in1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "exhaust_manifold",
+   "module": "exhaust",
+   "severity": "wrong",
+   "what": "Outlet flange has two studs and tilts only about 13 degrees along X.",
+   "evidence": "Catalogue (n924): stud 13-456, quantity 3. Manual B-83 (n109) figures 05U0BX-256 and -257: three studs, one high at the rear, two low at the front; flange tilts about 36 degrees, rear end up.",
+   "fix": "Three studs in a triangle; turn the flange and collector end so the studs point down and rearward at about 36 degrees from vertical; centre about (270,25).",
+   "image": ".shots/review/x4.jpg",
+   "status": "open"
+  },
+  {
+   "part": "exhaust_manifold_heat_shield",
+   "module": "exhaust",
+   "severity": "wrong",
+   "what": "Plain triangle, y 69..327, four bolts at (70,226), (158,196), (226,214), (228,106).",
+   "evidence": "Manual B-83 figure 05U0BX-257, scaled on the outer studs: T shape, a band over all four ports and a tongue leaning rearward with a concave rear edge. Photo eng3 shows the upper part only.",
+   "fix": "Band about x -65..300, y 195..275; tongue down to about (225,-10); bolts at about (-4,227), (243,227), (132,128), (213,42), +/-15; move the manifold clips.",
+   "image": ".shots/review/x4.jpg",
+   "status": "open"
+  },
+  {
+   "part": "exhaust_manifold",
+   "module": "exhaust",
+   "severity": "wrong",
+   "what": "Head flange has separate ears on its lower edge.",
+   "evidence": "Figure 05U0BX-256 and photo exh.jpg (seller photo, aftermarket shop): one straight lower edge with square lower corners; lobes on the top edge only. The gasket keeps its ears.",
+   "fix": "Replace the lower outline by a straight edge at about y 204, x -39..296.",
+   "image": ".shots/review/ex1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cas_housing_cap",
+   "module": "exhaust",
+   "severity": "wrong",
+   "what": "A tall ear on top of the cap at (338,382,-65) carries the lock bolt of the sensor.",
+   "evidence": "Seller photo rh/2 and manual B-79 (n105) figure 05U0BX-241: plain two-bolt cap; the tapped ears are on the head, level, on both sides of the bore.",
+   "fix": "Remove the ear; two ears on the head at about y 324, z -27 and z -128.",
+   "image": ".shots/review/ex2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cam_angle_sensor",
+   "module": "exhaust",
+   "severity": "wrong",
+   "what": "Slotted ear and lock bolt sit at the top.",
+   "evidence": "As for cas_housing_cap; manual B-81 (n107) figure 05U0BX-249 shows a single slotted ear at the side, plug on top.",
+   "fix": "Turn the slotted ear to one of the two head ears, lock bolt along X.",
+   "image": ".shots/review/x5.jpg",
+   "status": "open"
+  },
+  {
+   "part": "air_valve_outlet_hose",
+   "module": "intake",
+   "severity": "wrong",
+   "what": "Pushes 0.18 mm into the thermostat case (16 mm3) near (-145,242,-41).",
+   "evidence": "tools/check-overlap.mjs --at 0, all modules.",
+   "fix": "Shorten the hose end or enlarge its bore over the nipple.",
+   "image": ".shots/review/in3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "oil_pump_assembly",
+   "module": "lube",
+   "severity": "implausible",
+   "what": "The pan flange is a loose bar 100 mm long held only at the rotor circle, with an open wedge between it and both arms. On the intake side it is not bolted, and its joint to the block (x -58.3) has no gasket: the sump would leak there and the bar would flex.",
+   "evidence": "Section z -70; n127 shows the flange as a wide lip that is one casting with the arms, with pan bolt bosses on it.",
+   "fix": "Fill between flange (y -15) and arm lower edges (y 0..10) with a web at x -68..-58 from z -92 to -47 and +47 to +92; extend oil_pump_gasket down to y -15 behind it.",
+   "image": ".shots/review/lub3.jpg",
+   "status": "changed since, not judged again in detail"
+  },
+  {
+   "part": "plug_wire_protectors",
+   "module": "cover",
+   "severity": "implausible",
+   "what": "The two combs hold nothing: all wires run beside or above them.",
+   "evidence": "cv3.jpg; engineering sense.",
+   "fix": "Lead the wires of cylinders 1 to 3 through the slots at x 135 and 220, z 10..20.",
+   "image": ".shots/review/cv3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "dipstick_tube",
+   "module": "accessories",
+   "severity": "implausible",
+   "what": "The bracket nut at (311,237,127) has no stud and touches no other part.",
+   "evidence": "ac4.jpg; manual figure 05U0BX-239 shows the bracket fixed at the rear edge of the engine.",
+   "fix": "Add an M6 stud on the engine for it to sit on.",
+   "image": ".shots/review/ac4.jpg",
+   "status": "open"
+  },
+  {
+   "part": "starter_motor",
+   "module": "accessories",
+   "severity": "implausible",
+   "what": "Only the lower flange eye has a bolt; the upper eye is empty.",
+   "evidence": "Manual G-24 (n307) and B-84 (n110) show two fixings at the flange.",
+   "fix": "Add the second bolt in the upper eye.",
+   "image": ".shots/review/ac2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "oil_drain_plug",
+   "module": "lube",
+   "severity": "implausible",
+   "what": "The plug was moved to the intake side, but its way out in the teardown still runs the old way: it goes through the pan wall and the strainer. The washer does the same.",
+   "evidence": "tools/check-teardown.mjs: plug x pan depth 1.27, plug x strainer 0.95, washer x pan 0.98, washer x strainer 0.55.",
+   "fix": "src/teardown.mjs, step oil_filter: move plug and washer towards -Z.",
+   "image": ".shots/review/st2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "timing_cover_upper",
+   "module": "front",
+   "severity": "implausible",
+   "what": "On its way out it cuts through the thermostat case.",
+   "evidence": "tools/check-teardown.mjs, step belt_covers: depth 0.93 at 24% of the move, near (-148,240,7).",
+   "fix": "Lift the cover first or widen its arch by 2 mm at the bottom.",
+   "image": ".shots/review/fr1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cylinder_block",
+   "module": "bottom",
+   "severity": "cosmetic",
+   "what": "Two shallow half-moon holes in the front face edge at (y 168, z -77) and (y 175, z 74), 2 mm deep, half in the air, only to clear bolt ends.",
+   "evidence": "Section y 175.",
+   "fix": "Shorten the tensioner and idler bolts to end at x -59 and drop the holes, or give the block a real boss there.",
+   "image": ".shots/review/core4.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cylinder_block",
+   "module": "bottom",
+   "severity": "cosmetic",
+   "what": "Exhaust edge of the deck has two small round holes (x about 60 and 148, z 66). Intake-side oil feed beside the third bolt hole and the two dowel sleeves are missing.",
+   "evidence": "Photo blk3: no round holes on that edge. Photos blk2/blk3 show a hollow dowel standing proud at the front intake and rear bolt holes, and an oil slot beside the middle intake bolt hole. Catalogue n913 items 10-306, 10-316.",
+   "fix": "Remove the two holes, add two sleeves r 7/5.5, 8 proud, at (-42.9,-42.5) and (298.8,-42.5), and the oil feed hole beside (128.8,-42.5).",
+   "image": ".shots/review/blk3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cylinder_block",
+   "module": "bottom",
+   "severity": "cosmetic",
+   "what": "Oil filter seat is a flat disc.",
+   "evidence": "Photo blk2: raised machined ring about 6 wide with a deep cast annular chamber inside, threaded stub in the centre.",
+   "fix": "Hollow the face between r 14 and r 28, 10 deep.",
+   "image": ".shots/review/blk2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "connecting_rods",
+   "module": "core",
+   "severity": "cosmetic",
+   "what": "Torn, wavy edges along the beam pocket and round the big end shoulders; only the upper half has a machined side face, the cap has none.",
+   "evidence": "Photos pi/2 and pi/4 (used 1.6 rods): one flat machined face runs all round the big end across rod and cap, with four scooped hollows beside the bolts.",
+   "fix": "Raise the resolution of the beam pocket (exact cutter in place of field), machine rod and cap side faces at x +/-10.9 as one ring.",
+   "image": ".shots/review/core1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "rear_main_seal_housing",
+   "module": "bottom",
+   "severity": "cosmetic",
+   "what": "Lumpy, torn looking casting edge around the ring and on both side flanges.",
+   "evidence": "Render; manual B-67 shows clean edges.",
+   "fix": "Finer sculpt edge (1.5 or less) or exact extrusion with a chamfer.",
+   "image": ".shots/review/bot1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "engine_end_plate",
+   "module": "bottom",
+   "severity": "cosmetic",
+   "what": "Lightening window is a narrow slot, and the big opening has a small stray V nick beside it at about (y 120, z 60).",
+   "evidence": "Manual B-44 (n69) and catalogue 1040 (n915): a large rounded triangular window about a third of the plate height, and a tongue pointing into the opening.",
+   "fix": "Window about 110 x 45 following the slanted edge; remove the nick or make the tongue.",
+   "image": ".shots/review/bot2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "oil_pan",
+   "module": "lube",
+   "severity": "cosmetic",
+   "what": "Torn edges inside at the rear corners (x about 300, y -30, z +/-75) and round the two rear plate posts; interior is smooth.",
+   "evidence": "Render; D-8 fig 05U0DX-020 shows tall ribs on the inner walls.",
+   "fix": "Clean cutter for the rear inner wall; add inner ribs.",
+   "image": ".shots/review/lub5.jpg",
+   "status": "open"
+  },
+  {
+   "part": "oil_pump_cover",
+   "module": "lube",
+   "severity": "cosmetic",
+   "what": "Plain flat disc.",
+   "evidence": "n127 and n9119: raised kidney shaped ribs round the centre hole, scalloped outline.",
+   "fix": "Two pressed crescents 1 high at r 24..31.",
+   "image": ".shots/review/lub1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "oil_pump_gasket",
+   "module": "lube",
+   "severity": "cosmetic",
+   "what": "Outline ends in open notches: a cut slot at the intake edge and broken tips at the bottom of the ring.",
+   "evidence": "Render; manual B-44 shows a closed shaped gasket.",
+   "fix": "Close the outline and take it down to the pan flange (see pump finding).",
+   "image": ".shots/review/lube/01.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cylinder_head",
+   "module": "head",
+   "severity": "cosmetic",
+   "what": "The deck face copies the teardrop holes of the gasket.",
+   "evidence": "Seller photo rh/6: round holes 8..10 mm beside the bores, small ones between the chambers, slots only in the corners.",
+   "fix": "Replace the 16 teardrops with round holes r 4.5 at the thick end of each gasket hole.",
+   "image": ".shots/review/hd3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cam_cover",
+   "module": "cover",
+   "severity": "cosmetic",
+   "what": "Letters are solid blocks standing 1.2 proud.",
+   "evidence": "Photo letters.jpg: each letter is drawn by a narrow groove round it; the face of the letter is level with the cover or only just above.",
+   "fix": "Cut a 1.2 wide, 1 deep groove round each outline and drop the letter face to 0.2.",
+   "image": ".shots/review/cv2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cam_cover",
+   "module": "cover",
+   "severity": "cosmetic",
+   "what": "Inside is bare apart from faint lines.",
+   "evidence": "Photo cover4: crossed ribs about 3 high with round pads in both humps.",
+   "fix": "Add the ribs properly or remove the hairlines, which read as cracks.",
+   "image": ".shots/review/cv2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cam_bearing_caps",
+   "module": "head",
+   "severity": "cosmetic",
+   "what": "Arrow on the cap is a loose chevron outline and there is no number.",
+   "evidence": "Photos head2 and rh/5: arrow and number cast on every cap.",
+   "fix": "Solid arrow plus I1..E5 marks.",
+   "image": ".shots/review/hd4.jpg",
+   "status": "open"
+  },
+  {
+   "part": "water_pump_pulley",
+   "module": "front",
+   "severity": "cosmetic",
+   "what": "Three large holes in the disc.",
+   "evidence": "Manual B-77 (n103) figure 05U0BX-236 and B-80 figure 246 show only the centre hole and three bolts.",
+   "fix": "Remove them.",
+   "image": ".shots/review/ac1.jpg",
+   "status": "open"
+  },
+  {
+   "part": "timing_cover_middle",
+   "module": "front",
+   "severity": "cosmetic",
+   "what": "Flat plate with a few straight ribs.",
+   "evidence": "Catalogue 1040 (n915), 10-521A: fan of ribs round the arch and a raised bulge.",
+   "fix": "Add 5 or 6 radial ribs round the arch.",
+   "image": ".shots/review/fr2.jpg",
+   "status": "open"
+  },
+  {
+   "part": "throttle_position_sensor",
+   "module": "intake",
+   "severity": "cosmetic",
+   "what": "Round disc.",
+   "evidence": "Manual F-93 and F-94 (n236, n237) draw a square box with the plug on its side. The catalogue (n930) lists one sensor for automatic and one for manual gearbox, and the figures do not say which they show.",
+   "fix": "Look for a photo of the manual-gearbox part before changing it.",
+   "image": ".shots/review/x5.jpg",
+   "status": "open"
+  },
+  {
+   "part": "accelerator_cable_bracket",
+   "module": "intake",
+   "severity": "cosmetic",
+   "what": "The turned-out tab is a plain leaf without the slot for the cable.",
+   "evidence": "Photo eng2 shows the cable held there; parts.json describes an open slot.",
+   "fix": "Cut an open slot about 7 wide into the tab.",
+   "image": ".shots/review/in3.jpg",
+   "status": "open"
+  },
+  {
+   "part": "thermostat_housing",
+   "module": "front",
+   "severity": "cosmetic",
+   "what": "Ragged step on the shoulder above the bolt ear, near (-157,275,-16).",
+   "evidence": "tools/audit.mjs (67 kinks) and sheet fa/01.jpg.",
+   "fix": "Blend the ear with a larger radius or raise the mesh resolution there.",
+   "image": ".shots/review/fa/01.jpg",
+   "status": "open"
+  },
+  {
+   "part": "cylinder_head",
+   "module": "head",
+   "severity": "cosmetic",
+   "what": "After the 15:48 rebuild the old hanger hole at (313,297) is still there, cut in half by the new boss, and a thin curved fin stands beside the sensor bore at the cam tray.",
+   "evidence": "st2.jpg, first picture.",
+   "fix": "Delete the old hole when the hanger has moved; cut the tray pocket up to the bearing wall so no fin is left.",
+   "image": ".shots/review/st2.jpg",
+   "status": "open"
+  }
+ ],
+ "parts": [
+  {
+   "part": "cylinder_block",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "photos ref/blk1-3; manual figures 05U0BX-244, -252, -254",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "main_bearing_caps",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/blk1",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "main_bearing_cap_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/blk1",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crankshaft",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/crank (tagged 1.6)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crank_woodruff_key",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "main_bearings_upper",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/blk1; manual",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "main_bearings_lower",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual only",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "thrust_bearings",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual only",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "connecting_rods",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "photos ref/pi 1-4",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rod_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rod_nuts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rod_bearings",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "piston_pin_bushes",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "pistons",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/pi/4",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "piston_pins",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "piston_ring_top",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual sizes; no picture of the ring profile",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "piston_ring_second",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual sizes; no picture of the ring profile",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "piston_ring_oil",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual sizes; no picture of the ring profile",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rear_main_seal",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n93",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rear_main_seal_housing",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual n93",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "flywheel",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n69, catalogue n917",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "flywheel_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n69",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "pilot_bearing",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n69",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_jets",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/blk1, manual n81",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cylinder_head",
+   "verdict_first_look": "wrong",
+   "open_now": "cosmetic",
+   "compared_with": "photos ref/rh 1-6 (retouched seller photos, year not stated), ref/head1, ref/head2 (used 1.6 head); manual n66, n98, n105",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "head_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n66",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "head_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n66",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "head_bolt_washers",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n66",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_camshaft",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/head2, catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_camshaft",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/head2, catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_bearing_caps",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "photos ref/head2, rh/5",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_cap_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/head2, rh/1",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_seals",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n66",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "hydraulic_lifters",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_valves",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_valves",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_valve_springs",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_valve_springs",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "spring_retainers_upper",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "spring_seats_lower",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "valve_keepers",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "section view and manual sizes; catalogue 1200 (n920)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_valve_guides",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_valve_guides",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "valve_stem_seals",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "valve_seats",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_cover",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "photos ref/cover_top, cover2, cover3, cover4, letters",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_cover_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/cover4 (groove only)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_cover_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/eng1-3",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_filler_cap",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/eng1, eng3",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "pcv_valve",
+   "verdict_first_look": "wrong",
+   "open_now": "ok",
+   "compared_with": "photo ref/eng2",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "breather_hose",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/eng1",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_belt",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n38, n40, n64",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crank_timing_pulley",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_cam_pulley",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/head1 (used 1.6 head)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_cam_pulley",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/head1 (used 1.6 head)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_pulley_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/head1",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "tensioner_pulley",
+   "verdict_first_look": "wrong",
+   "open_now": "ok",
+   "compared_with": "manual n40, n64, n85",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "tensioner_spring",
+   "verdict_first_look": "wrong",
+   "open_now": "ok",
+   "compared_with": "manual n40, n64",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "tensioner_lock_bolt",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n64",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "idler_pulley",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n85",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "idler_bolt",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n64",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crank_pulley_bolt",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crank_accessory_pulley",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose, manual figure 05U0BX-234",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crank_pulley_small_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_belt_guide_plate",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose, manual figure 05U0BX-233",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_cover_upper",
+   "verdict_first_look": "implausible",
+   "open_now": "implausible",
+   "compared_with": "manual n64, catalogue 1040 (n915)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_cover_middle",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual n64, catalogue 1040 (n915)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_cover_lower",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n64, catalogue 1040 (n915)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_cover_gaskets",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue 1040 (n915), small drawing",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_cover_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue 1040 (n915)",
+   "viewed": "in place only"
+  },
+  {
+   "part": "front_main_seal",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_assembly",
+   "verdict_first_look": "wrong",
+   "open_now": "ok",
+   "compared_with": "manual n93, n9119; catalogue n933",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_rotor_inner",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n93, n129",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_rotor_outer",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n93, n129",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_relief_valve",
+   "verdict_first_look": "wrong",
+   "open_now": "ok",
+   "compared_with": "manual n9119",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pickup_strainer",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n122, n124",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pan",
+   "verdict_first_look": "wrong",
+   "open_now": "cosmetic",
+   "compared_with": "manual n121-n124; catalogue 1040 (n915)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pan_baffle",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n123",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pan_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n124",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_drain_plug",
+   "verdict_first_look": "wrong",
+   "open_now": "implausible",
+   "compared_with": "manual n121",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_drain_washer",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual D-section (n121)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_filter",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n121",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pressure_sender",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-242",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "dipstick",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual B-79; photo ref/eng3 (handle)",
+   "viewed": "in place only"
+  },
+  {
+   "part": "dipstick_tube",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual B-79, figure 05U0BX-239",
+   "viewed": "in place only"
+  },
+  {
+   "part": "water_pump",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n138 (small drawing); section view for the coolant path",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "water_pump_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n138 (small drawing)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "water_pump_pulley",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual figure 05U0BX-236",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "water_pump_pulley_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-236",
+   "viewed": "in place only"
+  },
+  {
+   "part": "thermostat",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n137",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "thermostat_housing",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual n98, n137",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "thermostat_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n137",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "water_inlet_pipe",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-254, n60",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rear_water_outlet_cover",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-241; photo rh/2",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "coolant_temp_sensor",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-241",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_manifold",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/eng2; manual figure 05U0BX-247, n236; catalogue n923",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_manifold_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue n923",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "intake_manifold_support",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-248; catalogue n923",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "throttle_body",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figures 05U0FX-109, -110; photo ref/eng2",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "throttle_body_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n237 (small drawing)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "throttle_position_sensor",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual figures 05U0FX-109, -110; catalogue n930",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "idle_air_control_valve",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n242; catalogue n930",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "air_valve",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n242, n236",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "fuel_rail",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n256, n236",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "fuel_injectors",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n256",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "injector_seals_upper",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n256",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "injector_seals_lower",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n256",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "fuel_pressure_regulator",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n255, n256",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_manifold",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-256; catalogue n924; photo ref/exh",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_manifold_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n60; catalogue n924",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_manifold_heat_shield",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-257; photo ref/eng3",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "exhaust_manifold_studs",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue n924",
+   "viewed": "in place only"
+  },
+  {
+   "part": "exhaust_manifold_nuts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue n924 (quantity 9), manual figure 05U0BX-256",
+   "viewed": "in place only"
+  },
+  {
+   "part": "oxygen_sensor",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/exh; manual figure 05U0BX-256",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "coil_pack",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-250; catalogue n952",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "coil_bracket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-250; catalogue n952",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "plug_wires",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-250, n63; photo ref/eng3 (aftermarket leads)",
+   "viewed": "in place only"
+  },
+  {
+   "part": "spark_plugs",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n63",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_angle_sensor",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-249",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_angle_sensor_oring",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-249",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "alternator",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n296, figure 05U0BX-246",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "alternator_adjuster",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-245",
+   "viewed": "in place only"
+  },
+  {
+   "part": "alternator_belt",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue n939, belt plan",
+   "viewed": "in place only"
+  },
+  {
+   "part": "starter_motor",
+   "verdict_first_look": "implausible",
+   "open_now": "implausible",
+   "compared_with": "manual n307, n110",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "engine_hanger_front",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-238; photo ref/eng3",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "engine_hanger_rear",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0BX-238",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "engine_mount_bracket_left",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figures 05U0BX-252, -254",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "engine_mount_bracket_right",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-244",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "crank_pulley_plate",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_belt_outer_plate",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/nose",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "piston_pin_clips",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi; catalogue 1100 (n917)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "flywheel_ring_gear",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n69",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_jet_valves",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue 1030 (n914)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_jet_gaskets",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "catalogue 1030 (n914)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_filter_joint",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/blk2",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pan_gasket_a",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n123; catalogue n915",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pan_gasket_b",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n123; catalogue n915",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "timing_seal_plate",
+   "verdict_first_look": "wrong",
+   "open_now": "ok",
+   "compared_with": "photo ref/head1; manual n98; catalogue 1040 (n915)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "engine_end_plate",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual n69",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_gasket",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual n93",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_cover",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "manual n9119",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_pump_cover_screws",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n9119",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cam_cover_baffles",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/cover4",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "plug_wire_protectors",
+   "verdict_first_look": "implausible",
+   "open_now": "implausible",
+   "compared_with": "photo ref/eng3 (small)",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "valve_guide_clips",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "thermostat_case",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual n98, n137, figure 05U0BX-254",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "water_bypass_pipe",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figure 05U0BX-254, n60",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "fuel_rail_insulators",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "fuel_rail_bolts",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "in place only"
+  },
+  {
+   "part": "starter_brackets",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n307, n110; catalogue n952",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "engine_mount_rubbers",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "manual figures 05U0BX-244, -252",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "rod_caps",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/pi",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "oil_strainer_gasket",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n122",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "breather_metal_pipe",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photos ref/eng1, eng3",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "cas_housing_cap",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "photo rh/2; manual figure 05U0BX-241",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "water_thermoswitch",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n137",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "thermostat_housing_oring",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n98",
+   "viewed": "in place only"
+  },
+  {
+   "part": "throttle_dashpot",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual figure 05U0FX-109",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "pcv_hose",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "photo ref/eng2",
+   "viewed": "alone and in place"
+  },
+  {
+   "part": "throttle_water_hose",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "in place only"
+  },
+  {
+   "part": "air_valve_inlet_hose",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "manual n236",
+   "viewed": "in place only"
+  },
+  {
+   "part": "air_valve_outlet_hose",
+   "verdict_first_look": "wrong",
+   "open_now": "wrong",
+   "compared_with": "no reference exists",
+   "viewed": "in place only"
+  },
+  {
+   "part": "regulator_vacuum_hose",
+   "verdict_first_look": "ok",
+   "open_now": "ok",
+   "compared_with": "no reference exists",
+   "viewed": "in place only"
+  },
+  {
+   "part": "accelerator_cable_bracket",
+   "verdict_first_look": "cosmetic",
+   "open_now": "cosmetic",
+   "compared_with": "photo ref/eng2; catalogue n923",
+   "viewed": "alone and in place"
+  }
+ ]
+}
