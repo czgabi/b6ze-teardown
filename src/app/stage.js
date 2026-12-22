@@ -6,7 +6,7 @@ import { clusterUnits, planLayout, boxOf } from '../layout.mjs'; import { schedu
 const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return (h >>> 0) / 4294967296; };
 const v1 = new THREE.Vector3(), m1 = new THREE.Matrix4(), I16 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
 
-export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = false }) {
+export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = false, many = null }) {
   const problems = [], parts = new Map(), inst = []; let units = [], pool = null, D3 = null, totals = [], direction = 'off', groups = new Map(), th = 0, over = null, apart = 0, explode = 0, plan = null, version = 0, shade = 0, skip = false; 
   const BLOCK = { lo: [D.cylX[0] - 58, -100], hi: [D.cylX[3] + 61, 100] };
 
@@ -27,7 +27,7 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
     for (const x of inst) { const dirKey = x.moves.length ? x.moves.map(m => m.vec.map(v => Math.sign(Math.round(v))).join('')).join('|') : '', key = x.id + '|' + dirKey; x.gkey = key; const g = groups.get(key) || groups.set(key, { key, id: x.id, lo: [1e9, 1e9, 1e9], hi: [-1e9, -1e9, -1e9], moves: x.moves }).get(key); x.home.lo.forEach((v, k) => { g.lo[k] = Math.min(g.lo[k], v); g.hi[k] = Math.max(g.hi[k], x.home.hi[k]); }); }
     const off = planExplode([...groups.values()], D.tilt); for (const x of inst) x.ex = off.get(x.gkey);
     // parts that are out of sight while the engine is whole come last, so leaving them out does not break up the runs
-    pool = makePool([...inst].sort((a, b) => (a.P.enclosed ? 1 : 0) - (b.P.enclosed ? 1 : 0)));
+    pool = makePool([...inst].sort((a, b) => (a.P.enclosed ? 1 : 0) - (b.P.enclosed ? 1 : 0)), { many });
     const m = (...a) => { const o = pool.mesh(...a); scene.add(o); return o; }; D3 = { solid: m(mat.solid), fade: m(mat.solidFade), shadow: m(mat.solid, { layer: 3 }), contact: m(mat.solid, { layer: 2 }), mark: m(mat.solid, { layer: 1 }), gd: m(mat.ghostDepth, { order: 5 }), gh: m(mat.ghost, { order: 6 }) }; D3.solid.receiveShadow = D3.fade.receiveShadow = true; D3.solid.onBeforeRender = mat.cutting.before; D3.solid.userData.after = mat.cutting.after; D3.shadow.castShadow = true; D3.shadow.customDepthMaterial = mat.depthPlain; lv = Object.fromEntries(Object.keys(D3).map(k => [k, new Int8Array(pool.n)])); eye = new Int8Array(pool.n);
     refreshFlags(); apply(true); return plan;
   }
