@@ -35,21 +35,20 @@ export default function ({ D, K, V, L, add, timing, MAIN_X, CAP_X, VALVES, valve
 
   // ---------------- rods: local frame, big end at origin, small end at +Y ----------------
   { const Lr = D.rod, W = D.d('connecting_rods', 'big_end_width') / 2, Rb = 24.004, zb = 29.5, rs = 11.75; // rs: bush outer radius
-    const beam = (x, y, z) => { const t = Math.min(1, Math.max(0, (y - 20) / (Lr - 30))); return Math.max(Math.abs(z) - (13 - 4 * t), Math.abs(x) - (9 - 1.4 * t)); };
-    const big = S.I(2, S.U(6, S.cyl([-W, 0, 0], [W, 0, 0], 31, 2), S.box(-W, -26, -36.5, W, 13, 36.5, 5)), (x, y) => Math.abs(x) - W);
-    const small = S.cyl([-W + .6, Lr, 0], [W - .6, Lr, 0], 16.2, 1.5);
-    const ibeam = S.I(1.5, beam, (x, y) => Math.max(18 - y, y - (Lr - 6)));
-    // recessed web of the I section
-    const pocket = (x, y, z) => { const t = Math.min(1, Math.max(0, (y - 20) / (Lr - 30))); return Math.max(Math.abs(z) - (8.6 - 3.2 * t), 3.1 - Math.abs(x), 41 - y, y - (Lr - 23)); };
+    // forged H-beam rod from exact outlines (z, y), so every edge stays clean: the outline in side view, bosses at both ends, a drafted pocket in each face
+    const fillet = (c, r) => c.offset(r, 'Round', 2, 48).offset(-r, 'Round', 2, 48), land = .4; const beamO = L.poly([[-13, 12], [13, 12], [9.2, Lr - 6], [-9.2, Lr - 6]]);
+    const bigO = L.roundCs(u2(circ(31, 0, 0, 96), L.roundCs(L.rect(-36.5, -26, 36.5, 13), 4)), 1.5), smallO = circ(16.2, 0, Lr, 72), all = fillet(u2(bigO, beamO, smallO), 10);
+    const boss = (o, lim, w) => exX(fillet(u2(o, beamO), 10).intersect(lim), -w - land, w + land, 2);
+    const web = [-1, 1].map(s => { const at = (x, d) => exX(h2(circ(8.4 + d, 0, 49.5, 32), circ(5.2 + d, 0, Lr - 28.5, 32)), Math.min(x, x + s * .05), Math.max(x, x + s * .05)); return L.Manifold.hull([at(s * 3.1, -1.2), at(s * 4.2, 0), at(s * 12, 1.6)]); });
     // four forged pockets per face, above and below the joint, leave a machined land at the joint line and round the bore
-    const pk = (y, up) => S.U(3, ...[-1, 1].flatMap(sx => [-1, 1].map(sz => S.cap([sx * (W + 1.5), y, sz * 35.5], [sx * (W + 1.5), y + up * 3, sz * 40], 5.2))));
-    const f = S.D(1.6, S.D(2.4, S.U(9, big, small, ibeam), pocket), pk(9.5, 1));
-    const body = cast(f, [-13, -40, -40, 13, Lr + 20, 40], 1.9, 'forged', .025);
-    const mach = U(fin(U(cylX(-20, 20, Rb, 0, 0, 72), latheX([[-W - 1, Rb + 2.2], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 2.2]], 72)), 'ground'), fin(cylX(-20, 20, rs, Lr, 0), 'ground'), fin(box(-20, -60, -60, 20, 0, 60), 'machAl'), ...[-1, 1].map(s => fin(box(-30, -60, -60, -W - .0, Lr + 40, 60).mirror(s > 0 ? [1, 0, 0] : [0, 1, 0]).intersect(box(-60, -45, -60, 60, Lr + 30, 60)), 'machIron')), ...[-zb, zb].map(z => fin(cylY(-1, 30, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(12, 26, 7.6, 0, z, 24), 'machIron')), fin(cylY(Lr + 8, Lr + 20, 2, 0, 0, 10), 'ground'));
+    const pk = (y, up) => [-1, 1].flatMap(sx => [-1, 1].map(sz => L.Manifold.hull([[y, 35.5], [y + up * 3, 40]].map(([a, b]) => L.Manifold.sphere(5.2, 28).translate([sx * (W + 1.5), a, sz * b])))));
+    const body = fin(U(exX(all, -8.2, 8.2, 1.6), boss(bigO, L.rect(-40, -40, 40, 36), W), boss(smallO, L.rect(-40, Lr - 19, 40, Lr + 30), W - .6)).subtract(U(web, pk(9.5, 1))), 'forged');
+    const sides = [fin(box(-30, -60, -60, -W, Lr + 40, 60), 'machIron'), fin(box(W, -60, -60, 30, Lr + 40, 60), 'machIron')];
+    const mach = U(fin(U(cylX(-20, 20, Rb, 0, 0, 72), latheX([[-W - 1, Rb + 2.2], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 2.2]], 72)), 'ground'), fin(cylX(-20, 20, rs, Lr, 0, 64), 'ground'), fin(box(-20, -60, -60, 20, 0, 60), 'machAl'), ...sides, ...[-zb, zb].map(z => fin(cylY(-1, 30, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(12, 26, 7.6, 0, z, 24), 'machIron')), fin(cylY(Lr + 8, Lr + 20, 2, 0, 0, 10), 'ground'));
     const rodG = cut(body, mach); add('connecting_rods', cyl.map(c => ({ geo: rodG, mot: { t: 'rod', c } })));
-    const capF = S.I(2, S.U(5, S.cyl([-W, 0, 0], [W, 0, 0], 30, 2), S.box(-W, -22, -36.5, W, 13, 36.5, 5), S.box(-6, -33.5, -13, 6, 0, 13, 4)), (x, y) => Math.abs(x) - W);
-    const capP = S.D(1.6, capF, pk(-9.5, -1));
-    const cap = cut(cast(capP, [-13, -40, -40, 13, 20, 40], 1.9, 'forged', .025), fin(U(cylX(-20, 20, Rb, 0, 0, 72), latheX([[-W - 1, Rb + 2.2], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 2.2]], 72)), 'ground'), fin(box(-20, 0, -60, 20, 60, 60), 'machIron'), ...[-zb, zb].map(z => fin(cylY(-40, 1, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(-40, -19, 7.9, 0, z, 24), 'machIron')));
+    const capO = fillet(u2(circ(30, 0, 0, 96), L.roundCs(L.rect(-36.5, -22, 36.5, 13), 4)), 5), rib = exX(L.roundCs(L.rect(-13, -33.5, 13, 0), 3), -6, 6, 1.6);
+    const capB = fin(U(exX(capO, -W - land, W + land, 2), rib).subtract(U(pk(-9.5, -1))), 'forged');
+    const cap = cut(capB, fin(U(cylX(-20, 20, Rb, 0, 0, 72), latheX([[-W - 1, Rb + 2.2], [-W + 1.2, Rb], [-W + 1.3, 0]], 72), latheX([[W - 1.3, 0], [W - 1.2, Rb], [W + 1, Rb + 2.2]], 72)), 'ground'), fin(box(-20, 0, -60, 20, 60, 60), 'machIron'), ...sides, ...[-zb, zb].map(z => fin(cylY(-40, 1, 4.05, 0, z, 16), 'ground')), ...[-zb, zb].map(z => fin(cylY(-40, -19, 7.9, 0, z, 24), 'machIron')));
     add('rod_caps', cyl.map(c => ({ geo: cap, mot: { t: 'rod', c } })));
     const bt = fin(U(T(L.stud(8, 39, 'phosphate'), 0, -27, 0), latheY([[12, 6.4], [15.2, 7], [16, 6.2]], 24), latheY([[10, 4], [12, 4]], 16)), 'phosphate'); const nt = nut({ d: 8, af: D.d('rod_nuts', 'across_flats'), h: 7.4 });
     add('rod_bolts', cyl.flatMap(c => [-zb, zb].map(z => ({ geo: bt, at: tr(0, 0, z), mot: { t: 'rod', c } }))));
