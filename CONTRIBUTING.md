@@ -21,7 +21,7 @@
 - Text is for somebody in a garage: short, concrete, no jargon.
 
 ## Before a pull request
-`npm run test:data` always; `npm run test:solids` and `npm run overlap` for shapes; `npm run smoke` for the page. GitHub runs these too. The long ones (two full turns of the crank, every step, all browser tests) run monthly and by hand: Actions, Full check, Run workflow.
+`npm run test:data` always; `npm run test:solids` and `npm run overlap` for shapes; `npm run smoke` for the page. GitHub runs these too. The long ones (two full turns of the crank, every step, all browser tests) run only when somebody starts them: Actions, Full check, Run workflow.
 
 ## A release
 `git tag v2.0 && git push --tags` builds the page and attaches it.
