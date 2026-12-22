@@ -16778,7 +16778,7 @@
       "check_note": "Owners' forum only. It was not re-opened (its robots.txt excludes our crawler) and no other source was found; nothing in the factory manual contradicts it."
      },
      {
-      "text": "Four slots in the pulley mean the short-nose crank. Eight slots mean the later, larger nose.",
+      "text": "Four slots in the pulley mean the short-nose crank. Eight slots mean the later long nose.",
       "kind": "check",
       "when": "off",
       "confidence": "SINGLE SOURCE",
@@ -31071,7 +31071,9 @@
    "id": "crankshaft",
    "name": "Crankshaft",
    "also": [
-    "crank"
+    "crank",
+    "SNC",
+    "short nose crank"
    ],
    "search_words": [],
    "group": "bottom_end",
@@ -31091,8 +31093,8 @@
     {
      "title": "Short-nose crank keyway wear",
      "symptoms": "Slow loss of power, worst below about 3,000-4,000 rpm; pulley wobble in some cars only; thrown belts; metal dust. Ignition timing can look normal.",
-     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak small nose is also blamed.",
-     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later large-nose type.",
+     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak short nose is also blamed.",
+     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later long-nose type.",
      "confidence": "VERIFIED",
      "sources": [
       {
@@ -31342,7 +31344,7 @@
      }
     },
     "position": "Axis is X. Pins 1 and 4 together, 2 and 3 opposite. Main journals at X = -43, 43, 129, 215, 301.",
-    "description": "Forged-looking five-main crank with eight webs, each with its own counterweight. From the front: short keyed snout, a polished step for the seal, a thicker section with drive flats for the oil pump, then main journal 1. This is the SHORT NOSE. Rear ends in a round flange with six tapped holes, one small dowel hole and a central pilot bore. Drilled oil holes in every journal; round plugs in the webs.",
+    "description": "Forged-looking five-main crank with eight webs, each with its own counterweight. From the front: short keyed snout, a polished step for the seal, a thicker section with drive flats for the oil pump, then main journal 1. This is the Short nose. Rear ends in a round flange with six tapped holes, one small dowel hole and a central pilot bore. Drilled oil holes in every journal; round plugs in the webs.",
     "finish": "Bright ground journals, dark brown-black forged webs",
     "reasoning": "Journal sizes and stroke are factory. Lengths and nose steps are scaled from one seller's photos.",
     "size_basis": "measured or factory"
@@ -31589,8 +31591,8 @@
     {
      "title": "Short-nose crank keyway wear",
      "symptoms": "Slow loss of power, worst below about 3,000-4,000 rpm; pulley wobble in some cars only; thrown belts; metal dust. Ignition timing can look normal.",
-     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak small nose is also blamed.",
-     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later large-nose type.",
+     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak short nose is also blamed.",
+     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later long-nose type.",
      "confidence": "VERIFIED",
      "sources": [
       {
@@ -39317,7 +39319,9 @@
    "also": [
     "crank sprocket",
     "crankshaft sprocket",
-    "crank timing gear"
+    "crank timing gear",
+    "SNC",
+    "short nose crank"
    ],
    "search_words": [],
    "group": "timing",
@@ -39337,8 +39341,8 @@
     {
      "title": "Short-nose crank keyway wear",
      "symptoms": "Slow loss of power, worst below about 3,000-4,000 rpm; pulley wobble in some cars only; thrown belts; metal dust. Ignition timing can look normal.",
-     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak small nose is also blamed.",
-     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later large-nose type.",
+     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak short nose is also blamed.",
+     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later long-nose type.",
      "confidence": "VERIFIED",
      "sources": [
       {
@@ -40976,8 +40980,8 @@
     {
      "title": "Short-nose crank keyway wear",
      "symptoms": "Slow loss of power, worst below about 3,000-4,000 rpm; pulley wobble in some cars only; thrown belts; metal dust. Ignition timing can look normal.",
-     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak small nose is also blamed.",
-     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later large-nose type.",
+     "cause": "The bolt's clamp load should carry the drive and the key should only align. If the bolt loosens, the pulley rocks and hammers the key and slot wider, so cam timing goes late. Loose or poorly refitted bolts are blamed most; a weak short nose is also blamed.",
+     "remedy": "Check true TDC against the pulley mark, then inspect. New bolt and key, red threadlocker, 80-87 lb-ft. Worn slots: Loctite 660 repair, or replace the crank with the later long-nose type.",
      "confidence": "VERIFIED",
      "sources": [
       {
@@ -43389,7 +43393,7 @@
      }
     },
     "position": "In a bore in the pump body, fitted from below.",
-    "description": "Hollow plunger with a small nose, coil spring that sits inside it, plain washer and cotter pin.",
+    "description": "Hollow plunger with a short nose, coil spring that sits inside it, plain washer and cotter pin.",
     "finish": "Steel",
     "reasoning": "Spring length is factory, its diameter read on a photo with a rule. Plunger diameter and lengths are estimates.",
     "size_basis": "measured or factory"

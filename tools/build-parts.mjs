@@ -1,6 +1,6 @@
 // Merges research/*.json into parts.json, the single source of truth for the page.
 // Nothing is invented here: every value is copied from a research file, or from research/overrides.json (reasoned manual edits).
-import fs from 'node:fs'; import { mergeGuide } from './merge-guide.mjs';
+import fs from 'node:fs'; import { mergeGuide } from './merge-guide.mjs'; import { terms } from './terms.mjs';
 const R = f => JSON.parse(fs.readFileSync(new URL(`../research/${f}`, import.meta.url), 'utf8'));
 const has = f => fs.existsSync(new URL(`../research/${f}`, import.meta.url));
 const ids = R('part_ids.json'), pn = R('part_numbers.json'), mat = R('materials_failures.json'), spec = R('specs.json');
@@ -92,5 +92,5 @@ const out = {
   disassembly_sequence: spec.disassembly_sequence, oil_flow: spec.oil_flow, coolant_flow: spec.coolant_flow, air_exhaust_flow: spec.air_exhaust_flow,
   interference: spec.interference, fasteners: spec.fasteners, fastener_catalogue: has('fasteners.json') ? R('fasteners.json') : null, cad: geo.cad, reference_photos: geo.photos, guide: mergeGuide([...spec.torques, ...(ov.torques_add || [])].map(t => t.fastener), 'https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411'), model: ov.model, excluded, out_of_scope: ov.out_of_scope, parts,
 };
-fs.writeFileSync(new URL('../parts.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
+fs.writeFileSync(new URL('../parts.json', import.meta.url), JSON.stringify(terms(out), null, 1) + '\n');
 console.log(JSON.stringify(out.meta.counts, null, 1), 'excluded:', excluded.map(e => e.id).join(', '));
