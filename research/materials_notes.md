@@ -31,7 +31,7 @@ The crankshaft has one number for the whole range. The catalogue gives no reason
 4. **Does the Loctite repair last?** Several repairs held for years; one on a badly worn keyway came loose again.
 5. **Camshafts.** One specialist page says solid billet. Chilled cast iron would be usual. Unresolved.
 6. **Coil packs.** One 1992 failure was confirmed by test. One owner calls them pretty reliable.
-7. **Water pump.** Sources disagree on whether the 1.6 and 1.8 pumps are the same.
+7. **Water pump.** Withdrawn as a conflict. One opened page says the 1.6 and 1.8 share a pump; the opposite claim was seen only in search extracts.
 8. **Coil resistance.** The manual prints 0.78-0.94 kΩ for the primary winding, almost certainly a misprint for ohms.
 
 ## Folklore against evidence
@@ -49,9 +49,15 @@ The crankshaft has one number for the whole range. The catalogue gives no reason
 ## Materials
 Stated by Mazda: aluminium alloy head and pistons, zirconia and platinum oxygen sensor element, paper oil filter element, wax thermostat, rolled crank fillets. The catalogue marks most gaskets NON ASBESTOS, but the **oil pump gasket and oil strainer gasket ASBESTOS**. Original gaskets on an old engine should be handled as possible asbestos.
 
-Single source: cast-iron block, aluminium finned sump, aluminium cam cover, stainless tubular exhaust manifold, solid cams, sintered oil pump gears.
+Single source: cast-iron block, aluminium finned sump, aluminium cam cover, stainless tubular exhaust manifold, solid cams.
 
 Everything else is INFERRED from normal practice, including forged rods, iron flywheel, plastic belt covers and solid-stem exhaust valves. **Forged or cast crank: not found.** The label should not say forged.
+
+## Provenance audit
+Each source entry now has `accessed_via` and `access_note`, taken from the logged tool calls. No cited source was read only as a search extract, and none was left unopened, so no rating fell for that reason. Reading the threads to the end led to these corrections:
+- Oil pump inner and outer rotor material: SINGLE SOURCE to INFERRED. The vendor's fitment list starts at 1991.
+- One belt-break thread is about a 2000 car with the 1.8. The rating was already SINGLE SOURCE and stays there.
+- The 1991 cut-out thread ends with both the coil pack and angle sensor replaced, so it does not isolate the cause.
 
 ## Gaps
 - No 1989-90 Mazda Technical Review article or SAE paper on the engine was opened.

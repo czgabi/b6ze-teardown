@@ -14,7 +14,7 @@ const RANK = ['VERIFIED', 'SINGLE SOURCE', 'INFERRED', 'INVENTED'];
 const norm = c => { const u = String(c || '').toUpperCase().replace(/_/g, ' ').trim(); return RANK.includes(u) ? u : 'NOT FOUND'; };
 const title = id => { const s = id.replace(/_/g, ' '); return s[0].toUpperCase() + s.slice(1); };
 const src = (role, list) => (list || []).filter(s => s && s.url).map(s => ({
-  for: role, url: s.url, page: s.page || s.locator || null, leaf: s.leaf ?? null, image: s.image || null, says: s.says || '', checked: s.checked || null,
+  for: role, url: s.url, page: s.page || s.locator || null, leaf: s.leaf ?? null, image: s.image || null, says: s.says || '', checked: s.checked || null, ...(s.accessed_via ? { accessed_via: s.accessed_via } : {}),
   ...(s.applicability ? { applicability: s.applicability } : {}) }));
 
 const order = [];
