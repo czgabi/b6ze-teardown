@@ -30,7 +30,7 @@ export const PIVOT = { p: [10, -144], front: -79, rear: -13, r: 12.8, hole: 5.25
 // Head gasket hole map, [x, z, r] or two circles joined, unchanged from research/shapes_b.json (z + is exhaust, +/-1)
 const HOLES = [...[-23.2, 63, 156.1, 235.2, 281.5].map(x => [x, -48, 1.75]), ...[43, 129.1, 215.2].map(x => [x, -27, 2.9]), [-16.3, 49.9, 4.85], ...[63, 149.1, 235.4].map(x => [x, 47.5, 4.85]), ...[43, 129.1, 215.3].map(x => [x, 27, 3.3]), [303.6, 24.3, 3.5], [-47.6, -18.6, 2.75], [-46.7, 24.4, 2.75]];
 const SLOTS = [[210.6, -62.3, 220.2, -62.3, 7.2], [290.3, -63, 302.6, -63, 5.4], [-44.9, 60.4, -32.7, 60.4, 5.6], [290.9, 60.4, 303.3, 60.4, 5.6]], OILSLOT = [[129, -42.5, 6.8], [136.3, -56.6, 6.3]];
-const PLATE_BOLTS = [[66, 130]], STARTER_EARS = [[-152, 110], [-188, 54]];
+const PLATE_BOLTS = [[66, 130]], STARTER_EARS = [[-176.1, 89.2], [-108.7, 97.4]]; // starter holes: printed distances 85.3 / 111.6 / 67.9, the third is the lower gearbox hole [-170, 4]; figure 05U0BX-103 agrees within 6 mm
 const STARTER = [-139.7, 61], GAL = [66, -72], JET = [21, -56] /* photo from below: 21 behind the cylinder, 56 to the intake side, +/-3 */, FEET = 66;
 // side bosses [x, y], all INFERRED from line drawings (+/-10 mm): engine mounts both sides, figs 05U0BX-244 and -252; four empty A/C bracket bosses, -252; intake manifold bracket foot, -248.
 // The figures put the low ones at y -5; they sit at 3 so the tapped holes pass over the sump bolt holes.
@@ -176,13 +176,13 @@ export default function ({ D, L, add, timing, MAIN_X, HEAD_BOLTS }) {
 
   // ================= end plate =================
   const ear = (l, r = 13) => l.map(([z, y]) => circ(r, z, y, 32)), sC = [...STARTER];
-  const outer = u2(h2(...ear(BELL.up), circ(20, 60, 128), circ(20, -60, 128)), h2(...ear([BELL.up[0], [140, 80]]), circ(30, 70, 110)), h2(...ear([[140, 80], BELL.low[0]]), circ(20, 110, 20)), h2(circ(50, ...sC), circ(20, -78, 130), circ(20, -80, 60)), h2(circ(14, -85, 196), circ(12, -90, 120), circ(12, -70, 120)), h2(circ(50, ...sC), ...ear([BELL.low[1]])), h2(...ear([...BELL.low, ...BELL.pan], 12.5)));
+  const outer = u2(h2(...ear(BELL.up), circ(20, 60, 128), circ(20, -60, 128)), h2(...ear([BELL.up[0], [140, 80]]), circ(30, 70, 110)), h2(...ear([[140, 80], BELL.low[0]]), circ(20, 110, 20)), h2(circ(50, ...sC), circ(20, -78, 130), circ(20, -80, 60)), h2(circ(14, -85, 196), circ(12, -90, 120), circ(12, -70, 120)), h2(circ(50, ...sC), ...ear([BELL.low[1]])), h2(circ(12, 76, 84), circ(12, 88, 46), circ(12, 112, 32)), h2(circ(20, -90, 45), circ(20, -98, 22), circ(20, -125, 12)) /* the walls beside the opening are unbroken in the figure */, h2(...ear([...BELL.low, ...BELL.pan], 12.5)));
   const lugs = u2(STARTER_EARS.map(e => h2(circ(12, ...e, 28), circ(38, ...sC))));
   // opening and window after manual B-43 (05U0BX-103) and catalogue 1040: tapering top, a step under the starter, a notch on the exhaust side, long three-cornered window. Sizes INFERRED
   const arc = [...Array(25)].map((_, i) => { const a = (-11.8 - i * (156.4 / 24)) * Math.PI / 180; return [125.7 * Math.cos(a), 125.7 * Math.sin(a)]; });
   const open = L.roundCs(L.poly([...[[-34, 160], [46, 148], [52, 128], [60, 114], [66, 90], [74, 50], [112, 20], [122, -4], [136, -4], [136, -20]], ...arc, [-122, 6], [-88, 10], [-85, 38], [-70, 48], [-50, 84]].reverse()), 4);
   const window = L.roundCs(L.poly([[92, 114], [105, 112], [130, 42], [129, 28], [104, 42], [88, 62]].reverse()), 5);
-  const holes = u2(circ(38, ...sC, 48), ear([...BELL.low, ...BELL.pan], 5.5), ear(BELL.up, 5.3), ear(PLATE_BOLTS, 3.2), ear(STARTER_EARS, 5.4), window, circ(3.3, sC[0] - 44, 61, 14));
+  const holes = u2(circ(38, ...sC, 48), ear([...BELL.low, ...BELL.pan], 5.5), ear(BELL.up, 5.3), ear(PLATE_BOLTS, 3.2), ear(STARTER_EARS, 5.4), window, circ(3.3, -175.5, 31, 14) /* small hole below the starter opening, read on the same figure, +/-8 */);
   // 99794-0612 (M6x12) into the block; one, as catalogue 1040 and manual B-43 draw it
   add('engine_end_plate', [fin(exX(L.roundCs(outer.add(lugs).subtract(open), 3).subtract(holes), 317, 318.5, .3), 'zinc'), ...PLATE_BOLTS.map(([z, y]) => ({ geo: L.bolt({ d: 6, L: 12, af: 10, flange: true, finish: 'zincYellow' }), at: frameY([318.5, y, z], [1, 0, 0]) }))]);
 

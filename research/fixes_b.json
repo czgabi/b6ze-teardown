@@ -685,6 +685,46 @@
     "method": "one maker page for B61P-18-501",
     "error": null
    }
+  },
+  "intake_valve_springs": {
+   "coils": {
+    "value": 8,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "printed on the 1986 homologation form of the sister engine, count read clearly on the exhaust side",
+    "error": null
+   }
+  },
+  "exhaust_valve_springs": {
+   "coils": {
+    "value": 8,
+    "unit": "pcs",
+    "confidence": "INFERRED",
+    "method": "printed on the 1986 homologation form of the sister engine, count read clearly on the exhaust side",
+    "error": null
+   }
+  },
+  "engine_end_plate": {
+   "starter_holes_zy": {
+    "value": [
+     [
+      -176.1,
+      89.2
+     ],
+     [
+      -108.7,
+      97.4
+     ],
+     [
+      -170,
+      4
+     ]
+    ],
+    "unit": "mm",
+    "confidence": "INFERRED",
+    "method": "distances 85.3, 111.6 and 67.9 printed for the starter flange, laid on the lower gearbox hole; checked against figure 05U0BX-103",
+    "error": "+/-6"
+   }
   }
  },
  "dims_drop": {
@@ -1077,6 +1117,20 @@
     "says": "Miata oil pressure page: block thread 1/8-28 BPT (NB car)",
     "checked": "2026-12-22"
    }
+  ],
+  "rod_caps": [
+   {
+    "url": "https://www.asahi-net.or.jp/~vs6n-mrym/refresh/991129/engine3.html",
+    "says": "Photo of rod caps from below",
+    "checked": "2026-12-22"
+   }
+  ],
+  "engine_end_plate": [
+   {
+    "url": "https://archive.org/details/1990-mazda-mx-5-miata-workshop-manual_202411",
+    "says": "Page B-43, figure 05U0BX-103: holes round the starter opening of the end plate",
+    "checked": "2026-12-22"
+   }
   ]
  },
  "geometry_set": {
@@ -1219,6 +1273,17 @@
    "geom_confidence": "INFERRED",
    "description": "Flat crush washer.",
    "reasoning": "Sizes printed on maker pages for 9956-41-800."
+  },
+  "rod_caps": {
+   "geom_confidence": "INFERRED",
+   "description": "Squared cap with a raised rib across the middle and a round recess for each nut.",
+   "reasoning": "Outline by eye from photos of a stripped B6; bore is factory. Rib height is an estimate."
+  },
+  "rod_bolts": {
+   "geom_confidence": "INFERRED",
+   "position": "29.5 mm either side of the pin axis.",
+   "description": "Pressed-in bolts with round heads above the shoulder, nuts on the cap side.",
+   "reasoning": "Round heads seen on a photo of the old rods; thread M9 from a shop page. Length is an estimate."
   }
  }
 }

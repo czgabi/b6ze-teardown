@@ -53,7 +53,7 @@ export default function ({ D, L, add }) {
   const SUC = [-1.8, .6], PRE = [1.36, 3.7], chan = L.poly((q => [...q.map(([a, , o]) => [o * cos(a * PI / 180), o * sin(a * PI / 180)]), ...q.reverse().map(([a, i]) => [i * cos(a * PI / 180), i * sin(a * PI / 180)])])([[-13, 39.8, 44], [0, 39.6, 44.2], [15, 39.4, 44], [35, 38.8, 43.4], [60, 37.8, 42.6], [80, 33, 41.4], [100, 31, 39.6], [125, 31, 38.6], [150, 31, 36.5]]));
   body = cut(body, al(exX(pockets, -66.4, -58)), mach(U(
     box(-58.6, -15.6, -170, -40, 120, 170), box(-90, -90, -20, -40, FY, 32.2),
-    exX(circ(RO + .06, ...OFF, 96), PX[0] - .02, -50), exX(rim2.offset(.4), -61.25, -50), kid(...SUC, 23, 31, -76, PX[0]), kid(...PRE, 23, 31, -76, PX[0]), exX(chan, -70, -60), ...scr.map(([z, y]) => cylX(-73, -61, 3.05, y, z, 14)),
+    exX(circ(RO + .06, ...OFF, 96), PX[0] - .02, -50), exX(rim2.offset(.4), -61.25, -30), kid(...SUC, 23, 31, -76, PX[0]), kid(...PRE, 23, 31, -76, PX[0]), exX(chan, -70, -60), ...scr.map(([z, y]) => cylX(-73, -61, 3.05, y, z, 14)),
     latheX([[-90, 22.8], [-82.6, 22.8], [-81.9, 22], [-76, 22], [-76, 20.2], [-60, 20.2]], 64), ...bolts.map(([z, y, s]) => cylX(-95, s, 11.2, y, z, 32)), ...bolts.map(([z, y]) => cylX(-90, -50, 4.1, y, z, 18)),
     cylX(-90, -50, PIVOT.hole, ...PIVOT.p, 24), cylX(-95, PIVOT.front, 15, ...PIVOT.p), box(-95, -60, -2, -72, -46.2, 2), ringX([[-90, 47], [-90, 60], [-73.6, 60], [-73.6, 47]], 96).intersect(box(-95, -80, -80, -70, -14.9, 80)),
     // relief bore, open downwards, with its cross hole for the cotter pin and a way up to the pressure port
