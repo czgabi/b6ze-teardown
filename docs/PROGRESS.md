@@ -87,3 +87,10 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - Safari opened from a file could not read packed data back from a Blob: `src/app/gunzip.mjs` goes without one.
 - While the page downloads it says how far it is (8.5 MB over the network).
 - `.github/workflows/pages.yml` publishes to GitHub Pages, but only once the repository is public.
+
+## What goes wrong
+- `src/app/failing.js` holds the six failures: which records of parts.json they stand on, and how the parts move. It is scripted motion, not physics. Only the snapped belt is simulated (a chain of points, `makeSnap` in running.js).
+- `pose(ins, th, over, id)`: `over` is how a failure moves parts. No `over`, no change: the checks of the solids do not pass one.
+- `app.setFault(id, settings, on)` in main.js owns the state. It ends with the page, and everything set before comes back.
+- Every amount that no source gives (play, gap, wobble) is marked as invented on the page.
+- Licences: `tools/notices.mjs` puts the notices of the libraries and fonts into the page and into THIRD_PARTY_NOTICES.md.

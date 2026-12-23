@@ -1,6 +1,6 @@
 # B6ZE teardown
 
-The 1.6 engine of the first Mazda MX-5 (NA, 1989 to 1993) in 3D. Take it apart and put it together step by step, watch it run, and look up torques, part numbers, faults, engine versions, swaps and tuning.
+The 1.6 engine of the first Mazda MX-5 (NA, 1989 to 1993) in 3D. Take it apart and put it together step by step, watch it run, watch it fail, and look up torques, part numbers, faults, engine versions, swaps and tuning.
 
 The rule of the project: every fact has a source and a rating. Where nothing was found, it says "not found".
 
@@ -35,6 +35,7 @@ npm run view         # http://localhost:5178, rebuilds while you edit
 | `src/*.mjs` | Mechanism, teardown order, jobs, poses |
 | `tools/` | Build and checks. The first line of each file says what it does |
 | `tests/` | `npm run test:data` takes seconds, `npm test` takes minutes |
+| `LICENSE`, `THIRD_PARTY_NOTICES.md` | Ours, and those of the libraries and fonts inside the page |
 | `docs/` | Progress, model rules, evidence rules, parts list, reviews |
 | `reference/` | Photos and models for measuring. Only its README is in git |
 
@@ -44,4 +45,8 @@ SNC, short nose crank: four slots in the crank pulley. LNC, long nose crank: eig
 
 ## Before you rely on it
 
-This is a private project, not a Mazda publication. No shape in the model is a factory drawing. Check torques against the workshop manual for your own car.
+This is a hobby project, not a Mazda publication, and Mazda has nothing to do with it. Mazda, MX-5 and Miata are trade marks of Mazda Motor Corporation. No shape in the model is a factory drawing. Check torques against the workshop manual for your own car.
+
+## Licence
+
+[MIT](LICENSE): use it, change it, share it, keep the notice. That covers the code, the model and the texts written here. It does not cover what the sources link to, nor the libraries and fonts inside the page, which have [their own licences](THIRD_PARTY_NOTICES.md).

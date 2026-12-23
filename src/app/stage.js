@@ -39,10 +39,10 @@ export function makeStage(scene, { D, pose, quantity, orders, P: facts, calm = f
   let belt = null, turned = 0, lastTurn = '';
   function apply(force) {
     if (pool.bend()) { shade++; look++; }
-    const turn = th + '|' + (over?.camTheta ?? '') + '|' + (belt ? belt.tick : ''); if (turn !== lastTurn) { lastTurn = turn; turned++; } const spin = th !== 0 || over || belt;
+    const turn = th + '|' + (over?.v ?? over?.camTheta ?? '') + '|' + (belt ? belt.tick : ''); if (turn !== lastTurn) { lastTurn = turn; turned++; } const spin = th !== 0 || over || belt;
     if (apart > 0) for (const u of units) u.key = poseUnit(u, apart);
-    let any = 0; for (const x of inst) { const u = x.unit, key = apart > 0 && u ? u.key : 0, live = x.mot && spin, kE = x.ex ? explode : 0, kT = live || (belt && x.id === 'timing_belt') ? turned : 0; if (!force && key === x.kU && kE === x.kE && kT === x.kT) continue; x.kU = key; x.kE = kE; x.kT = kT; const off = key ? 1 : 0; if (off !== x.off) { x.off = off; flagOf(x); }
-      let M = x.M; if (live) M = belt && x.mot.t === 'belt' ? mul(belt.at(x.mot.i), x.row.at || I16) : pose(x.row, belt && x.mot.t === 'spin' && /tensioner|idler/.test(x.id) ? belt.idle : th, over); x.world.fromArray(M); if (belt && x.id === 'timing_belt' && !x.mot) x.world.makeScale(0, 0, 0);
+    let any = 0; for (const x of inst) { const u = x.unit, key = apart > 0 && u ? u.key : 0, live = (x.mot && spin) || (over?.move && x.id in over.move), kE = x.ex ? explode : 0, kT = live || (belt && x.id === 'timing_belt') ? turned : 0; if (!force && key === x.kU && kE === x.kE && kT === x.kT) continue; x.kU = key; x.kE = kE; x.kT = kT; const off = key ? 1 : 0; if (off !== x.off) { x.off = off; flagOf(x); }
+      let M = x.M; if (live) M = belt && x.mot?.t === 'belt' ? mul(belt.at(x.mot.i), x.row.at || I16) : pose(x.row, belt && x.mot?.t === 'spin' && /tensioner|idler/.test(x.id) ? belt.idle : th, over, x.id); x.world.fromArray(M); if (belt && x.id === 'timing_belt' && !x.mot) x.world.makeScale(0, 0, 0);
       if (key) { if (poseMember(u, x)) x.world.multiply(m1.fromArray(x.loc)); x.world.premultiply(m1.fromArray(u.mat)); }
       if (kE) { const e = x.world.elements; e[12] += x.ex[0] * kE; e[13] += x.ex[1] * kE; e[14] += x.ex[2] * kE; }
       pool.place(x.n, x.world.elements); any++; }

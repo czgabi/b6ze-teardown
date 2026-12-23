@@ -15,8 +15,9 @@ export function makeGas(scene, D, K) {
     fragmentShader: `uniform vec3 uCol; uniform float uDen, uBase; uniform vec2 uFl; varying vec3 vP; varying vec3 vV; void main() { vec3 n = normalize(cross(dFdx(vV), dFdy(vV))); float f = abs(dot(n, normalize(vV))); float a = 1. - exp(-uDen * (.25 + 1.25 * f)); float d = length(vP - vec3(0., uBase + 12., 0.)); float fl = uFl.x * exp(-pow(d / uFl.y, 2.)); gl_FragColor = vec4(uCol + vec3(9., 4.4, 1.5) * fl, min(.96, a + fl)); }` })); m.position.x = D.cylX[c]; m.renderOrder = 3; group.add(m); return m; });
   const V0 = D.stroke / (9.4 - 1); let on = false;
   return { group, set visible(v) { on = v; group.visible = v; }, get visible() { return on; },
-    update(th) { for (let c = 0; c < 4; c++) { const a = mod(th - FIRE_AT[c], 720), s = K.stroke4(th, c), y = K.crownY(th, c), h = D.headY - y + V0, u = cyl[c].material.uniforms; u.uBot.value = y + .1; u.uCol.value.set(token(s)).multiplyScalar(1.25);
-      const squeeze = (D.stroke + V0) / max(h, 4); let den = s === 'intake' ? .30 : s === 'compression' ? .24 * Math.pow(squeeze, .72) : s === 'power' ? .30 + .85 * exp(-a / 70) : .20 + .12 * exp(-(a - 180) / 60); u.uDen.value = den; const k = mod(a + SPARK, 720); const f = k < 55 ? k / 55 : -1; u.uFl.value.set(f >= 0 ? (1 - f) * (1 - f) * .8 : 0, 7 + 62 * max(0, f)); } } };
+    // dead: cylinders without a spark. What was drawn in is squeezed, springs back and goes out unburnt
+    update(th, dead = null) { for (let c = 0; c < 4; c++) { const out = !!dead?.includes(c), a = mod(th - FIRE_AT[c], 720), real = K.stroke4(th, c), s = !out ? real : real === 'power' ? 'compression' : real === 'exhaust' ? 'intake' : real, y = K.crownY(th, c), h = D.headY - y + V0, u = cyl[c].material.uniforms; u.uBot.value = y + .1; u.uCol.value.set(token(s)).multiplyScalar(1.25);
+      const squeeze = (D.stroke + V0) / max(h, 4); let den = s === 'intake' ? .30 : s === 'compression' ? .24 * Math.pow(squeeze, .72) : s === 'power' ? .30 + .85 * exp(-a / 70) : .20 + .12 * exp(-(a - 180) / 60); u.uDen.value = den; const k = mod(a + SPARK, 720); const f = k < 55 && !out ? k / 55 : -1; u.uFl.value.set(f >= 0 ? (1 - f) * (1 - f) * .8 : 0, 7 + 62 * max(0, f)); } } };
 }
 
 // A broken belt as a chain of points: falls, slides over the pulleys, and heaps up inside the lower cover.

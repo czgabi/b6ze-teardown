@@ -3,7 +3,7 @@ import { el, fill, btn, icon, pop } from './dom.js'; import { setTheme, themeCho
 export const NAV = [
   { id: 'engine', name: 'Engine', pages: [null], tip: 'The 3D engine: take it apart, put it together, run it, explore it' },
   { id: 'workshop', name: 'Workshop', pages: ['jobs', 'faults', 'bolts', 'measure'], tip: 'Plan a job, find a fault, bolts and torques, measurements' },
-  { id: 'how', name: 'How it works', pages: ['timing', 'circuits'], tip: 'Valve timing, and the ways of oil, coolant, air and exhaust' },
+  { id: 'how', name: 'How it works', pages: ['timing', 'circuits', 'wrong'], tip: 'Valve timing, the ways of oil, coolant, air and exhaust, and what happens when something fails' },
   { id: 'versions', name: 'Engines and tuning', pages: ['compare', 'swaps', 'tuning'], tip: 'Other MX-5 engines, what fits what, and common upgrades' }];
 
 export function makePages(root, nav, app, views, tools, finder) {
