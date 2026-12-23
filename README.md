@@ -8,7 +8,7 @@ The rule of the project: every fact has a source and a rating. Where nothing was
 
 `index.html` is the whole app in one file. Double-click it; it needs no internet and no installation. A finished copy hangs on every [release](../../releases), and on every run under [Actions](../../actions) as `b6ze-teardown-page`.
 
-It needs a browser from 2023 or later with WebGL 2. Tried in Edge on Windows with a GTX 1070 Ti. Not tried yet: Firefox, Safari, phones, graphics built into the processor.
+It needs a browser from 2023 or later with WebGL 2. Tried on Windows with a GTX 1070 Ti: Edge, Firefox, and Safari's engine (WebKit) at iPhone size. The phone layouts, upright and on the side, are tested in a small window with touch input. Not tried yet: real phones, Safari on a Mac, graphics built into the processor.
 
 ## Build it
 

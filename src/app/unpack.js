@@ -1,6 +1,6 @@
 // Unpacks the data in the background: base64, gunzip and decoding run in a few workers while the main thread sets up the picture and the shaders.
-import WORK from 'worker-text'; import TREES from 'trees-text';
-export const read = async node => { const s = node.textContent; node.remove(); const raw = Uint8Array.from(atob(s), c => c.charCodeAt(0)); return new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()); };
+import { gunzip } from './gunzip.mjs'; import WORK from 'worker-text'; import TREES from 'trees-text';
+export const read = async node => { const s = node.textContent; node.remove(); const raw = Uint8Array.from(atob(s), c => c.charCodeAt(0)); return new Uint8Array(await gunzip(raw)); };
 
 // nodes named "<kind>:<what>" (kinds: see work.mjs), the most urgent first -> { name: promise }. Falls back to the main thread where workers are not allowed.
 export function unpack(nodes) {

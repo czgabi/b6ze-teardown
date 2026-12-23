@@ -80,3 +80,10 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - Speed: one draw call per kind of surface (68 -> 11 in orbit), light baked into the page, shapes packed without rounding (page 16.9 -> 12.2 MB).
 - `src/jobs.mjs`: NEEDS is measured by `tools/step-needs.mjs`; FIXES holds what the manual says otherwise, each with its page. Regenerate NEEDS after a change of shape, then run `tests/view-jobs.test.mjs`: a new failure there is either a wrong shape or a missing entry in FIXES.
 - Page tests share one graphics chip. More than two or three at once run into their time limits without a real fault.
+
+## Phones and other browsers
+- Two small layouts, named in one place: `src/app/screen.mjs` (`phone`, `short`); `style.css` repeats the two queries and `tests/page-phone.test.mjs` compares them. On its side the engine has the full height and everything else stands in a column on the left.
+- Found by touch tests: the Views menu was clipped away on phones and the menu of the bottom bar opened behind the card.
+- Safari opened from a file could not read packed data back from a Blob: `src/app/gunzip.mjs` goes without one.
+- While the page downloads it says how far it is (8.5 MB over the network).
+- `.github/workflows/pages.yml` publishes to GitHub Pages, but only once the repository is public.
