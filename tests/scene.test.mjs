@@ -1,6 +1,6 @@
 // Checks on the built solids: the exact geometry that ships in the page. Run `npm run geometry` first.
 import test, { describe } from 'node:test'; import assert from 'node:assert/strict'; import { execFile } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
-import { loadScene, pose } from '../src/load.mjs'; import { D, K, V, parts } from '../src/model/context.mjs'; import { STEPS, LAST } from '../src/teardown.mjs'; import { Manifold } from '../src/model/lib.mjs';
+import { loadScene, pose } from '../src/load.mjs'; import { D, parts } from '../src/model/context.mjs'; import { STEPS, LAST } from '../src/teardown.mjs'; import { Manifold } from '../src/model/lib.mjs';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url))), I = loadScene(), ids = new Set(I.map(x => x.id)), of = id => I.filter(x => x.id === id);
 const tool = (f, ...a) => new Promise((ok, no) => execFile(process.execPath, [path.join(root, 'tools', f), ...a], { maxBuffer: 1e8, env: { ...process.env, B6_WORKERS: process.env.B6_WORKERS || '4' } }, (e, out) => e ? no(e) : ok(out)));
 const TOL = 0.1; // mm: mean depth of an overlap that still counts as contact. Quoted on the page.

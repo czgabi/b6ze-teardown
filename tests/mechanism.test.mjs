@@ -1,6 +1,6 @@
 // The mechanism, checked against the factory numbers. Uses the same maths the page runs.
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { D, K, V, timing, parts, valvePt } from '../src/model/context.mjs'; import { FIRE_AT, FIRING_ORDER, mod } from '../src/kin.mjs';
+import { D, K, V, timing, parts } from '../src/model/context.mjs'; import { FIRE_AT, FIRING_ORDER } from '../src/kin.mjs';
 const near = (a, b, e, m) => assert.ok(Math.abs(a - b) <= e, `${m || ''} got ${a}, wanted ${b} +/- ${e}`);
 const deg = Array.from({ length: 7200 }, (_, i) => i / 10);
 test('displacement from bore and stroke is 1597 cc', () => { const b = D.spec('bore_nominal'), s = D.spec('stroke'); near(Math.PI / 4 * b * b * s * 4 / 1000, D.spec('displacement'), 1); });

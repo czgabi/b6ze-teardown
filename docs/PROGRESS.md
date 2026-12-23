@@ -65,10 +65,10 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - Speed, final page at 1440x900 on a GTX 1070 Ti: 1.9 to 4.6 ms a frame; processor slowed 4x: 3.6 to 8.7 ms, worst gap 35 ms (`node tools/perf.mjs`).
 - Two rounds of picture checks done: presets, all 45 steps, four crank angles, six pages. Last faults fixed: exhaust 45 mm too far out, step 36 hidden behind the laid-aside sump, seven job plans.
 - Weakest parts: SOURCES.md.
-- Not tested: integrated graphics, real phones, Safari, Firefox.
+- Not tested: integrated graphics, real phones, Safari on a Mac.
 
 ## Round 2 (after the first complete version)
-- User wants: engine switching and comparison, tuning, fewer made-up shapes, a better interface, speed. Research and reviews are in `research/` (`ui_*.md`, `speed_*.md`, `shapes_*.json`, `check_*.json`).
+- User wants: engine switching and comparison, tuning, fewer made-up shapes, a better interface, speed. Research is in `research/`, second readings in `research/checks/`.
 - New shell: grouped pages, one search, addresses (`#/step/<id>`, `#/part/<id>@<engine>`, `#/<page>/<item>`), light and dark, works without WebGL (`?flat`).
 - `more.json` (other engines, swaps, tuning) -> `src/app/more.js` (logic) -> `versions.js` (switch, card note) and `views/{compare,swaps,tuning}.js`. Rebuild with `node tools/build-more.mjs`.
 - Cylinder spacing 85.5 -> 86 (four photo measurements). Later size changes come from `research/fixes_*.json`, which go over `overrides.json`.
@@ -86,7 +86,7 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - Found by touch tests: the Views menu was clipped away on phones and the menu of the bottom bar opened behind the card.
 - Safari opened from a file could not read packed data back from a Blob: `src/app/gunzip.mjs` goes without one.
 - While the page downloads it says how far it is (8.5 MB over the network).
-- `.github/workflows/pages.yml` publishes to GitHub Pages, but only once the repository is public.
+- `.github/workflows/pages.yml` publishes to GitHub Pages, after every push to main.
 
 ## What goes wrong
 - `src/app/failing.js` holds the six failures: which records of parts.json they stand on, and how the parts move. It is scripted motion, not physics. Only the snapped belt is simulated (a chain of points, `makeSnap` in running.js).

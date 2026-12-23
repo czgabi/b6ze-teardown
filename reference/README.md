@@ -10,6 +10,5 @@ Other people's photos, manuals and models, kept on this computer for measuring a
 | `photos/shapes_a`, `shapes_b`, `shapes_c`, `hoses` | Photos used to replace made-up shapes, round 2 |
 | `photos/fasteners`, `photos/materials` | Catalogue pages for bolts and materials |
 | `thingiverse-7326616/` | Port covers for the 1.6 head by Zoona, CC BY-SA, https://www.thingiverse.com/thing:7326616 |
-| `lab/` | Old test scripts |
 
 Put new downloads here, one folder per source. Measure a model with `node tools/measure-stl.mjs reference/<folder>/<file>.stl`.

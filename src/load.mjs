@@ -1,6 +1,6 @@
 // Reads the built geometry back as solids (Node only). The tests use exactly what the page ships.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { wasm, Manifold, Mesh } from './model/lib.mjs'; import { makePose } from './pose.mjs'; import * as C from './model/context.mjs';
+import { Manifold, Mesh } from './model/lib.mjs'; import { makePose } from './pose.mjs'; import * as C from './model/context.mjs';
 export const geoDir = path.join(path.dirname(path.dirname(fileURLToPath(import.meta.url))), 'build/geo');
 export function loadScene(mods) { mods = mods || fs.readdirSync(geoDir).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)); const solids = new Map(), inst = [];
   for (const mod of mods) { const man = JSON.parse(fs.readFileSync(path.join(geoDir, mod + '.json'))), bin = fs.readFileSync(path.join(geoDir, mod + '.bin')); const ab = bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length);

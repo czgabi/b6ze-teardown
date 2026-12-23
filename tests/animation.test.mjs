@@ -1,7 +1,7 @@
 // The guide's movements: a pure function of time and direction, no jumps, exact end poses, bolts in the factory order and turned the right way, tools clear of the engine.
 import nodeTest from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import * as THREE from 'three'; import { MeshBVH } from 'three-mesh-bvh';
 import { loadScene, pose, overlap, worldBox, boxesTouch } from '../src/load.mjs'; import { D } from '../src/model/context.mjs'; import { movesFor } from '../src/moves.mjs'; import { STEPS } from '../src/teardown.mjs'; import { clusterUnits, planLayout, boxOf } from '../src/layout.mjs'; import { mul } from '../src/pose.mjs'; import { readFacts } from '../src/app/facts.js';
-import { schedule, poseUnit, poseMember, turnsAt, markOf, numberUnits, orderFor } from '../src/app/schedule.mjs'; import { makeFit, shapeOf, seatOf, basis } from '../src/app/toolfit.js'; import { bendOf } from '../src/app/flex.mjs'; import { Manifold } from '../src/model/lib.mjs';
+import { schedule, poseUnit, poseMember, turnsAt, numberUnits, orderFor } from '../src/app/schedule.mjs'; import { makeFit, shapeOf, seatOf, basis } from '../src/app/toolfit.js'; import { Manifold } from '../src/model/lib.mjs';
 const test = import.meta.url.endsWith('?tool') ? () => { } : nodeTest; // ?tool: only the helpers, for looking into one step
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url))), P = JSON.parse(fs.readFileSync(path.join(root, 'parts.json'))), facts = readFacts(P), N = STEPS.length, I16 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1];
 // the same setting-up as src/app/stage.js does in the page

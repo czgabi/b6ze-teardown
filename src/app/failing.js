@@ -1,7 +1,7 @@
 // What the engine does when something has failed. Scripted motion, no physics: each failure says at which angle its parts stand while the crank turns.
 // The words come from the failure records and guide notes of parts.json. What is typed here is only what the picture shows.
 // records: [part, start of the failure's title]; notes: [step, start of a guide note]. tests/failing.test.mjs checks that each of them exists.
-import { RAD, FIRE_AT } from '../kin.mjs';
+import { RAD } from '../kin.mjs';
 const { sin, cos, min, max, exp, tanh, PI } = Math;
 export const FAILURES = [
   { id: 'belt', name: 'The timing belt snaps', sub: 'The cams stop, the crank runs on', records: [['timing_belt', 'What a snapped belt does'], ['timing_belt', 'Timing belt ageing']], notes: [['timing_belt', 'Owners report that a snapped']], parts: ['timing_belt'] },

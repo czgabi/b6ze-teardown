@@ -38,7 +38,7 @@ npm run view         # http://localhost:5178, rebuilds while you edit
 | `tools/` | Build and checks. The first line of each file says what it does |
 | `tests/` | `npm run test:data` takes seconds, `npm test` takes minutes |
 | `LICENSE`, `THIRD_PARTY_NOTICES.md` | Ours, and those of the libraries and fonts inside the page |
-| `docs/` | Progress, model rules, evidence rules, parts list, reviews |
+| `docs/` | Progress, model rules, evidence rules, parts list, and notes on conflicts and gaps in the sources |
 | `reference/` | Photos and models for measuring. Only its README is in git |
 
 ## The two cranks

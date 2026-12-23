@@ -1,5 +1,5 @@
 // What goes wrong: typical failures, shown on the turning engine. The motion is in ../failing.js, the state in app.fault (main.js). Signs, causes and remedies are the failure records of parts.json.
-import { el, fill, btn, icon } from '../dom.js'; import { chip } from '../panel.js'; import { mod, FIRE_AT, FIRING_ORDER } from '../../kin.mjs'; import { STROKES } from '../running.js'; import { FAILURES, PAIRS, lateness, slack, tooth, softLifter } from '../failing.js'; import { readFaults, kit } from './faults.js';
+import { el, fill, btn, icon } from '../dom.js'; import { chip } from '../panel.js'; import { mod, FIRE_AT, FIRING_ORDER } from '../../kin.mjs'; import { FAILURES, PAIRS, lateness, slack, tooth, softLifter } from '../failing.js'; import { readFaults, kit } from './faults.js';
 const { max, abs } = Math, f1 = x => abs(x).toFixed(1), W = 720, H = 120, NAMES = ['Power', 'Exhaust', 'Intake', 'Compression'], KEYS = ['power', 'exhaust', 'intake', 'compression'];
 // the four moments of the factory timing, as degrees after the dead centre they are named by
 export const EVENTS = [['Exhaust opens', 'exhaust_valve_opens', -1, 'bottom', 'ex'], ['Intake opens', 'intake_valve_opens', -1, 'top', 'in'], ['Exhaust closes', 'exhaust_valve_closes', 1, 'top', 'ex'], ['Intake closes', 'intake_valve_closes', 1, 'bottom', 'in']];
