@@ -1,5 +1,5 @@
 // Right side: the part's label, or the current step of the guide.
-import { el, fill, btn, icon } from './dom.js'; import { chip, checkMark, hwLines, loud } from './panel.js'; import { RATINGS, units3, isPresent, isFactory, sourceKind } from './facts.js'; import { plan } from './boltplan.js'; import { plan as jobPlan } from '../jobs.mjs'; import { engineNote } from './versions.js'; import { BASE, SHORT } from './more.js';
+import { copy, viewLink } from './share.js'; import { el, fill, btn, icon } from './dom.js'; import { chip, checkMark, hwLines, loud } from './panel.js'; import { RATINGS, units3, isPresent, isFactory, sourceKind } from './facts.js'; import { plan } from './boltplan.js'; import { plan as jobPlan } from '../jobs.mjs'; import { engineNote } from './versions.js'; import { BASE, SHORT } from './more.js';
 const LANG = { de: 'German', ja: 'Japanese', fr: 'French', es: 'Spanish', it: 'Italian', pl: 'Polish', nl: 'Dutch', pt: 'Portuguese', ru: 'Russian' }, withUnit = (v, u) => { const m = String(v).match(/^(.*\S)\s+(min|max)$/); return m ? `${say(m[1])} ${u || ''} ${m[2]}`.replace(/  +/g, ' ') : `${say(v)} ${u || ''}`; };
 const say = s => String(s ?? '').replace(/_/g, ' '), host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } }, li = x => el('li', {}, x), sec = (t, ...k) => el('section', {}, el('h3', {}, t), k);
 export const none = t => el('p', { class: 'none' }, t);
@@ -45,7 +45,7 @@ export function makeCard(root, app) {
       fold('Sources', (p.sources || []).length, null, el('ul', { class: 'srcs' }, (p.sources || []).map(s => li([el('b', {}, say(s.for)), ' ', cite(s)])))),
       missing.length ? el('p', { class: 'none' }, `Not in the sources: ${missing.join(', ')}.`) : null, linkTo()];
   }
-  const linkTo = () => btn([icon('link'), 'Copy a link to this'], async e => { const b = e.currentTarget, t = b.lastChild; try { await navigator.clipboard.writeText(location.href); t.textContent = 'Link copied'; } catch { t.textContent = 'Copy it from the address bar'; } setTimeout(() => t.textContent = 'Copy a link to this', 1800); }, { class: 'link linkto' });
+  const linkTo = () => btn([icon('link'), 'Copy a link to this'], async e => { const b = e.currentTarget, t = b.lastChild; t.textContent = await copy(viewLink(app)) ? 'Link copied' : 'Copy it from the address bar'; setTimeout(() => t.textContent = 'Copy a link to this', 1800); }, { class: 'link linkto' });
 
   // another engine than the one of this guide: what is known to differ in this step, and that the rest was not checked for it
   function mineStep(s) { const L = app.mine.inStep(s), row = x => li([el('b', {}, x.name + ': '), x.r.state === 'gone' ? 'not on yours.' : x.r.loud ? app.mine.show(x.r, true) : [x.r.text, ' ', chip(x.r.rating, true, 'Yours')]]), hot = L.filter(x => x.loud), rest = L.filter(x => !x.loud), few = rest.length <= 3;

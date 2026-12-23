@@ -73,6 +73,7 @@ part list on the site easy navigatable with info and highlight (other parts ghos
 - `more.json` (other engines, swaps, tuning) -> `src/app/more.js` (logic) -> `versions.js` (switch, card note) and `views/{compare,swaps,tuning}.js`. Rebuild with `node tools/build-more.mjs`.
 - Cylinder spacing 85.5 -> 86 (four photo measurements). Later size changes come from `research/fixes_*.json`, which go over `overrides.json`.
 - Shapes: 94 invented at the start of this round, 49 now, 31 of them without any measured size. Most gains came from maker photos with printed sizes. Left: SOURCES.md, "Weakest parts", and the page About, "Still open".
+- Sharing: `src/app/share.js`. A link to the view is the address plus what it leaves out (`app.viewQuery`: cut, x-ray, hidden parts, spread, flow, preset, stopped crank, `look=` camera). It always starts with the public site, never a path on a disk. The name at the top left goes to the start (`app.goHome`). Tests: `tests/page-share.test.mjs`.
 - One owner per setting. `S` in main.js holds every choice; bars, pages and address only show it. Each mode remembers its own settings (`kept`). A page that needs another mode borrows it and gives everything back (`lend`). Tests: `tests/page-settings.test.mjs`.
 - `app.goTo(step)` is for links into the guide: it keeps the direction and offers the way back. `app.goStep` belongs to the guide itself.
 - Camera while a step plays (`framing.js`): close to the first bolt of a row, then back for the rest. Work done four times over is watched at cylinder 1 only. Tests: `tests/page-guide.test.mjs`.
