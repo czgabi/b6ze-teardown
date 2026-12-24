@@ -29,7 +29,7 @@ for (const n of names) {
 const lost = P.parts.filter(p => !have.has(p.id)).map(p => p.id); if (lost.length) console.warn(`WARNING ${lost.length} parts have no shape in this build: ${lost.join(' ')}`);
 const safe = s => s.replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--');
 const html = fs.readFileSync(at('src/app/page.html'), 'utf8').replace('/*CSS*/', () => [css, ...vcss].join('\n').replace(/<\/style/gi, '<\\/style')).replace('<!--STILL-->', () => still && `<script>{ const __STILL__ = ${JSON.stringify({ ...JSON.parse(fs.readFileSync(sf, 'utf8')), first: STEPS[0].id })};\n${safe(still)} }</script>`).replace('<!--DATA-->', () => { const all = blocks.reduce((a, b) => a + b.length, js.length); let had = 0; return blocks.map(b => b + `<script>B6P(${((had += b.length) / all).toFixed(2)})</script>`).join('\n'); }) // how far the download is: the page comes in from top to bottom
-  .replace('/*JS*/', () => safe(js)).replace('/*LICENCES*/', () => JSON.stringify({ own: own(), others: others() }).replace(/</g, '\\u003c'));
+  .replaceAll('/*PARTS*/', P.parts.length).replaceAll('/*STEPS*/', STEPS.length).replace('/*JS*/', () => safe(js)).replace('/*LICENCES*/', () => JSON.stringify({ own: own(), others: others() }).replace(/</g, '\\u003c'));
 fs.writeFileSync(at('THIRD_PARTY_NOTICES.md'), markdown());
 const oi = process.argv.indexOf('--out'), out = oi > 0 ? process.argv[oi + 1] : 'index.html'; fs.writeFileSync(at(out), html);
 if (lost.length && process.argv.includes('--strict')) process.exitCode = 3;
