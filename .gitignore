@@ -3,6 +3,7 @@ node_modules/
 build/
 /index.html
 /preview.html
+/site/
 # pictures and trials while working
 .shots/
 # other people's photos and models: for measuring only, kept on this computer

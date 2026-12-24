@@ -8,7 +8,7 @@ The rule of the project: every fact has a source and a rating. Where nothing was
 
 **[czgabi.github.io/b6ze-teardown](https://czgabi.github.io/b6ze-teardown/)**, on a computer or a phone. It loads about 8.5 MB once.
 
-The whole app is one file, `index.html`, which also works from the disk without internet: build it as below, or save the page above.
+The whole app is one file, `index.html`, which also works from the disk without internet: build it as below, or [download it](https://czgabi.github.io/b6ze-teardown/b6ze-teardown.html) (right click, save as).
 
 It needs a browser from 2023 or later with WebGL 2. Tried on Windows with a GTX 1070 Ti: Edge, Firefox, and Safari's engine (WebKit) at iPhone size. The phone layouts, upright and on the side, are tested in a small window with touch input. Not tried yet: real phones, Safari on a Mac, graphics built into the processor.
 

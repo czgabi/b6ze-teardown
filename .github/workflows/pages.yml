@@ -20,7 +20,7 @@ jobs:
       - run: npm ci
       - run: npm run test:data
       - run: npm run geometry && npm run page && npm run smoke
-      - run: mkdir site && cp index.html site/
+      - run: node tools/split-page.mjs index.html site && node tools/smoke.mjs site/index.html
       - name: Draw the picture for link previews from this very page
         run: node tools/preview-picture.mjs site || { echo "::warning::No new preview picture, the last one stays"; curl -sSfo site/preview.jpg https://czgabi.github.io/b6ze-teardown/preview.jpg || true; }
       - uses: actions/upload-pages-artifact@v5
